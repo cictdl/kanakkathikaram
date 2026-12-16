@@ -25,6 +25,12 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   (pearls for queens, buffalo milk), remainder dots and the oil-jar pourings. Each picture is computed by
   working the puzzle forward from the stored answer, and `app/tests/puzzle-art.test.js` fails if a picture
   disagrees with its answer. Pictures sit inside "தீர்வைக் காட்டு", so they never give the answer away early.
+- **Methods** — `app/js/method-art.js` draws a live picture for all 45 calculators from the numbers in the
+  boxes: the rule as a chain of steps, shares as bars, and the "equal rectangle" the book's rules rely on —
+  a field turned into length × width, or gold as fineness × weight (the pure gold, which melting or refining
+  never changes). It animates the first time and redraws quietly while you type.
+  `app/tests/method-art.test.js` draws every method's worked example and checks the chain ends at the
+  calculator's answer.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's

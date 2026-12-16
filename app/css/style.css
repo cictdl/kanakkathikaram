@@ -541,3 +541,12 @@ html:not(.no-motion) .anim:not(.play) :is(.pa-node, .pa-op, .pa-parts li, .pa-ba
 .fgrid.anim.play > rect[style] { transform-box: fill-box; transform-origin: left; animation: kd-wipe .35s var(--ease) var(--d, 0ms) both; }
 html:not(.no-motion) .fgrid.anim:not(.play) > rect[style] { opacity: 0; }
 @media (prefers-reduced-motion: reduce) { .anim.play *, .anim.play { animation: none !important; } html .anim:not(.play) * { opacity: 1 !important; } }
+/* rectangles drawn to one scale (method pictures: equal-area field / pure-gold rectangles) */
+.pa-rects { width: 100%; height: auto; display: block; overflow: visible; }
+.pa-rect rect { fill: color-mix(in srgb, var(--c) 22%, #fff); stroke: var(--c); stroke-width: 2; }
+.pa-rects { max-height: 230px; }
+.pa .pa-legend b { font-weight: 600; font-variant-numeric: tabular-nums; }
+html:not(.no-motion) .anim:not(.play) .pa-rect { opacity: 0; }
+.anim.play .pa-rect { animation: kd-fade .3s ease var(--d, 0ms) both; }
+.anim.play .pa-rect rect { transform-box: fill-box; transform-origin: 0 100%; animation: kd-pop-rect .7s var(--ease) var(--d, 0ms) both; }
+@keyframes kd-pop-rect { from { transform: scale(0); } to { transform: none; } }
