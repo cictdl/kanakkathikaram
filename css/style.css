@@ -550,3 +550,21 @@ html:not(.no-motion) .anim:not(.play) .pa-rect { opacity: 0; }
 .anim.play .pa-rect { animation: kd-fade .3s ease var(--d, 0ms) both; }
 .anim.play .pa-rect rect { transform-box: fill-box; transform-origin: 0 100%; animation: kd-pop-rect .7s var(--ease) var(--d, 0ms) both; }
 @keyframes kd-pop-rect { from { transform: scale(0); } to { transform: none; } }
+
+/* multiplication-table picture (tables.js) */
+.tb-svg { width: 100%; height: auto; display: block; overflow: visible; }
+.tb-tick { stroke: var(--line); stroke-width: 1; }
+.tb-ax { font-size: 12px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+.tb-bar rect.a { fill: #007aff; }
+.tb-bar rect.b { fill: #5ac8fa; }
+.tb-row.whole .tb-bar rect.a { fill: #248a3d; }
+.tb-row.whole .tb-bar rect.b { fill: #34c759; }
+.tb-i, .tb-v { font-size: 13px; fill: var(--ink); font-variant-numeric: tabular-nums; }
+.tb-i { fill: var(--muted); }
+.tb-v { font-weight: 600; }
+.tb-row.whole .tb-v { fill: #1a7031; }
+.tb-i.small, .tb-v.small { font-size: 9.5px; }
+.tb-key { display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: #34c759; vertical-align: -1px; }
+html:not(.no-motion) .anim:not(.play) .tb-row { opacity: 0; }
+.anim.play .tb-row { animation: kd-fade .25s ease var(--d, 0ms) both; }
+.anim.play .tb-bar { transform-box: fill-box; transform-origin: left; animation: kd-grow-x .5s var(--ease) var(--d, 0ms) both; }
