@@ -157,3 +157,11 @@ Verses were cleaned from OCR of the scanned edition and are marked with `verseCo
 - **Conflicting systems:** the book has three incompatible lower-fraction (கீழ்வாய்) systems and three small-time
   systems; the app shows them side by side rather than choosing one. `units.json → consistencyChecks` lists
   the 10 places where the book's own figures disagree.
+
+## Publishing
+
+- Source: https://github.com/cictdl/kanakkathikaram (the 1998 PDF and the `review/` page scans are not in the repo — they are copyrighted).
+- Live app (GitHub Pages, served from the `gh-pages` branch, which holds the `app/` folder): https://cictdl.github.io/kanakkathikaram/
+- To update the live app after changes: `node tools/build-data.js`, commit to `main`, then
+  `git subtree split --prefix app -b gh-pages` and `git push -f origin gh-pages`.
+- `docs/digital-archives-card.html` is the link card for Digital Archives → CICT Lexical Tools.

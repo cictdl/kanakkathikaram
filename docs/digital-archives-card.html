@@ -1,0 +1,30 @@
+<!--
+  Link card for Digital Archives → "CICT Lexical Tools" (https://www.digitalarchives.cict.in/#archives).
+  Paste the <a class="kd-card"> block into that section next to the other tools. The <style> block is
+  self-contained (every class starts with kd-), so it won't clash with the site's own CSS; drop it if the
+  section already styles its cards, and just reuse the title, text, icon and link.
+  Live app: https://cictdl.github.io/kanakkathikaram/   Source: https://github.com/cictdl/kanakkathikaram
+-->
+<style>
+  .kd-card { display: flex; gap: 14px; align-items: flex-start; max-width: 420px; padding: 16px 18px; border-radius: 16px;
+    background: #ffffff; color: #1d1d1f; text-decoration: none; box-shadow: 0 1px 3px rgba(0,0,0,.08), 0 6px 20px rgba(0,0,0,.06);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Noto Sans Tamil", "Latha", "Segoe UI", sans-serif;
+    transition: transform .2s ease, box-shadow .2s ease; }
+  .kd-card:hover { transform: translateY(-2px); box-shadow: 0 2px 6px rgba(0,0,0,.08), 0 12px 28px rgba(0,0,0,.10); }
+  .kd-card img { width: 56px; height: 56px; border-radius: 13px; flex: none; }
+  .kd-card h3 { margin: 0 0 2px; font-size: 1.1rem; font-weight: 700; }
+  .kd-card .kd-en { margin: 0 0 6px; font-size: .85rem; color: #6e6e73; }
+  .kd-card p { margin: 0; font-size: .9rem; line-height: 1.45; }
+  .kd-card .kd-go { display: inline-block; margin-top: 8px; font-size: .88rem; font-weight: 600; color: #005bb8; }
+</style>
+
+<a class="kd-card" href="https://cictdl.github.io/kanakkathikaram/" target="_blank" rel="noopener">
+  <img src="https://cictdl.github.io/kanakkathikaram/icons/icon-192.png" alt="" width="56" height="56">
+  <span>
+    <h3>கணக்கதிகாரம் — தமிழர் கணிதம்</h3>
+    <p class="kd-en">Kanakkathikaram — Tamil Mathematics</p>
+    <p>காரி நாயனாரின் கணக்கதிகாரத்தை அடிப்படையாகக் கொண்ட செயலி: தமிழ் எண்கள், பின்னங்கள், அளவைகள், வாய்ப்பாடு, 78 செய்யுள் புதிர்கள், கணக்கு முறைகள், வரலாறு.</p>
+    <p class="kd-en">Tamil numerals, fractions, measures, tables, 78 verse puzzles and the book's methods — works offline on phones.</p>
+    <span class="kd-go">திற / Open ›</span>
+  </span>
+</a>
