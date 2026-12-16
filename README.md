@@ -31,6 +31,10 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   never changes). It animates the first time and redraws quietly while you type.
   `app/tests/method-art.test.js` draws every method's worked example and checks the chain ends at the
   calculator's answer.
+- **Tables** — the வாய்ப்பாடு screen draws the chosen table as bars: line i is i blocks of the multiplier
+  laid end to end on a ruler of whole numbers, and (for fraction tables) the lines that land on a whole
+  number turn green — four கால் make 1, twenty மா make 1. It is drawn at the screen's real width so the
+  labels stay readable on phones, animates line by line, and redraws quietly while you type.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
