@@ -78,7 +78,7 @@ installed on a phone from the browser menu ("Add to home screen").
 
 The theme is Apple-inspired in layout, colour and type:
 - **Colour:** Apple's system palette (systemBlue, systemGreen, systemRed, systemOrange, grouped backgrounds, label
-  greys) in light and true-black dark mode, following the device setting. With "Increase Contrast" turned on, Apple's
+  greys), light mode only — the app stays light even when the device is set to dark (the user's choice). With "Increase Contrast" turned on, Apple's
   accessible variants are used. Small text uses the readable versions of these hues (Apple's web link blue #0066cc, button blue #0071e3, grey #6e6e73) so all text meets WCAG AA contrast.
 - **Type:** SF Pro wherever the device has it (all Apple devices). Apple's licence does not allow bundling SF Pro, so
   other devices use their own system face for Latin text. Tamil uses **Anek Tamil** (SIL Open Font Licence, bundled

@@ -8,7 +8,7 @@
 @font-face { font-family: "Anek Tamil"; src: url("../fonts/AnekTamil-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0B80-0BFF, U+200C-200D, U+25CC; }
 @font-face { font-family: "Anek Tamil"; src: url("../fonts/AnekTamil-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0B80-0BFF, U+200C-200D, U+25CC; }
 
-/* Colours: Apple's system palette (iOS / macOS), light and dark */
+/* Colours: Apple's system palette (iOS / macOS), light only */
 :root {
   --bg: #f2f2f7;                      /* systemGroupedBackground */
   --surface: #ffffff;                 /* secondarySystemGroupedBackground */
@@ -46,43 +46,12 @@
     "Noto Sans Tamil", "Nirmala UI", system-ui, sans-serif;
   --font-verse: "Anek Tamil", ui-serif, "New York", "Noto Serif Tamil", serif;
   --font-sym: "Noto Sans Tamil Supplement", "Noto Sans Tamil", "Nirmala UI", "Latha", sans-serif;
-  color-scheme: light dark;
+  color-scheme: light only;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #000000;
-    --surface: #1c1c1e;
-    --surface-2: #2c2c2e;
-    --fill: rgba(118, 118, 128, .24);
-    --fill-hover: rgba(120, 120, 128, .36);
-    --bar: rgba(30, 30, 30, .74);
-    --thumb: #636366;
-    --ink: #ffffff;
-    --muted: #a1a1a6;
-    --line: rgba(84, 84, 88, .65);
-    --accent: #4aa8ff;
-    --accent-fill: #0071e3;
-    --accent-fill-hover: #0077ed;
-    --accent-2: #ff9f0a;
-    --ok: #30d158;
-    --ok-bg: rgba(48, 209, 88, .18);
-    --bad: #ff453a;
-    --bad-bg: rgba(255, 69, 58, .18);
-    --accent-2-ink: #ffb340;
-    --ok-ink: #30db5b;
-    --badge-ink: #c7c7cc;
-    --bad-ink: #ff6961;
-    --ring: rgba(10, 132, 255, .5);
-    --shadow-thumb: 0 1px 3px rgba(0, 0, 0, .4);
-    --shadow-lift: none;
-  }
-}
+/* Light only (user choice, 2026-12-16): no dark palette, even when the phone is set to dark. */
 /* Increase Contrast: Apple's accessible variants of the same colours */
 @media (prefers-contrast: more) {
   :root { --accent: #0040dd; --accent-fill: #0040dd; --accent-2: #c93400; --ok: #248a3d; --bad: #d70015; --muted: #3c3c43; --line: #3c3c43; }
-}
-@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
-  :root { --accent: #409cff; --accent-fill: #409cff; --accent-2: #ffb340; --ok: #30db5b; --bad: #ff6961; --muted: #ebebf5; --line: #ebebf5; }
 }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
