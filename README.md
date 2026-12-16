@@ -39,6 +39,10 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   parts (௮௲ + ௩௱ + ௰ + ௮ = 8,318), number words split the same way, fractions as cells on the 320-cell
   board (two colours for a sum), and unit questions as a step-down chain. The score shows a ring of the
   share answered right and dots for the last 12 answers.
+- **Numbers** — under the converter, "பழைய எண் எப்படி உருவாகிறது" builds the old numeral group by group
+  (௨௲ + ௨௰ + ௫ = ௨௲௨௰௫) while a counter runs up to the total, then drops the same number into today's
+  place-value columns, lighting up any zero (the old system needs none: the sign itself says the place).
+  The book's examples, the numeral-sign table and the large-number tables slide in row by row.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
