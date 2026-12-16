@@ -74,20 +74,21 @@ App.view('numbers', {
           <label class="switch"><span>இலட்சத்துக்குப் பதில் பழந்தமிழ்ச் சொல் "நூறாயிரம்"</span><input type="checkbox" id="oldLakh"></label>
         </div>
         <div class="out" id="numOut"></div>
+        <div id="numArt"></div>
         <p class="note">நூறாயிரம் (இலட்சம்) ௱௲ என எழுதப்படும்: ௰௧௱௲ = 11 × 100 × 1000. கோடிக்கும் மேற்பட்டவற்றுக்குக் குறி இல்லை;
         சுவடிகளில் அவை சொல்லாகவே எழுதப்பட்டன.</p>
       </div>
 
       ${examples.length ? `<div class="card"><h2>நூலில் உள்ள எடுத்துக்காட்டுகள்</h2>
-        <div class="table-wrap"><table><tbody>${examples.map((e) => `<tr><td class="glyph">${esc(e.tamil)}</td><td class="num">${Number(e.value).toLocaleString('en-IN')}</td><td class="muted">${esc(e.page ? 'நூல் ' + e.page.replace('pr', 'பக்.') : '')}</td></tr>`).join('')}</tbody></table></div>
+        <div class="table-wrap"><table class="anim rows-in"><tbody>${examples.map((e, i) => `<tr style="--d:${i * 90}ms"><td class="glyph">${esc(e.tamil)}</td><td class="num">${Number(e.value).toLocaleString('en-IN')}</td><td class="muted">${esc(e.page ? 'நூல் ' + e.page.replace('pr', 'பக்.') : '')}</td></tr>`).join('')}</tbody></table></div>
       </div>` : ''}
 
       <div class="card">
         <h2>எண் குறிகள்</h2>
-        <div class="table-wrap"><table>
+        <div class="table-wrap"><table class="anim rows-in">
           <thead><tr><th>குறி</th><th class="num">மதிப்பு</th><th>பெயர்</th><th>குறிப்பு</th></tr></thead>
-          <tbody>${digits.map((g) => `<tr><td class="glyph">${esc(g.glyph)}</td><td class="num">${esc(g.value)}</td><td>${esc(App.taName(g.nameTa || ''))}</td><td class="muted">${esc(dnote(g))}${dnote(g) ? '' : `<span class="en">${esc(g.note || '')}</span>`}</td></tr>`).join('')}
-          ${signs.map((g) => `<tr><td class="glyph">${esc(g.glyph)}</td><td class="num">—</td><td>${esc(g.nameTa)}</td><td class="muted">${esc(dnote(g))}${dnote(g) ? '' : `<span class="en">${esc(g.note || g.meaning || '')}</span>`}</td></tr>`).join('')}</tbody>
+          <tbody>${digits.map((g, i) => `<tr style="--d:${i * 70}ms"><td class="glyph">${esc(g.glyph)}</td><td class="num">${esc(g.value)}</td><td>${esc(App.taName(g.nameTa || ''))}</td><td class="muted">${esc(dnote(g))}${dnote(g) ? '' : `<span class="en">${esc(g.note || '')}</span>`}</td></tr>`).join('')}
+          ${signs.map((g, i) => `<tr style="--d:${(digits.length + i) * 70}ms"><td class="glyph">${esc(g.glyph)}</td><td class="num">—</td><td>${esc(g.nameTa)}</td><td class="muted">${esc(dnote(g))}${dnote(g) ? '' : `<span class="en">${esc(g.note || g.meaning || '')}</span>`}</td></tr>`).join('')}</tbody>
         </table></div>
         ${measureSigns.length ? `<h3 style="margin-top:14px">அளவைக் குறிகள்</h3>${uta.measureSignsTa ? `<p class="muted">${esc(uta.measureSignsTa)}</p>` : ''}
           <div class="chips">${measureSigns.map((m) => `<span class="chip"><span class="sym">${esc(m.glyph)}</span> ${esc(m.unitTa)}</span>`).join('')}</div>` : ''}
@@ -101,34 +102,80 @@ App.view('numbers', {
         ${uta.largeNoteTa ? `<p class="note">${esc(uta.largeNoteTa)}</p>` : ''}
         ${big.map((sys, i) => `
           <${i ? 'details' : 'div'}>${i ? `<summary>${esc(App.taName(sys.nameTa))} — மற்றொரு வரிசை</summary>` : `<h3>${esc(App.taName(sys.nameTa))}</h3>`}
-          <div class="table-wrap"><table>
+          <div class="table-wrap"><table class="anim rows-in">
             ${(sys.entries || []).some((e) => shortScale(e.value)) ? '<thead><tr><th>பெயர்</th><th class="num">மதிப்பு</th><th class="wide-only">ஆங்கிலப் பெயர் (short scale)</th></tr></thead>' : ''}
-            <tbody>${(sys.entries || []).map((e) => `<tr><td>${esc(App.taName(e.nameTa))}${shortScale(e.value) ? `<small class="narrow-only muted" lang="en">${esc(shortScale(e.value))}</small>` : ''}</td><td class="num">${pow(e.value || '')}</td>${shortScale(e.value) ? `<td class="muted wide-only" lang="en">${esc(shortScale(e.value))}</td>` : ''}</tr>`).join('')}</tbody>
+            <tbody>${(sys.entries || []).map((e, j) => `<tr style="--d:${Math.min(j * 60, 1800)}ms"><td>${esc(App.taName(e.nameTa))}${shortScale(e.value) ? `<small class="narrow-only muted" lang="en">${esc(shortScale(e.value))}</small>` : ''}</td><td class="num">${pow(e.value || '')}</td>${shortScale(e.value) ? `<td class="muted wide-only" lang="en">${esc(shortScale(e.value))}</td>` : ''}</tr>`).join('')}</tbody>
           </table></div>
           <p class="note">${esc(App.pages(sys.sourcePages))}${i === 0 ? ' · ஆங்கிலப் பெயர்கள் "short scale" முறைப்படி: n-ஆவது "-illion" = 10<sup>3n+3</sup>. விஜின்டில்லியனுக்கு (10<sup>63</sup>) மேற்பட்ட பெயர்களின் எழுத்துக்கூட்டல் பட்டியலுக்குப் பட்டியல் சற்று மாறுபடும்.' : ''}</p>
           </${i ? 'details' : 'div'}>`).join('')}
       </div>` : ''}
     `;
 
-    const input = $('#numIn'), out = $('#numOut'), oldLakh = $('#oldLakh');
+    const input = $('#numIn'), out = $('#numOut'), oldLakh = $('#oldLakh'), art = $('#numArt');
+    const PLACE_TA = ['ஒன்று', 'பத்து', 'நூறு', 'ஆயிரம்', 'பத்தாயிரம்', 'இலட்சம்', 'பத்து இலட்சம்', 'கோடி', 'பத்துக் கோடி', 'நூறு கோடி', 'ஆயிரம் கோடி', 'பத்தாயிரம் கோடி'];
+    let artTimer = 0, counter = 0;
+    /**
+     * How the old numeral is built: one chip per group (crore, lakh, thousand, hundred, ten, one), each the
+     * digit-group written before its sign, sliding in while a counter runs up to the total; below it, the same
+     * number in today's place-value columns, where a zero has to hold an empty place.
+     */
+    function build(n) {
+      const parts = [];
+      let r = n;
+      for (const p of [10000000n, 100000n, 1000n, 100n, 10n, 1n]) {
+        const d = p === 10000000n ? r / p : (r / p) * p;
+        const v = p === 10000000n ? d * p : d;
+        if (d) parts.push(v);
+        r -= v;
+      }
+      const step = 260;
+      const chips = parts.map((v, i) => `${i ? `<span class="pr-plus" style="--d:${i * step - 130}ms">+</span>` : ''}<span class="pr-chip" style="--d:${i * step}ms"><b class="glyph">${esc(T.toTraditional(v))}</b><small>${Number(v).toLocaleString('en-IN')}</small></span>`).join('');
+      const tdig = T.toTamilDigits(n.toString()), L = tdig.length;
+      const cols = L <= 12 ? `<div class="nb-cols" style="--n:${L}">${[...tdig].map((g, i) => { const place = L - 1 - i, zero = g === '௦'; return `<span class="nb-col${zero ? ' zero' : ''}" style="--d:${(parts.length + 1) * step + i * 110}ms"><small>${PLACE_TA[place]}</small><b class="glyph">${g}</b></span>`; }).join('')}</div>
+        ${tdig.includes('௦') ? '<p class="pr-cap"><span class="nb-zkey"></span> சுழியம் (௦) — இன்றைய முறையில் காலியிடத்தைக் காக்கிறது; பழைய முறைக்கு அது தேவையில்லை, ஏனெனில் குறியே இடத்தைச் சொல்லும்.</p>' : ''}` : '';
+      return `<figure class="pa-fig anim nb-fig"><figcaption><span>பழைய எண் எப்படி உருவாகிறது</span><button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button></figcaption>
+        <div class="pr-chips">${chips}<span class="pr-plus" style="--d:${parts.length * step - 130}ms">=</span><span class="pr-chip total" style="--d:${parts.length * step}ms"><b class="glyph">${esc(T.toTraditional(n))}</b><small class="nb-count" data-to="${n}" data-delay="${parts.length * step}">${Number(n).toLocaleString('en-IN')}</small></span></div>
+        <p class="pr-cap">ஒவ்வொரு குறியும் தனக்கு முன் வரும் எண்ணைப் பெருக்குகிறது; குழுக்கள் ஒன்றோடொன்று கூட்டப்படுகின்றன.</p>
+        ${cols ? `<p class="nb-sub">இன்றைய இடமதிப்பு முறையில் அதே எண்</p>${cols}` : ''}</figure>`;
+    }
+    /** counter in the total chip: runs from 0 to the number once its chip appears (skipped with reduce motion) */
+    function runCounter() {
+      cancelAnimationFrame(counter);
+      const el = art.querySelector('.nb-count');
+      if (!el || document.documentElement.classList.contains('no-motion')) return;
+      const to = Number(el.dataset.to), delay = Number(el.dataset.delay), dur = 900, t0 = performance.now() + delay;
+      const tick = (t) => {
+        const k = Math.min(1, Math.max(0, (t - t0) / dur)), e = 1 - Math.pow(1 - k, 3);
+        el.textContent = Math.round(to * e).toLocaleString('en-IN');
+        if (k < 1) counter = requestAnimationFrame(tick);
+      };
+      counter = requestAnimationFrame(tick);
+    }
+    function draw(n) {
+      clearTimeout(artTimer);
+      artTimer = setTimeout(() => { art.innerHTML = n > 0n ? build(n) : ''; runCounter(); }, 350);
+    }
     function update() {
       const raw = input.value.trim();
-      if (!raw) { out.innerHTML = ''; return; }
+      if (!raw) { out.innerHTML = ''; art.innerHTML = ''; return; }
       let n;
       try {
         n = T.parseTraditional(raw.replace(/,/g, ''));
       } catch (e) {
         out.innerHTML = `<p class="error">${esc(e.message)} — 0-9 அல்லது ௧-௯ ௰ ௱ ௲ மட்டும்.</p>`;
+        art.innerHTML = '';
         return;
       }
-      if (n > BigInt(Number.MAX_SAFE_INTEGER)) { out.innerHTML = '<p class="error">எண் மிகப் பெரியது.</p>'; return; }
+      if (n > BigInt(Number.MAX_SAFE_INTEGER)) { out.innerHTML = '<p class="error">எண் மிகப் பெரியது.</p>'; art.innerHTML = ''; return; }
       const num = Number(n);
       out.innerHTML = `
         <div class="out-item"><span class="label">இன்றைய எண்</span><span class="value">${num.toLocaleString('en-IN')}</span></div>
         <div class="out-item"><span class="label">பழைய முறை (௰ ௱ ௲ குறிகளுடன்)</span><span class="value big">${esc(T.toTraditional(n))}</span></div>
         <div class="out-item"><span class="label">தமிழ் இலக்கம் — இன்றைய இடமதிப்பு முறை</span><span class="value big">${T.toTamilDigits(n.toString())}</span></div>
         <div class="out-item"><span class="label">எழுத்தில்</span><span class="value">${esc(T.toWords(num, { oldLakh: oldLakh.checked }))}</span></div>`;
+      draw(n);
     }
+    art.addEventListener('click', (e) => { if (e.target.closest('[data-replay]')) runCounter(); });
     input.addEventListener('input', update);
     oldLakh.addEventListener('change', update);
     update();
