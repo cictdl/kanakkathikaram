@@ -1,0 +1,159 @@
+# கணக்கதிகாரம் — Tamil mathematics app
+
+A Tamil-language learning app built from **கணக்கதிகாரம்** (Kanakkathikaram), the verse treatise on mathematics by
+காரி நாயனார் of கொறுக்கையூர், usually dated to the 15th century (the edition used here gives no date). Source edition:
+Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கதிகாரம்.pdf` in this folder.
+
+## What it does
+
+| Screen | Route | Contents |
+|---|---|---|
+| எண்கள் | `#/numbers` | Number ↔ Tamil digits (௧௯௯௮), traditional numerals (௲௯௱௯௰௮), Tamil words |
+| பின்னங்கள் | `#/fractions` | Any fraction → traditional names (கால் மா, முக்கால் மும்மா …) and symbols; fraction builder |
+| வாய்ப்பாடு | `#/tables` | Multiplication tables for fractions (கால், அரைக்கால், மா …) and integers |
+| அளவைகள் | `#/measures` | Length, weight, grain-volume, land and time unit chains, with a converter |
+| கணக்கு முறைகள் | `#/methods` | Calculators for the book's rules (land area, gold, grain, estimation verses) |
+| புதிர்கள் | `#/puzzles` | Verse puzzles with answer checking, hints and step-by-step solutions |
+| பயிற்சி | `#/practice` | Multiple-choice quizzes |
+| வரலாறு | `#/history` | Evidence for early Tamil mathematics: literature, inscriptions and numeral forms, old practice, the manuscript catalogue, author and printed editions |
+| நூல் பற்றி | `#/about` | About the book and the edition |
+
+### Graphics and motion
+
+- **Puzzles** — `app/js/puzzle-art.js` draws a picture of the solution for all 78 puzzles: value flows
+  (flowers doubling at shrines, gatekeepers' halves), share bars, race and growth charts, coloured grids
+  (pearls for queens, buffalo milk), remainder dots and the oil-jar pourings. Each picture is computed by
+  working the puzzle forward from the stored answer, and `app/tests/puzzle-art.test.js` fails if a picture
+  disagrees with its answer. Pictures sit inside "தீர்வைக் காட்டு", so they never give the answer away early.
+- **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
+  `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
+  the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
+  "reduce motion" setting on, everything shows at once with no animation.
+
+### History data and its sourcing rule
+
+| File | Contents | Rule |
+|---|---|---|
+| `app/data/history_evidence.json` | What the 1998 edition says (79 items) | Every item carries the book page; nothing from outside the book |
+| `app/data/history_manuscripts.json` | Manuscript types, collections, the manuscript list (69), lost works, editions, author | From the book's chapters and appendices; its own conflicting totals are recorded in `notes` |
+| `app/data/history_external.json` | Facts not in the book (60 items) and a `rejected` list of claims that could not be supported | Shown only if `verification` is `verified`/`partly` **and** a source link is given; the build and tests reject anything else. The app labels these "நூலுக்கு வெளியே" |
+
+Where the book itself slips (e.g. a line of நன்னூல் credited to Tolkappiyar, or 1862 given as the earliest
+printing when printings of 1855–57 survive), the app shows the correct information with a note saying what
+the book prints.
+
+### Puzzle and calculator data
+
+Puzzles (`app/data/puzzles_*.json`) quote the manuscript in two parts so that the app never shows an answer
+before the learner has tried:
+
+| Field | Meaning |
+|---|---|
+| `verse` | The part of the manuscript passage that poses the puzzle — shown above the answer boxes. Empty when the book poses the puzzle in prose and the quoted verse is only the solution rule |
+| `verseAnswer` | The rest of the same passage: the manuscript's own working and answer — shown only inside "தீர்வைக் காட்டு". `verse` + `verseAnswer` is the passage exactly as printed |
+| `verseHasAnswer` | `true` when a passage cannot be cut without breaking it and names its own answer; the app keeps it folded behind a warning |
+| `verseNoteTa` | A short Tamil note wherever the print has a misprint that affects a number or the sense. Passages keep the printed reading; the note says what the arithmetic requires |
+| `answerFields` | What the learner types. Every value was reproduced by a second checker solving from `problemTa` alone, and tested for uniqueness |
+
+Calculator formulas (`methods.json`, `land.json`) are JavaScript expressions over the input keys. They may
+return a BigInt for exact whole numbers of any size (the chessboard rule does), and an output may carry its
+own `formula`. `tools/apply-content-review.js`, `tools/apply-label-fixes.js` and `tools/apply-verse-splits.js`
+are the scripts that applied the second check; answers, formulas and problem statements were changed only on
+an arbiter's decision.
+
+**Double-checking.** Every puzzle, calculator and history item was checked a second time by an independent
+reader (puzzles: solved blind and compared with the page image; calculators: formulas re-run on the book's
+examples). Details for the history items: book items
+against the page image, outside items by re-opening each source. An item that passed carries
+`review: {by, severity|verdict}` (shown in the app as "இருமுறை சரிபார்த்தது ✓") and the checker's remarks in
+`reviewNotes` (kept in the data file, not shipped to the app). The scripts that applied those passes are
+`tools/apply-history-review.js` and `tools/apply-external-review.js`; `tools/add-early-editions.js` records
+the pre-1862 printings. Inscription passages published in Roman transliteration also carry the Tamil-script
+text (`quote.tamilText`, with `tamilBasis` = `printed-source` or `converted`).
+
+Plain HTML/CSS/JavaScript, no build step and no dependencies. It works offline once loaded (PWA) and can be
+installed on a phone from the browser menu ("Add to home screen").
+
+## Look and feel
+
+The theme is Apple-inspired in layout, colour and type:
+- **Colour:** Apple's system palette (systemBlue, systemGreen, systemRed, systemOrange, grouped backgrounds, label
+  greys) in light and true-black dark mode, following the device setting. With "Increase Contrast" turned on, Apple's
+  accessible variants are used. Small text uses the readable versions of these hues (Apple's web link blue #0066cc, button blue #0071e3, grey #6e6e73) so all text meets WCAG AA contrast.
+- **Type:** SF Pro wherever the device has it (all Apple devices). Apple's licence does not allow bundling SF Pro, so
+  other devices use their own system face for Latin text. Tamil uses **Anek Tamil** (SIL Open Font Licence, bundled
+  in `app/fonts` with `OFL.txt`; subset to the Tamil block, about 19 KB per weight).
+- Every colour, radius and font is a variable at the top of `app/css/style.css`.
+
+## Run it
+
+```powershell
+python tools/serve.py
+```
+
+then open http://localhost:8765. `tools/serve.py` is a small dev server that makes the browser revalidate every
+file; the plain `python -m http.server` lets browsers reuse stale copies after an edit. Opening
+`app/index.html` directly also works (offline caching needs a server).
+
+**After changing any file under `app/`, run `node tools/build-data.js`.** Besides bundling the data it stamps
+every css/js URL in `index.html` and `sw.js` with a version hash, so a browser (or an installed copy of the
+app) never mixes old and new files. Always run it before publishing.
+
+## Project layout
+
+```
+app/
+  index.html, css/style.css, manifest.webmanifest, sw.js, icons/
+  js/tamil.js        core library: numerals, number words, exact fractions, traditional fraction names
+  js/app.js          hash router and shared helpers
+  js/views/*.js      one file per screen
+  js/data.js         GENERATED from app/data/*.json — do not edit
+  data/              book-derived content (units, methods, land, puzzles_*.json) — edit these
+  data/units_ta.json Tamil wording for notes that units.json records in English
+  tests/             node:test suites
+tools/build-data.js  bundles app/data/*.json into app/js/data.js, validates formulas, stamps asset versions
+tools/serve.py       dev server with no-cache headers (app on 8765; `python tools/serve.py 8766 review`)
+tools/make-icons.py  regenerates the PNG install icons in app/icons
+tools/make-review.py builds review/ — every verse next to its scanned page, for proofreading
+review/              GENERATED, local only: contains scans of the copyrighted edition — never publish
+```
+
+## Install on a phone
+
+Host the `app/` folder on any HTTPS site (GitHub Pages, Netlify, your own server). Opening it in Chrome on
+Android shows a "நிறுவு" (Install) button in the app header; on iPhone use Share → Add to Home Screen. Once
+installed it works offline.
+
+## Proofread the verses
+
+```powershell
+python tools/make-review.py
+```
+
+```powershell
+python tools/serve.py 8766 review
+```
+
+Open http://localhost:8766. Uncertain verses come first. Correct the text in the box, press
+"திருத்தத்தை நகலெடு", and paste it as the item's `"verse"` value in the data file shown; then rebuild.
+
+## Editing content
+
+1. Edit or add entries in `app/data/*.json` (each item records its book page in `source.printedPage`).
+2. `node tools/build-data.js`
+3. `node --test app/tests`
+
+Verses were cleaned from OCR of the scanned edition and are marked with `verseConfidence`; items marked
+`medium`/`low` should be checked against the page image before publishing.
+
+## Notes on the source
+
+- **Page numbers:** PDF page = printed page + 17. Data files store both (`printedPage`, `pdfPage`).
+- **Numerals follow the book (p. 24):** a lakh is written ௱௲ and each sign multiplies the group before it,
+  so 11,22,225 = ௰௧௱௲௨௰௨௲௨௱௨௰௫. Crores have no sign and are written as a word.
+- **Fractions follow the book's example (p. 41):** 24/25 = முக்கால் நான்கு மா அரைக்காணி முந்திரி கீழ் நான்கு மா.
+- **Book errors:** where the 1998 printing has an arithmetic slip or misprint (e.g. the pearl-necklace share
+  printed 1052 for 1152, p. 594), the app uses the corrected value and the item's `notes` field records it.
+- **Conflicting systems:** the book has three incompatible lower-fraction (கீழ்வாய்) systems and three small-time
+  systems; the app shows them side by side rather than choosing one. `units.json → consistencyChecks` lists
+  the 10 places where the book's own figures disagree.

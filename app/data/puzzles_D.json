@@ -1,0 +1,1009 @@
+[
+ {
+  "id": "groom-friends-sweets-1",
+  "titleTa": "மாப்பிள்ளைத் தோழர்களின் பணியாரம்",
+  "titleEn": "The Bridegroom's Friends and the Sweets",
+  "categoryTa": "பிரித்துக் கொடுத்தல் கணக்குகள்",
+  "categoryEn": "Sharing-out puzzles",
+  "source": {
+   "printedPage": 446,
+   "pdfPage": 463
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு மாமியார் தன் மருமகனுக்காகச் சில பணியாரங்கள் சுட்டு வைத்தார். மாப்பிள்ளையுடன் 3 தோழர்கள் இருந்தனர். இரவில் எல்லோரும் தூங்கும்போது ஒரு தோழன் எழுந்து, பணியாரங்களை 3 சம பங்காக்கி, ஒரு பங்கைத் தின்றுவிட்டு, மீதி 2 பங்குகளையும் ஒன்றாகச் சேர்த்து வைத்துவிட்டுப் படுத்தான். சற்று நேரம் கழித்து இன்னொரு தோழன் எழுந்து, தான் கண்டவற்றை அதே போல 3 பங்காக்கி, ஒரு பங்கைத் தின்று, 2 பங்குகளை வைத்துவிட்டுப் படுத்தான். காலையில் மாப்பிள்ளை எழுந்து மூன்று தோழர்களையும் எழுப்பினான்; மீந்த பணியாரங்களை நால்வரும் 4 சம பங்குகளாகப் பிரித்துத் தின்றனர்; ஒவ்வொருவருக்கும் 9 பணியாரம் கிடைத்தது. மாமியார் சுட்டு வைத்த பணியாரங்கள் எத்தனை?",
+  "problemEn": "A mother-in-law made some sweets (paniyaram) for her son-in-law, who had 3 friends staying with him. While everyone slept, one friend got up, split the sweets into 3 equal shares, ate one share, put the other two back together and went to sleep. Later another friend got up and did the same with what he found: three equal shares, ate one, left two. In the morning the bridegroom woke all three friends and the four of them shared what was left equally — each got 9. How many sweets had been made?",
+  "answerFields": [
+   {
+    "key": "sweets",
+    "labelTa": "சுட்டு வைத்த பணியாரங்கள்",
+    "unitTa": "பணியாரம்",
+    "value": 81
+   }
+  ],
+  "solutionStepsTa": [
+   "கடைசிப் பங்கீட்டில் 4 பேருக்கு 9 வீதம்: மீந்திருந்தது 4 × 9 = 36.",
+   "இரண்டாம் தோழன் தான் கண்டதில் 3-ல் 2 பங்கை விட்டுச் சென்றான். 36 = அவன் கண்டதில் 2/3 → அவன் கண்டது 36 ÷ 2 × 3 = 54.",
+   "முதல் தோழனும் 3-ல் 2 பங்கை விட்டான்: 54 = தொடக்கத் தொகையில் 2/3 → தொடக்கம் 54 ÷ 2 × 3 = 81.",
+   "சரிபார்ப்பு: 81 → முதல் தோழன் 27 தின்றான், மீதி 54 → இரண்டாம் தோழன் 18 தின்றான், மீதி 36 → நால்வருக்கு 9 வீதம். ✔",
+   "விடை: 81 பணியாரம்."
+  ],
+  "traditionalMethodTa": null,
+  "hintTa": "கடைசியில் இருந்த 36 பணியாரங்களிலிருந்து பின்னோக்கிச் செல்லுங்கள்: ஒவ்வொரு தோழனும் தான் கண்டதில் 2/3 பங்கை விட்டுச் சென்றான்.",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer 81 matches (manuscript 250). The original says the bridegroom had 3 friends, but only two of them get up and each eats a third; the rest is then shared four ways. As printed, any multiple of 9 would work (9, 18, 27, …), so the problem adds the datum 'each got 9 in the final sharing', which makes the book's 81 the unique answer.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Book #87 பணியாரக் கணக்கு, printed p.446 (PDF 463), MS 250 (text superscript 91, footnote printed as 92): 'பணியாரம் 81'; the editor only repeats 81, no working. No verse stored. Verified on the page that, as printed, only TWO of the three friends get up and eat a third each ('அதிலொரு தோழன் ... திரும்ப ஒருவனெழுந்திருந்து ...'), then the groom wakes all 3 and the four share - problemTa follows the print. Note claim verified by arithmetic: as printed the puzzle is under-determined (9, 18, 27 ... every multiple of 9 works; 81 is not even the smallest), so the added datum 'each got 9' is needed and it is declared in the item's notes; with it 81 is the unique answer (search to 199999). For information: if all three friends had eaten a third, 81 would also work (81->54->36->24, 6 each) - the manuscript's 81 = 3^4 fits either reading, but the print names only two, so the stored reading is the faithful one. Steps 36 -> 54 -> 81 and the forward check are right; hint right. problemEn already agrees with the corrected Tamil. Only change proposed is the phrasing of the last-but-one sentence (no numbers or relations altered)."
+ },
+ {
+  "id": "betel-servers-sweets-1",
+  "titleTa": "வெற்றிலை மடிப்போரும் பணியாரக் குவியலும்",
+  "titleEn": "Sweets for the Betel-Leaf Servers",
+  "categoryTa": "பிரித்துக் கொடுத்தல் கணக்குகள்",
+  "categoryEn": "Sharing-out puzzles",
+  "source": {
+   "printedPage": 448,
+   "pdfPage": 465
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு மாப்பிள்ளையுடன் 4 தோழர்கள் வந்திருந்தனர்; அவர்கள் ஒவ்வொருவருக்கும் வெற்றிலை மடித்துத் தர ஒருவர் வீதம் 4 பணியாளர்கள் இருந்தனர். தலைவாசல் கூடத்தில் ஒரு குவியல் பணியாரம் வைக்கப்பட்டது. முதல் தோழன் வந்து, தன் வெற்றிலைக்காரன் கையில் 1 பணியாரம் கொடுத்து, மீதியை 4 சம பங்காக்கி, ஒரு பங்கை எடுத்துக்கொண்டு, மீதி மூன்று பங்குகளையும் அங்கேயே வைத்துச் சென்றான். மற்ற மூன்று தோழர்களும் ஒருவர் பின் ஒருவராக இதையே செய்தனர் — ஒவ்வொருவரும் 1 பணியாரத்தைத் தன் வெற்றிலைக்காரனுக்குக் கொடுத்து, மீதியை 4 பங்காக்கி, ஒரு பங்கை எடுத்துக்கொண்டனர். கடைசியில் மீந்தவற்றை மீண்டும் 4 சம பங்காகப் பிரித்தனர்; எதுவும் மீதியாகவில்லை. எல்லாப் பங்குகளும் முழு எண்களாக வர வேண்டுமானால், தொடக்கத்தில் இருந்த பணியாரங்களின் மிகக் குறைந்த எண்ணிக்கை என்ன? அப்போது கடைசிப் பங்கீட்டில் ஒரு பங்கு எத்தனை?",
+  "problemEn": "A bridegroom had 4 friends, and each friend had his own betel-leaf server (4 servers). A heap of sweets was placed in the entrance hall. The first friend came, handed 1 sweet to his server, split the rest into 4 equal shares, took one share and left the other three. The other three friends did exactly the same in turn (1 sweet to his own server, split the rest into 4, take one share). Finally what remained was again split into 4 equal shares with nothing left over. If every share is a whole number, what is the smallest possible number of sweets at the start, and how big is each share in the final split?",
+  "answerFields": [
+   {
+    "key": "sweets",
+    "labelTa": "தொடக்கத்தில் இருந்த பணியாரங்கள் (குறைந்தபட்சம்)",
+    "unitTa": "பணியாரம்",
+    "value": 765
+   },
+   {
+    "key": "finalShare",
+    "labelTa": "கடைசிப் பங்கீட்டில் ஒரு பங்கு",
+    "unitTa": "பணியாரம்",
+    "value": 60
+   }
+  ],
+  "solutionStepsTa": [
+   "தந்திரம்: குவியலில் 3 'கற்பனைப்' பணியாரங்கள் கூடுதலாக இருப்பதாக எண்ணுங்கள். n இருந்தால், ஒரு தோழன் சென்ற பின் 3(n − 1)/4 இருக்கும்; அதனுடன் 3 சேர்த்தால் 3(n + 3)/4. அதாவது (எண்ணிக்கை + 3) ஒவ்வொரு முறையும் சரியாக 3/4 மடங்காகிறது.",
+   "நான்கு தோழர்களுக்குப் பின்: (கடைசியில் மீந்தது + 3) = (தொடக்கம் + 3) × 81/256.",
+   "எனவே (தொடக்கம் + 3) 256-ஆல் வகுபட வேண்டும்: தொடக்கம் + 3 = 256t, கடைசியில் மீந்தது + 3 = 81t.",
+   "கடைசியில் மீந்தது 4-ஆல் வகுபட வேண்டும்: 81t − 3. t = 1 → 78 ✗, t = 2 → 159 ✗, t = 3 → 240 ✔.",
+   "t = 3: தொடக்கம் = 768 − 3 = 765; கடைசியில் மீந்தது 240; ஒரு பங்கு 240 ÷ 4 = 60.",
+   "சரிபார்ப்பு: 765 → (1 கொடு) 764 → 191 எடுத்தான், மீதி 573 → 572 → 143 எடுத்தான், மீதி 429 → 428 → 107 எடுத்தான், மீதி 321 → 320 → 80 எடுத்தான், மீதி 240 → 4 × 60. ✔"
+  ],
+  "traditionalMethodTa": null,
+  "hintTa": "ஒவ்வொரு படியிலும் 1 கழித்த பின் மீதி 4-ஆல் வகுபட வேண்டும். குவியலில் 3 பணியாரம் கூடுதலாக இருப்பதாகக் கற்பனை செய்தால் கணக்கு எளிதாகும்.",
+  "difficulty": 3,
+  "verified": true,
+  "notes": "Book answer 765 matches (manuscript 736(a)). It is the smallest solution; 1789, 2813, … (adding 1024 each time) also work, so 'smallest' is stated in the problem. This is the classic 'sailors, monkey and coconuts' type.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Book #89 பணியாரக் கணக்கு, printed pp.448-449 (PDF 465-466), footnote 94 = MS 736(a): 765, repeated by the editor ('தலைவாசல் கூடத்தில் வைக்கப்பட்ட பணியாரங்கள் = 765'); no working printed. No verse stored. problemTa agrees with both the manuscript text and the editor's paraphrase: 4 companions of a bridegroom, 4 betel boys, each companion gives 1 to his betel boy, splits the rest in 4, takes one part, leaves three; the remainder is finally split in 4. Blind search: 765 is the smallest (253 fails because the final 78 is not divisible by 4; next 1789, 2813 ... period 1024; searched to 199999); 'மிகக் குறைந்த' is stated, so unique. Final share 60 is not printed in the book but follows (765->573->429->321->240). Steps verified: 3(n-1)/4 + 3 = 3(n+3)/4; N+3 = 256t; 81t-3 gives 78, 159, 240; forward check 191/143/107/80 taken. Hint correct. Only a small wording polish proposed ('மீதி மூன்று பங்குகளையும்'); English already says 'the other three', so problemEn needs no change."
+ },
+ {
+  "id": "nine-pearls-three-queens-1",
+  "titleTa": "ஒன்பது முத்தும் மூன்று தேவியரும்",
+  "titleEn": "Nine Pearls for Three Queens",
+  "categoryTa": "சக்கரக் கணக்குகள்",
+  "categoryEn": "Chakra (magic-square) sharing puzzles",
+  "source": {
+   "printedPage": 453,
+   "pdfPage": 470
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு வணிகன் 9 முத்துகளை அரசனிடம் கொண்டு வந்தான். அவற்றின் விலை: முதல் முத்து 1 பணம், இரண்டாவது 2 பணம், மூன்றாவது 3 பணம் — இப்படி ஒன்பதாவது முத்து 9 பணம். அரசனுக்கு 3 தேவியர்; யாருக்கும் மனக்குறை வராமல், ஒவ்வொருவருக்கும் முத்துகளின் எண்ணிக்கையும் விலையும் சமமாக வரும்படி பங்கிட வேண்டும். ஒவ்வொரு தேவிக்கும் எத்தனை முத்துகள்? ஒவ்வொருவரின் பங்கு எத்தனை பணம் மதிப்புடையது? (அப்படிப் பங்கிடும் ஒரு வழியையும் கண்டுபிடியுங்கள்.)",
+  "problemEn": "A merchant brought the king 9 pearls priced 1, 2, 3, …, 9 panam. The king has 3 queens and wants them to get equal numbers of pearls and equal value, so that none feels slighted. How many pearls does each queen get, and what is each share worth? (Also find a way to make the split.)",
+  "answerFields": [
+   {
+    "key": "pearls",
+    "labelTa": "ஒவ்வொரு தேவிக்கும் முத்துகள்",
+    "unitTa": "முத்துகள்",
+    "value": 3
+   },
+   {
+    "key": "value",
+    "labelTa": "ஒவ்வொரு பங்கின் மதிப்பு",
+    "unitTa": "பணம்",
+    "value": 15
+   }
+  ],
+  "solutionStepsTa": [
+   "மொத்த விலை = 1 + 2 + … + 9 = 45 பணம்.",
+   "ஒவ்வொருவருக்கும்: 9 ÷ 3 = 3 முத்துகள்; 45 ÷ 3 = 15 பணம்.",
+   "இரு முனைகளிலிருந்து ஜோடி சேர்க்க: (1, 9), (2, 8), (3, 7) — ஒவ்வொன்றும் 10.",
+   "நடுவில் உள்ள 6, 4, 5-ஐ முறையே சேர்க்க: 1 + 9 + 6 = 16, 2 + 8 + 4 = 14, 3 + 7 + 5 = 15 — முதல் இரண்டும் சமமில்லை.",
+   "முதல் இரண்டு பங்குகளுக்கிடையே 9-ஐயும் 8-ஐயும் இடம் மாற்றுக: 1 + 8 + 6 = 15, 2 + 9 + 4 = 15, 3 + 7 + 5 = 15. ✔",
+   "ஒரு விடை: {1, 8, 6}, {2, 9, 4}, {3, 7, 5}. (இன்னொரு வழி: {1, 5, 9}, {2, 6, 7}, {3, 4, 8}.) ஒவ்வொருவருக்கும் 3 முத்து, 15 பணம்."
+  ],
+  "traditionalMethodTa": "மூல நூலின் 'படியடி' முறை (1 முதல் 9 வரை கூட்ட): 9-இல் பாதி 4½; அதனுடன் அரை சேர்க்க 5; இதை 9-ஆல் பெருக்க 45. பங்கு ஒன்றுக்கு 3 முத்து, 15 பணம். முதலில் ஒவ்வொரு தேவிக்கும் (1, 9), (2, 8), (3, 7) என்று 10 பணம் வீதம் கொடுத்து, மீந்த 6, 4, 5-ஐ ஒவ்வொருவருக்கும் ஒன்றாகக் கொடுத்து (16, 14, 15), பின் 9-ஆம் முத்தையும் 8-ஆம் முத்தையும் இடம் மாற்றிச் சமன் செய்கிறது: முதல் தேவி 1, 8, 6; இரண்டாம் தேவி 2, 9, 4; மூன்றாம் தேவி 3, 7, 5.",
+  "hintTa": "முதலில் மொத்த விலையைக் கண்டு 3-ஆல் வகுங்கள்; பிறகு முதல், கடைசி எண்களை ஜோடி சேர்த்துப் பாருங்கள்.",
+  "difficulty": 1,
+  "verified": true,
+  "notes": "Book answer (3 pearls and 15 panam each; split 1-8-6 / 2-9-4 / 3-7-5) matches; source cited as printed edition 1899. Exactly two splits exist ({1,5,9},{2,6,7},{3,4,8} is the other), but the numeric answers are unique. Companion puzzle 92(ஆ) on p.458 shares 9 buffaloes giving 1–9 padi of milk among 3 daughters the same way.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 469-471 (printed 452-454). Puzzle 92(அ) is on the unnumbered section-opening page between 452 and 454 = printed 453, so the page is right. Book: a chetti brings 9 pearls priced 1..9 panam, the king wants them shared among 3 devis with equal pearls and equal price; working 9 x 1/2 = 4 1/2, + 1/2 = 5, x 9 = 45; 3 pearls and 15 panam each; pairs (1,9),(2,8),(3,7) then 6,4,5 giving 16/14/15, then swap 9 and 8 -> 1-8-6, 2-9-4, 3-7-5 (chakra rows 6 1 8 / 7 5 3 / 2 9 4). problemTa, answers, every step and the hint agree with this. No verse (prose). Only slip: traditionalMethodTa says 'சுவடியின்' (palm-leaf manuscript) but footnote 97 cites 'நூல் எண்: 1899', which the editor's introduction identifies as the old printed edition of 1899 (the item's own notes say so too); the method content itself is exactly what the book prescribes, so the corrected text changes only that one word to the neutral 'மூல நூலின்'. Uniqueness: counts and values are forced (9/3, 45/3); the two possible splits are both mentioned in the steps and the split is not an answer field."
+ },
+ {
+  "id": "sixty-four-pearls-eight-queens-1",
+  "titleTa": "அறுபத்து நான்கு முத்தும் எட்டுத் தேவியரும்",
+  "titleEn": "Sixty-Four Pearls for Eight Queens",
+  "categoryTa": "சக்கரக் கணக்குகள்",
+  "categoryEn": "Chakra (magic-square) sharing puzzles",
+  "source": {
+   "printedPage": 469,
+   "pdfPage": 486
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு வணிகர் 64 முத்துகள் கோத்த ஒரு முத்துவடத்தை அரசனிடம் கொண்டு வந்தார். முதல் முத்தின் விலை 1 பணம், இரண்டாவது 2 பணம் — இப்படி ஒவ்வொன்றும் 1 பணம் கூடி, 64-ஆவது முத்தின் விலை 64 பணம். அரசன் தன் 8 தேவியருக்கும் முத்துகளின் எண்ணிக்கையும் விலையும் சமமாக வரும்படி பங்கிடச் சொன்னான். முத்துவடத்தின் மொத்த விலை என்ன? ஒவ்வொரு தேவிக்கும் எத்தனை முத்துகள், எத்தனை பணம் மதிப்பு?",
+  "problemEn": "A merchant brought the king a string of 64 pearls: the first worth 1 panam, the second 2, and so on up to the 64th worth 64 panam. The king asked for them to be shared among his 8 queens so that each gets the same number of pearls and the same value. What is the whole string worth, and how many pearls and how much value does each queen get?",
+  "answerFields": [
+   {
+    "key": "total",
+    "labelTa": "முத்துவடத்தின் மொத்த விலை",
+    "unitTa": "பணம்",
+    "value": 2080
+   },
+   {
+    "key": "pearls",
+    "labelTa": "ஒவ்வொரு தேவிக்கும் முத்துகள்",
+    "unitTa": "முத்துகள்",
+    "value": 8
+   },
+   {
+    "key": "value",
+    "labelTa": "ஒவ்வொரு பங்கின் மதிப்பு",
+    "unitTa": "பணம்",
+    "value": 260
+   }
+  ],
+  "solutionStepsTa": [
+   "மொத்த விலை = 1 + 2 + … + 64 = 64 × 65 ÷ 2 = 2080 பணம்.",
+   "ஒவ்வொரு தேவிக்கும் 64 ÷ 8 = 8 முத்துகள்; 2080 ÷ 8 = 260 பணம்.",
+   "பங்கிடும் வழி: இரு முனைகளிலிருந்து ஜோடி சேர்த்தால் ஒவ்வொரு ஜோடியும் 65 — (64, 1), (63, 2), …, (33, 32); மொத்தம் 32 ஜோடிகள்.",
+   "ஒவ்வொரு தேவிக்கும் 4 ஜோடிகள்: 4 × 65 = 260 பணம், 8 முத்துகள்.",
+   "எ.கா. முதல் தேவி 64, 1, 63, 2, 62, 3, 61, 4; இரண்டாம் தேவி 60, 5, 59, 6, 58, 7, 57, 8; … எட்டாம் தேவி 36, 29, 35, 30, 34, 31, 33, 32."
+  ],
+  "traditionalMethodTa": "மூல நூல் முதல் தேவிக்கு 64—1—63—2—62—3—61—4 என்று பெரிய எண்ணையும் சிறிய எண்ணையும் மாறி மாறிக் கொடுக்கிறது; அடுத்த தேவிக்கு 60—5—59—6—58—7—57—8 என்று தொடர்கிறது. ஒவ்வொரு ஜோடியும் 65 ஆவதால் ஒவ்வொருத்திக்கும் 8 முத்து, 260 பணம்; எட்டுப் பேருக்கும் 64 முத்து, 2080 பணம்.",
+  "hintTa": "முதல் முத்தையும் கடைசி முத்தையும் சேர்த்தால் எவ்வளவு? இரண்டாவதையும் கடைசிக்கு முந்தியதையும்?",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer (2080 in all; 8 pearls and 260 panam per queen) matches; source cited as printed edition 1899. The printed share lists contain misprints: queen 3 (56–9–55–15–14–12–11–53) sums to 225, queen 5 (…46–16–20–45) to 257, queen 6 lists nine numbers (281), queen 7 has 49 for 39 (270), and queen 8's list is missing. The intended pattern (pairs summing to 65, four pairs per queen) is given in the steps.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 485-487 (printed 468-470), p.469 also at zoom 3. Puzzle 96 starts on printed 469. Book: a chettiyar brings a string of 64 pearls priced 1..64 panam, total 2080 (stated by him); the king has it shared among 8 devis with equal pearls and price; each share 'முத்து 8-க்குப் பணம் 260'; closing line '8 devis, 64 pearls, 2080 panam'. Stored answers 2080 / 8 / 260 match. I verified the misprints claimed in notes on the page and by arithmetic: queen 3 list 56-9-55-15-14-12-11-53 sums to 225; queen 5 list 48-17-47-18-46-16-20-45 sums to 257; queen 6 prints nine numbers 44-24-21-43-22-42-23-41-21 (281); queen 7 has 49 for 39 (270); queen 8's list is absent. Queens 1, 2 and 4 sum to 260 as printed. Steps (pairs summing to 65, 32 pairs, 4 pairs each, example lists) are all correct. Only slip: traditionalMethodTa calls the source 'சுவடி' (manuscript), but footnote 103 cites 'நூல் எண்: 1899' = the old printed edition of 1899 (as the item's own notes say); content of the method is right, corrected text changes only that word. No verse."
+ },
+ {
+  "id": "price-of-an-elephant-1",
+  "titleTa": "நான்கு மந்திரிகள் சொன்ன யானை விலை",
+  "titleEn": "Four Ministers Price an Elephant",
+  "categoryTa": "கூட்டு விலை காணல் கணக்குகள்",
+  "categoryEn": "Finding a price from combined sums",
+  "source": {
+   "printedPage": 484,
+   "pdfPage": 501
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு வணிகன் அரசனிடம் ஒரு யானையை விற்க வந்தான். அரசன் தன் நான்கு மந்திரிகளின் திறமையை அறிய, ஒவ்வொருவரையும் தனித்தனியாக யானையின் விலையைச் சொல்லச் சொன்னான்.\n• முதல் மந்திரி: 'மற்ற மூவரின் சம்பளமும், என் சம்பளத்தில் பாதியும் சேர்ந்தால் யானையின் விலை.'\n• இரண்டாம் மந்திரி: 'மற்ற மூவரின் சம்பளமும், என் சம்பளத்தில் 1/3 பங்கும்.'\n• மூன்றாம் மந்திரி: 'மற்ற மூவரின் சம்பளமும், என் சம்பளத்தில் 1/4 பங்கும்.'\n• நான்காம் மந்திரி: 'மற்ற மூவரின் சம்பளமும், என் சம்பளத்தில் 1/7 பங்கும்.'\nநால்வர் சொன்னதும் ஒரே விலையைத்தான் குறித்தது. நால்வரின் சம்பளமும் சேர்த்து 1440 பணம் என்றால், ஒவ்வொருவரின் சம்பளம் எவ்வளவு? யானையின் விலை எவ்வளவு?",
+  "problemEn": "A trader brought an elephant to sell to a king. To test his four ministers, the king had each of them price it separately:\n• First: 'the other three's salaries plus half of mine.'\n• Second: 'the other three's salaries plus one-third of mine.'\n• Third: 'the other three's salaries plus one-quarter of mine.'\n• Fourth: 'the other three's salaries plus one-seventh of mine.'\nAll four gave the same price. If the four salaries add up to 1440 panam, what is each minister's salary and what is the elephant's price?",
+  "answerFields": [
+   {
+    "key": "m1",
+    "labelTa": "முதல் மந்திரியின் சம்பளம்",
+    "unitTa": "பணம்",
+    "value": 480
+   },
+   {
+    "key": "m2",
+    "labelTa": "இரண்டாம் மந்திரியின் சம்பளம்",
+    "unitTa": "பணம்",
+    "value": 360
+   },
+   {
+    "key": "m3",
+    "labelTa": "மூன்றாம் மந்திரியின் சம்பளம்",
+    "unitTa": "பணம்",
+    "value": 320
+   },
+   {
+    "key": "m4",
+    "labelTa": "நான்காம் மந்திரியின் சம்பளம்",
+    "unitTa": "பணம்",
+    "value": 280
+   },
+   {
+    "key": "price",
+    "labelTa": "யானையின் விலை",
+    "unitTa": "பணம்",
+    "value": 1200
+   }
+  ],
+  "solutionStepsTa": [
+   "சம்பளங்களை A, B, C, D என்க; மொத்தம் T = 1440; விலை P.",
+   "முதல் மந்திரி சொல்வது: P = T − A + A/2 = T − A/2. எனவே A/2 = T − P.",
+   "அதுபோலவே: 2B/3 = T − P, 3C/4 = T − P, 6D/7 = T − P. இந்தப் பொது மதிப்பை k என்க.",
+   "A = 2k, B = 3k/2, C = 4k/3, D = 7k/6.",
+   "மொத்தம்: 2k + 3k/2 + 4k/3 + 7k/6 = (12 + 9 + 8 + 7)k/6 = 6k = 1440 → k = 240.",
+   "A = 480, B = 360, C = 320, D = 280 பணம்.",
+   "விலை P = T − k = 1440 − 240 = 1200 பணம்.",
+   "சரிபார்ப்பு: 960 + 240 = 1200; 1080 + 120 = 1200; 1120 + 80 = 1200; 1160 + 40 = 1200. ✔"
+  ],
+  "traditionalMethodTa": null,
+  "hintTa": "ஒவ்வொருவரும் தன் சம்பளத்தில் 'விட்டுவிட்ட' பகுதி (மொத்தச் சம்பளம் − விலை) நால்வருக்கும் சமம் என்பதைக் கவனியுங்கள்.",
+  "difficulty": 3,
+  "verified": true,
+  "notes": "Book answer 480, 360, 320, 280 (total 1440) and price 1200 matches (manuscript 250). The original gives no total, and every multiple of the smallest solution (12, 9, 8, 7 → price 30) fits, so the book's total of 1440 is stated in the problem to make the answer unique. The editor's modern restatement gives the fourth minister's fraction as one in five, but the original says one in seven (7-ல் 1), and only 1/7 agrees with the book's figures (with 1/5 the fourth salary would be 300). Same pattern as price-of-a-pearl-1 (puzzle 99) with different fractions.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 500-502 (printed 483-485), p.484 also at zoom 3. Puzzle 100 starts on printed 484 (manuscript 250, footnote 108). Manuscript text: a merchant brings an elephant; the king tests his 4 ministers; first: the other three's money plus exactly half his own; second: 'மூன்றிலொன்று'; third: '4-ல் 1'; fourth: '7-ல் 1 பங்கும்' (clearly 7 in the print). Book answer: 480, 360, 320, 280, 'மந்திரி 4-க்கு பணம் 1440', elephant 1200. Notes' claims verified: (1) the editor's modern restatement on p.485 does say one-fifth for the fourth minister while keeping 280 - with 1/5 the fourth salary would be 300, so 1/7 is the consistent reading; (2) the original puzzle gives no total, and all multiples of (12, 9, 8, 7; price 30) fit, so the book's total 1440 was added to problemTa and is declared in notes. With the total the answer is unique. All steps and the four check sums (960+240, 1080+120, 1120+80, 1160+40) are correct. The book gives no method for the manuscript version, so traditionalMethodTa = null is fine. No verse."
+ },
+ {
+  "id": "horse-four-merchants-1",
+  "titleTa": "நான்கு செட்டியார் சேர்ந்து வாங்கிய குதிரை",
+  "titleEn": "A Horse Bought by Four Merchants",
+  "categoryTa": "கூட்டு விலை காணல் கணக்குகள்",
+  "categoryEn": "Finding a price from combined sums",
+  "source": {
+   "printedPage": 486,
+   "pdfPage": 503
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "நான்கு செட்டியார்கள் சேர்ந்து ஒரு குதிரையை விலைக்கு வாங்கினார்கள். முதலாமவர் தம்மிடம் இருந்த பணத்தில் 1/4 பங்கையும், இரண்டாமவர் 1/5 பங்கையும், மூன்றாமவர் 1/6 பங்கையும், நான்காமவர் 1/7 பங்கையும் கொடுத்தார்கள். கொடுத்த பின் நால்வர் கையிலும் சரியாக 360 பணம் வீதம் மீந்திருந்தது. ஒவ்வொருவரிடமும் முதலில் இருந்த பணம் எவ்வளவு? குதிரையின் விலை எவ்வளவு?",
+  "problemEn": "Four merchants jointly bought a horse. The first paid one-quarter of the money he had, the second one-fifth, the third one-sixth and the fourth one-seventh. Afterwards each of them had exactly 360 panam left. How much did each have at first, and what did the horse cost?",
+  "answerFields": [
+   {
+    "key": "c1",
+    "labelTa": "முதல் செட்டியாரிடம் இருந்தது",
+    "unitTa": "பணம்",
+    "value": 480
+   },
+   {
+    "key": "c2",
+    "labelTa": "இரண்டாம் செட்டியாரிடம் இருந்தது",
+    "unitTa": "பணம்",
+    "value": 450
+   },
+   {
+    "key": "c3",
+    "labelTa": "மூன்றாம் செட்டியாரிடம் இருந்தது",
+    "unitTa": "பணம்",
+    "value": 432
+   },
+   {
+    "key": "c4",
+    "labelTa": "நான்காம் செட்டியாரிடம் இருந்தது",
+    "unitTa": "பணம்",
+    "value": 420
+   },
+   {
+    "key": "price",
+    "labelTa": "குதிரையின் விலை",
+    "unitTa": "பணம்",
+    "value": 342
+   }
+  ],
+  "solutionStepsTa": [
+   "முதலாமவர் 1/4 கொடுத்தால் 3/4 மீதி. 3/4 பங்கு = 360 → முழுத் தொகை = 360 × 4 ÷ 3 = 480; கொடுத்தது 120.",
+   "இரண்டாமவர்: 4/5 பங்கு = 360 → 360 × 5 ÷ 4 = 450; கொடுத்தது 90.",
+   "மூன்றாமவர்: 5/6 பங்கு = 360 → 360 × 6 ÷ 5 = 432; கொடுத்தது 72.",
+   "நான்காமவர்: 6/7 பங்கு = 360 → 360 × 7 ÷ 6 = 420; கொடுத்தது 60.",
+   "குதிரையின் விலை = 120 + 90 + 72 + 60 = 342 பணம்."
+  ],
+  "traditionalMethodTa": "சுவடியின் முறை: 4, 5, 6, 7 ஒவ்வொன்றிலும் ஒன்றை நீக்க 'நின்ற நிலை' 3, 4, 5, 6; இவற்றைப் பெருக்க 3 × 4 × 5 × 6 = 360 — இதுவே ஒவ்வொருவரிடமும் மீந்த தொகை. 360 × 4 ÷ 3 = 480, 360 × 5 ÷ 4 = 450, 360 × 6 ÷ 5 = 432, 360 × 7 ÷ 6 = 420; இவற்றின் 4-ல் 1, 5-ல் 1, 6-ல் 1, 7-ல் 1 = 120, 90, 72, 60; ஆக விலை 342.",
+  "hintTa": "ஒவ்வொருவரும் கொடுத்த பின் தம் பணத்தில் எத்தனையாவது பங்கு மீந்தது என்று பாருங்கள் (3/4, 4/5, …).",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer 480, 450, 432, 420 and price 342 matches (manuscript 250). The original gives only the four fractions, and the editor notes that this is not enough for a unique answer. The book's method (3 × 4 × 5 × 6 = 360) shows the hidden assumption: every merchant is left with the same amount, 360 panam, which is stated in the problem here. With the smallest possible equal remainder (60) the holdings would be 80, 75, 72, 70 and the price 57.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 502-506 (printed 485-489). Puzzle 102 starts at the foot of printed 486 (manuscript 250, footnote 110). Manuscript: four chettis buy a horse, paying 4-ல் 1, 5-ல் 1, 6-ல் 1, 7-ல் 1 of the money in hand; working on p.487: remainders 3, 4, 5, 6 multiplied = 360; 360x4=1440, /3 = 480; 360x5=1800, /4 = 450; 360x6=2160, /5 = 432; 360x7=2520, /6 = 420; shares 120, 90, 72, 60; horse 342. Stored answers and traditionalMethodTa match this exactly. Notes' claims verified: the editor says on p.489 that the data are insufficient (one equation, answers also in multiples); the book's working implies every merchant is left with the same 360 (480-120 = 450-90 = 432-72 = 420-60 = 360), and that condition has been added to problemTa and declared in notes; smallest equal remainder 60 would give 80, 75, 72, 70 and price 57 (confirmed). With '360 each left' the answer is unique. Steps and hint correct. Optional wording polish only: 'கொடுத்த பின் ஒவ்வொருவர் கையிலும் சரியாக 360 பணம் மீந்திருந்தது' would be marginally clearer than 'நால்வர் கையிலும் ... 360 பணம் வீதம்', but the present sentence is correct. No verse."
+ },
+ {
+  "id": "horse-price-by-marks-1",
+  "titleTa": "இலட்சணம் பார்த்துக் குதிரை விலை",
+  "titleEn": "Pricing Horses by Their Good Marks",
+  "categoryTa": "தனித்த கணக்குகள்",
+  "categoryEn": "Standalone puzzles",
+  "source": {
+   "printedPage": 499,
+   "pdfPage": 516
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒவ்வொன்றுக்கும் பத்து நல்ல இலட்சணங்கள் (அடையாளங்கள்) உள்ள 4 குதிரைகளின் மொத்த விலை 50 பொன். ஒரு குதிரையின் விலை அதன் இலட்சணங்களின் எண்ணிக்கைக்கு நேர் விகிதத்தில் இருக்கும் என்று கொண்டால், ஒவ்வொன்றுக்கும் எட்டு இலட்சணங்கள் உள்ள 7 குதிரைகளின் மொத்த விலை எவ்வளவு?",
+  "problemEn": "Four horses with ten good marks (lakshanas) each cost 50 pon. If a horse's price is proportional to its number of marks, what do seven horses with eight marks each cost?",
+  "answerFields": [
+   {
+    "key": "price",
+    "labelTa": "7 குதிரைகளின் விலை",
+    "unitTa": "பொன்",
+    "value": 70
+   }
+  ],
+  "solutionStepsTa": [
+   "முதல் தொகுதி: 4 குதிரை × 10 இலட்சணம் = 40 'இலட்சண அலகுகள்' → 50 பொன்.",
+   "இரண்டாம் தொகுதி: 7 குதிரை × 8 இலட்சணம் = 56 அலகுகள்.",
+   "விலை = 50 × 56 ÷ 40 = 2800 ÷ 40 = 70 பொன்."
+  ],
+  "traditionalMethodTa": "சுவடியின் முறை: 10 × 4 = 40 என்று வைத்து, 8 × 7 = 56; இதை நடுவில் உள்ள 50 பொன்னால் பெருக்க 2800 (50 × 50 = 2500, 50 × 6 = 300); முன் வைத்த 40-ஆல் வகுக்க 70.",
+  "hintTa": "இரு தொகுதிகளுக்கும் 'குதிரைகள் × இலட்சணங்கள்' கணக்கிட்டு ஒப்பிடுங்கள்.",
+  "difficulty": 1,
+  "verified": true,
+  "notes": "Book answer 70 pon matches (manuscript 736a). Proportionality to the number of marks is the book's working assumption and is stated explicitly. Verse puzzle 173 (p.573) is a variant (4 horses of 4 marks cost 50 kazhanju; price of 2 horses of 8 marks?), but its printed working (answer 20) does not follow the same rule, so it was not used.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read printed p.499 (pdf 516): puzzle 105 'குதிரை விலை கணக்கு', footnote 112 = manuscript 736a. Book: 10-4-40; 8-7-56; 56 x 50 = 2800 (50x50=2500, 50x6=300); 2800 / 40 = 70 pon. Stored answer, steps and traditionalMethodTa agree with the print. The proportionality assumption is the book's implicit rule and is stated in problemTa. Item-notes claim verified on printed p.573 (pdf 590): verse puzzle 173 (4 horses of 4 marks = 50 kazhanju; 2 horses of 8 marks?) has a working that adds 8+2=10, x4 = 40, then 16x50/40 = 20, which does not follow the same rule (the proportional rule would give 50), so leaving it out is justified. No verse belongs to puzzle 105 itself. Difficulty 1 is acceptable (2 would also be defensible because it is a compound proportion). Only suggested change: add 'each' to the Tamil."
+ },
+ {
+  "id": "square-pearl-strings-1",
+  "titleTa": "வடங்களும் முத்துகளும் சம எண்ணிக்கை",
+  "titleEn": "As Many Strings as Pearls on Each",
+  "categoryTa": "தனித்த கணக்குகள்",
+  "categoryEn": "Standalone puzzles",
+  "source": {
+   "printedPage": 503,
+   "pdfPage": 520
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஓர் அரசனிடம் 361 முத்துகள் இருந்தன. அவை அனைத்தையும் பல முத்துவடங்களாகக் கோக்க வேண்டும்; ஒவ்வொரு வடத்திலும் சம எண்ணிக்கை முத்துகள் இருக்க வேண்டும், மேலும் வடங்களின் எண்ணிக்கையும் ஒரு வடத்திலுள்ள முத்துகளின் எண்ணிக்கையும் சமமாக இருக்க வேண்டும் என்று அரசன் சொன்னான். எத்தனை வடங்கள்? ஒவ்வொரு வடத்திலும் எத்தனை முத்துகள்?",
+  "problemEn": "A king had 361 pearls and wanted all of them strung into several strings, each with the same number of pearls, and with the number of strings equal to the number of pearls on each string. How many strings, and how many pearls on each?",
+  "answerFields": [
+   {
+    "key": "strings",
+    "labelTa": "முத்துவடங்கள்",
+    "unitTa": "வடங்கள்",
+    "value": 19
+   },
+   {
+    "key": "perString",
+    "labelTa": "ஒரு வடத்தில் முத்துகள்",
+    "unitTa": "முத்துகள்",
+    "value": 19
+   }
+  ],
+  "solutionStepsTa": [
+   "வடங்கள் n, ஒரு வடத்தில் முத்துகள் n என்றால் மொத்தம் n × n = 361.",
+   "361-இன் வர்க்கமூலம் காண்க: 18 × 18 = 324 (சிறியது), 20 × 20 = 400 (பெரியது), 19 × 19 = 361. ✔",
+   "விடை: 19 வடங்கள், ஒவ்வொன்றிலும் 19 முத்துகள்."
+  ],
+  "traditionalMethodTa": "சுவடி: 19-க்கு 19 பெருக்க 361; ஆதலால் தாவடம் (வடம்) 19, ஒன்றுக்கு 19 முத்து.",
+  "hintTa": "எந்த எண்ணை அதனாலேயே பெருக்கினால் 361 வரும்?",
+  "difficulty": 1,
+  "verified": true,
+  "notes": "Book answer 19 strings of 19 pearls matches (manuscript 736a).",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read printed p.503 (pdf 520): puzzle 109 'முத்து வடக் கணக்கு', footnote 116 = manuscript 736a. Book: a king has 361 pearls; strings (தாவடம்) and pearls per string must be equal; '19-க்கு 19 ... 361 ஆதலால் தாவடம் 19. 1-க்கு 19 முத்து'. Stored answer 19/19 matches the book and my search; steps (18x18=324, 20x20=400, 19x19=361) are right; traditionalMethodTa paraphrases the manuscript line correctly. No verse. Tamil and English statements agree. Clean."
+ },
+ {
+  "id": "four-brothers-gem-trade-1",
+  "titleTa": "நான்கு சகோதரர்களின் இரத்தின வியாபாரம்",
+  "titleEn": "Four Brothers Share Their Gems",
+  "categoryTa": "தனித்த கணக்குகள்",
+  "categoryEn": "Standalone puzzles",
+  "source": {
+   "printedPage": 507,
+   "pdfPage": 524
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு செட்டியாரின் நான்கு மகன்கள் தந்தைக்குத் தெரியாமல் வெளிநாடு சென்று வியாபாரம் செய்து திரும்பினார்கள்; பங்கு பிரிப்பதில் அவர்களுக்குள் சண்டை வந்தது. அவர்கள் கொண்டு வந்தவை:\n• மூத்தவன்: 100 முத்துகள், ஒன்றுக்கு 5 பணம்.\n• இரண்டாமவன்: 8 மாணிக்கங்கள், ஒன்றுக்கு 120 பணம்.\n• மூன்றாமவன்: 5 வைரங்கள் (வச்சிரம்), ஒன்றுக்கு 480 பணம்.\n• நான்காமவன்: 10 நீலக்கற்கள், ஒன்றுக்கு 80 பணம்.\nதந்தை, ஒவ்வொருவரும் தம் கற்களிலிருந்து மற்ற மூன்று சகோதரர்கள் ஒவ்வொருவருக்கும் ஒரு கல் வீதம் (ஆக மொத்தம் மூன்று கற்கள்) கொடுக்கச் சொன்னார். நால்வரின் சரக்கின் மொத்த மதிப்பு என்ன? பரிமாற்றத்துக்குப் பின் ஒவ்வொருவரிடமும் உள்ள சரக்கின் மதிப்பு எவ்வளவு? மூத்தவனிடம் மீந்த முத்துகள் எத்தனை?",
+  "problemEn": "Four sons of a merchant traded abroad without their father's knowledge and came back quarrelling over the shares. They brought: the eldest 100 pearls at 5 panam each; the second 8 rubies at 120 each; the third 5 diamonds at 480 each; the fourth 10 sapphires at 80 each. The father told each son to give one of his own gems to each of his three brothers. What were all the goods worth together, what is each son's holding worth after the exchange, and how many pearls does the eldest keep?",
+  "answerFields": [
+   {
+    "key": "total",
+    "labelTa": "நால்வரின் சரக்கின் மொத்த மதிப்பு",
+    "unitTa": "பணம்",
+    "value": 4660
+   },
+   {
+    "key": "each",
+    "labelTa": "பரிமாற்றத்துக்குப் பின் ஒவ்வொருவரிடமும் உள்ள சரக்கின் மதிப்பு",
+    "unitTa": "பணம்",
+    "value": 1165
+   },
+   {
+    "key": "pearlsKept",
+    "labelTa": "மூத்தவனிடம் மீந்த முத்துகள்",
+    "unitTa": "முத்துகள்",
+    "value": 97
+   }
+  ],
+  "solutionStepsTa": [
+   "மொத்த மதிப்பு: 100 × 5 = 500; 8 × 120 = 960; 5 × 480 = 2400; 10 × 80 = 800; கூட்ட 4660 பணம்.",
+   "மூத்தவன்: 3 முத்துகளைக் கொடுத்து 97 வைத்திருப்பான் = 485; பெற்றவை 1 மாணிக்கம் + 1 வைரம் + 1 நீலம் = 120 + 480 + 80 = 680; மொத்தம் 1165.",
+   "இரண்டாமவன்: 5 மாணிக்கம் = 600; பெற்றவை 5 + 480 + 80 = 565; மொத்தம் 1165.",
+   "மூன்றாமவன்: 2 வைரம் = 960; பெற்றவை 5 + 120 + 80 = 205; மொத்தம் 1165.",
+   "நான்காமவன்: 7 நீலம் = 560; பெற்றவை 5 + 120 + 480 = 605; மொத்தம் 1165.",
+   "நால்வருக்கும் 1165 = 4660 ÷ 4 — பங்கு சமம். ✔",
+   "ஏன் சமமாகிறது? ஒவ்வொருவரும் கடைசியில் வைத்திருப்பது (தம் எண்ணிக்கை − 4) × விலை + நான்கு வகைக் கல்லிலும் ஒவ்வொன்று. இங்கு (எண்ணிக்கை − 4) × விலை நால்வருக்கும் 480: 96 × 5 = 4 × 120 = 1 × 480 = 6 × 80."
+  ],
+  "traditionalMethodTa": "சுவடி ஒவ்வொருவருக்கும் கணக்குக் காட்டுகிறது: மூத்தவனுக்கு 97 முத்து (485 பணம்) + மாணிக்கம், வச்சிரம், நீலம் ஒவ்வொன்று (120 + 480 + 80) = 1165; இரண்டாமவனுக்கு 5 மாணிக்கம் (600) + 5 + 480 + 80 = 1165; மூன்றாமவனுக்கு 2 வச்சிரம் (960) + 5 + 120 + 80 = 1165; நான்காமவனுக்கு 7 நீலம் (560) + 5 + 120 + 480 = 1165; ஆக நால்வருக்கும் 4660.",
+  "hintTa": "ஒருவன் தன் கற்களில் 3-ஐக் கொடுத்து, மற்ற மூன்று வகைக் கற்களில் ஒவ்வொன்றைப் பெறுகிறான்.",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer (1165 each, 4660 in all; the eldest keeps 97 pearls, the others 5 rubies, 2 diamonds, 7 sapphires) matches; source cited as printed edition 1899. The exchange equalises the shares because (number brought − 4) × price is the same, 480 panam, for all four brothers — the idea behind the classic gem-merchants problem.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read printed pp.507-509 (pdf 524-526): puzzle 112 'இரத்தின வியாபாரக் கணக்கு'. Manuscript text (அ): eldest 100 pearls at 5 panam; next 8 rubies at 120; next 5 vajram at 480; next 10 neelam at 80. Working: 97 pearls = 485 + 120 + 480 + 80 = 1165; 5 rubies = 600 + 5 + 480 + 80 = 1165; 2 vajram = 960 + 5 + 120 + 80 = 1165; 7 neelam = 560 + 5 + 120 + 480 = 1165; 'நான்கு பேருக்குங் கூடின பணம் 4660'. All stored numbers, steps 1-7 (including (count-4) x price = 480 for all four) and traditionalMethodTa agree with the print and with my computation. The app keeps the manuscript's order of brothers (third = diamonds, fourth = sapphires); the editor's modern restatement (ஆ) on p.509 lists sapphires under the third son, so following (அ) is right. Footnote 122 reads 'நூல் எண் 1899' (book number 1899, the same reference recurs as footnote 17 on p.573); the item note's 'printed edition 1899' may be a catalogue number rather than a year. No verse. Only the ambiguous exchange sentence needs tightening (corrected Tamil given); problemEn is already unambiguous."
+ },
+ {
+  "id": "giant-sweet-cube-1",
+  "titleTa": "முப்பது சாண் பணியாரம்",
+  "titleEn": "The Thirty-Span Sweet",
+  "categoryTa": "தனித்த கணக்குகள்",
+  "categoryEn": "Standalone puzzles",
+  "source": {
+   "printedPage": 525,
+   "pdfPage": 542
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு செட்டியார் வீட்டுக்கு மாப்பிள்ளை வந்தான். தினமும் பணியாரம் சுடுவது சிரமம் என்று, நீளம், அகலம், உயரம் மூன்றும் 30 சாண் உள்ள ஒரே ஒரு பெரிய (கனசதுரப்) பணியாரத்தைச் சுட்டு வைத்தார்கள். மாப்பிள்ளைக்குத் தினம் 1 சாண் நீளம், 1 சாண் அகலம், 1 சாண் உயரம் உள்ள ஒரு துண்டு கொடுத்தால், பணியாரம் தீர எத்தனை நாள் ஆகும்? அது எத்தனை ஆண்டுகள்? (ஆண்டுக்கு 360 நாள்.)",
+  "problemEn": "A son-in-law came to stay at a merchant's house. Rather than make sweets every day, they baked one giant cube-shaped sweet, 30 spans long, 30 spans wide and 30 spans high. If he is given a piece 1 span long, 1 span wide and 1 span high each day, how many days will the sweet last, and how many years is that? (A year has 360 days.)",
+  "answerFields": [
+   {
+    "key": "days",
+    "labelTa": "தீர ஆகும் நாட்கள்",
+    "unitTa": "நாட்கள்",
+    "value": 27000
+   },
+   {
+    "key": "years",
+    "labelTa": "ஆண்டுகள்",
+    "unitTa": "ஆண்டுகள்",
+    "value": 75
+   }
+  ],
+  "solutionStepsTa": [
+   "பணியாரத்தின் கன அளவு = 30 × 30 × 30 = 27,000 கனசாண்.",
+   "தினம் 1 கனசாண் தின்றால் 27,000 நாள் ஆகும்.",
+   "27,000 ÷ 360 = 75 ஆண்டுகள்."
+  ],
+  "traditionalMethodTa": "சுவடி: 30 × 30 = 900; 900 × 30 = 27,000 நாள்; ஆண்டுக்கு 360 நாள் ஆக 75 வருடம்.",
+  "hintTa": "ஒரு சாண் அளவுள்ள சிறு கனசதுரங்கள் எத்தனை பெரிய கனசதுரத்துக்குள் அடங்கும்?",
+  "difficulty": 1,
+  "verified": true,
+  "notes": "Book answer 27,000 days = 75 years matches (manuscript 736a). The book uses a 360-day year.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read printed p.525 (pdf 542): puzzle 118 'பணியாரக் கணக்கு', footnote 128 = manuscript 736a. Book: a bridegroom comes to a Chettiar's house; to avoid making paniyaram daily they make one 30 saan long, 30 wide, 30 high; he eats a piece 1 saan x 1 saan x 1 saan per day; '30 க்கு 30-900, 900 க்கு 30-27000 நாள்; வருசம் ஒன்று நாள் 360 ஆக 27000 நாளும் 75 வருசம்'. Stored answers 27000 days and 75 years match the book and my computation; the 360-day year is the book's own and is stated in problemTa. Steps, hint and traditionalMethodTa are correct. No verse. Tamil and English statements agree. Clean."
+ },
+ {
+  "id": "three-houses-gatekeepers-1",
+  "titleTa": "மூன்று வீட்டு வாயிற்காவலர்கள்",
+  "titleEn": "Three Houses and Their Gatekeepers",
+  "categoryTa": "தனித்த கணக்குகள்",
+  "categoryEn": "Standalone puzzles",
+  "source": {
+   "printedPage": 528,
+   "pdfPage": 545
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "மூன்று பெரிய வீடுகள்; ஒவ்வொன்றின் வாசலிலும் ஒரு காவலர். ஒருவன் சிறிது பணத்துடன் முதல் வீட்டுக்குச் சென்றான். உள்ளே போகும்போது காவலருக்கு 1 பணம் கொடுத்தான்; உள்ளே வீட்டுக்காரி, அவன் கையில் அப்போது இருந்த அளவுக்கே மரியாதைப் பணம் கொடுத்தாள் (அவன் பணம் இரட்டித்தது); வெளியே வரும்போது காவலருக்கு மீண்டும் 1 பணம் கொடுத்தான். இரண்டாம் வீட்டிலும் மூன்றாம் வீட்டிலும் இதே போல நடந்தது. மூன்றாம் வீட்டிலிருந்து வெளியே வந்தபோது அவன் கை காலியாக இருந்தது. தொடக்கத்தில் அவனிடம் இருந்த பணம் எவ்வளவு?",
+  "problemEn": "There are three houses, each with a gatekeeper. A man set out with some money. At the first house he paid the gatekeeper 1 panam to go in; inside, the lady of the house gave him a gift equal to what he then had (doubling his money); going out he paid the gatekeeper 1 panam again. The same happened at the second and third houses. When he came out of the third house his hands were empty. How much money did he start with?",
+  "answerFields": [
+   {
+    "key": "money",
+    "labelTa": "தொடக்கத்தில் இருந்த பணம்",
+    "unitTa": "பணம்",
+    "value": 2.625,
+    "valueText": "2½ + ⅛ பணம் (= 2⅝ = 21/8)"
+   }
+  ],
+  "solutionStepsTa": [
+   "ஒரு வீட்டில் நடப்பது: x இருந்தால் → 1 கொடு (x − 1) → இரட்டி 2(x − 1) → 1 கொடு: 2x − 3.",
+   "பின்னோக்கி: வெளியே வந்தபோது y இருந்தால், உள்ளே போகுமுன் இருந்தது (y + 3) ÷ 2.",
+   "மூன்றாம் வீட்டுக்குப் பின் 0 → அதற்கு முன் (0 + 3) ÷ 2 = 1½.",
+   "இரண்டாம் வீட்டுக்கு முன்: (1½ + 3) ÷ 2 = 2¼.",
+   "முதல் வீட்டுக்கு முன்: (2¼ + 3) ÷ 2 = 21/8 = 2⅝ = 2½ + ⅛ பணம்.",
+   "சரிபார்ப்பு: 2⅝ → 1⅝ → 3¼ → 2¼; 2¼ → 1¼ → 2½ → 1½; 1½ → ½ → 1 → 0. ✔"
+  ],
+  "traditionalMethodTa": null,
+  "hintTa": "கடைசியில் இருந்த 0-இலிருந்து பின்னோக்கிச் செல்லுங்கள்: 1 கூட்டு, பாதியாக்கு, மீண்டும் 1 கூட்டு.",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer 2½ + ⅛ = 2⅝ panam matches (manuscript 680); the answer is unique. In the original the three houses belong to courtesans (தேவடியாள்); here they are simply 'three houses'. Answers may be typed as 2 5/8, 21/8 or 2.625.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 545-547 (printed 528-530), puzzle 123 'மூன்று வீடுகள் கணக்கு'. Manuscript text: pays gatekeeper 1 panam, goes in, she gives him as much as he brought ('மரியாதி பணம்' / 'பணத்திரட்டி'), pays 1 again on leaving; three houses; leaves empty-handed; answer printed 'பணம் 2½ + 1/8'. Editor's algebra: 8x - 21 = 0, x = 21/8 = 2 5/8. Stored 2.625 agrees. I also tested the alternative reading of 'பணத்திரட்டி' (gift of double = tripling in houses 2 and 3): gives 43/18, not the book's value, so the doubling model in problemTa is the right one. Footnote 133 = manuscript 680, as notes say. All six steps and the check line verified with exact fractions. No verse (prose manuscript problem). Trivial, non-mathematical wording differences only: problemTa says 'மூன்று பெரிய வீடுகள்' / 'முதல் வீட்டுக்குச் சென்றான்' while problemEn says 'three houses' / 'set out with some money'; not worth changing. Book calls them courtesans' houses; neutralised here, declared in notes."
+ },
+ {
+  "id": "four-balance-weights-1",
+  "titleTa": "நான்கே எடைக்கற்கள்",
+  "titleEn": "Four Stones to Weigh Everything",
+  "categoryTa": "தனித்த கணக்குகள்",
+  "categoryEn": "Standalone puzzles",
+  "source": {
+   "printedPage": 532,
+   "pdfPage": 549
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு செட்டியாரிடம் நான்கே நான்கு எடைக்கற்கள் உள்ளன. யார் வந்து ¼, ½, ¾, 1, 1¼, … என்று கால் பணவிடை இடைவெளியில் 10 பணவிடை வரை எந்த அளவு பொன் கேட்டாலும், இந்த நான்கு கற்களைக் கொண்டே தராசில் நிறுத்துத் தருவார் (கற்களைத் தராசின் இரண்டு தட்டுகளிலும் வைக்கலாம்). நான்கு கற்களின் எடைகள் என்ன? (சிறியது முதல் பெரியது வரை.)",
+  "problemEn": "A merchant has just four weighing stones. Whatever amount of gold anyone asks for — ¼, ½, ¾, 1, 1¼, … in steps of a quarter panavidai up to 10 panavidai — he weighs it out with these four stones on a balance, putting stones in either pan. What are the four stones, from smallest to largest?",
+  "answerFields": [
+   {
+    "key": "w1",
+    "labelTa": "முதல் (சிறிய) கல்",
+    "unitTa": "பணவிடை",
+    "value": 0.25,
+    "valueText": "¼ பணவிடை"
+   },
+   {
+    "key": "w2",
+    "labelTa": "இரண்டாம் கல்",
+    "unitTa": "பணவிடை",
+    "value": 0.75,
+    "valueText": "¾ பணவிடை"
+   },
+   {
+    "key": "w3",
+    "labelTa": "மூன்றாம் கல்",
+    "unitTa": "பணவிடை",
+    "value": 2.25,
+    "valueText": "2¼ பணவிடை"
+   },
+   {
+    "key": "w4",
+    "labelTa": "நான்காம் (பெரிய) கல்",
+    "unitTa": "பணவிடை",
+    "value": 6.75,
+    "valueText": "6¾ பணவிடை"
+   }
+  ],
+  "solutionStepsTa": [
+   "கால் பணவிடையை ஓர் அலகாகக் கொண்டால், 1 முதல் 40 அலகு வரை எல்லா எடைகளும் வேண்டும் (10 பணவிடை = 40 கால்).",
+   "ஒவ்வொரு கல்லும் மூன்று நிலைகளில் இருக்கலாம்: பொன் இல்லாத தட்டில் (+), பொன்னுடன் அதே தட்டில் (−), அல்லது பயன்படாமல் (0). நான்கு கற்களால் கிடைக்கும் வெவ்வேறு நேர் எடைகள் அதிகபட்சம் (3⁴ − 1) ÷ 2 = 40 — தேவையும் சரியாக 40.",
+   "ஓர் இடைவெளியும் விடாமல் 40 வரை வர, ஒவ்வொரு புதிய கல்லும் முந்திய கற்களின் கூட்டுத்தொகையின் இருமடங்கு + 1 ஆக இருக்க வேண்டும்: 1; 2 × 1 + 1 = 3; 2 × 4 + 1 = 9; 2 × 13 + 1 = 27.",
+   "பணவிடையில்: ¼, ¾, 2¼, 6¾. கூட்டுத்தொகை = 10. ✔",
+   "எடுத்துக்காட்டுகள்: ½ = ¾ − ¼ (¼ கல்லைப் பொன்னுடன் வைத்து, ¾ கல்லை மறு தட்டில்); 5 = 6¾ − 2¼ + ¾ − ¼; 8 = 6¾ + 2¼ − ¾ − ¼."
+  ],
+  "traditionalMethodTa": "சுவடி நான்கு படிக்கற்களின் எடைகளை மட்டும் சொல்கிறது: ¼, ¾, 2¼, 6¾ பணவிடை (அச்சில் முதல் கல் '½' என்று பிழையாக உள்ளது). இந்தக் கற்களால் ¼ முதல் 10 வரை ஒவ்வோர் அளவையும் எப்படி நிறுப்பது என்ற பட்டியலைப் பதிப்பாசிரியர் தந்துள்ளார் — எ.கா. ½ = ¾ − ¼, 1 = ¾ + ¼, 1¼ = 2¼ − (¾ + ¼), 8 = 6¾ + 2¼ − (¾ + ¼).",
+  "hintTa": "கல்லைப் பொன் இருக்கும் தட்டிலும் வைக்கலாம் — அப்போது அது கழிக்கப்படுகிறது. 1, 3, 9, … என்ற வரிசையைச் சிந்தியுங்கள்.",
+  "difficulty": 3,
+  "verified": true,
+  "notes": "Book answer ¼, ¾, 2¼, 6¾ panavidai matches (manuscript 1832). It is the only set of four stones that weighs every multiple of ¼ up to 10 with stones allowed in both pans (checked by exhaustive search). In the manuscript passage the first stone is printed as '½ பணவிடை'; it must be ¼ — the four must total 10, and both the editor's restatement and the weighing table use ¼.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 549-551 (printed 532-534), puzzle 125 'படிக்கல் கணக்கு'. Verified at 3.5x zoom: the manuscript passage (அ) prints the stones as '½ பணவிடைக் கல்லு 1, ¾ ..., 2¼ ..., 6¾ ... ஆக கல்லு 4' (footnote 135 = manuscript 1832); the editor's restatement (ஆ) gives ¼, ¾, 2¼, 6¾ and the table opens with ¼ + ¾ + 2¼ + 6¾ = 10. The notes' misprint claim is correct: by search, {½, ¾, 2¼, 6¾} sums to 10¼ and cannot weigh exactly 10 (it reaches 1..39 and 41 quarter-units but not 40), so ¼ is the intended value. Stored answers agree with the corrected book reading and are unique. The 'stones in both pans' clause is not in the manuscript sentence but is what the book's table does (¾ − ¼ = ½) and is declared in notes. Steps verified: (3^4 − 1)/2 = 40; 1, 2×1+1=3, 2×4+1=9, 2×13+1=27; examples 5 = 6¾ − 2¼ + ¾ − ¼ and 8 = 6¾ + 2¼ − ¾ − ¼ are right. Issue (minor) in traditionalMethodTa: (1) it says the 'சுவடி' lists how to weigh every amount, but the weighing table 'செட்டியார் எடை போடும் விபரம்' comes after the footnote marker, inside the editor's section (ஆ); the manuscript only names the four stones; (2) it quotes the print's shorthand '1¼ = 2¼ − 1' although there is no 1-stone (the 1 means ¾ + ¼), which can confuse a learner. Corrected text supplied. FYI the book's own table has two garbled rows not quoted in the app: '(6¾ − ¼) − 2¼ + ¾ + ¼ = 3¼' (actually 5¼; correct is 2¼ + ¾ + ¼) and '6¾ − 2¼ + ¾ + ¼ = 3½' (actually 5½; correct is 6¾ − (2¼ + ¾ + ¼))."
+ },
+ {
+  "id": "price-of-loads-1",
+  "titleTa": "பார விலையிலிருந்து துலாம் விலை",
+  "titleEn": "From the Price of a Load to a Few Thulam",
+  "categoryTa": "தொகை கணக்குகள்",
+  "categoryEn": "Quantity and unit-conversion problems",
+  "source": {
+   "printedPage": 534,
+   "pdfPage": 551
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு பாரம் சரக்கின் விலை 56 பணம். 7½ துலாம் சரக்கின் விலை எவ்வளவு? (1 பாரம் = 20 துலாம்.)",
+  "problemEn": "One baaram (load) of goods costs 56 panam. What do 7½ thulam cost? (1 baaram = 20 thulam.)",
+  "answerFields": [
+   {
+    "key": "price",
+    "labelTa": "7½ துலாத்தின் விலை",
+    "unitTa": "பணம்",
+    "value": 21
+   }
+  ],
+  "solutionStepsTa": [
+   "1 பாரம் = 20 துலாம் = 56 பணம்.",
+   "1 துலாம் = 56 ÷ 20 = 2⅘ பணம் (2.8).",
+   "7½ துலாம் = 7.5 × 2.8 = 21 பணம்."
+  ],
+  "traditionalMethodTa": "சுவடி: 56-ஐயும் 7½-ஐயும் பெருக்க 420 (50 × 7 = 350, 50 × ½ = 25, 6 × 7 = 42, 6 × ½ = 3); இதை ஒரு பாரத்தின் 20 துலாத்தால் வகுக்க 21 பணம்.",
+  "hintTa": "முதலில் ஒரு துலாத்தின் விலையைக் காணுங்கள்.",
+  "difficulty": 1,
+  "verified": true,
+  "notes": "Book answer 21 panam matches (manuscript 1832). The running head of this page is misprinted '435' for 535.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 551-552 (printed 534 and the following page whose running head is misprinted '435'), puzzle 127 'பாரம் கணக்கு'. Manuscript: 'பாரம் 1-க்குப் பணம் 56. துலாம் 7½-க்குப் பணம் எத்தனை'; 'ஒரு பாரமானது 20 துலாம்'; 56 × 7½ by parts 50-7-350, 50-½-25, 6-7-42, 6-½-3 = 420; divided by 20 (20-20-400, 20-1-20) quotient 21; editor: 15/2 × 56/20 = 21 panam. Footnote 137 = manuscript 1832. problemTa, answer, steps (56 ÷ 20 = 2.8 = 2⅘; 7.5 × 2.8 = 21) and traditionalMethodTa all agree with the print. Small remarks only, no change required: the notes say the running head of 'this page' is misprinted 435; the misprint is on the continuation page (pdf 552), the source page 534 itself is printed correctly. Steps write '1 பாரம் = 20 துலாம் = 56 பணம்' and '1 துலாம் = ... பணம்', loosely equating a weight with its price; arithmetic is right, could optionally read '1 துலாத்தின் விலை'."
+ },
+ {
+  "id": "pit-digger-wages-1",
+  "titleTa": "ஆள் உயரக் குழி வெட்டும் கூலி",
+  "titleEn": "Wages for Digging a Man-Deep Pit",
+  "categoryTa": "தொகை கணக்குகள்",
+  "categoryEn": "Quantity and unit-conversion problems",
+  "source": {
+   "printedPage": 543,
+   "pdfPage": 560
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு கூலியாள் ஓர் எள் அளவு ஆழம் தோண்டினால் அவனுக்குக் கூலி 8 கலம் நெல் என்று ஒப்பந்தம். அதே வீதத்தில், ஒரு மனிதனின் உயர அளவுக்கு ஆழம் தோண்டினால் கூலி எத்தனை கலம் நெல்? (8 எள் = 1 நெல் (நீளம்); 8 நெல் = 1 விரல்; 12 விரல் = 1 சாண்; 8 சாண் = ஒரு மனிதனின் உயரம்.)",
+  "problemEn": "A labourer is promised 8 kalam of paddy for digging a pit one sesame-seed deep. At the same rate, how many kalam of paddy does he earn for digging as deep as a man is tall? (8 sesame seeds = 1 paddy grain in length; 8 grains = 1 finger (viral); 12 fingers = 1 span (saan); 8 spans = a man's height.)",
+  "answerFields": [
+   {
+    "key": "wage",
+    "labelTa": "ஆள் உயர ஆழத்துக்குக் கூலி",
+    "unitTa": "கலம் நெல்",
+    "value": 49152
+   }
+  ],
+  "solutionStepsTa": [
+   "ஒரு நெல் ஆழம் = 8 எள் → கூலி 8 × 8 = 64 கலம்.",
+   "ஒரு விரல் ஆழம் = 8 நெல் → 64 × 8 = 512 கலம்.",
+   "ஒரு சாண் ஆழம் = 12 விரல் → 512 × 12 = 6144 கலம்.",
+   "ஆள் உயரம் = 8 சாண் → 6144 × 8 = 49,152 கலம்.",
+   "(மொத்தத்தில்: ஆள் உயரம் = 8 × 12 × 8 × 8 = 6144 எள் அளவு; 6144 × 8 = 49,152.)"
+  ],
+  "traditionalMethodTa": "சுவடி படிப்படியாகச் சொல்கிறது: நெல்லளவு ஆழத்துக்கு 64 கலம், விரலளவுக்கு 512 கலம், சாணளவுக்கு 6144 கலம், எட்டுச் சாண் (மனித உயரம்) அளவுக்கு 49,152 கலம்.",
+  "hintTa": "ஆள் உயரத்தில் எத்தனை 'எள் அளவு' உள்ளது என்று முதலில் கணக்கிடுங்கள்.",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer 49,152 kalam matches (manuscript 736a). The joke is that a tiny-sounding rate per sesame-seed of depth adds up to an enormous wage.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 560-561 (printed 543-544), puzzle 139 'கூலியாள் குழிவெட்டும் கணக்கு'. Manuscript: 'எள்ளளவு ஆழம் வெட்டியவனுக்கு கூலி நெல் 8 கலம் ஆக ஒரு ஆள் உயரம் வெட்டினவனுக்கு எத்தனை நெல்'; எள்ளு 8 = நெல்லு -> 64 கலம்; நெல்லு 8 = விரல் -> 512 கலம்; விரல் 12 = சாண் -> 6144 கலம்; மனிதர் உயரம் எட்டுச் சாண் -> 49152 கலம் (footnote 149 = manuscript 736a). Editor: 8×8×12×8×8 = 49,152 கலம். Stored answer, all steps (64, 512, 6144, 49,152; 8×12×8×8 = 6144 el) and traditionalMethodTa agree with the print exactly. The only finding is optional wording polish of problemTa/problemEn (supplied); existing text is understandable and mathematically faithful, so this can be skipped without harm. 'என்று ஒப்பந்தம்' is harmless added framing."
+ },
+ {
+  "id": "lamp-wicks-1",
+  "titleTa": "விளக்குத் திரியின் இழைகள்",
+  "titleEn": "How Many Threads in the Lamp Wicks?",
+  "categoryTa": "தொகை கணக்குகள்",
+  "categoryEn": "Quantity and unit-conversion problems",
+  "source": {
+   "printedPage": 554,
+   "pdfPage": 571
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "3 இழைகள் கொண்ட திரியிட்ட 5 விளக்குகள், 1/8 அளவு எண்ணெயில் 15 நாழிகை எரிகின்றன. 240 விளக்குகள் 7½ நாழிகை எரிந்து 6 அளவு எண்ணெயைச் செலவழிக்க வேண்டுமானால், ஒவ்வொரு திரியிலும் எத்தனை இழைகள் இருக்க வேண்டும்? (செலவாகும் எண்ணெய், இழைகள் × விளக்குகள் × எரியும் நேரம் என்பதற்கு நேர் விகிதம் என்று கொள்க; எண்ணெய் இரண்டு இடத்திலும் ஒரே அளவையில்.)",
+  "problemEn": "Five lamps whose wicks have 3 threads burn for 15 naazhigai on 1/8 measure of oil. If 240 lamps are to burn for 7½ naazhigai and use up 6 measures of oil, how many threads must each wick have? (Assume the oil used is proportional to threads × lamps × burning time; both oil amounts are in the same measure.)",
+  "answerFields": [
+   {
+    "key": "threads",
+    "labelTa": "ஒரு திரியின் இழைகள்",
+    "unitTa": "இழைகள்",
+    "value": 6
+   }
+  ],
+  "solutionStepsTa": [
+   "முதல் நிலை: 3 இழை × 5 விளக்கு × 15 நாழிகை = 225 'இழை-விளக்கு-நாழிகை' → 1/8 அளவு எண்ணெய்.",
+   "எனவே 1 அளவு எண்ணெய் = 225 × 8 = 1800 இழை-விளக்கு-நாழிகை.",
+   "6 அளவு எண்ணெய் = 6 × 1800 = 10,800 இழை-விளக்கு-நாழிகை.",
+   "இரண்டாம் நிலை: 240 விளக்கு × 7½ நாழிகை = 1800; இழைகள் = 10,800 ÷ 1800 = 6."
+  ],
+  "traditionalMethodTa": "சுவடியின் முறை: விளக்குகள் 240-ஐ நாழிகை 7½-ஆல் பெருக்க 1800; இதை ⅛-ஆல் பெருக்க 225. எண்ணெய் 6-ஐ விளக்குகள் 5-ஆல் பெருக்க 30; நாழிகை 15-ஆல் பெருக்க 450. 450-ஐ 225-ஆல் வகுக்க 2; இதை இழைகள் 3-ஆல் பெருக்க 6 இழை. அடுத்த மூன்று கணக்குகள் (157–159) இதே தரவிலிருந்து நேரம் (7½ நாழிகை), விளக்குகள் (240), எண்ணெய் (6) ஆகியவற்றைத் தனித்தனியே காண்கின்றன.",
+  "hintTa": "'இழை × விளக்கு × நாழிகை' என்ற பெருக்கற்பலன் செலவாகும் எண்ணெயின் அளவுக்கு நேர் விகிதம்.",
+  "difficulty": 3,
+  "verified": true,
+  "notes": "Book answer 6 threads matches (manuscript 680). The book does not name the oil measure, so the problem speaks of '1/8 measure' and '6 measures' of the same unit. The proportionality (oil ∝ threads × lamps × time) is implied by the book's working and is stated explicitly here. Puzzles 157–159 invert the same data and all agree.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 570-574 (printed 553-557). Puzzle 156 on printed p.554: '3 இழையாலே 1/8 எண்ணை 5 விளக்கில் 15 நாழிகை எரியுமானால் 6 எண்ணை 240 விளக்கு 7½ நாழிகை ... எத்தனை இழையிலே திரிபோட வேண்டும்' - all numbers match problemTa. Book working 240×7½=1800; ×1/8=225; 6×5=30; ×15=450; 450÷225=2; ×3=6 - exactly what traditionalMethodTa says. Sibling puzzles 157 (7½ naazhigai), 158 (240 lamps), 159 (6 oil) checked on p.555-557 and all consistent with 6 threads, as the traditional text claims. Footnote 166 = manuscript 680, as noted. The book does not name the oil unit; the added proportionality assumption is declared in notes and is exactly the book's working. All four solution steps re-computed and correct. No verse (prose puzzle). Optional style polish only (not an error): the closing fragment 'எண்ணெய் இரண்டு இடத்திலும் ஒரே அளவையில்.' has no verb; could read 'இரண்டு இடத்திலும் எண்ணெய் ஒரே அளவையால் அளக்கப்படுகிறது.' Difficulty 3 is defensible for a four-quantity compound proportion."
+ },
+ {
+  "id": "sandalwood-block-1",
+  "titleTa": "மணம் வீசும் சந்தனக் குறடு",
+  "titleEn": "The Fragrant Sandalwood Block",
+  "categoryTa": "தொகை கணக்குகள்",
+  "categoryEn": "Quantity and unit-conversion problems",
+  "source": {
+   "printedPage": 558,
+   "pdfPage": 575
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "100 சாண் நீளம், 6 சாண் அகலம் உள்ள, ஒரு காத தூரம் வரை மணம் வீசும் சந்தனக் குறட்டின் விலை 4500 பொன். 80 சாண் நீளம், 9 சாண் அகலம் உள்ள, 1½ காதம் வரை மணம் வீசும் சந்தனக் குறட்டின் விலை என்ன? (விலை நீளம், அகலம், மணம் வீசும் தூரம் மூன்றுக்கும் நேர் விகிதம் என்று கொள்க.)",
+  "problemEn": "A sandalwood block 100 spans long and 6 spans wide, whose fragrance carries one kaatham, costs 4500 pon. What does a block 80 spans long and 9 spans wide cost if its fragrance carries 1½ kaatham? (Take the price as proportional to length, breadth and fragrance distance.)",
+  "answerFields": [
+   {
+    "key": "price",
+    "labelTa": "இரண்டாம் குறட்டின் விலை",
+    "unitTa": "பொன்",
+    "value": 8100
+   }
+  ],
+  "solutionStepsTa": [
+   "முதல் குறடு: 100 × 6 × 1 = 600 அலகுகள் → 4500 பொன்; ஓர் அலகுக்கு 4500 ÷ 600 = 7½ பொன்.",
+   "இரண்டாம் குறடு: 80 × 9 = 720; × 1½ = 1080 அலகுகள்.",
+   "விலை = 1080 × 7½ = 8100 பொன்."
+  ],
+  "traditionalMethodTa": "சுவடி: 100 × 6 = 600; காதம் 1-ஆல் பெருக்க 600; விலை 4500-ஐ 600-ஆல் வகுக்க 7½. பின் 80 × 9 = 720; காதம் 1½-ஆல் பெருக்க 1080; இதை 7½-ஆல் பெருக்க 8100 பொன்.",
+  "hintTa": "நீளம் × அகலம் × மணம் வீசும் தூரம் — இதன் ஓர் அலகுக்கு எவ்வளவு பொன் என்று காணுங்கள்.",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer 8100 pon matches (manuscript 736a). The book multiplies length, breadth and fragrance distance, so the price is taken as proportional to all three.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 575 (printed 558), puzzle 160 'சந்தனக் குறடு கணக்கு': 100 சாண் × 6 சாண், காதவழி மணக்கும், பொன் 4500; 80 சாண் × 9 சாண், 1½ காதம் - identical to problemTa. Book working 100×6=600; ×1=600; 4500÷600=7½; 80×9=720; ×1½=1080; ×7½=8100 - matches traditionalMethodTa and the stored steps (all re-computed). Book answer 8100 pon. Footnote 170 = manuscript 736a as noted. The joint-proportionality assumption is declared in notes and is what the book's working does. No verse. Language is acceptable; if desired, 'சந்தனக் குறடு' could be glossed '(சந்தனக் கட்டை)' for modern learners, but nothing is wrong."
+ },
+ {
+  "id": "three-markets-tolls-1",
+  "titleTa": "மூன்று பேட்டைச் சுங்கம்",
+  "titleEn": "Tolls at Three Market Towns",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 565,
+   "pdfPage": 582
+  },
+  "verse": "ஒன்றினால் ஒன்றளந்து ஒன்பதுவும் என்பர்\nசென்றுபுகும் பேட்டை செறிபயன்கள் — நன்றந்த\nவாசலிப் புக்குநாலஞ் சாமென் றுரைப்பர்\nதேசியாய் இக்கணக்கைச் செப்பு.",
+  "verseConfidence": "medium",
+  "problemTa": "ஒரு செட்டியார் மூன்று பேட்டைகளில் (சந்தை நகரங்களில்) வியாபாரம் செய்தார். முதல் பேட்டையில் ஒரு பணம் நான்கு பணமாகும் (முதல் 4 மடங்காகும்); இரண்டாம் பேட்டையில் 5 மடங்காகும்; மூன்றாம் பேட்டையில் 6 மடங்காகும். ஒவ்வொரு பேட்டையிலும் உள்ளே போகும்போதும் வெளியே வரும்போதும் ஆயம் (சுங்கம்) கொடுக்க வேண்டும்: முதல் பேட்டையில் 4 + 4 பணம், இரண்டாம் பேட்டையில் 5 + 5 பணம், மூன்றாம் பேட்டையில் 6 + 6 பணம். ஒவ்வொரு பேட்டையிலும், உள்ளே போகும்போது சுங்கம் கொடுத்த பின் கையில் மீதமுள்ள பணம் முழுவதையும் வியாபாரத்தில் போட்டார்; வியாபாரத்தில் கிடைத்த பணத்திலிருந்து வெளியே வரும்போது சுங்கம் கொடுத்தார். மூன்றாம் பேட்டையில் கடைசிச் சுங்கத்தையும் கொடுத்து வெளியே வந்தபோது அவர் கையில் ஒன்றும் இல்லை. அவர் கொண்டு வந்த முதல் எவ்வளவு?",
+  "problemEn": "A merchant traded at three market towns. At the first, every panam he invested became 4; at the second, 5; at the third, 6. At each town he paid a toll going in and again coming out: 4 + 4 panam at the first, 5 + 5 at the second, 6 + 6 at the third. At each town, after paying the entry toll he invested all the money he had left, and he paid the exit toll out of the proceeds. After paying the last toll and coming out of the third town he had nothing left. How much did he start with?",
+  "answerFields": [
+   {
+    "key": "capital",
+    "labelTa": "கொண்டு வந்த முதல்",
+    "unitTa": "பணம்",
+    "value": 6.85,
+    "valueText": "6¾ + 1/10 பணம் (= 6 17/20)"
+   }
+  ],
+  "solutionStepsTa": [
+   "ஒரு பேட்டையில்: x இருந்தால் → சுங்கம் t கொடு → m மடங்காக்கு → சுங்கம் t கொடு: (x − t) × m − t.",
+   "பின்னோக்கி: வெளியே வந்தபின் y இருந்தால், உள்ளே போகுமுன் இருந்தது (y + t) ÷ m + t.",
+   "மூன்றாம் பேட்டை (m = 6, t = 6): (0 + 6) ÷ 6 + 6 = 7.",
+   "இரண்டாம் பேட்டை (m = 5, t = 5): (7 + 5) ÷ 5 + 5 = 2⅖ + 5 = 7⅖.",
+   "முதல் பேட்டை (m = 4, t = 4): (7⅖ + 4) ÷ 4 + 4 = 11⅖ ÷ 4 + 4 = 2 17/20 + 4 = 6 17/20 பணம் = 6¾ + 1/10.",
+   "சரிபார்ப்பு: 6 17/20 − 4 = 2 17/20; × 4 = 11⅖; − 4 = 7⅖; − 5 = 2⅖; × 5 = 12; − 5 = 7; − 6 = 1; × 6 = 6; − 6 = 0. ✔"
+  ],
+  "traditionalMethodTa": "சுவடியின் விடை 6¾ + 1/10 பணம். அதைப் படிப்படியாகச் சரிபார்க்கிறது: ஆயம் 4 போக 2¾ + 1/10; இதை நான்காக்கி, திரும்பும்போது 4, அடுத்த பேட்டையில் 5 போக மீதியை ஐந்தாக்க 12; 5 + 6 போக 1; அதை ஆறாக்க 6; கடைசி ஆயம் 6-ஐயும் கொடுத்துச் செட்டியார் வெறுங்கையுடன் வந்தார்.",
+  "hintTa": "முடிவிலிருந்து (0 பணம்) பின்னோக்கிச் செல்லுங்கள்: சுங்கத்தைத் திரும்பக் கூட்டி, மடங்கால் வகுத்து, மீண்டும் சுங்கத்தைக் கூட்டுங்கள்.",
+  "difficulty": 3,
+  "verified": true,
+  "notes": "Book answer 6¾ + 1/10 = 6.85 panam matches (manuscript 736a); the answer is unique. The prose gloss calls the third market 'ஒன்றாக' (one-for-one), but the working multiplies by six there ('ஒண்ணு ஆறாக'), and only ×6 gives the book's answer. The verse is clearly printed but terse and obscure, so its sense is uncertain ('medium'); the rates and tolls come from the prose gloss and working. Prose puzzle 124 (p.530: four gates, ×2 to ×5, toll 10 each way → 24¼) is the same type. Answers may be typed as 6.85 or 6 17/20.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 582-584 (printed 565-567), puzzle 166 / verse 216. Verse compared at high zoom: all four lines match; the print uses a short dash before 'நன்றந்த' where the app uses ' — ' (typographic only). Old prose: tolls 4/4, 5/5, 6/6 and answer 'செட்டியார் கொண்டு வந்த பணம் 6¾ + 1/10' = 6.85, equal to the stored value. The notes' claim is verified on the page: the gloss lists the third town as 'ஒன்றாக வியாபாரம் பண்ணுகிற பேட்டை', but the old working says 'ஒண்ணு ஆறாக வியாபாரம் பண்ணி ... ஆறு பணத்தையும் குடுத்து ... கையை வீசிக்கொண்டு வந்தான்'. By arithmetic, ×6 gives 137/20 (the book's answer); ×1 would give 7 1/10. Further slips in the book, none of them carried into the app: the old working has a lacuna ('பணம் 10......' for 11⅖) and a garbled '1/10 3/20' for 2⅖; the 1998 editor's modern working (p.566-567) prints 12¼ + 3/20 for 2.85×4 (should be 11⅖), carries it to 17 and 6, and uses ×1 in the third town - that working is wrong and the app rightly follows the manuscript working instead. Worth adding to the item's notes. All stored steps and the forward check re-computed with Fractions and correct. traditionalMethodTa follows the old working (4 off → 2¾+1/10; ×4; 4+5 off; ×5 = 12; 5+6 off = 1; ×6 = 6; last 6 paid). Only issue is the ambiguous sentence about when he invests; corrected Tamil and English supplied. Manuscript 736a confirmed (footnote 9)."
+ },
+ {
+  "id": "kiluvai-birds-paddy-1",
+  "titleTa": "விதைநெல்லைத் தின்ற கிளுவைகள்",
+  "titleEn": "The Kiluvai Birds and the Seed Paddy",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 569,
+   "pdfPage": 586
+  },
+  "verse": "விரைஐநூறு கலந்தெளித்து வீறுங் கழனி\nஉறையுங் கிளுவைகளே! உற்றுயிரை — என்று\nநின்ற கிளுவைகளில் ஒன்றுசொல் நாலா\nஇன்று கணக்கென் றிசை.",
+  "verseConfidence": "high",
+  "problemTa": "ஒரு வயலில் 500 கலம் விதைநெல் தெளிக்கப்பட்டது. கிளுவைப் பறவைகள் வந்து ஒரு விதை கூட மீதியில்லாமல் தின்றுவிட்டன. ஒரு கிளுவையைப் பிடித்துப் பார்த்தபோது அதன் வயிற்றில் 4 நெல் இருந்தது. ஒவ்வொரு கிளுவையும் 4 நெல் தின்றது என்றால், மொத்தம் எத்தனை கிளுவைகள்? (1 செவிடு = 360 நெல்; 5 செவிடு = 1 ஆழாக்கு; 8 ஆழாக்கு = 1 நாழி; 8 நாழி = 1 மரக்கால்; 12 மரக்கால் = 1 கலம்.)",
+  "problemEn": "500 kalam of seed paddy were sown in a field, and kiluvai birds ate every last grain. One bird was caught and found to have 4 grains in its stomach. If each bird ate 4 grains, how many birds were there? (1 sevidu = 360 grains; 5 sevidu = 1 aazhaakku; 8 aazhaakku = 1 naazhi; 8 naazhi = 1 marakkal; 12 marakkal = 1 kalam.)",
+  "answerFields": [
+   {
+    "key": "birds",
+    "labelTa": "கிளுவைகளின் எண்ணிக்கை",
+    "unitTa": "கிளுவைகள்",
+    "value": 172800000
+   }
+  ],
+  "solutionStepsTa": [
+   "1 ஆழாக்கு = 5 × 360 = 1800 நெல்.",
+   "1 நாழி = 8 × 1800 = 14,400 நெல்.",
+   "1 மரக்கால் = 8 × 14,400 = 1,15,200 நெல்.",
+   "1 கலம் = 12 × 1,15,200 = 13,82,400 நெல்.",
+   "500 கலம் = 500 × 13,82,400 = 69,12,00,000 நெல்.",
+   "கிளுவைகள் = 69,12,00,000 ÷ 4 = 17,28,00,000 (172,800,000)."
+  ],
+  "traditionalMethodTa": "சுவடி அளவைகளை வரிசையாகத் தனிநெல்லாக மாற்றுகிறது: செவிடுக்கு 360, ஆழாக்குக்கு 1800, நாழிக்கு 14,400, மரக்காலுக்கு 1,15,200, கலத்துக்கு 13,82,400; 500 கலத்துக்கு 69,12,00,000; இதை 4-ஆல் வகுக்க 17,28,00,000 கிளுவைகள்.",
+  "hintTa": "முதலில் ஒரு கலத்தில் எத்தனை நெல் மணிகள் என்று கணக்கிடுங்கள்.",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer 17,28,00,000 matches (manuscript 736a). The grain counts (1 kalam = 96 naazhi = 13,82,400 grains) are the same as in the book's sparrow puzzles (1 kalam eaten at 3 grains each → 4,60,800 birds; puzzles 114, 175, 181). The verse's 'ஒன்றுசொல் நாலா' supplies the 4 grains.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read printed pp.569-570 (PDF 586-587) from the image. Verse 219 matches the print. The print shows a small gap in 'விரைஐ நூறு', but the same gap appears inside 'எழுநூறும்' in verse 218 on the facing page, so it is the typeface's spacing around நூ and the stored 'விரைஐநூறு' is acceptable. The dash is printed without spaces ('உற்றுயிரை—என்று'); immaterial. Book: 500 (kalam) sown, birds ate every seed, one bird killed and found with 4 grains; measures 5 sevidu = 1 aazhaakku, 8 aazhaakku = 1 naazhi, 8 naazhi = 1 marakkal, 12 marakkal = 1 kalam, 1 sevidu = 360 grains; 1800 / 14,400 / 1,15,200 / 13,82,400 per unit; answer 17,28,00,000. All numbers in problemTa, the steps and traditionalMethodTa agree with the page and with my arithmetic. Book slip, harmless: the manuscript working on p.570 prints the 500-kalam total as '69,12,00,009' (the editor's restatement on the same page gives 69,12,00,000); the app uses the correct 69,12,00,000. problemTa says the bird was caught (book: killed), an acceptable softening. Notes' sparrow cross-check 13,82,400 / 3 = 4,60,800 is arithmetically right (puzzle 175 on p.574 is indeed a 3-grain sparrow puzzle); I did not re-read puzzles 114 and 181."
+ },
+ {
+  "id": "gold-bars-three-sons-1",
+  "titleTa": "வெட்டாமல் பகிரும் பொன் கட்டிகள்",
+  "titleEn": "Sharing Gold Bars Without Cutting",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 572,
+   "pdfPage": 589
+  },
+  "verse": "கட்டியா லெட்டு கட்டி காலரை முக்கால் மாத்து\nசெட்டியார் சென்று போனார் சிறுபிள்ளை மூன்று பேரும்\nகட்டியும் வெட்டொண் ணாது மாத்தையும் குறைக்கொண் ணாது\nகட்டியாய்ப் பகிர வல்லார் கணக்கர்கோ டாரி யாமே",
+  "verseConfidence": "medium",
+  "problemTa": "ஒரு செட்டியார் இறந்தபோது தம் மூன்று சிறு பிள்ளைகளுக்கு 24 பொன் கட்டிகளை விட்டுச் சென்றார்: கால் (¼) மாத்துக் கட்டிகள் 8, அரை (½) மாத்துக் கட்டிகள் 8, முக்கால் (¾) மாத்துக் கட்டிகள் 8. கட்டிகளை வெட்டக் கூடாது; ஒவ்வொருவருக்கும் கட்டிகளின் எண்ணிக்கையும் மொத்த மாத்தும் (மதிப்பும்) சமமாக இருக்க வேண்டும். ஒவ்வொருவருக்கும் எத்தனை கட்டிகள்? ஒவ்வொருவரின் பங்கு எத்தனை மாத்து? மூத்தவனுக்கு அரை மாத்துக் கட்டிகள் எட்டும் கொடுக்கப்பட்டால், மற்ற இருவரில் ஒவ்வொருவருக்கும் முக்கால் மாத்துக் கட்டிகள் எத்தனை?",
+  "problemEn": "A merchant died leaving his three young children 24 gold bars: 8 of ¼ maattu, 8 of ½ maattu and 8 of ¾ maattu. No bar may be cut, and each child must get the same number of bars and the same total maattu (value). How many bars and how much maattu does each child get? If the eldest is given all eight ½-maattu bars, how many ¾-maattu bars does each of the other two get?",
+  "answerFields": [
+   {
+    "key": "bars",
+    "labelTa": "ஒவ்வொருவருக்கும் கட்டிகள்",
+    "unitTa": "கட்டிகள்",
+    "value": 8
+   },
+   {
+    "key": "value",
+    "labelTa": "ஒவ்வொருவரின் பங்கு",
+    "unitTa": "மாத்து",
+    "value": 4
+   },
+   {
+    "key": "threeQuarter",
+    "labelTa": "மற்ற இருவரில் ஒவ்வொருவருக்கும் முக்கால் மாத்துக் கட்டிகள்",
+    "unitTa": "கட்டிகள்",
+    "value": 4
+   }
+  ],
+  "solutionStepsTa": [
+   "மொத்த மதிப்பு = 8 × ¼ + 8 × ½ + 8 × ¾ = 2 + 4 + 6 = 12 மாத்து.",
+   "ஒவ்வொருவருக்கும்: 24 ÷ 3 = 8 கட்டிகள்; 12 ÷ 3 = 4 மாத்து.",
+   "8 கட்டிகளுக்கு 4 மாத்து என்றால் சராசரி ½. ஒரு ¾ கட்டியும் ஒரு ¼ கட்டியும் சேர்ந்தால் இரண்டு ½ கட்டிகளுக்குச் சமம் (1 மாத்து).",
+   "மூத்தவனுக்கு எட்டு ½ கட்டிகள் = 4 மாத்து. ✔",
+   "மற்ற இருவருக்கும் ½ கட்டி எதுவும் இல்லை; எனவே ஒவ்வொருவரும் ¾ கட்டிகளையும் ¼ கட்டிகளையும் சம எண்ணிக்கையில் பெற வேண்டும்: 4 × ¾ + 4 × ¼ = 3 + 1 = 4 மாத்து. ✔",
+   "விடை: ஒவ்வொருவருக்கும் 8 கட்டிகள், 4 மாத்து; மற்ற இருவருக்கும் தலா 4 முக்கால் மாத்துக் கட்டிகள் (மற்றும் 4 கால் மாத்துக் கட்டிகள்)."
+  ],
+  "traditionalMethodTa": "சுவடியின் பங்கீடு: 'முக்காலுங் காலும் பங்கு 2. அரை மாத்துக் கட்டி 8-ம் பங்கு ஒன்று' — அதாவது, முதல் பங்கு எட்டு அரை மாத்துக் கட்டிகள்; இரண்டாம், மூன்றாம் பங்குகள் ஒவ்வொன்றும் 4 முக்கால் மாத்துக் கட்டிகளும் 4 கால் மாத்துக் கட்டிகளும்.",
+  "hintTa": "ஒரு முக்கால் கட்டியும் ஒரு கால் கட்டியும் சேர்ந்தால் எத்தனை அரைக் கட்டிகளுக்குச் சமம்?",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book's division (8 half-bars to one child; 4 three-quarter and 4 quarter bars to each of the others) matches (manuscript 1832). Many other fair divisions exist (any split in which each child has as many ¾ bars as ¼ bars), so the last question fixes the book's arrangement. The editor's footnotes give variant readings of the verse ('கட்டிமூன் றெட்டுமாத்து', 'செத்து', 'சிறுவரு மூவருண்டு', 'விலையுமோ குறையொண் ணாது', 'கணக்கு…சொல் வீரே'), hence 'medium'. 'மாத்து' (மாற்று) is treated simply as the bars' unit of value.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read printed pp.572-573 (PDF 589-590) from the image at high zoom. Verse 222 matches the print exactly (four lines, no final full stop in the print either; footnote markers rightly dropped). Book: quarter-maattu bars 8, half-maattu bars 8, three-quarter-maattu bars 8, 24 in all; 'முக்காலுங் காலும் பங்கு 2. அரை மாத்துக் கட்டி 8-ம் பங்கு ஒன்று ஆக பங்கு 3 சரி'; the editor's p.573 spells it out as share 1 = eight half bars, shares 2 and 3 = 4 three-quarter + 4 quarter bars each. Stored answers 8 / 4 / 4 agree with the book and with my enumeration. The notes' claims are verified: other fair divisions exist (each child must simply have as many three-quarter as quarter bars), so the added condition that the eldest gets all eight half bars is needed and makes the third answer unique; the book says only 'one share', not which child, and the addition is declared. Footnote variants and manuscript number 1832 are as stated. Only slip: traditionalMethodTa puts the manuscript sentence in quotation marks but misquotes it slightly ('முக்காலும் ... பங்கு 2,' where the print has 'முக்காலுங் ... பங்கு 2.'); the content is right, and corrected text is supplied. The 4 + 4 detail is the editor's expansion rather than the manuscript's wording, hence 'அதாவது'. All steps correct."
+ },
+ {
+  "id": "krishna-saree-pond-1",
+  "titleTa": "சுனையளவுச் சேலை",
+  "titleEn": "Krishna's Pond-Sized Saree",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 582,
+   "pdfPage": 599
+  },
+  "verse": "தீர்த்த மாடச் சிலபெண்கள் கூடியே\nதிருக்குளந் தன்னிலே சேலையை ......\nநீத்து வைத்தவர் மூழ்கலுங் கண்டதை\nநீல வண்ண னெடுத்தொளித் தேகினார்\nபார்த்த கண்ணன் சுனையள வாகவே\nபாவை யர்க்கொரு சேலையைப் போடுவார்\nபோத்த சேலையை நான்கு புறத்திலும்\nஏழை மாதரெல்லா மிருகையால் பிடித்தார்.\n\nபிடித்த தங்கள் பிடியில் கிழிக்கவே\nபேதை மாதர் புடவையை வாங்கியே\nகொடுத்த கண்ண னறுசா ணகலமுங்\nகோல சேலை முழம்பதி னாறுமாய்\nஅடுத்த ரெல்லார்க்கு மளித்தன னாக\n...... மாதரு மாடையுஞ் சொல்லுமே.",
+  "verseConfidence": "medium",
+  "problemTa": "சில பெண்கள் தங்கள் சேலைகளைக் கரையில் வைத்துவிட்டு ஒரு சதுரமான சுனையில் நீராடினார்கள். கண்ணன் அந்தச் சேலைகளை எடுத்து ஒளித்துவிட்டான். பெண்கள் வேண்டிக்கொள்ள, சுனையின் அளவே உள்ள ஒரு பெரிய சதுரச் சேலையைப் போட்டான். பெண்கள் எல்லோரும் அதன் நான்கு ஓரங்களையும் இரண்டு கைகளாலும் இடைவெளியில்லாமல் பிடித்து நின்றனர்; ஒவ்வொருத்தியின் இரு கைகளும் ஓரத்தில் 8 விரல் நீளத்தை அடைத்தன. பிறகு கண்ணன் அந்தச் சேலையை ஒவ்வொருத்திக்கும் 16 முழம் நீளம், 6 சாண் அகலம் உள்ள ஒரு சேலையாகக் கிழித்துக் கொடுத்தான்; துணி சரியாகத் தீர்ந்தது. பெண்கள் எத்தனை பேர்? சுனையின் (சதுரச் சேலையின்) ஒரு பக்க நீளம் எத்தனை முழம்? நான்கு பக்கமும் சேர்த்துச் சுற்றளவு எத்தனை முழம்? (24 விரல் = 1 முழம்; 2 சாண் = 1 முழம்.)",
+  "problemEn": "Some women left their saris on the bank and bathed in a square pond. Krishna hid the saris. When they prayed, he threw them one huge square cloth the size of the pond. All the women held its four edges with both hands, with no gaps, each woman's two hands taking up 8 finger-widths (viral) of edge. Krishna then tore the cloth into saris 16 muzham long and 6 spans wide, one for each woman, using it up exactly. How many women were there, how long is one side of the pond (the square cloth), and how long is its perimeter? (24 viral = 1 muzham; 2 spans = 1 muzham.)",
+  "answerFields": [
+   {
+    "key": "women",
+    "labelTa": "பெண்களின் எண்ணிக்கை",
+    "unitTa": "பெண்கள்",
+    "value": 6912
+   },
+   {
+    "key": "side",
+    "labelTa": "சதுரச் சேலையின் ஒரு பக்கம்",
+    "unitTa": "முழம்",
+    "value": 576
+   },
+   {
+    "key": "perimeter",
+    "labelTa": "நான்கு பக்கச் சுற்றளவு",
+    "unitTa": "முழம்",
+    "value": 2304
+   }
+  ],
+  "solutionStepsTa": [
+   "பெண்கள் n பேர் என்க. ஒவ்வொருத்தியும் ஓரத்தில் 8 விரல் = 8/24 = 1/3 முழம் பிடிக்கிறாள்; ஆகவே சுற்றளவு = n/3 முழம், ஒரு பக்கம் = n/12 முழம்.",
+   "ஒரு சேலையின் பரப்பு = 16 முழம் × 3 முழம் (6 சாண்) = 48 சதுர முழம்; n சேலைகளுக்கு 48n சதுர முழம்.",
+   "பெரிய சேலையின் பரப்பு = (n/12) × (n/12) = 48n → n = 48 × 144 = 6912.",
+   "ஒரு பக்கம் = 6912 ÷ 12 = 576 முழம்; சுற்றளவு = 4 × 576 = 2304 முழம்.",
+   "சரிபார்ப்பு: பரப்பு 576 × 576 = 3,31,776 சதுர முழம் = 6912 × 48. சுற்றளவு 2304 முழம் = 55,296 விரல் = 6912 × 8. ✔"
+  ],
+  "traditionalMethodTa": "பாடலின் விதி: 'இருபத்து நாலை இருகால் பெருக்கி' — 24 × 24 = 576 (பக்க நீளம்); 576 × 576 = 3,31,776; இதை ஒரு சேலையின் 16 × 3 = 48-ஆல் வகுக்க 6912 பெண்கள். தொடரும் விதி 'பெண்கள் விரலெட்டில் பெருக்கி இருபத்து நாலுக்கு ஈய' — 6912 × 8 = 55,296 விரல்; 24-ஆல் வகுக்க 2304 முழம் (நாற்புறச் சுற்றளவு); சதுரத்தின் பக்கம் 576 முழம்.",
+  "hintTa": "இரண்டு விதமாக எண்ணுங்கள்: ஓரத்தைப் பிடித்த பெண்களைக் கொண்டு (சுற்றளவு) ஒருமுறை, கிழித்த சேலைகளைக் கொண்டு (பரப்பு) ஒருமுறை.",
+  "difficulty": 3,
+  "verified": true,
+  "notes": "Book answer — 6912 women and a square 576 muzham on a side, 2304 muzham round — matches the verse rule and the manuscript working (manuscript 250); the book's phrase 'சதுர முழம் 576' means a square of side 576. The 8 viral per woman (both hands) comes from the rule 'பெண்கள் விரலெட்டில் பெருக்கி'. The editor's modern algebra instead gets 48 women and an area of 2304 square muzham, which ignores the hand-width condition; this entry follows the original. Two gaps ('......') in the printed verse. Prose puzzles 119–122 (pp.526–528, a silk cloth fallen from the sky) are the same type with other numbers.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Checked printed pp.582-585 (pdf 599-602) at zoom 3. Every character of verses 235-236 matches the print, including both '......' gaps. The only difference is layout: the store puts a blank line before the rule couplet 'இருபத்து நாலை இருகால் பெருக்கி / வருபின் துகைக்கே வழங்கப் பெண்ணாம்.', but in the print these are lines 7-8 of stanza 236 (same alternating indentation, no gap; stanza 235 also has 8 lines). correctedVerse removes that blank line only - cosmetic. Book working (manuscript 250, footnote 30): 24x24 = 576; 576x576 = 3,31,776; 16 x 3 = 48; 331776/48 = 6912 women; 6912 x 8 viral = 55296; /24 = 2304 muzham all round; 'சேலைச் சதிரத்திற்கு சதுர முழம் 576'. Stored answers agree. Added constraints verified: the 8 viral per woman is not in the story but is in the prose rule 'பெண்கள் விரலெட்டில் பெருக்கி இருபத்து நாலுக்கீய' and the working (and puzzle 119 on p.526 says 'ஒரு கை நாலுவிரல்', i.e. 8 for two hands); the square shape comes from 'சேலைச் சதிரத்திற்கு'; 'துணி சரியாகத் தீர்ந்தது' is implied by the book's exact division. All are declared in the notes. The notes' claim about the editor's modern algebra is right: p.584-585 gets A = 48 women and 48 x 48 = 2304 square muzham, ignoring the hand-width condition. traditionalMethodTa quotes the prose rule with the sandhi opened ('நாலுக்கு ஈய' for printed 'நாலுக்கீய') - acceptable for prose. All five steps verified.",
+  "verseAnswer": "இருபத்து நாலை இருகால் பெருக்கி\nவருபின் துகைக்கே வழங்கப் பெண்ணாம்.",
+  "verseNoteTa": "அச்சில் இரண்டு இடங்களில் ('சேலையை ......', '...... மாதரு மாடையுஞ் சொல்லுமே') சொற்களுக்குப் பதிலாகப் புள்ளிகள் மட்டுமே உள்ளன; அந்த இடங்களில் பாடலின் சொற்கள் விடுபட்டுள்ளன."
+ },
+ {
+  "id": "dancers-pay-1",
+  "titleTa": "கூத்தாடும் பெண்களின் கூலி",
+  "titleEn": "The Dancers' Pay",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 592,
+   "pdfPage": 609
+  },
+  "verse": "",
+  "verseConfidence": "medium",
+  "problemTa": "10 வயதுடைய கூத்தாடும் பெண்கள் 8 பேருக்குக் கூலி 10 பொன். கூலியானது ஆடுபவர்களின் எண்ணிக்கைக்கும் அவர்களின் வயதுக்கும் நேர் விகிதத்தில் அமையும் என்று கொண்டால், 8 வயதுடைய பெண்கள் 7 பேருக்குக் கூலி எவ்வளவு?",
+  "problemEn": "Eight dancers aged 10 are paid 10 pon. If the pay is proportional both to the number of dancers and to their age, what are seven dancers aged 8 paid?",
+  "answerFields": [
+   {
+    "key": "pay",
+    "labelTa": "7 பெண்களின் கூலி",
+    "unitTa": "பொன்",
+    "value": 7
+   }
+  ],
+  "solutionStepsTa": [
+   "முதல் குழு: 10 வயது × 8 பேர் = 80 அலகுகள் → 10 பொன்.",
+   "இரண்டாம் குழு: 8 வயது × 7 பேர் = 56 அலகுகள்.",
+   "கூலி = 10 × 56 ÷ 80 = 560 ÷ 80 = 7 பொன்."
+  ],
+  "traditionalMethodTa": "பாடல் சொல்லும் விதி: முன் இரண்டு எண்களைப் (10, 8) பெருக்கி 80 என்று கீழே வைக்க; பின் இரண்டு எண்களைப் (8, 7) பெருக்க 56; அதை நடுவில் உள்ள பொன் 10-ஆல் பெருக்க 560; கீழே வைத்த 80-ஆல் வகுக்க 7 — அதுவே பொன்.",
+  "hintTa": "'வயது × ஆட்கள்' என்ற பெருக்கற்பலனை இரு குழுக்களுக்கும் ஒப்பிடுங்கள்.",
+  "difficulty": 1,
+  "verified": true,
+  "notes": "Book answer 7 matches (manuscript 678); the working calls it பணம் once and பொன் elsewhere. The verse gives only the rule (multiply the first two numbers; multiply the last two and then by the payment; divide); the full data (8 dancers aged 10 paid 10; 7 dancers aged 8) come from the prose and working. The print's 'பினனிரண்டு' is read as பின்னிரண்டு.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Checked printed pp.592-593 (pdf 609-610) at zoom 5 and 10. Verse 244: the print reads 'பினனிரண்டு' (first ன has no pulli - confirmed at zoom 10, while 'முன்னிரண்டு' in line 1 has it clearly). The store silently normalises this to 'பின்னிரண்டு' and says so in the notes. Under the project rule (keep the print's reading even when it looks like a misprint, and explain in notes) the verse should carry the printed form, so correctedVerse restores it; it is an obvious dropped dot and the meaning is unchanged - minor. Everything else in the verse matches (dash after பெருக்கியே, 'தன்னில்கீ ழில்பட்டால்', 'பொன்னா மது.'). Book: the manuscript statement is truncated ('10 வயதிலே எட்டுக் கூத்தாடுவானுக்குப் பொன் எத்தனையென்றால்'); full data come from the working and the editor's restatement on p.593: 10 x 8 = 80; 8 x 7 = 56; x 10 = 560; /80 = 7 (manuscript 678, footnote 36). The working says 'பணம்' ('இடையான பணம் 10', 'பணம் 7') and the verse/heading say பொன், as the notes report. The explicit 'proportional to number and to age' assumption is the app's wording of what the rule does; it is in problemTa itself, so nothing is hidden. traditionalMethodTa is arithmetically what the verse and commentary prescribe; note the commentary sets the first product aside and writes the second product below it ('80 என வைத்துக் கீழ் 8-யும் 7-யும் பெருக்க'), whereas the app says 80 is placed below - defensible from the verse's 'கீழில்பட்டால்', not worth changing. Steps verified.",
+  "verseAnswer": "முன்னிரண்டு லக்கத்தே மாறிவைத்து மொய்குழலாய்\nபினனிரண்டு லக்கம் பெருக்கியே — பொன்தனிலே\nதாக்கியே முன்னிலக்கந் தன்னில்கீ ழில்பட்டால்\nஆக்கியே பொன்னா மது.",
+  "verseNoteTa": "அச்சில் இரண்டாம் அடியில் 'பினனிரண்டு' என்று (புள்ளி இல்லாமல்) உள்ளது; அதை 'பின்னிரண்டு' (பின் இரண்டு) என்று படிக்க வேண்டும்."
+ }
+]

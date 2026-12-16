@@ -1,0 +1,5171 @@
+{
+ "meta": {
+  "source": "கணக்கதிகாரம் (காரி நாயனார்), Saraswathi Mahal Library edition, 1998",
+  "pageConvention": "printed = page number printed in the book; pdf = printed + 17 (page index of the scanned PDF)",
+  "method": "Tables located in OCR text, then every number and verse checked against rendered page images.",
+  "copyright": "Verses are medieval and transcribed; all explanations are paraphrases. No sentences from the 1998 editor's commentary are reproduced.",
+  "fieldNotes": {
+   "perPrevious": "how many of the previous (smaller) unit make this one; non-integers also given exactly in perPreviousExact",
+   "inBaseUnits": "exact count of the system's base unit",
+   "fromBook": "true = value stated in the book; false = outside value; 'derived' = computed from book values plus a standard definition",
+   "confidence": "verse transcription confidence: high = clear print and sense; medium = minor doubts; low = garbled / metre broken"
+  },
+  "manuscriptCodes": "Each verse is tagged with the manuscript (சுவடி எண்) or printed edition (நூல் எண் 1899, 1938, 1958) the editor cites."
+ },
+ "numerals": {
+  "bookSummary": "The manuscripts use twelve basic number signs: 1-9, 10 (௰), 100 (௱) and 1000 (௲). There are no signs for நூறாயிரம் (lakh), கோடி or larger, which are written as words; zero appears only in late manuscripts (pr 24-25, 37-38).",
+  "sourcePages": {
+   "printed": [
+    10,
+    22,
+    23,
+    24,
+    25,
+    37,
+    38
+   ],
+   "pdf": [
+    27,
+    39,
+    40,
+    41,
+    42,
+    54,
+    55
+   ]
+  },
+  "digits": [
+   {
+    "glyph": "௦",
+    "value": 0,
+    "nameTa": "பூஜ்யம் / சுழியம்",
+    "unicode": "U+0BE6",
+    "usedInOldManuscripts": false,
+    "note": "Zero is not used in inscriptions, copper plates or older palm-leaf manuscripts; it appears only in some later manuscripts (pr 22, 37)."
+   },
+   {
+    "glyph": "௧",
+    "value": 1,
+    "nameTa": "ஒன்று",
+    "unicode": "U+0BE7",
+    "usedInOldManuscripts": true,
+    "note": "Looks like the letter க (pr 10)."
+   },
+   {
+    "glyph": "௨",
+    "value": 2,
+    "nameTa": "இரண்டு",
+    "unicode": "U+0BE8",
+    "usedInOldManuscripts": true,
+    "note": "Looks like the letter உ (pr 22)."
+   },
+   {
+    "glyph": "௩",
+    "value": 3,
+    "nameTa": "மூன்று",
+    "unicode": "U+0BE9",
+    "usedInOldManuscripts": true
+   },
+   {
+    "glyph": "௪",
+    "value": 4,
+    "nameTa": "நான்கு",
+    "unicode": "U+0BEA",
+    "usedInOldManuscripts": true,
+    "note": "Printed like ச in the 1998 typesetting (pr 38: 241 as உ ச க)."
+   },
+   {
+    "glyph": "௫",
+    "value": 5,
+    "nameTa": "ஐந்து",
+    "unicode": "U+0BEB",
+    "usedInOldManuscripts": true,
+    "note": "Looks like ரு (pr 10: 'ஒண்ணுரு வாச்சுது' = ஒண்ணு ௫ ஆச்சுது)."
+   },
+   {
+    "glyph": "௬",
+    "value": 6,
+    "nameTa": "ஆறு",
+    "unicode": "U+0BEC",
+    "usedInOldManuscripts": true
+   },
+   {
+    "glyph": "௭",
+    "value": 7,
+    "nameTa": "ஏழு",
+    "unicode": "U+0BED",
+    "usedInOldManuscripts": true,
+    "note": "Looks like எ (pr 10: 'எவராகன்' = ௭ வராகன், 7 varākan)."
+   },
+   {
+    "glyph": "௮",
+    "value": 8,
+    "nameTa": "எட்டு",
+    "unicode": "U+0BEE",
+    "usedInOldManuscripts": true,
+    "note": "Looks like அ (pr 10, 22: 'எட்டேகால் லட்சணம்' = ௮+வ → அவலட்சணம்)."
+   },
+   {
+    "glyph": "௯",
+    "value": 9,
+    "nameTa": "ஒன்பது",
+    "unicode": "U+0BEF",
+    "usedInOldManuscripts": true
+   },
+   {
+    "glyph": "௰",
+    "value": 10,
+    "nameTa": "பத்து",
+    "unicode": "U+0BF0",
+    "usedInOldManuscripts": true,
+    "note": "Looks like ய; the 1998 edition prints it as ய (pr 10, 23-24: 'இனிய மாத்தில்' = இனி ௰ மாத்தில்)."
+   },
+   {
+    "glyph": "௱",
+    "value": 100,
+    "nameTa": "நூறு",
+    "unicode": "U+0BF1",
+    "usedInOldManuscripts": true,
+    "note": "Printed like ா/ற in the 1998 edition (pr 23-24)."
+   },
+   {
+    "glyph": "௲",
+    "value": 1000,
+    "nameTa": "ஆயிரம்",
+    "unicode": "U+0BF2",
+    "usedInOldManuscripts": true,
+    "note": "The 1998 edition had no type for this sign and substituted கூ in its example (pr 24 footnote)."
+   }
+  ],
+  "specialSigns": [
+   {
+    "glyph": "௳",
+    "unicode": "U+0BF3",
+    "meaning": "day",
+    "nameTa": "நாள்",
+    "coveredByBook": true,
+    "note": "Book says signs exist for நாழிகை, நாள், திங்கள் (two forms) and வருடம், used mainly in colophons; glyphs are not reproduced (pr 42-43).",
+    "sourcePages": {
+     "printed": [
+      42,
+      43
+     ],
+     "pdf": [
+      59,
+      60
+     ]
+    }
+   },
+   {
+    "glyph": "௴",
+    "unicode": "U+0BF4",
+    "meaning": "month",
+    "nameTa": "மாதம் / திங்கள்",
+    "coveredByBook": true,
+    "note": "Book: the month has two different signs (pr 43).",
+    "sourcePages": {
+     "printed": [
+      43
+     ],
+     "pdf": [
+      60
+     ]
+    }
+   },
+   {
+    "glyph": "௵",
+    "unicode": "U+0BF5",
+    "meaning": "year",
+    "nameTa": "வருடம்",
+    "coveredByBook": true,
+    "sourcePages": {
+     "printed": [
+      43
+     ],
+     "pdf": [
+      60
+     ]
+    }
+   },
+   {
+    "glyph": "௶",
+    "unicode": "U+0BF6",
+    "meaning": "debit",
+    "nameTa": "பற்று",
+    "coveredByBook": false
+   },
+   {
+    "glyph": "௷",
+    "unicode": "U+0BF7",
+    "meaning": "credit",
+    "nameTa": "வரவு",
+    "coveredByBook": false
+   },
+   {
+    "glyph": "௸",
+    "unicode": "U+0BF8",
+    "meaning": "as above",
+    "nameTa": "மேற்படி",
+    "coveredByBook": false
+   },
+   {
+    "glyph": "௹",
+    "unicode": "U+0BF9",
+    "meaning": "rupee",
+    "nameTa": "ரூபாய்",
+    "coveredByBook": false
+   },
+   {
+    "glyph": "௺",
+    "unicode": "U+0BFA",
+    "meaning": "number",
+    "nameTa": "எண்",
+    "coveredByBook": false
+   }
+  ],
+  "measureSigns": {
+   "bookSays": "Signs exist only for the commonest units: capacity (செவிடு … கலம்; கலம் has two forms, one like ள and one like the ligature கள), length (only நெல்), land (குழி, மா; வேலி has none), weight (பணவெடை, கழஞ்சு, வராகன், பலம், துலாம்) and time (நாழிகை, நாள், திங்கள், வருடம்). The glyphs themselves are not printed (pr 41-44).",
+   "sourcePages": {
+    "printed": [
+     41,
+     42,
+     43,
+     44
+    ],
+    "pdf": [
+     58,
+     59,
+     60,
+     61
+    ]
+   },
+   "unicodeMappings": [
+    {
+     "glyph": "𑿕",
+     "unicode": "U+11FD5",
+     "unitTa": "நெல்"
+    },
+    {
+     "glyph": "𑿖",
+     "unicode": "U+11FD6",
+     "unitTa": "செவிடு"
+    },
+    {
+     "glyph": "𑿗",
+     "unicode": "U+11FD7",
+     "unitTa": "ஆழாக்கு"
+    },
+    {
+     "glyph": "𑿘",
+     "unicode": "U+11FD8",
+     "unitTa": "உழக்கு"
+    },
+    {
+     "glyph": "𑿙",
+     "unicode": "U+11FD9",
+     "unitTa": "மூவுழக்கு"
+    },
+    {
+     "glyph": "𑿚",
+     "unicode": "U+11FDA",
+     "unitTa": "குறுணி"
+    },
+    {
+     "glyph": "𑿛",
+     "unicode": "U+11FDB",
+     "unitTa": "பதக்கு"
+    },
+    {
+     "glyph": "𑿜",
+     "unicode": "U+11FDC",
+     "unitTa": "முக்குறுணி"
+    },
+    {
+     "glyph": "𑿝",
+     "unicode": "U+11FDD",
+     "unitTa": "காசு",
+     "note": "not discussed in the book"
+    },
+    {
+     "glyph": "𑿞",
+     "unicode": "U+11FDE",
+     "unitTa": "பணம்",
+     "note": "book lists a sign for பணவெடை (weight)"
+    },
+    {
+     "glyph": "𑿟",
+     "unicode": "U+11FDF",
+     "unitTa": "பொன்",
+     "note": "not discussed in the book"
+    },
+    {
+     "glyph": "𑿠",
+     "unicode": "U+11FE0",
+     "unitTa": "வராகன்"
+    },
+    {
+     "glyph": "𑿡",
+     "unicode": "U+11FE1",
+     "unitTa": "பாரம்",
+     "note": "not in the book's list of signed weights"
+    },
+    {
+     "glyph": "𑿢",
+     "unicode": "U+11FE2",
+     "unitTa": "குழி"
+    },
+    {
+     "glyph": "𑿣",
+     "unicode": "U+11FE3",
+     "unitTa": "வேலி",
+     "note": "book says வேலி has no sign"
+    },
+    {
+     "glyph": "𑿔",
+     "unicode": "U+11FD4",
+     "unitTa": "கீழ்",
+     "note": "downscaling prefix: 'கீழ் X' = X/320; book says கீழ் முந்திரி is written as the கீழ் sign joined to the முந்திரி sign (pr 40)"
+    }
+   ]
+  },
+  "lookAlikes": {
+   "note": "The book warns that number signs and letters look alike: க(1), ரு(5), அ(8), எ(7), ய(10) and ள (sign for கலம்) double as letters; it gives four phrases that read as words but contain numbers (pr 10-11).",
+   "examples": [
+    {
+     "asWritten": "இனிய மாத்தில்",
+     "meaning": "இனி ௰ மாத்தில் (now, at 10 touch [gold fineness])"
+    },
+    {
+     "asWritten": "அளமானால்",
+     "meaning": "௮ கலமானால் (if it is 8 கலம்)"
+    },
+    {
+     "asWritten": "ஒண்ணுரு வாச்சுது",
+     "meaning": "ஒண்ணு ௫ ஆச்சுது (one became 5)"
+    },
+    {
+     "asWritten": "எவராகன்",
+     "meaning": "௭ வராகன் (7 varākan)"
+    }
+   ],
+   "sourcePages": {
+    "printed": [
+     10,
+     11,
+     44,
+     45,
+     46
+    ],
+    "pdf": [
+     27,
+     28,
+     61,
+     62,
+     63
+    ]
+   }
+  }
+ },
+ "numberNames": {
+  "basic": [
+   {
+    "nameTa": "ஒன்று",
+    "value": "1",
+    "fromBook": true,
+    "note": "used throughout the verses; not tabulated"
+   },
+   {
+    "nameTa": "இரண்டு",
+    "value": "2",
+    "fromBook": true,
+    "note": "used throughout the verses; not tabulated"
+   },
+   {
+    "nameTa": "மூன்று",
+    "value": "3",
+    "fromBook": true,
+    "note": "used throughout the verses; not tabulated"
+   },
+   {
+    "nameTa": "நான்கு",
+    "value": "4",
+    "fromBook": true,
+    "note": "used throughout the verses; not tabulated"
+   },
+   {
+    "nameTa": "ஐந்து",
+    "value": "5",
+    "fromBook": true,
+    "note": "used throughout the verses; not tabulated"
+   },
+   {
+    "nameTa": "ஆறு",
+    "value": "6",
+    "fromBook": true,
+    "note": "used throughout the verses; not tabulated"
+   },
+   {
+    "nameTa": "ஏழு",
+    "value": "7",
+    "fromBook": true,
+    "note": "used throughout the verses; not tabulated"
+   },
+   {
+    "nameTa": "எட்டு",
+    "value": "8",
+    "fromBook": true,
+    "note": "used throughout the verses; not tabulated"
+   },
+   {
+    "nameTa": "ஒன்பது",
+    "value": "9",
+    "fromBook": true,
+    "note": "used throughout the verses; not tabulated"
+   },
+   {
+    "nameTa": "பத்து",
+    "value": "10",
+    "fromBook": true,
+    "sourcePages": {
+     "printed": [
+      26
+     ],
+     "pdf": [
+      43
+     ]
+    }
+   },
+   {
+    "nameTa": "நூறு",
+    "value": "100",
+    "fromBook": true,
+    "sourcePages": {
+     "printed": [
+      26
+     ],
+     "pdf": [
+      43
+     ]
+    }
+   },
+   {
+    "nameTa": "ஆயிரம்",
+    "value": "1000",
+    "fromBook": true,
+    "sourcePages": {
+     "printed": [
+      26
+     ],
+     "pdf": [
+      43
+     ]
+    }
+   },
+   {
+    "nameTa": "பத்தாயிரம் / பதினாயிரம்",
+    "value": "10^4",
+    "fromBook": true,
+    "sourcePages": {
+     "printed": [
+      26,
+      121
+     ],
+     "pdf": [
+      43,
+      138
+     ]
+    }
+   },
+   {
+    "nameTa": "நூறாயிரம்",
+    "value": "10^5",
+    "fromBook": true,
+    "sourcePages": {
+     "printed": [
+      9,
+      37,
+      39
+     ],
+     "pdf": [
+      26,
+      54,
+      56
+     ]
+    },
+    "note": "The older native word, attested in Sangam texts; the book stresses it was the Tamil term before இலட்சம்."
+   },
+   {
+    "nameTa": "இலட்சம் (லட்சம், லக்ஷம்)",
+    "value": "10^5",
+    "fromBook": true,
+    "sourcePages": {
+     "printed": [
+      9,
+      37,
+      39
+     ],
+     "pdf": [
+      26,
+      54,
+      56
+     ]
+    },
+    "note": "Later loan-word that displaced நூறாயிரம்."
+   },
+   {
+    "nameTa": "பத்து இலட்சம்",
+    "value": "10^6",
+    "fromBook": true,
+    "sourcePages": {
+     "printed": [
+      39
+     ],
+     "pdf": [
+      56
+     ]
+    }
+   },
+   {
+    "nameTa": "கோடி",
+    "value": "10^7",
+    "fromBook": true,
+    "sourcePages": {
+     "printed": [
+      37,
+      123
+     ],
+     "pdf": [
+      54,
+      140
+     ]
+    },
+    "note": "Defined as நூறு நூறாயிரம் (100 × 100,000)."
+   },
+   {
+    "nameTa": "குவளை, ஆம்பல், தாமரை, வெள்ளம்",
+    "value": null,
+    "fromBook": true,
+    "sourcePages": {
+     "printed": [
+      26
+     ],
+     "pdf": [
+      43
+     ]
+    },
+    "note": "Mentioned (editor, citing Tolkāppiyam) as ancient large-number names; the book gives no values."
+   }
+  ],
+  "largeNumberSystems": [
+   {
+    "systemId": "large_A_commentary",
+    "nameTa": "முழு எண்களின் இலக்கணம் (verse 18 commentary)",
+    "stepRule": "each name = 100 நூறாயிரம் (10^7) of the previous; every name is followed by its மகா- form",
+    "source": "commentary to verse 18 (MS 736(a)); the editor notes the commentary comes from the printed edition நூல் எண் 1899",
+    "sourcePages": {
+     "printed": [
+      122,
+      123,
+      124
+     ],
+     "pdf": [
+      139,
+      140,
+      141
+     ]
+    },
+    "entries": [
+     {
+      "nameTa": "கோடி",
+      "value": "10^7",
+      "perPrevious": null,
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "மகாகோடி",
+      "value": "10^14",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "சங்கம்",
+      "value": "10^21",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "மகாசங்கம்",
+      "value": "10^28",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "விந்தம்",
+      "value": "10^35",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "மகாவிந்தம்",
+      "value": "10^42",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "பதுமம்",
+      "value": "10^49",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "மகாபதுமம்",
+      "value": "10^56",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "குமுதம் (printed குமிர்தம்)",
+      "value": "10^63",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "மகாகுமுதம் (மகாகுமிர்தம்)",
+      "value": "10^70",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "சமுத்திரம்",
+      "value": "10^77",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "மகாசமுத்திரம்",
+      "value": "10^84",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "வெள்ளம்",
+      "value": "10^91",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "மகாவெள்ளம்",
+      "value": "10^98",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "பிரளயம்",
+      "value": "10^105",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "மகாபிரளயம்",
+      "value": "10^112",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "சஞ்சலம்",
+      "value": "10^119",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "மகாசஞ்சலம்",
+      "value": "10^126",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "வலம்புரி",
+      "value": "10^133",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "மகாவலம்புரி",
+      "value": "10^140",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "தண்பனை",
+      "value": "10^147",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "மகாதண்பனை",
+      "value": "10^154",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "கனவளை",
+      "value": "10^161",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "மகாகனவளை",
+      "value": "10^168",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "அற்புதம்",
+      "value": "10^175",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "மகாஅற்புதம்",
+      "value": "10^182",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "உற்பலம்",
+      "value": "10^189",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      }
+     },
+     {
+      "nameTa": "அற்புதம் [sic]",
+      "value": "10^196",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      },
+      "note": "The commentary repeats அற்புதம்/மகாஅற்புதம் after உற்பலம் (probably a slip for மகாஉற்பலம் etc.); kept as printed, so these values are uncertain."
+     },
+     {
+      "nameTa": "மகாஅற்புதம் [sic]",
+      "value": "10^203",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      },
+      "note": "The commentary repeats அற்புதம்/மகாஅற்புதம் after உற்பலம் (probably a slip for மகாஉற்பலம் etc.); kept as printed, so these values are uncertain."
+     },
+     {
+      "nameTa": "அனந்தம்",
+      "value": "10^210",
+      "perPrevious": "100 நூறாயிரம் (10^7)",
+      "sourcePages": {
+       "printed": [
+        123,
+        124
+       ],
+       "pdf": [
+        140,
+        141
+       ]
+      },
+      "note": "Commentary: no count beyond this."
+     }
+    ],
+    "confidence": "high for names, medium for the tail after உற்பலம்"
+   },
+   {
+    "systemId": "large_B_printed_order",
+    "nameTa": "அச்சுநூல் வரிசை",
+    "stepRule": "order only; the book does not restate the step for this list",
+    "note": "The editor reports that the printed book has a different order after மகாவிந்தம் (no பதுமம்/குமுதம்; adds யோசனை, கற்பம், விகற்பம், மாகம், வேணு, மந்தாரை, மேரு). The first six names are assumed shared with system A.",
+    "sourcePages": {
+     "printed": [
+      124
+     ],
+     "pdf": [
+      141
+     ]
+    },
+    "entries": [
+     {
+      "order": 1,
+      "nameTa": "கோடி",
+      "value": null
+     },
+     {
+      "order": 2,
+      "nameTa": "மகாகோடி",
+      "value": null
+     },
+     {
+      "order": 3,
+      "nameTa": "சங்கம்",
+      "value": null
+     },
+     {
+      "order": 4,
+      "nameTa": "மகாசங்கம்",
+      "value": null
+     },
+     {
+      "order": 5,
+      "nameTa": "விந்தம்",
+      "value": null
+     },
+     {
+      "order": 6,
+      "nameTa": "மகாவிந்தம்",
+      "value": null
+     },
+     {
+      "order": 7,
+      "nameTa": "சமுத்திரம்",
+      "value": null
+     },
+     {
+      "order": 8,
+      "nameTa": "மகாசமுத்திரம்",
+      "value": null
+     },
+     {
+      "order": 9,
+      "nameTa": "வெள்ளம்",
+      "value": null
+     },
+     {
+      "order": 10,
+      "nameTa": "மகாவெள்ளம்",
+      "value": null
+     },
+     {
+      "order": 11,
+      "nameTa": "பிரளயம்",
+      "value": null
+     },
+     {
+      "order": 12,
+      "nameTa": "மகாபிரளயம்",
+      "value": null
+     },
+     {
+      "order": 13,
+      "nameTa": "யோசனை",
+      "value": null
+     },
+     {
+      "order": 14,
+      "nameTa": "மகாயோசனை",
+      "value": null
+     },
+     {
+      "order": 15,
+      "nameTa": "கற்பம்",
+      "value": null
+     },
+     {
+      "order": 16,
+      "nameTa": "மகாகற்பம்",
+      "value": null
+     },
+     {
+      "order": 17,
+      "nameTa": "விகற்பம்",
+      "value": null
+     },
+     {
+      "order": 18,
+      "nameTa": "மகாவிகற்பம்",
+      "value": null
+     },
+     {
+      "order": 19,
+      "nameTa": "மாகம்",
+      "value": null
+     },
+     {
+      "order": 20,
+      "nameTa": "மகாமாகம்",
+      "value": null
+     },
+     {
+      "order": 21,
+      "nameTa": "தன்பனை",
+      "value": null
+     },
+     {
+      "order": 22,
+      "nameTa": "மகாதன்பனை",
+      "value": null
+     },
+     {
+      "order": 23,
+      "nameTa": "அற்புதம்",
+      "value": null
+     },
+     {
+      "order": 24,
+      "nameTa": "மகாஅற்புதம்",
+      "value": null
+     },
+     {
+      "order": 25,
+      "nameTa": "உற்பலம்",
+      "value": null
+     },
+     {
+      "order": 26,
+      "nameTa": "மகாஉற்பலம்",
+      "value": null
+     },
+     {
+      "order": 27,
+      "nameTa": "வேணு",
+      "value": null
+     },
+     {
+      "order": 28,
+      "nameTa": "மகாவேணு",
+      "value": null
+     },
+     {
+      "order": 29,
+      "nameTa": "சலஞ்சலம்",
+      "value": null
+     },
+     {
+      "order": 30,
+      "nameTa": "மகாசலஞ்சலம்",
+      "value": null
+     },
+     {
+      "order": 31,
+      "nameTa": "மந்தாரை",
+      "value": null
+     },
+     {
+      "order": 32,
+      "nameTa": "மகாமந்தாரை",
+      "value": null
+     },
+     {
+      "order": 33,
+      "nameTa": "மேரு",
+      "value": null
+     },
+     {
+      "order": 34,
+      "nameTa": "மகாமேரு",
+      "value": null
+     },
+     {
+      "order": 35,
+      "nameTa": "வலம்புரி",
+      "value": null
+     },
+     {
+      "order": 36,
+      "nameTa": "மகாவலம்புரி",
+      "value": null
+     }
+    ]
+   },
+   {
+    "systemId": "large_C_verse17",
+    "nameTa": "verse 17 name list",
+    "note": "Verse 17 (MS 736(a)) lists names without values, in this order.",
+    "sourcePages": {
+     "printed": [
+      123
+     ],
+     "pdf": [
+      140
+     ]
+    },
+    "entries": [
+     {
+      "order": 1,
+      "nameTa": "மாகம்"
+     },
+     {
+      "order": 2,
+      "nameTa": "தன்பனை"
+     },
+     {
+      "order": 3,
+      "nameTa": "அற்புதம்"
+     },
+     {
+      "order": 4,
+      "nameTa": "உற்பலம்"
+     },
+     {
+      "order": 5,
+      "nameTa": "அனந்தம் (ஏக அனந்தம்)"
+     },
+     {
+      "order": 6,
+      "nameTa": "வேணு"
+     },
+     {
+      "order": 7,
+      "nameTa": "சலஞ்சலம்"
+     },
+     {
+      "order": 8,
+      "nameTa": "மந்தாரை"
+     },
+     {
+      "order": 9,
+      "nameTa": "தாரகை"
+     },
+     {
+      "order": 10,
+      "nameTa": "மேரு"
+     },
+     {
+      "order": 11,
+      "nameTa": "வலம்புரி"
+     }
+    ]
+   }
+  ],
+  "verses": [
+   {
+    "verse": 16,
+    "ms": "சுவடி 736(a)",
+    "pages": {
+     "printed": [
+      122
+     ],
+     "pdf": [
+      139
+     ]
+    },
+    "confidence": "medium",
+    "text": "கோடி யுடன்சங்கம் விந்தம்சூழ் பதுமம்\nநாடு சமுத்திரத்தின் மேல்வெள்ளம் — நீடு\nபிரளயமா மென்றவற்றின் பேர்தோறும் பெற்ற\nபுரளயமா மென்றே புகல்."
+   },
+   {
+    "verse": 19,
+    "ms": "சுவடி 736(a)",
+    "pages": {
+     "printed": [
+      124
+     ],
+     "pdf": [
+      141
+     ]
+    },
+    "confidence": "medium",
+    "text": "கோடியும் சங்கமும் விந்தம் பதுமம் கூங்கடலும்\nநாடிய வெள்ளம் பிரளையம் தண்பனை நாயகத்தனை\nதேடிய யேர்தரும் மாதவ ராதித் திருவருளால்\nநீடிய லக்க முரைத்தது மாமிது நேரிழையே."
+   }
+  ],
+  "notes": [
+   "In this book சங்கம் = 10^21 and அற்புதம் = 10^175; these do NOT match the popular modern lists (e.g. அற்புதம் = 10^9, சங்கம் = 10^15 on Wikipedia). Keep the systems separate in the app.",
+   "வெள்ளம் is used both as a huge number (10^91 here) and, in popular lists outside this book, as a tiny fraction.",
+   "The book writes very large numbers with words + numerals, e.g. 2^32 = 429 கோடி 49 லட்சத்து 67296 and uses மகாகோடி (10^14) for 2^64 (pr 150-151)."
+  ]
+ },
+ "fractions": [
+  {
+   "nameTa": "முக்கால்",
+   "numerator": 3,
+   "denominator": 4,
+   "group": "மேல்வாய்",
+   "symbol": "𑿓",
+   "symbolUnicode": "U+11FD3",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   },
+   "bookNote": "Book says this fraction has two alternative written forms (pr 40)."
+  },
+  {
+   "nameTa": "அரை",
+   "numerator": 1,
+   "denominator": 2,
+   "group": "மேல்வாய்",
+   "symbol": "𑿑",
+   "symbolUnicode": "U+11FD1",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   },
+   "symbolAlt": "𑿒",
+   "bookNote": "Book says this fraction has two alternative written forms (pr 40)."
+  },
+  {
+   "nameTa": "கால்",
+   "numerator": 1,
+   "denominator": 4,
+   "group": "மேல்வாய்",
+   "symbol": "𑿐",
+   "symbolUnicode": "U+11FD0",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   },
+   "note": "The book cites the riddle verse 'எட்டேகால் லட்சணமே…': ௮ (8) + the sign for கால், which looks like வ, reads அவலட்சணம் (pr 22)."
+  },
+  {
+   "nameTa": "நான்கு மா",
+   "numerator": 1,
+   "denominator": 5,
+   "group": "மேல்வாய்",
+   "symbol": "𑿏",
+   "symbolUnicode": "U+11FCF",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   },
+   "aliases": [
+    "நான்மா",
+    "நாலுமா"
+   ],
+   "bookNote": "Book says this fraction has two alternative written forms (pr 40)."
+  },
+  {
+   "nameTa": "மூன்று வீசம்",
+   "numerator": 3,
+   "denominator": 16,
+   "group": "மேல்வாய்",
+   "symbol": "𑿎",
+   "symbolUnicode": "U+11FCE",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   },
+   "aliases": [
+    "முவ்வீசம்",
+    "மூவீசம்"
+   ]
+  },
+  {
+   "nameTa": "மும்மா",
+   "numerator": 3,
+   "denominator": 20,
+   "group": "மேல்வாய்",
+   "symbol": "𑿍",
+   "symbolUnicode": "U+11FCD",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   },
+   "aliases": [
+    "மூன்று மா"
+   ],
+   "bookNote": "Book says this fraction has two alternative written forms (pr 40)."
+  },
+  {
+   "nameTa": "அரைக்கால்",
+   "numerator": 1,
+   "denominator": 8,
+   "group": "மேல்வாய்",
+   "symbol": "𑿌",
+   "symbolUnicode": "U+11FCC",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   },
+   "bookNote": "Book says this fraction has two alternative written forms (pr 40)."
+  },
+  {
+   "nameTa": "இருமா",
+   "numerator": 1,
+   "denominator": 10,
+   "group": "மேல்வாய்",
+   "symbol": "𑿋",
+   "symbolUnicode": "U+11FCB",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   },
+   "aliases": [
+    "இரண்டு மா"
+   ],
+   "bookNote": "Book says this fraction has two alternative written forms (pr 40)."
+  },
+  {
+   "nameTa": "வீசம்",
+   "numerator": 1,
+   "denominator": 16,
+   "group": "மேல்வாய்",
+   "symbol": "𑿉",
+   "symbolUnicode": "U+11FC9",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   },
+   "aliases": [
+    "மாகாணி"
+   ],
+   "symbolAlt": "𑿊",
+   "aliasNote": "மாகாணி is a common name for 1/16 (used e.g. in verse 194, pr 270); fromBook usage, not in the value table."
+  },
+  {
+   "nameTa": "மா",
+   "numerator": 1,
+   "denominator": 20,
+   "group": "மேல்வாய்",
+   "symbol": "𑿈",
+   "symbolUnicode": "U+11FC8",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   },
+   "aliases": [
+    "ஒரு மா"
+   ]
+  },
+  {
+   "nameTa": "முக்கால் வீசம்",
+   "numerator": 3,
+   "denominator": 64,
+   "group": "மேல்வாய்",
+   "symbol": "𑿇",
+   "symbolUnicode": "U+11FC7",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   }
+  },
+  {
+   "nameTa": "முக்காணி",
+   "numerator": 3,
+   "denominator": 80,
+   "group": "மேல்வாய்",
+   "symbol": "𑿆",
+   "symbolUnicode": "U+11FC6",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   }
+  },
+  {
+   "nameTa": "அரை வீசம்",
+   "numerator": 1,
+   "denominator": 32,
+   "group": "மேல்வாய்",
+   "symbol": "𑿅",
+   "symbolUnicode": "U+11FC5",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40
+    ],
+    "pdf": [
+     56,
+     57
+    ]
+   },
+   "note": "Named in the book's list (pr 39-40) but not in its value table and the book says it has no sign of its own; value follows from the name (half a வீசம்). Unicode does encode a sign for 1/32.",
+   "valueFromBook": false
+  },
+  {
+   "nameTa": "அரைமா",
+   "numerator": 1,
+   "denominator": 40,
+   "group": "மேல்வாய்",
+   "symbol": "𑿄",
+   "symbolUnicode": "U+11FC4",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   }
+  },
+  {
+   "nameTa": "கால் வீசம்",
+   "numerator": 1,
+   "denominator": 64,
+   "group": "மேல்வாய்",
+   "symbol": "𑿃",
+   "symbolUnicode": "U+11FC3",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   }
+  },
+  {
+   "nameTa": "காணி",
+   "numerator": 1,
+   "denominator": 80,
+   "group": "மேல்வாய்",
+   "symbol": "𑿂",
+   "symbolUnicode": "U+11FC2",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   }
+  },
+  {
+   "nameTa": "அரைக்காணி",
+   "numerator": 1,
+   "denominator": 160,
+   "group": "மேல்வாய்",
+   "symbol": "𑿁",
+   "symbolUnicode": "U+11FC1",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   }
+  },
+  {
+   "nameTa": "முந்திரி",
+   "numerator": 1,
+   "denominator": 320,
+   "group": "மேல்வாய்",
+   "symbol": "𑿀",
+   "symbolUnicode": "U+11FC0",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     39,
+     40,
+     41
+    ],
+    "pdf": [
+     56,
+     57,
+     58
+    ]
+   },
+   "aliases": [
+    "முந்திரிகை",
+    "மேல் முந்திரி"
+   ]
+  },
+  {
+   "nameTa": "கீழ் முந்திரி",
+   "numerator": 1,
+   "denominator": 102400,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K1",
+   "sourcePages": {
+    "printed": [
+     121,
+     122
+    ],
+    "pdf": [
+     138,
+     139
+    ]
+   },
+   "note": "320 கீழ் முந்திரி = 1 முந்திரி",
+   "symbol": "𑿔𑿀",
+   "symbolNote": "கீழ் sign + முந்திரி sign (book pr 40); Unicode U+11FD4 U+11FC0"
+  },
+  {
+   "nameTa": "இம்மி",
+   "numerator": 1,
+   "denominator": 1075200,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K1",
+   "sourcePages": {
+    "printed": [
+     121,
+     122
+    ],
+    "pdf": [
+     138,
+     139
+    ]
+   },
+   "note": "10½ இம்மி = 1 கீழ் முந்திரி"
+  },
+  {
+   "nameTa": "நுண்மை (நுண்மை முந்திரி)",
+   "numerator": 1,
+   "denominator": 3225600,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K1",
+   "sourcePages": {
+    "printed": [
+     121,
+     122
+    ],
+    "pdf": [
+     138,
+     139
+    ]
+   },
+   "note": "3 நுண்மை = 1 இம்மி"
+  },
+  {
+   "nameTa": "சின்னம்",
+   "numerator": 1,
+   "denominator": 33868800,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K1",
+   "sourcePages": {
+    "printed": [
+     121,
+     122
+    ],
+    "pdf": [
+     138,
+     139
+    ]
+   },
+   "note": "commentary: 10½ சின்னம் = 1 நுண்மை; the verse itself says பத்தே முக்கால் (10¾), which would give 1/34675200"
+  },
+  {
+   "nameTa": "அதிசாரம்",
+   "numerator": 1,
+   "denominator": 22532235264000000000,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K2",
+   "sourcePages": {
+    "printed": [
+     120
+    ],
+    "pdf": [
+     137
+    ]
+   },
+   "note": "System K2 (MS 1561): three successive கீழ் முந்திரிகை steps of 320 before இம்மி, so its இம்மி is far smaller than in K1."
+  },
+  {
+   "nameTa": "சாரம்",
+   "numerator": 1,
+   "denominator": 500716339200000000,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K2",
+   "sourcePages": {
+    "printed": [
+     120
+    ],
+    "pdf": [
+     137
+    ]
+   },
+   "note": "System K2 (MS 1561): three successive கீழ் முந்திரிகை steps of 320 before இம்மி, so its இம்மி is far smaller than in K1."
+  },
+  {
+   "nameTa": "அதியற்பம்",
+   "numerator": 1,
+   "denominator": 111270297600000000,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K2",
+   "sourcePages": {
+    "printed": [
+     120
+    ],
+    "pdf": [
+     137
+    ]
+   },
+   "note": "System K2 (MS 1561): three successive கீழ் முந்திரிகை steps of 320 before இம்மி, so its இம்மி is far smaller than in K1."
+  },
+  {
+   "nameTa": "அற்பம்",
+   "numerator": 1,
+   "denominator": 4450811904000000,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K2",
+   "sourcePages": {
+    "printed": [
+     120
+    ],
+    "pdf": [
+     137
+    ]
+   },
+   "note": "System K2 (MS 1561): three successive கீழ் முந்திரிகை steps of 320 before இம்மி, so its இம்மி is far smaller than in K1."
+  },
+  {
+   "nameTa": "அதிதற்பரை",
+   "numerator": 1,
+   "denominator": 890162380800000,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K2",
+   "sourcePages": {
+    "printed": [
+     120
+    ],
+    "pdf": [
+     137
+    ]
+   },
+   "note": "System K2 (MS 1561): three successive கீழ் முந்திரிகை steps of 320 before இம்மி, so its இம்மி is far smaller than in K1."
+  },
+  {
+   "nameTa": "தற்பரை",
+   "numerator": 1,
+   "denominator": 40461926400000,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K2",
+   "sourcePages": {
+    "printed": [
+     120
+    ],
+    "pdf": [
+     137
+    ]
+   },
+   "note": "System K2 (MS 1561): three successive கீழ் முந்திரிகை steps of 320 before இம்மி, so its இம்மி is far smaller than in K1."
+  },
+  {
+   "nameTa": "அதிநுட்பம்",
+   "numerator": 1,
+   "denominator": 2890137600000,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K2",
+   "sourcePages": {
+    "printed": [
+     120
+    ],
+    "pdf": [
+     137
+    ]
+   },
+   "note": "System K2 (MS 1561): three successive கீழ் முந்திரிகை steps of 320 before இம்மி, so its இம்மி is far smaller than in K1."
+  },
+  {
+   "nameTa": "நுட்பம்",
+   "numerator": 1,
+   "denominator": 385351680000,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K2",
+   "sourcePages": {
+    "printed": [
+     120
+    ],
+    "pdf": [
+     137
+    ]
+   },
+   "note": "System K2 (MS 1561): three successive கீழ் முந்திரிகை steps of 320 before இம்மி, so its இம்மி is far smaller than in K1."
+  },
+  {
+   "nameTa": "இம்மி",
+   "numerator": 1,
+   "denominator": 110100480000,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K2",
+   "sourcePages": {
+    "printed": [
+     120
+    ],
+    "pdf": [
+     137
+    ]
+   },
+   "note": "System K2 (MS 1561): three successive கீழ் முந்திரிகை steps of 320 before இம்மி, so its இம்மி is far smaller than in K1."
+  },
+  {
+   "nameTa": "மூன்றாம் கீழ் முந்திரிகை",
+   "numerator": 1,
+   "denominator": 10485760000,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K2",
+   "sourcePages": {
+    "printed": [
+     120
+    ],
+    "pdf": [
+     137
+    ]
+   },
+   "note": "System K2 (MS 1561): three successive கீழ் முந்திரிகை steps of 320 before இம்மி, so its இம்மி is far smaller than in K1."
+  },
+  {
+   "nameTa": "இரண்டாம் கீழ் முந்திரிகை",
+   "numerator": 1,
+   "denominator": 32768000,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K2",
+   "sourcePages": {
+    "printed": [
+     120
+    ],
+    "pdf": [
+     137
+    ]
+   },
+   "note": "System K2 (MS 1561): three successive கீழ் முந்திரிகை steps of 320 before இம்மி, so its இம்மி is far smaller than in K1."
+  },
+  {
+   "nameTa": "முதல் கீழ் முந்திரிகை",
+   "numerator": 1,
+   "denominator": 102400,
+   "group": "கீழ்வாய்",
+   "fromBook": true,
+   "systemId": "frac_K2",
+   "sourcePages": {
+    "printed": [
+     120
+    ],
+    "pdf": [
+     137
+    ]
+   },
+   "note": "System K2 (MS 1561): three successive கீழ் முந்திரிகை steps of 320 before இம்மி, so its இம்மி is far smaller than in K1."
+  },
+  {
+   "nameTa": "மும்மி",
+   "numerator": 1,
+   "denominator": 23654400,
+   "group": "கீழ்வாய்",
+   "fromBook": false,
+   "systemId": "frac_popular",
+   "ratioToPrevious": "22",
+   "confidence": "medium",
+   "note": "Widely circulated list (e.g. Wikipedia 'Tamil numerals'); NOT in this book. "
+  },
+  {
+   "nameTa": "அணு",
+   "numerator": 1,
+   "denominator": 165580800,
+   "group": "கீழ்வாய்",
+   "fromBook": false,
+   "systemId": "frac_popular",
+   "ratioToPrevious": "7",
+   "confidence": "medium",
+   "note": "Widely circulated list (e.g. Wikipedia 'Tamil numerals'); NOT in this book. "
+  },
+  {
+   "nameTa": "குணம்",
+   "numerator": 1,
+   "denominator": 1490227200,
+   "group": "கீழ்வாய்",
+   "fromBook": false,
+   "systemId": "frac_popular",
+   "ratioToPrevious": "9",
+   "confidence": "medium",
+   "note": "Widely circulated list (e.g. Wikipedia 'Tamil numerals'); NOT in this book. "
+  },
+  {
+   "nameTa": "பந்தம்",
+   "numerator": 1,
+   "denominator": 7451136000,
+   "group": "கீழ்வாய்",
+   "fromBook": false,
+   "systemId": "frac_popular",
+   "ratioToPrevious": "5",
+   "confidence": "medium",
+   "note": "Widely circulated list (e.g. Wikipedia 'Tamil numerals'); NOT in this book. "
+  },
+  {
+   "nameTa": "பாகம்",
+   "numerator": 1,
+   "denominator": 44706816000,
+   "group": "கீழ்வாய்",
+   "fromBook": false,
+   "systemId": "frac_popular",
+   "ratioToPrevious": "6",
+   "confidence": "medium",
+   "note": "Widely circulated list (e.g. Wikipedia 'Tamil numerals'); NOT in this book. "
+  },
+  {
+   "nameTa": "விந்தம்",
+   "numerator": 1,
+   "denominator": 312947712000,
+   "group": "கீழ்வாய்",
+   "fromBook": false,
+   "systemId": "frac_popular",
+   "ratioToPrevious": "7",
+   "confidence": "medium",
+   "note": "Widely circulated list (e.g. Wikipedia 'Tamil numerals'); NOT in this book. "
+  },
+  {
+   "nameTa": "நாகவிந்தம்",
+   "numerator": 1,
+   "denominator": 5320111104000,
+   "group": "கீழ்வாய்",
+   "fromBook": false,
+   "systemId": "frac_popular",
+   "ratioToPrevious": "17",
+   "confidence": "medium",
+   "note": "Widely circulated list (e.g. Wikipedia 'Tamil numerals'); NOT in this book. "
+  },
+  {
+   "nameTa": "சிந்தை",
+   "numerator": 1,
+   "denominator": 74481555456000,
+   "group": "கீழ்வாய்",
+   "fromBook": false,
+   "systemId": "frac_popular",
+   "ratioToPrevious": "14",
+   "confidence": "medium",
+   "note": "Widely circulated list (e.g. Wikipedia 'Tamil numerals'); NOT in this book. "
+  },
+  {
+   "nameTa": "கதிர்முனை",
+   "numerator": 1,
+   "denominator": 1489631109120000,
+   "group": "கீழ்வாய்",
+   "fromBook": false,
+   "systemId": "frac_popular",
+   "ratioToPrevious": "20",
+   "confidence": "medium",
+   "note": "Widely circulated list (e.g. Wikipedia 'Tamil numerals'); NOT in this book. "
+  },
+  {
+   "nameTa": "குரல்வளைப்பிடி",
+   "numerator": 1,
+   "denominator": 59585244364800000,
+   "group": "கீழ்வாய்",
+   "fromBook": false,
+   "systemId": "frac_popular",
+   "ratioToPrevious": "40",
+   "confidence": "medium",
+   "note": "Widely circulated list (e.g. Wikipedia 'Tamil numerals'); NOT in this book. "
+  },
+  {
+   "nameTa": "வெள்ளம்",
+   "numerator": 1,
+   "denominator": 3575114661888000000,
+   "group": "கீழ்வாய்",
+   "fromBook": false,
+   "systemId": "frac_popular",
+   "ratioToPrevious": "60",
+   "confidence": "medium",
+   "note": "Widely circulated list (e.g. Wikipedia 'Tamil numerals'); NOT in this book. "
+  },
+  {
+   "nameTa": "நுண்மணல்",
+   "numerator": 1,
+   "denominator": 357511466188800000000,
+   "group": "கீழ்வாய்",
+   "fromBook": false,
+   "systemId": "frac_popular",
+   "ratioToPrevious": "100",
+   "confidence": "medium",
+   "note": "Widely circulated list (e.g. Wikipedia 'Tamil numerals'); NOT in this book. "
+  },
+  {
+   "nameTa": "தேர்த்துகள்",
+   "numerator": 1,
+   "denominator": 2323824530227200000000,
+   "group": "கீழ்வாய்",
+   "fromBook": false,
+   "systemId": "frac_popular",
+   "ratioToPrevious": "13/2",
+   "confidence": "low",
+   "note": "Widely circulated list (e.g. Wikipedia 'Tamil numerals'); NOT in this book. Step from previous is not a whole number in the circulated values."
+  }
+ ],
+ "fractionSystems": [
+  {
+   "systemId": "frac_mel_v14",
+   "nameTa": "ஒன்று வரும் வழி (மேல்வாய்)",
+   "sourcePages": {
+    "printed": [
+     122
+    ],
+    "pdf": [
+     139
+    ]
+   },
+   "units": [
+    {
+     "nameTa": "முந்திரிகை",
+     "perPrevious": null,
+     "inBaseUnits": "1"
+    },
+    {
+     "nameTa": "அரைக்காணி",
+     "perPrevious": 2,
+     "inBaseUnits": "2"
+    },
+    {
+     "nameTa": "காணி",
+     "perPrevious": 2,
+     "inBaseUnits": "4"
+    },
+    {
+     "nameTa": "மா",
+     "perPrevious": 4,
+     "inBaseUnits": "16"
+    },
+    {
+     "nameTa": "கால்",
+     "perPrevious": 5,
+     "inBaseUnits": "80"
+    },
+    {
+     "nameTa": "ஒன்று",
+     "perPrevious": 4,
+     "inBaseUnits": "320"
+    }
+   ],
+   "verse": {
+    "verse": 14,
+    "ms": "சுவடி 680",
+    "confidence": "high",
+    "text": "ஒன்றே வரும்வா றுரைப்பதற்கு முந்திரிகை\nநன்றே அரைக்காணி நல்காணி — குன்றாது\nஅரைமாவாய் மாவாகிக் கையொரு மாக்காலால்\nதிருமாதே நாலொன்றாய்ச் செப்பு."
+   },
+   "variants": [
+    {
+     "verse": 15,
+     "ms": "சுவடி 736(a)",
+     "note": "The verse has the same steps, but its prose gloss skips மா ('காணி 4 கொண்டது கால்'); taken literally that gives only 64 முந்திரி to the unit (MISMATCH, see checks).",
+     "text": "முந்திரிய ரைக்காணி முன்னிரண்டு பின்னிரண்டாய்\nவந்ததோர் காணிநான் மாவாக்கி — ஒன்றோடு\nநாலாக்கி காலாக்கி நண்ணுதலாய் காலதனை\nநாலாக்கி ஒன்றாக நாட்டு",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "systemId": "frac_K1",
+   "nameTa": "கீழ்வாய் (முந்திரிக்குக் கீழ்)",
+   "sourcePages": {
+    "printed": [
+     121,
+     122
+    ],
+    "pdf": [
+     138,
+     139
+    ]
+   },
+   "units": [
+    {
+     "nameTa": "சின்னம்",
+     "perPrevious": null,
+     "inBaseUnits": "1"
+    },
+    {
+     "nameTa": "நுண்மை முந்திரி",
+     "perPrevious": 10.5,
+     "perPreviousExact": "21/2",
+     "inBaseUnits": "21/2"
+    },
+    {
+     "nameTa": "இம்மி",
+     "perPrevious": 3,
+     "inBaseUnits": "63/2"
+    },
+    {
+     "nameTa": "கீழ் முந்திரி",
+     "perPrevious": 10.5,
+     "perPreviousExact": "21/2",
+     "inBaseUnits": "1323/4"
+    },
+    {
+     "nameTa": "மேல் முந்திரி",
+     "perPrevious": 320,
+     "inBaseUnits": "105840"
+    },
+    {
+     "nameTa": "ஒன்று",
+     "perPrevious": 320,
+     "inBaseUnits": "33868800"
+    }
+   ],
+   "verses": [
+    {
+     "verse": 9,
+     "ms": "நூல் 1899",
+     "confidence": "medium",
+     "text": "சின்னம்பத் தேமுக்கால் செப்புந் தொகைநுண்மை\nநுண்மையில் மூன்று நுவல்இம்மி — இம்மி\nஇருபத் தரையொன்றாங் கீழாக வேதான்\nவருமுந் திரியெனவே வாட்டு.",
+     "note": "Verse says சின்னம் 10¾ (பத்தே முக்கால்) per நுண்மை; the prose gloss says 10½."
+    },
+    {
+     "verse": 10,
+     "ms": "சுவடி 736(a)",
+     "confidence": "high",
+     "text": "இம்மிதான் ஈரைந் தரையெனவே வைத்திதனைச்\nசெம்மைதருங் கீழ்முந் திரிசெய்து — பின்னவை\nமூன்றுபடி பத்திரட்டி முந்திரியே ஒன்றென்றார்\nஆன்ற அறிவி னவர்."
+    },
+    {
+     "verse": 13,
+     "ms": "சுவடி 295",
+     "confidence": "high",
+     "text": "ஒன்றுவ திம்மி ஒருபத் தரைகொண்டால்\nநின்றாடும் கீழ்முந் திரிகையாம் — ஒன்றாய்க்கீழ்\nமுந்திரிகை முன்னூற் றிருபதே கூடினால்\nவந்துமே முந்திரையென் றோது."
+    }
+   ]
+  },
+  {
+   "systemId": "frac_K2",
+   "nameTa": "நுட்பமறிதல் (MS 1561)",
+   "sourcePages": {
+    "printed": [
+     120
+    ],
+    "pdf": [
+     137
+    ]
+   },
+   "units": [
+    {
+     "nameTa": "அதிசாரம்",
+     "perPrevious": null,
+     "inBaseUnits": "1"
+    },
+    {
+     "nameTa": "சாரம்",
+     "perPrevious": 45,
+     "inBaseUnits": "45"
+    },
+    {
+     "nameTa": "அதியற்பம்",
+     "perPrevious": 4.5,
+     "perPreviousExact": "9/2",
+     "inBaseUnits": "405/2"
+    },
+    {
+     "nameTa": "அற்பம்",
+     "perPrevious": 25,
+     "inBaseUnits": "10125/2"
+    },
+    {
+     "nameTa": "அதிதற்பரை",
+     "perPrevious": 5,
+     "inBaseUnits": "50625/2"
+    },
+    {
+     "nameTa": "தற்பரை",
+     "perPrevious": 22,
+     "inBaseUnits": "556875"
+    },
+    {
+     "nameTa": "அதிநுட்பம்",
+     "perPrevious": 14,
+     "inBaseUnits": "7796250"
+    },
+    {
+     "nameTa": "நுட்பம்",
+     "perPrevious": 7.5,
+     "perPreviousExact": "15/2",
+     "inBaseUnits": "58471875"
+    },
+    {
+     "nameTa": "இம்மி",
+     "perPrevious": 3.5,
+     "perPreviousExact": "7/2",
+     "inBaseUnits": "409303125/2"
+    },
+    {
+     "nameTa": "மூன்றாம் கீழ் முந்திரிகை",
+     "perPrevious": 10.5,
+     "perPreviousExact": "21/2",
+     "inBaseUnits": "8595365625/4"
+    },
+    {
+     "nameTa": "இரண்டாம் கீழ் முந்திரிகை",
+     "perPrevious": 320,
+     "inBaseUnits": "687629250000"
+    },
+    {
+     "nameTa": "முதல் கீழ் முந்திரிகை",
+     "perPrevious": 320,
+     "inBaseUnits": "220041360000000"
+    },
+    {
+     "nameTa": "முந்திரிகை",
+     "perPrevious": 320,
+     "inBaseUnits": "70413235200000000"
+    }
+   ],
+   "note": "Prose gloss values; verse wording partly differs (e.g. verse 5 suggests அதியற்பம் 5, gloss says 25).",
+   "verses": [
+    {
+     "verse": 7,
+     "ms": "சுவடி 1561",
+     "confidence": "medium",
+     "text": "நுட்பமூன் றரையே யிம்மி நொய்யபத் தரையே கொண்டால்\nமுட்கரை பெறுத மூன்றுங் கீழின்முந் திரிகை யாகும்\nவடக்குமுந் திரிகை முன்னூற் றிருபதே விரும்புங் காலை\nபுட்செரி குழலாய் ரண்டாய் கீழின்முந் திரிகை யாமே."
+    },
+    {
+     "verse": 5,
+     "ms": "சுவடி 1561",
+     "confidence": "medium",
+     "text": "ஆனாதி சாரம் நாற்பத் தஞ்சதே சார மாகும்\nதானாதி சாரம் நாலோ டரையதிற் அற்ப மாகும்\nஊனமில் அதிலற் பந்தான் ஓங்கியவை ஐந்தே யாகில்\nமானிகர் கண்ணாய் அற்பம் எனநீயும் மதித்துச் சொல்லே."
+    }
+   ]
+  },
+  {
+   "systemId": "frac_K3_arputha",
+   "nameTa": "அற்புத எண்வாய் (MS 250)",
+   "sourcePages": {
+    "printed": [
+     119
+    ],
+    "pdf": [
+     136
+    ]
+   },
+   "units": [
+    {
+     "nameTa": "கற்பம்",
+     "perPrevious": null,
+     "inBaseUnits": "1"
+    },
+    {
+     "nameTa": "புற்புதம்",
+     "perPrevious": 47,
+     "inBaseUnits": "47"
+    },
+    {
+     "nameTa": "புணரி",
+     "perPrevious": 41,
+     "inBaseUnits": "1927"
+    },
+    {
+     "nameTa": "பற்பம்",
+     "perPrevious": 37,
+     "inBaseUnits": "71299"
+    },
+    {
+     "nameTa": "பனிச்சங்கம்",
+     "perPrevious": 33,
+     "inBaseUnits": "2352867"
+    },
+    {
+     "nameTa": "தாய்",
+     "perPrevious": 31,
+     "inBaseUnits": "72938877"
+    },
+    {
+     "nameTa": "தந்தை",
+     "perPrevious": 29,
+     "inBaseUnits": "2115227433"
+    },
+    {
+     "nameTa": "தனி வருக்கம்",
+     "perPrevious": 27,
+     "inBaseUnits": "57111140691"
+    },
+    {
+     "nameTa": "முத்தொகை",
+     "perPrevious": 23,
+     "inBaseUnits": "1313556235893"
+    },
+    {
+     "nameTa": "பந்தம்",
+     "perPrevious": 19,
+     "inBaseUnits": "24957568481967"
+    },
+    {
+     "nameTa": "சின்னம்",
+     "perPrevious": 17,
+     "inBaseUnits": "424278664193439"
+    },
+    {
+     "nameTa": "குணம்",
+     "perPrevious": 15,
+     "inBaseUnits": "6364179962901585"
+    },
+    {
+     "nameTa": "சிந்தை",
+     "perPrevious": 3,
+     "inBaseUnits": "19092539888704755"
+    },
+    {
+     "nameTa": "மும்மி",
+     "perPrevious": 13,
+     "inBaseUnits": "248203018553161815"
+    },
+    {
+     "nameTa": "இம்மி",
+     "perPrevious": 11,
+     "inBaseUnits": "2730233204084779965"
+    },
+    {
+     "nameTa": "அணு",
+     "perPrevious": 21,
+     "inBaseUnits": "57334897285780379265"
+    }
+   ],
+   "anchoredToOne": false,
+   "note": "Relative chain only (not tied to முந்திரி or ஒன்று). Editor says the metre is faulty; the verse also mentions பாகம் 4, which the gloss omits. As glossed, அணு comes out LARGER than இம்மி, the reverse of popular lists. Its இம்மி = 11 மும்மி agrees with the popular list, and its 21 matches the popular கீழ் முந்திரி = 21 இம்மி; so the gloss's last name (அணு) may be a corruption.",
+   "verses": [
+    {
+     "verse": 2,
+     "ms": "சுவடி 250",
+     "confidence": "medium",
+     "text": "அற்புத யெண்வாய் தன்னில் தத்தம றாத தெல்லாங்\nகற்புடை மானே கேளு கற்பமே நாற்பத் தேழு\nபுற்புதம் நாற்பத் தொன்று புணரியே முப்பத் தேழு\nபற்பமுப் பத்தி மூன்று பனிச்சங்க முப்பத் தொன்றே."
+    },
+    {
+     "verse": 3,
+     "ms": "சுவடி 250",
+     "confidence": "low",
+     "text": "தாயிருபத் தொன்பது தந்தை யிருபத்தேழு தனிவருக்கம்\nஇருபத்தி மூன்று பாயல் மூத்தொகை பத்தொன்பது\nபதினேழு பந்தம் பதினஞ்சு சின்னமாய் குணமும் மூன்று\nசிந்தைபதி மூன்று மும்மி பதினொன்று பாகம் நாலு\nஅணிவெளிம்மி இருபத் தொன்றே"
+    }
+   ]
+  }
+ ],
+ "fractionNotes": [
+  "The book's table (pr 41) gives exactly the 17 fractions that have their own signs: 1/320, 1/160, 1/80, 1/40, 3/80, 1/20, 1/10, 3/20, 1/5, 1/64, 3/64, 1/16, 1/8, 3/16, 1/4, 1/2, 3/4. These map one-to-one onto Unicode U+11FC0–U+11FD3 by value.",
+  "Other fractions are written by combining signs, e.g. 7/8 = முக்கால் + அரைக்கால் (𑿓𑿌) and 24/25 = முக்கால் + நான்கு மா + அரைக்காணி + முந்திரி + கீழ் நான்கு மா (3/4+1/5+1/160+1/320+1/1600) (pr 41).",
+  "All மேல்வாய் values in the book agree with the commonly known ones (காணி 1/80, முந்திரி 1/320, etc.).",
+  "Below முந்திரி the book has three incompatible systems (K1, K2, K3). K1 gives இம்மி = 1/1,075,200, which matches many Tamil sources; Wikipedia's list has இம்மி = 1/2,150,400 (21 per கீழ் முந்திரி instead of 10½). Both lists agree on மும்மி = 1/23,654,400.",
+  "Names in the popular list such as அணு, நுண்மணல், தேர்த்துகள், வெள்ளம் are used in this book for length units or large numbers, not fractions."
+ ],
+ "measures": [
+  {
+   "systemId": "length",
+   "nameTa": "நீட்டல் அளவை",
+   "nameEn": "Length",
+   "units": [
+    {
+     "nameTa": "அணு",
+     "perPrevious": null,
+     "inBaseUnits": "1"
+    },
+    {
+     "nameTa": "கதிரெழுதுகள்",
+     "aliases": [
+      "தேர்த்துகள் (verse 41: 'தேர்த் துகள்')"
+     ],
+     "perPrevious": 8,
+     "inBaseUnits": "8"
+    },
+    {
+     "nameTa": "பஞ்சித்துகள்",
+     "aliases": [
+      "பஞ்சு",
+      "பஞ்சித்துளி"
+     ],
+     "perPrevious": 8,
+     "inBaseUnits": "64"
+    },
+    {
+     "nameTa": "மயிர்முனை",
+     "aliases": [
+      "மயிர்நுனை"
+     ],
+     "perPrevious": 8,
+     "inBaseUnits": "512"
+    },
+    {
+     "nameTa": "நுண்மணல்",
+     "aliases": [
+      "நேர்மணல்"
+     ],
+     "perPrevious": 8,
+     "inBaseUnits": "4096"
+    },
+    {
+     "nameTa": "வெண்சிறுகடுகு",
+     "aliases": [
+      "கடுகு"
+     ],
+     "perPrevious": 8,
+     "inBaseUnits": "32768"
+    },
+    {
+     "nameTa": "எள்",
+     "aliases": [
+      "எள்ளு"
+     ],
+     "perPrevious": 8,
+     "inBaseUnits": "262144"
+    },
+    {
+     "nameTa": "நெல்",
+     "aliases": [
+      "நெல்லு"
+     ],
+     "unicodeSign": "𑿕",
+     "perPrevious": 8,
+     "inBaseUnits": "2097152"
+    },
+    {
+     "nameTa": "விரல்",
+     "perPrevious": 8,
+     "inBaseUnits": "16777216"
+    },
+    {
+     "nameTa": "சாண்",
+     "perPrevious": 12,
+     "inBaseUnits": "201326592"
+    },
+    {
+     "nameTa": "முழம்",
+     "perPrevious": 2,
+     "inBaseUnits": "402653184"
+    },
+    {
+     "nameTa": "சிறுகோல்",
+     "perPrevious": 2,
+     "inBaseUnits": "805306368"
+    },
+    {
+     "nameTa": "பெருங்கோல்",
+     "aliases": [
+      "கோல்",
+      "செங்கோல்"
+     ],
+     "perPrevious": 4,
+     "inBaseUnits": "3221225472"
+    },
+    {
+     "nameTa": "கூப்பிடு",
+     "aliases": [
+      "கூப்பிடு தூரம்"
+     ],
+     "perPrevious": 500,
+     "inBaseUnits": "1610612736000"
+    },
+    {
+     "nameTa": "காதம்",
+     "perPrevious": 4,
+     "inBaseUnits": "6442450944000"
+    },
+    {
+     "nameTa": "யோசனை",
+     "perPrevious": 4,
+     "inBaseUnits": "25769803776000"
+    }
+   ],
+   "baseUnit": "அணு",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     132,
+     133,
+     137
+    ],
+    "pdf": [
+     149,
+     150,
+     154
+    ]
+   },
+   "source": "prose gloss to verse 45 (printed book நூல் 1899); verses 41-42 (D.No.2199) give the same ×8 chain up to விரல்",
+   "modernEquivalent": {
+    "unit": "முழம்",
+    "approx": "≈ 18 in ≈ 45.7 cm (so விரல் ≈ 1.9 cm, சாண் ≈ 22.9 cm)",
+    "fromBook": false,
+    "note": "Widely documented cubit equivalence; the book gives no metric value. Approximate."
+   },
+   "variants": [
+    {
+     "note": "The 1938 printed book (நூல் 1938) has 12 முழம் = 1 சிறுகோல் instead of 2.",
+     "pages": {
+      "printed": [
+       133
+      ],
+      "pdf": [
+       150
+      ]
+     }
+    },
+    {
+     "note": "Verse 53 (MS 1832?): the முழம் rod differs by use: 24 விரல் for houses, 25 for temples, 26 for royal palaces, 27 for roads.",
+     "pages": {
+      "printed": [
+       137
+      ],
+      "pdf": [
+       154
+      ]
+     },
+     "text": "இருபது மேலு நாலு விரல்மனை முழக்கோல் ஆகும்\nகருதிய இருபத் தைந்தாங் காணுநற் கோயில் எல்லாம்\nபெருகிய இருபத் தாறாம் பெருந்திரு மன்னர் கோயில்\nவருந்திரு மடமான் அன்னாய் வழிகளும் இருபத் தேழே",
+     "confidence": "high"
+    },
+    {
+     "note": "Land problems mostly use rods measured in அடி (12-, 16-, 20-, 24-அடிக் கோல் …); the book does not tie அடி to விரல்.",
+     "pages": {
+      "printed": [
+       197,
+       243,
+       248
+      ],
+      "pdf": [
+       214,
+       260,
+       265
+      ]
+     }
+    },
+    {
+     "note": "Cosmology (gloss): 50,000 யோசனை = the sun's track; doubled for the moon; doubled again for the stars (not a unit).",
+     "pages": {
+      "printed": [
+       133
+      ],
+      "pdf": [
+       150
+      ]
+     }
+    }
+   ],
+   "verses": [
+    {
+     "verse": 41,
+     "ms": "D.No.2199",
+     "confidence": "medium",
+     "text": "ஆற்றிய அணுவோ ரெட்டால் அழகுதேர்த் துகளென் றாகும்\nதோற்றிய துகளோ ரெட்டால் தொகுபஞ்சித் துளியொன் றாகும்\nமாற்றிய துயிலோ ரெட்டால் மயிர்நுனை பெயரன்ற தாகும்\nபோற்றிய நுனையோ ரெட்டால் பொருந்துநேர் மணலென் றாகும்",
+     "note": "printed 'அழகுதெத் துகள்', 'பஞ்சிற் றுளி', 'மயிர்நுணை' – lightly normalised"
+    },
+    {
+     "verse": 42,
+     "ms": "D.No.2199",
+     "confidence": "high",
+     "text": "நேர்மணல் அதுவோ ரெட்டால் நிறைதரு கடுவென் றாகும்\nஏர்தரு கடுகோர் எட்டால் எள்ளோ ஒன்ற தாகும்\nசீர்தரு எள்ளோர் எட்டால் சிறந்தநெல் ஒன்ற தாகும்\nவீரமாம் நெல்லோ ரெட்டால் விரலள வொன்ற தாகும்"
+    },
+    {
+     "verse": 45,
+     "ms": "நூல் 1899",
+     "confidence": "high",
+     "text": "ஐயணுதூள் பஞ்சு மயிர்முனை நுண்மணல்\nஐயெள்ளு நெல்லுடனே அவ்விரலாம் — பெய்வளையாய்\nஎட்டின் வழியெல்லாம் ஏற்றியே அவ்விரலின்\nசட்டமதாய்ப் பன்னிரண்டு சாண்."
+    },
+    {
+     "verse": 44,
+     "ms": "சுவடி 295",
+     "confidence": "low",
+     "text": "இருசாண் முழமாகி எண்ணிரண்டாய் நல்ல\nஇருசாணுங் கோலிரண்டாய் ஓத — திருசாண்\nதிடமாய்த் திருந்தவே செங்கோலிற் காலாய்\nவடவான காலொன்று மாறு."
+    }
+   ],
+   "notes": [
+    "Gloss: முழம் 2 → சிறுகோல் (printed '2' with a footnote mark).",
+    "விரல் = 8^8 = 16,777,216 அணு."
+   ]
+  },
+  {
+   "systemId": "weight_gold",
+   "nameTa": "நிறுத்தல் அளவை (பொன் / பொது)",
+   "nameEn": "Weight (gold and general)",
+   "units": [
+    {
+     "nameTa": "நெல் (தனிநெல் எடை, called வீசம் in the gloss; மா in verse 28)",
+     "perPrevious": null,
+     "inBaseUnits": "1"
+    },
+    {
+     "nameTa": "பிளவு",
+     "perPrevious": 2,
+     "inBaseUnits": "2"
+    },
+    {
+     "nameTa": "குன்றி",
+     "aliases": [
+      "குன்றிமணி"
+     ],
+     "perPrevious": 2,
+     "inBaseUnits": "4"
+    },
+    {
+     "nameTa": "மஞ்சாடி",
+     "perPrevious": 2,
+     "inBaseUnits": "8"
+    },
+    {
+     "nameTa": "கால் கழஞ்சு",
+     "perPrevious": 5,
+     "inBaseUnits": "40"
+    },
+    {
+     "nameTa": "கழஞ்சு",
+     "perPrevious": 4,
+     "inBaseUnits": "160"
+    },
+    {
+     "nameTa": "கைசா",
+     "aliases": [
+      "கைசு"
+     ],
+     "perPrevious": 2,
+     "inBaseUnits": "320"
+    },
+    {
+     "nameTa": "பலம்",
+     "perPrevious": 4,
+     "inBaseUnits": "1280"
+    },
+    {
+     "nameTa": "நிறை",
+     "perPrevious": 100,
+     "inBaseUnits": "128000"
+    },
+    {
+     "nameTa": "துலாம்",
+     "perPrevious": 2,
+     "inBaseUnits": "256000"
+    },
+    {
+     "nameTa": "பாரம்",
+     "perPrevious": 20,
+     "inBaseUnits": "5120000"
+    }
+   ],
+   "baseUnit": "நெல்",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     126,
+     127,
+     128
+    ],
+    "pdf": [
+     143,
+     144,
+     145
+    ]
+   },
+   "source": "gloss to verse 25 (நூல் 1899) up to கழஞ்சு; verse 27 + gloss (MS 1832) and verses 28-30 (D.No.2199) above",
+   "derivedTotals": {
+    "கழஞ்சு in நெல்": "160",
+    "பலம் in கழஞ்சு": "8",
+    "துலாம் in பலம்": "200",
+    "பாரம் in பலம்": "4000"
+   },
+   "modernEquivalent": {
+    "approx": "குன்றி ≈ 0.12–0.13 g, கழஞ்சு ≈ 5 g",
+    "fromBook": false,
+    "note": "Widely documented approximations (Abrus seed / kalanju); the book gives none for this system."
+   },
+   "variants": [
+    {
+     "note": "Verse 28 calls the base grain மா ('மாவிணைப் பிளவதாகும்'); the 1899 gloss calls the weight of one paddy grain வீசம்.",
+     "pages": {
+      "printed": [
+       127
+      ],
+      "pdf": [
+       144
+      ]
+     }
+    },
+    {
+     "note": "பாரம்: verses give 20 துலாம் = 4000 பலம், but the எண் சுவடி appendix gives பாரம் = 32 துலாம் = 6400 பலம் (see weight_commercial).",
+     "pages": {
+      "printed": [
+       127,
+       663,
+       664
+      ],
+      "pdf": [
+       144,
+       680,
+       681
+      ]
+     }
+    },
+    {
+     "note": "கற்பூரம்: verse 30 says 35 கழஞ்சு of camphor = குதிரம், but the gloss to verse 31 says 40 பலம் (= 320 கழஞ்சு) = குதிரம்.",
+     "pages": {
+      "printed": [
+       127,
+       128
+      ],
+      "pdf": [
+       144,
+       145
+      ]
+     }
+    }
+   ],
+   "verses": [
+    {
+     "verse": 25,
+     "ms": "நூல் 1899",
+     "confidence": "medium",
+     "text": "பொன்னு மிரண்டாம் பிளவுமிரண் டாங்குன்றி\nகுன்றியு மஞ்சாடி யைந்தாகும் — என்றும்\nஒருநாலும் ஒன்றாகும் எனஓது வாரெங்கள்\nதிருமாதே தேனே தெளி."
+    },
+    {
+     "verse": 27,
+     "ms": "சுவடி 1832",
+     "confidence": "high",
+     "text": "கண்ட கழஞ்சிரண்டு கைசாக்கி நாலாக்கி\nகொண்டபலம் நூறாக்கி கூறுகின்ற — கண்ட\nஇரண்டாய்த் துலாமாய் இருபதாம் பாரம்\nதிரண்ட இளமுலையாய்ச் செப்பு."
+    },
+    {
+     "verse": 28,
+     "ms": "சுவடி 1832",
+     "confidence": "high",
+     "text": "மாவிணைப் பிளவ தாகும் பிளவிணைக் குன்றி யாகும்\nதேய்விலா ரண்டு குன்றி திருந்துமஞ் சாடி யாகும்\nமாயமஞ் சாடி யைய்ந்து கொண்டது காலா மென்று\nஆயவே கால்நா லெண்ணிற் கழஞ்சென்றா மெனவு ரைத்தார்"
+    },
+    {
+     "verse": 29,
+     "ms": "D.No.2199",
+     "confidence": "high",
+     "text": "கழஞ்சிணை கைசு வாகுங் கைசிவை நாலு கூடி\nவிளங்கிய பலம தாகும் பலமது நூறு கொண்டால்\nமுழங்கிய நிறைய தாகும் முறைமையால் மொழிந்தார் — முன்னோர்\nதளங்கொளி மேக மொன்று தாழ்குழற் தைய லாரே."
+    },
+    {
+     "verse": 30,
+     "ms": "D.No.2199",
+     "confidence": "high",
+     "text": "நிறைரண்டு கூடித் துலாமாத் துலாமும்\nகுறைய விருபதே பாரம் — பிறைநுதலாய்\nஆறைந்தோ டைந்து கழஞ்சமைந்த கற்பூரம்\nகூதிற் குதிரமெனக் கொள்."
+    }
+   ]
+  },
+  {
+   "systemId": "weight_commercial",
+   "nameTa": "எடுத்தளவை (எண் சுவடி வணிக நிறை)",
+   "nameEn": "Commercial weights (19th-c. school number-book appendix)",
+   "units": [
+    {
+     "nameTa": "பலம்",
+     "perPrevious": null,
+     "inBaseUnits": "1"
+    },
+    {
+     "nameTa": "சேர்",
+     "perPrevious": 8,
+     "inBaseUnits": "8"
+    },
+    {
+     "nameTa": "வீசை",
+     "perPrevious": 5,
+     "inBaseUnits": "40"
+    },
+    {
+     "nameTa": "மணங்கு",
+     "perPrevious": 8,
+     "inBaseUnits": "320"
+    },
+    {
+     "nameTa": "பொதி",
+     "perPrevious": 10,
+     "inBaseUnits": "3200"
+    },
+    {
+     "nameTa": "பாரம்",
+     "perPrevious": 2,
+     "inBaseUnits": "6400"
+    }
+   ],
+   "baseUnit": "பலம்",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     663,
+     664,
+     665,
+     666
+    ],
+    "pdf": [
+     680,
+     681,
+     682,
+     683
+    ]
+   },
+   "otherUnitsInPalam": {
+    "சேர்": "8",
+    "ராத்தல்": "64/5",
+    "கட்டி": "25",
+    "வீசை": "40",
+    "தூக்கு": "50",
+    "தடை": "80",
+    "இடை": "100",
+    "படி": "100",
+    "துலாம்": "200",
+    "மணங்கு": "320",
+    "தராசு": "800",
+    "பத்திடை": "1000",
+    "பிக்கல்": "546133/320",
+    "அந்தர்": "7168/5",
+    "பொதி": "3200",
+    "பாரம்": "6400"
+   },
+   "modernEquivalent": {
+    "unit": "பலம்",
+    "approx": "≈ 35.44 g (சேர் ≈ 283 g, வீசை ≈ 1.417 kg)",
+    "fromBook": "derived",
+    "note": "The appendix itself states 1 ராத்தல் (avoirdupois pound) = 12¾ 1/20 = 12.8 பலம், and பிக்கல்/அந்தர் (picul/hundredweight); grams follow from the pound's definition. It also gives சேர் = 9 ஒஞ்சை (troy ounce) ≈ 280 g, about 1.2% lighter."
+   },
+   "variants": [
+    {
+     "note": "பாரம் here is 6400 பலம்; the verses (weight_gold) give 4000 பலம்."
+    }
+   ],
+   "notes": [
+    "Also defined: கட்டி 25, தூக்கு 50, தடை 80, இடை 100, படி 100, துலாம் 200, தராசு 800, பத்திடை 1000 பலம்.",
+    "Apparent misprints in the appendix: பத்திடை = 28⅛ ராத்தல் (should be 78⅛); அந்தர் = 112½ ராத்தல் while its பலம் value 1433⅗ gives 112."
+   ]
+  },
+  {
+   "systemId": "weight_coin",
+   "nameTa": "நாணய / பொன் எடை (எண் சுவடி)",
+   "nameEn": "Coin and bullion weights",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     666
+    ],
+    "pdf": [
+     683
+    ]
+   },
+   "relations": [
+    {
+     "stmt": "1 விராகன் = 9 பணவெடை"
+    },
+    {
+     "stmt": "1 கழஞ்சு = 10 பணவெடை"
+    },
+    {
+     "stmt": "1 விராகனெடை = 12 மஞ்சாடி"
+    },
+    {
+     "stmt": "1 ஒஞ்சை (ounce) = 9 விராகனெடை"
+    },
+    {
+     "stmt": "1 சேர் = 9 ஒஞ்சை"
+    },
+    {
+     "stmt": "1 பவுன் (pound troy) = 12 ஒஞ்சை"
+    },
+    {
+     "stmt": "1 ஒஞ்சை = 20 பென்சு (pennyweight)"
+    },
+    {
+     "stmt": "1 பவளம் கழஞ்சு = 10 பணவெடை"
+    },
+    {
+     "stmt": "1 முத்துக்கல் = ¾ + ⅛ பணவெடை"
+    }
+   ],
+   "units": null,
+   "notes": [
+    "These relations come from a different tradition from the verses: with கழஞ்சு = 20 மஞ்சாடி (verses) and கழஞ்சு = 10 பணவெடை, a விராகன் of 9 பணவெடை would be 18 மஞ்சாடி, not the 12 stated. Kept as separate statements, not a chain.",
+    "Money: the book gives no fixed currency table. Problems price goods in பொன், பணம் and காசு with rates stated per problem, and gold purity in மாற்று (10 மாற்று = pure gold)."
+   ]
+  },
+  {
+   "systemId": "weight_commodity",
+   "nameTa": "சரக்கு நிறை (பொருள்தோறும் பெயர்)",
+   "nameEn": "Commodity-specific weight names",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     128,
+     141,
+     142
+    ],
+    "pdf": [
+     145,
+     158,
+     159
+    ]
+   },
+   "entries": [
+    {
+     "commodity": "சந்தனம்",
+     "amount": "300 பலம்",
+     "nameTa": "துலாம்"
+    },
+    {
+     "commodity": "கற்பூரம்",
+     "amount": "40 பலம் (verse 30: 35 கழஞ்சு)",
+     "nameTa": "குதிரம்"
+    },
+    {
+     "commodity": "அகில்",
+     "amount": "300 பலம்",
+     "nameTa": "லோக்கியம்"
+    },
+    {
+     "commodity": "அகில்",
+     "amount": "100 பலம்",
+     "nameTa": "அகதியம்"
+    },
+    {
+     "commodity": "சாந்து, சவ்வாது",
+     "amount": "100 பலம்",
+     "nameTa": "பரணி"
+    },
+    {
+     "commodity": "பன்னீர்",
+     "amount": "100 பலம்",
+     "nameTa": "செம்பு"
+    },
+    {
+     "commodity": "புழுகு",
+     "amount": "100 பலம்",
+     "nameTa": "சிமிள்"
+    },
+    {
+     "commodity": "குங்குமப்பூ, கஸ்தூரி",
+     "amount": "100 பலம்",
+     "nameTa": "அண்டம்"
+    },
+    {
+     "commodity": "குங்குமம்",
+     "amount": "100 பலம்",
+     "nameTa": "விடையம்"
+    },
+    {
+     "commodity": "மஞ்சள்",
+     "amount": "40 பலம்",
+     "nameTa": "வீசை"
+    },
+    {
+     "commodity": "மிளகு",
+     "amount": "600 பலம்",
+     "nameTa": "பாரம்"
+    },
+    {
+     "commodity": "மிளகு",
+     "amount": "48 மரக்கால்",
+     "nameTa": "பாரம்"
+    },
+    {
+     "commodity": "மிளகு",
+     "amount": "64 நாராசம் (மலைநாட்டு நாழி)",
+     "nameTa": "பாரம்"
+    },
+    {
+     "commodity": "புளி",
+     "amount": "140 மரக்கால்",
+     "nameTa": "பாரம்"
+    },
+    {
+     "commodity": "துவர்ப்பாக்கு",
+     "amount": "30 மரக்கால்",
+     "nameTa": "சுமை"
+    },
+    {
+     "commodity": "துவர்ப்பாக்கு",
+     "amount": "10 மரக்கால்",
+     "nameTa": "சிரிமை"
+    },
+    {
+     "commodity": "நெல்",
+     "amount": "weight of 2 தூணி",
+     "nameTa": "வைக்கோல் கட்டு (load)"
+    },
+    {
+     "commodity": "உப்பு",
+     "amount": "weight of 1 தூணி",
+     "nameTa": "புற்கட்டு (load)"
+    }
+   ]
+  },
+  {
+   "systemId": "capacity",
+   "nameTa": "முகத்தல் அளவை",
+   "nameEn": "Grain / liquid capacity",
+   "units": [
+    {
+     "nameTa": "நெல் (தனிநெல், grain count)",
+     "perPrevious": null,
+     "inBaseUnits": "1"
+    },
+    {
+     "nameTa": "செவிடு",
+     "unicodeSign": "𑿖",
+     "perPrevious": 360,
+     "inBaseUnits": "360"
+    },
+    {
+     "nameTa": "ஆழாக்கு",
+     "unicodeSign": "𑿗",
+     "perPrevious": 5,
+     "inBaseUnits": "1800"
+    },
+    {
+     "nameTa": "உழக்கு",
+     "unicodeSign": "𑿘",
+     "perPrevious": 2,
+     "inBaseUnits": "3600"
+    },
+    {
+     "nameTa": "உரி",
+     "perPrevious": 2,
+     "inBaseUnits": "7200"
+    },
+    {
+     "nameTa": "நாழி",
+     "aliases": [
+      "படி (fromBook: false)"
+     ],
+     "perPrevious": 2,
+     "inBaseUnits": "14400"
+    },
+    {
+     "nameTa": "குறுணி",
+     "aliases": [
+      "மரக்கால்"
+     ],
+     "unicodeSign": "𑿚",
+     "perPrevious": 8,
+     "inBaseUnits": "115200"
+    },
+    {
+     "nameTa": "தூணி",
+     "aliases": [
+      "நான்கு மரக்கால்"
+     ],
+     "perPrevious": 4,
+     "inBaseUnits": "460800"
+    },
+    {
+     "nameTa": "கலம்",
+     "perPrevious": 3,
+     "inBaseUnits": "1382400"
+    }
+   ],
+   "baseUnit": "நெல் (single paddy grain, by count)",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     42,
+     137,
+     138,
+     151,
+     647,
+     648,
+     649,
+     650,
+     651,
+     652
+    ],
+    "pdf": [
+     59,
+     154,
+     155,
+     168,
+     664,
+     665,
+     666,
+     667,
+     668,
+     669
+    ]
+   },
+   "source": "verse 55 + gloss (MS 1832); உரி from verse 56 (D.No.2199); 360 grains = 1 செவிடு from verse 54 gloss and pr 42, 151",
+   "otherUnits": [
+    {
+     "nameTa": "மூவுழக்கு",
+     "equals": "3 உழக்கு",
+     "unicodeSign": "𑿙",
+     "sourcePages": {
+      "printed": [
+       42
+      ],
+      "pdf": [
+       59
+      ]
+     }
+    },
+    {
+     "nameTa": "பதக்கு",
+     "equals": "2 குறுணி",
+     "unicodeSign": "𑿛",
+     "sourcePages": {
+      "printed": [
+       42
+      ],
+      "pdf": [
+       59
+      ]
+     },
+     "note": "only in the editor's metric table"
+    },
+    {
+     "nameTa": "முக்குறுணி",
+     "equals": "3 குறுணி",
+     "unicodeSign": "𑿜",
+     "sourcePages": {
+      "printed": [
+       42
+      ],
+      "pdf": [
+       59
+      ]
+     },
+     "note": "only in the editor's metric table"
+    },
+    {
+     "nameTa": "2 தூணி",
+     "equals": "8 குறுணி (64 L)",
+     "sourcePages": {
+      "printed": [
+       42
+      ],
+      "pdf": [
+       59
+      ]
+     }
+    }
+   ],
+   "modernEquivalent": {
+    "fromBook": true,
+    "by": "1998 editor (approximate)",
+    "values": {
+     "செவிடு": "25 ml",
+     "ஆழாக்கு": "125 ml",
+     "உழக்கு": "250 ml",
+     "உரி": "500 ml",
+     "மூவுழக்கு": "750 ml",
+     "நாழி": "1 L",
+     "குறுணி": "8 L",
+     "பதக்கு": "16 L",
+     "முக்குறுணி": "24 L",
+     "தூணி": "32 L",
+     "2 தூணி": "64 L",
+     "கலம்": "96 L"
+    },
+    "note": "Not from the medieval text. Water at 12 பலம் per நாழி (verse 66) with பலம் ≈ 35 g would make the nāḻi ≈ 0.43 L, so the 1 L figure should be treated as a modern convention."
+   },
+   "microChain": {
+    "units": [
+     {
+      "nameTa": "மனம்",
+      "perPrevious": null,
+      "inBaseUnits": "1"
+     },
+     {
+      "nameTa": "புகை",
+      "perPrevious": 100,
+      "inBaseUnits": "100"
+     },
+     {
+      "nameTa": "பால்",
+      "perPrevious": 100,
+      "inBaseUnits": "10000"
+     },
+     {
+      "nameTa": "தண்ணீர்",
+      "perPrevious": 100,
+      "inBaseUnits": "1000000"
+     },
+     {
+      "nameTa": "நெய்",
+      "perPrevious": 100,
+      "inBaseUnits": "100000000"
+     },
+     {
+      "nameTa": "செலம்",
+      "perPrevious": 100,
+      "inBaseUnits": "10000000000"
+     },
+     {
+      "nameTa": "விந்து",
+      "perPrevious": 100,
+      "inBaseUnits": "1000000000000"
+     },
+     {
+      "nameTa": "துள்ளி",
+      "perPrevious": 100,
+      "inBaseUnits": "100000000000000"
+     },
+     {
+      "nameTa": "துருவம்",
+      "perPrevious": 100,
+      "inBaseUnits": "10000000000000000"
+     },
+     {
+      "nameTa": "செவிடு",
+      "perPrevious": 100,
+      "inBaseUnits": "1000000000000000000"
+     }
+    ],
+    "source": "verse 54 gloss (நூல் 1958): 100 of each makes the next, ending at செவிடு",
+    "pages": {
+     "printed": [
+      137
+     ],
+     "pdf": [
+      154
+     ]
+    },
+    "variant": "footnote (MS 100): 9 grains = துள்ளி, 8 துள்ளி = துருவம், 5 துருவம் = செவிடு (= 360 grains)"
+   },
+   "grainCountsPerCevitu": {
+    "கடுகு": 23400,
+    "எள்ளு": 2880,
+    "நெல்": 360,
+    "அரிசி": 450,
+    "பயறு": 360,
+    "காணம் (கொள்)": 360,
+    "மிளகு": 320,
+    "துவரை": 180,
+    "pages": {
+     "printed": [
+      138
+     ],
+     "pdf": [
+      155
+     ]
+    }
+   },
+   "grainCountsPerNaazhi": {
+    "எள்ளு": 115200,
+    "நெல்": 14400,
+    "அரிசி": 18000,
+    "பயறு": 14800,
+    "மிளகு": 2800,
+    "அவரை": 1800,
+    "pages": {
+     "printed": [
+      140
+     ],
+     "pdf": [
+      157
+     ]
+    }
+   },
+   "weightOfOneNaazhi": {
+    "note": "verses 66-67 (MS 736(a)); in பலம்",
+    "pages": {
+     "printed": [
+      141
+     ],
+     "pdf": [
+      158
+     ]
+    },
+    "values": {
+     "நல்ல நீர்": 12,
+     "மத்திம நீர்": 13,
+     "அதம நீர்": 17,
+     "மண்": 17,
+     "மணல்": 20,
+     "நெல்": "11¼ (variant 6)",
+     "அரிசி": "12½ (variant 10)",
+     "உப்பு": 16
+    },
+    "also": "5 கழஞ்சு of camphor = 1 ஆழாக்கு"
+   },
+   "variants": [
+    {
+     "note": "Some problems in the paddy section treat குறுணி as 16 நாழி (2 மரக்கால்) (pr 283), unlike verse 55 where குறுணி = 8 நாழி = மரக்கால்.",
+     "pages": {
+      "printed": [
+       283
+      ],
+      "pdf": [
+       300
+      ]
+     }
+    },
+    {
+     "note": "Regional (gloss to verse 55): in the Pandya country a measure (கால்) is used of which 16 make a கலம்; in the west (மேல்நாடு) one of which 20 make a வட்டி / கண்டகம்; in the hill country (மலைநாடு) the nāḻi is called நாராசம். Also (verse 61 gloss): இரட்டை ×4 = இடங்கழி, ×11 = பறை, ×6 = கோட்டை. Wording is obscure; values not used in the main chain.",
+     "pages": {
+      "printed": [
+       137,
+       138,
+       139,
+       140
+      ],
+      "pdf": [
+       154,
+       155,
+       156,
+       157
+      ]
+     }
+    }
+   ],
+   "verses": [
+    {
+     "verse": 55,
+     "ms": "சுவடி 1832",
+     "confidence": "high",
+     "text": "ஆய்ந்த செவிடைந்தே ஆழாக்கு ரண்டுழக்காம்\nவாய்ந்ததொரு நாலாகில் நாழியாம் — ஏந்திழையாய்\nஎட்டாய்க் குறுணியாம் ஈரிரண்டாய் தூணியாங்\nகட்டான மூன்றே கலம்."
+    },
+    {
+     "verse": 56,
+     "ms": "D.No.2199",
+     "confidence": "high",
+     "text": "உழக்கிரண் டுரியே யாகும் உரியிரண் டொன்றே நாழி\nஅளக்குமின் நாழி எட்டே ஆங்கொரு குறுணி யாகும்\nமுழக்கமாங் குறுணி நாலே மொழிந்திடில் தூணி யாகும்\nபழுப்பிலாத் தூணி மூன்றே பகர்ந்தனர் கலம தென்றே"
+    },
+    {
+     "verse": 54,
+     "ms": "நூல் 1958",
+     "confidence": "low",
+     "text": "ஆறிய மனமே தூவம் அதுபுகை பால்அப்பு நெய்யே\nசிறிய சலமே விந்து சிறுதுளி துருவஞ் செவிடு\nமீறிய நூறே சாலி யீரிருபத் தோன மன்பன்\nநிறரி யொன்றே கால யேளளது யெட்டி லொன்றே."
+    },
+    {
+     "verse": 63,
+     "ms": "சுவடி 736(a)",
+     "confidence": "medium",
+     "text": "நூறா யிரத்தொரு பத்தய்யா யிரத்திரு\nநூறுஎள்ளு மொருநாழி நெல்லிதனைக் — கூறுங்கால்\nஎட்டெட்டு நெல்லிலக்க மாக்கிஏழு லரிசிபத்\nதெட்டெண் ணாயிரமாம் பார்."
+    },
+    {
+     "verse": 66,
+     "ms": "சுவடி 736(a)",
+     "confidence": "high",
+     "text": "அஞ்சே கழஞ்சிடை ஆழாக்கு கற்பூரம்\nகொஞ்சார் கிளிமொழியார் கோகிலமே — மிஞ்சாது\nநன்றான தண்ணிக்கு நாழிபலம் 12 மென்றாகி\nஒன்றிரண்டா மென்றே உரை",
+     "note": "the print has the numeral 12 inside the verse (read பன்னிரண்டு)"
+    },
+    {
+     "verse": 67,
+     "ms": "சுவடி 736(a)",
+     "confidence": "medium",
+     "text": "மண்ணு மணலுமொழி நாழி வைத்தயிடை\nஎண்ணிற் பதினே ழிருபதாம் — தெண்ணரிய (நெல்லரிசி)\nஐங்காலும் ஐயரையும் அத்துடனே பத்தாறு\nபஞ்ஞாறு முன்பின் பலம்."
+    }
+   ]
+  },
+  {
+   "systemId": "land",
+   "nameTa": "நில அளவை",
+   "nameEn": "Land area",
+   "units": [
+    {
+     "nameTa": "குழி",
+     "unicodeSign": "𑿢",
+     "note": "square of the measuring rod: 1 கோல் × 1 கோல்",
+     "perPrevious": null,
+     "inBaseUnits": "1"
+    },
+    {
+     "nameTa": "மா",
+     "note": "same word and sign as the fraction 1/20 (மா = 1/20 வேலி) (pr 43)",
+     "perPrevious": 100,
+     "inBaseUnits": "100"
+    },
+    {
+     "nameTa": "வேலி",
+     "note": "book: no sign for வேலி (Unicode has 𑿣)",
+     "perPrevious": 20,
+     "inBaseUnits": "2000"
+    }
+   ],
+   "baseUnit": "குழி",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     43,
+     117,
+     139,
+     197,
+     243,
+     248
+    ],
+    "pdf": [
+     60,
+     134,
+     156,
+     214,
+     260,
+     265
+    ]
+   },
+   "rod": "Standard (Chola country, 'கபாடம்'): 12-அடிக் கோல்; the book's problems use many rod lengths (12, 16, 20, 24, 28, 30, 36 அடி) and convert between them via குழி ∝ rod².",
+   "modernEquivalent": {
+    "fromBook": "derived",
+    "values": {
+     "குழி (12-அடிக் கோல்)": "144 sq ft ≈ 13.4 m²",
+     "மா": "14,400 sq ft ≈ 0.33 acre",
+     "வேலி": "288,000 sq ft ≈ 6.6 acres"
+    },
+    "note": "The editor states குழி = (rod length)² sq ft (e.g. 20-ft rod → 400 sq ft, 28-ft rod → 784 sq ft); figures above apply that to the 12-ft rod. A வேலி of ≈ 6.6–6.7 acres is also the widely cited value (fromBook: false)."
+   },
+   "variants": [
+    {
+     "note": "Opening prose (pr 117): 80 குழி = 1 மா in some places.",
+     "pages": {
+      "printed": [
+       117
+      ],
+      "pdf": [
+       134
+      ]
+     }
+    },
+    {
+     "note": "Gloss to verse 59 (MS 1832): 256 குழி = பாடகம்; 522 குழி = ஊரகம்; 500 குழி = [name illegible].",
+     "pages": {
+      "printed": [
+       139
+      ],
+      "pdf": [
+       156
+      ]
+     }
+    },
+    {
+     "note": "Verse 60 (MS 680): 256 குழி = பாண்டி பாகம் (Pandya).",
+     "pages": {
+      "printed": [
+       139
+      ],
+      "pdf": [
+       156
+      ]
+     }
+    },
+    {
+     "note": "Verse 61 gloss (Tondai country): land sown with 1000 மரக்கால் (measured with a 1-நாழி கால்) = கண்டம்; 1000 குழி (12-அடிக் கோல்) sown with a கலம் = பாடகம்.",
+     "pages": {
+      "printed": [
+       139
+      ],
+      "pdf": [
+       156
+      ]
+     }
+    },
+    {
+     "note": "Fraction names are applied to land as shares of a வேலி (e.g. மா = 1/20 வேலி); by the same convention காணி would be 1/80 வேலி = 25 குழி (inference, fromBook: false).",
+     "pages": {
+      "printed": [
+       43
+      ],
+      "pdf": [
+       60
+      ]
+     }
+    }
+   ],
+   "verses": [
+    {
+     "verse": 60,
+     "ms": "சுவடி 680",
+     "confidence": "low",
+     "text": "மாறிய சாணாங் குயேவரும் பன்னிரெண் டடிகோ லென்று\nவீறிலா மாவை நான்கு வேலிகொண் டுறு.........\nமீறிவா வெண்ணில் ரெண்டால் இருநூற் றைம்பத் தாறுங்\nகூறிய குழியாம் பாண்டி பாகங் குறித்துக் கூறே."
+    }
+   ]
+  },
+  {
+   "systemId": "time",
+   "nameTa": "கால அளவை",
+   "nameEn": "Time",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     42,
+     43,
+     129,
+     130,
+     131,
+     132
+    ],
+    "pdf": [
+     59,
+     60,
+     146,
+     147,
+     148,
+     149
+    ]
+   },
+   "units": [
+    {
+     "nameTa": "நாழிகை",
+     "perPrevious": null,
+     "inBaseUnits": "1"
+    },
+    {
+     "nameTa": "சாமம்",
+     "perPrevious": 7.5,
+     "perPreviousExact": "15/2",
+     "inBaseUnits": "15/2"
+    },
+    {
+     "nameTa": "பொழுது",
+     "perPrevious": 4,
+     "inBaseUnits": "30"
+    },
+    {
+     "nameTa": "நாள்",
+     "aliases": [
+      "தினம்"
+     ],
+     "unicodeSign": "௳",
+     "perPrevious": 2,
+     "inBaseUnits": "60"
+    },
+    {
+     "nameTa": "திங்கள்",
+     "aliases": [
+      "மாதம்"
+     ],
+     "unicodeSign": "௴",
+     "perPrevious": 30,
+     "inBaseUnits": "1800"
+    },
+    {
+     "nameTa": "வருடம்",
+     "aliases": [
+      "ஆண்டு"
+     ],
+     "unicodeSign": "௵",
+     "perPrevious": 12,
+     "inBaseUnits": "21600"
+    }
+   ],
+   "baseUnit": "நாழிகை",
+   "modernEquivalent": {
+    "unit": "நாழிகை",
+    "approx": "24 minutes (so வினாழிகை = 24 s, சாமம் = 3 h, பொழுது = 12 h)",
+    "fromBook": "derived",
+    "note": "From the book's 60 நாழிகை = 1 நாள் and a 24-hour day; widely documented."
+   },
+   "smallUnitSystems": [
+    {
+     "systemId": "time_T1",
+     "ms": "சுவடி 736(a), verse 35",
+     "units": [
+      {
+       "nameTa": "கண்ணிமை",
+       "aliases": [
+        "நிமை"
+       ],
+       "perPrevious": null,
+       "inBaseUnits": "1"
+      },
+      {
+       "nameTa": "கைநொடி",
+       "perPrevious": 2,
+       "inBaseUnits": "2"
+      },
+      {
+       "nameTa": "மாத்திரை",
+       "perPrevious": 2,
+       "inBaseUnits": "4"
+      },
+      {
+       "nameTa": "குரு",
+       "perPrevious": 2,
+       "inBaseUnits": "8"
+      },
+      {
+       "nameTa": "உயிர்",
+       "perPrevious": 2,
+       "inBaseUnits": "16"
+      },
+      {
+       "nameTa": "க்ஷணிகம்",
+       "aliases": [
+        "சணிகம்"
+       ],
+       "perPrevious": 6,
+       "inBaseUnits": "96"
+      },
+      {
+       "nameTa": "வினாழிகை",
+       "aliases": [
+        "வினாடி"
+       ],
+       "perPrevious": 12,
+       "inBaseUnits": "1152"
+      },
+      {
+       "nameTa": "நாழிகை",
+       "perPrevious": 60,
+       "inBaseUnits": "69120"
+      }
+     ],
+     "pages": {
+      "printed": [
+       129
+      ],
+      "pdf": [
+       146
+      ]
+     },
+     "verse": {
+      "text": "நிமைநொடி மாத்திரை நிச்சவித் தன்னை\nஇமைகுரு பற்றும் உயிரென்றார் — அனையஉயிர்\nஆறு சணீகமீரா றாகும் வினாடிதான்\nஅறுபத்தே நாழிகை யாம்",
+      "confidence": "high"
+     }
+    },
+    {
+     "systemId": "time_T2",
+     "ms": "சுவடி 295, verse 36",
+     "units": [
+      {
+       "nameTa": "கண்ணிமை",
+       "perPrevious": null,
+       "inBaseUnits": "1"
+      },
+      {
+       "nameTa": "மாத்திரை",
+       "perPrevious": 2,
+       "inBaseUnits": "2"
+      },
+      {
+       "nameTa": "கைநொடி",
+       "perPrevious": 2,
+       "inBaseUnits": "4"
+      },
+      {
+       "nameTa": "சூஷ்பிறம்",
+       "perPrevious": 2,
+       "inBaseUnits": "8"
+      },
+      {
+       "nameTa": "சூட்சணம்",
+       "perPrevious": 4,
+       "inBaseUnits": "32"
+      },
+      {
+       "nameTa": "வினாடிகை",
+       "perPrevious": 12,
+       "inBaseUnits": "384"
+      },
+      {
+       "nameTa": "நாழிகை",
+       "perPrevious": 60,
+       "inBaseUnits": "23040"
+      }
+     ],
+     "pages": {
+      "printed": [
+       129,
+       130
+      ],
+      "pdf": [
+       146,
+       147
+      ]
+     },
+     "verse": {
+      "text": "கண்ணிமையு மாத்திரையு கைநொடியும் ரண்டாக்கி\nநண்ணிய சூஷ்பிறமும் நாலாகி — எண்ணியிடும்\nபத்திரட்டி சூட்சணமும் பன்னிருவி நாழிகையோ\nடொத்தவி நாடியறு பதேறு.",
+      "confidence": "high"
+     }
+    },
+    {
+     "systemId": "time_T3",
+     "ms": "சுவடி 250, verse 38 (verse partly lost; values from gloss)",
+     "units": [
+      {
+       "nameTa": "இதழ் ஊடுருவும் காலம் (unnamed: time for a needle to pass one of 108 stacked lotus petals)",
+       "perPrevious": null,
+       "inBaseUnits": "1"
+      },
+      {
+       "nameTa": "கணம்",
+       "perPrevious": 4,
+       "inBaseUnits": "4"
+      },
+      {
+       "nameTa": "காட்டை",
+       "perPrevious": 8,
+       "inBaseUnits": "32"
+      },
+      {
+       "nameTa": "மெட்டை",
+       "perPrevious": 8,
+       "inBaseUnits": "256"
+      },
+      {
+       "nameTa": "துடி",
+       "perPrevious": 8,
+       "inBaseUnits": "2048"
+      },
+      {
+       "nameTa": "மாத்திரை",
+       "perPrevious": 4,
+       "inBaseUnits": "8192"
+      },
+      {
+       "nameTa": "வினாழிகை",
+       "perPrevious": 360,
+       "inBaseUnits": "2949120"
+      },
+      {
+       "nameTa": "நாழிகை",
+       "perPrevious": 60,
+       "inBaseUnits": "176947200"
+      }
+     ],
+     "pages": {
+      "printed": [
+       130
+      ],
+      "pdf": [
+       147
+      ]
+     }
+    }
+   ],
+   "verses": [
+    {
+     "verse": 37,
+     "ms": "சுவடி 250",
+     "confidence": "high",
+     "text": "நாழிகை ஏழரை நற்சாமந் தானாலாம்\nபோழ்தாகுங் காணாய் பொழுதிரண்டாய்த் — தோழி\nதினமாகி முப்பது திங்களாய்ச் சேர்ந்த\nதினமான ஈராறாண் டே.",
+     "note": "line 4 printed 'தீராறாண்டே'; read as ஈராறு (12)"
+    }
+   ],
+   "yugas": {
+    "values": {
+     "கிரேதா யுகம்": 1728000,
+     "திரேதா யுகம்": 1296000,
+     "துவாபர யுகம்": 864000,
+     "கலியுகம்": 432000
+    },
+    "chaturyuga": 4320000,
+    "rule": "216,000 × 8, 6, 4, 2 (verse 39 gloss)",
+    "pages": {
+     "printed": [
+      130,
+      131
+     ],
+     "pdf": [
+      147,
+      148
+     ]
+    },
+    "also": "2000 சதுர்யுகம் = one day (+night) of Brahmā (verse 40 gloss)"
+   },
+   "variants": [
+    {
+     "note": "T1, T2 and T3 disagree on the order of கைநொடி/மாத்திரை and on how many மாத்திரை make a வினாழிகை (288, 192, 360)."
+    }
+   ],
+   "notes": [
+    "Water clock (prose, pr 94/editor summary): a copper bowl of 10 பலம் with a hole bored by a 4-விரல் wire of 32 மா gold sinks in one நாழிகை."
+   ]
+  },
+  {
+   "systemId": "counting",
+   "nameTa": "தொகைப் பெயர்கள்",
+   "nameEn": "Collective counting units",
+   "fromBook": true,
+   "sourcePages": {
+    "printed": [
+     125,
+     126,
+     666
+    ],
+    "pdf": [
+     142,
+     143,
+     683
+    ]
+   },
+   "entries": [
+    {
+     "nameTa": "அணி",
+     "equals": "5 ஆனை"
+    },
+    {
+     "nameTa": "மொத்தம்",
+     "equals": "80 குதிரை"
+    },
+    {
+     "nameTa": "திறம்",
+     "equals": "80 ஆடு/எருமை/பசு"
+    },
+    {
+     "nameTa": "பொதி",
+     "equals": "6000 அச்சுவெல்லம் (digits damaged in print)"
+    },
+    {
+     "nameTa": "அவணம்",
+     "equals": "10,000 கொட்டைப்பாக்கு"
+    },
+    {
+     "nameTa": "அம்மணம்",
+     "equals": "20,000 கொட்டைப்பாக்கு (also appendix)"
+    },
+    {
+     "nameTa": "அலகு",
+     "equals": "1,00,000 பாக்கு (pr 125 and appendix)"
+    },
+    {
+     "nameTa": "கலசம்",
+     "equals": "1,000 பாக்கு (appendix)"
+    },
+    {
+     "nameTa": "சட்டை",
+     "equals": "310 தேங்காய் (variant reading noted)"
+    },
+    {
+     "nameTa": "சாம்பு",
+     "equals": "8 சேலை (appendix)"
+    },
+    {
+     "nameTa": "கோடி (cloth)",
+     "equals": "20 சாம்பு; also 20 புடவை (appendix)"
+    },
+    {
+     "nameTa": "புடவை",
+     "equals": "18 முழம் (appendix)"
+    },
+    {
+     "nameTa": "கரசை",
+     "equals": "400 மரக்கால் = 9,256 ராத்தல் (appendix)"
+    }
+   ]
+  }
+ ],
+ "placeValueNotes": {
+  "summary": [
+   "Traditional Tamil numerals are not positional. There are signs for 1–9 and separate signs for 10 (௰), 100 (௱) and 1000 (௲); there is no zero.",
+   "A number is written as a spoken-style sum read left to right, largest part first: a digit written before ௰, ௱ or ௲ multiplies it, and a digit written after it is added. So 2225 is ௨௲ ௨௱ ௨௰ ௫ ('two-thousand two-hundred two-ten five').",
+   "A multiplier sign multiplies the whole group written before it since the last bigger sign: ௨௰௪௲ is (20+4)×1000 = 24,000, and ௰௧௱௲ is 11×100×1000 = 11 lakh. நூறாயிரம் (lakh) is simply ௱௲; there are no signs for கோடி or above, so those are written as words mixed with numerals (e.g. 429 கோடி 49 லட்சத்து 67296).",
+   "1 is usually not written before ௰/௱/௲ (௰ alone = 10, ௱௧ = 101). Late manuscripts drift toward positional writing (௨௪௧ for 241, ௧௧ for 11) and printed editions added a zero (௧0 for 10), which the editor considers a departure from the original system.",
+   "The text also classifies 24 'places' (தானம்) for reckoning: 12 whole-number places 1, 5, 10, 50, 100, 500, 1000, 10,000, 50,000, 1,00,000, 5,00,000, 10,00,000 (நீர்வாய்த் தானம்); 5 fraction places 1/320, 1/160, 1/80, 1/20, 1/4 (நிலவாய்த் தானம்); and 7 capacity places செவிடு, ஆழாக்கு, உழக்கு, நாழி, மரக்கால், 4 மரக்கால், கலம் (நெல்வாய்த் தானம்) (pr 151-152)."
+  ],
+  "workedExamples": [
+   {
+    "tamil": "௨௲௨௱௨௰௫",
+    "value": 2225,
+    "fromBook": true,
+    "page": "pr 24",
+    "note": "2×1000 + 2×100 + 2×10 + 5: seven signs where Hindu-Arabic uses four digits."
+   },
+   {
+    "tamil": "௰௧௱௲௨௰௨௲௨௱௨௰௫",
+    "value": 1122225,
+    "fromBook": true,
+    "page": "pr 24",
+    "note": "11,22,225 = (10+1)×100×1000 + (2×10+2)×1000 + 225. The book prints the 6th sign as ௱ (misprint for ௰) and uses கூ for ௲."
+   },
+   {
+    "tamil": "௨௱௪௰௧",
+    "value": 241,
+    "fromBook": true,
+    "page": "pr 38",
+    "note": "old style '200, 40, 1'; late manuscripts write ௨௪௧ positionally."
+   },
+   {
+    "tamil": "௨௲௪௱௪௰௧",
+    "value": 2441,
+    "fromBook": true,
+    "page": "pr 38",
+    "note": "'2000, 400, 40, 1'"
+   },
+   {
+    "tamil": "௨௰௪௲௪௱௪௰௧",
+    "value": 24441,
+    "fromBook": true,
+    "page": "pr 38",
+    "note": "'20, 4, 000, 400, 40, 1': the thousand-sign multiplies the whole group 24 before it."
+   },
+   {
+    "tamil": "௨௱௪௰௪௲௪௱௪௰௧",
+    "value": 244441,
+    "fromBook": true,
+    "page": "pr 38",
+    "note": "'200, 40, 4000, 400, 40, 1': ௲ multiplies 244."
+   },
+   {
+    "tamil": "௨௲௫௱௰௫",
+    "value": 2515,
+    "fromBook": true,
+    "page": "pr 39",
+    "note": "one of three writings of 2515 the book lists (2000, 500, 10, 5); note ௰ alone means 10."
+   },
+   {
+    "tamil": "௱௧",
+    "value": 101,
+    "fromBook": true,
+    "page": "pr 23"
+   },
+   {
+    "tamil": "௨௱௨",
+    "value": 202,
+    "fromBook": true,
+    "page": "pr 23"
+   },
+   {
+    "tamil": "௲௯௱௯௰௮",
+    "value": 1998,
+    "fromBook": false,
+    "note": "constructed example (not in the book)"
+   },
+   {
+    "tamil": "௨௲௫௱௬௰",
+    "value": 2560,
+    "fromBook": false,
+    "note": "constructed example (not in the book)"
+   }
+  ],
+  "largeNumberExamples": [
+   {
+    "value": "4294967296 (2^32)",
+    "asWritten": "429 கோடி 49 லட்சத்து 67296",
+    "page": "pr 150",
+    "check": "OK"
+   },
+   {
+    "value": "18446744073709551616 (2^64)",
+    "asWritten": "184477 மகாகோடி 42370 கோடியும் 95 லட்சமும் 50616 (as printed)",
+    "page": "pr 151",
+    "check": "MISMATCH: exact value is 184467 மகாகோடி 4407370 கோடி 95 லட்சம் 51616"
+   }
+  ],
+  "sourcePages": {
+   "printed": [
+    23,
+    24,
+    25,
+    37,
+    38,
+    39,
+    150,
+    151,
+    152
+   ],
+   "pdf": [
+    40,
+    41,
+    42,
+    54,
+    55,
+    56,
+    167,
+    168,
+    169
+   ]
+  }
+ },
+ "consistencyChecks": {
+  "total": 149,
+  "ok": 139,
+  "mismatches": 10,
+  "all": [
+   {
+    "check": "மேல்வாய் chain (v14): முந்திரி per ஒன்று",
+    "computed": "320",
+    "bookStates": "320",
+    "result": "OK",
+    "pages": "pr 122"
+   },
+   {
+    "check": "v15 prose gloss (skips மா): முந்திரி per ஒன்று",
+    "computed": "64",
+    "bookStates": "320",
+    "result": "MISMATCH",
+    "pages": "pr 122",
+    "note": "the gloss omits the 'மா ×5' step that the verse states"
+   },
+   {
+    "check": "v14 chain value of அரைக்காணி",
+    "computed": "1/160",
+    "bookStates": "1/160",
+    "result": "OK",
+    "pages": "pr 41, 122"
+   },
+   {
+    "check": "v14 chain value of காணி",
+    "computed": "1/80",
+    "bookStates": "1/80",
+    "result": "OK",
+    "pages": "pr 41, 122"
+   },
+   {
+    "check": "v14 chain value of மா",
+    "computed": "1/20",
+    "bookStates": "1/20",
+    "result": "OK",
+    "pages": "pr 41, 122"
+   },
+   {
+    "check": "v14 chain value of கால்",
+    "computed": "1/4",
+    "bookStates": "1/4",
+    "result": "OK",
+    "pages": "pr 41, 122"
+   },
+   {
+    "check": "K1: இம்மி per ஒன்று (10½×320×320)",
+    "computed": "1075200",
+    "bookStates": "1075200",
+    "result": "OK",
+    "pages": "pr 121-122",
+    "note": "book does not print this total; compared with the commonly cited 1/1075200"
+   },
+   {
+    "check": "7/8 = 3/4 + 1/8",
+    "computed": "7/8",
+    "bookStates": "7/8",
+    "result": "OK",
+    "pages": "pr 41"
+   },
+   {
+    "check": "24/25 = 3/4+1/5+1/160+1/320+கீழ்1/5",
+    "computed": "24/25",
+    "bookStates": "24/25",
+    "result": "OK",
+    "pages": "pr 41"
+   },
+   {
+    "check": "length: சாண் has 12 விரல் (pr 169)",
+    "computed": "12",
+    "bookStates": "12",
+    "result": "OK",
+    "pages": "pr 169"
+   },
+   {
+    "check": "length: பெருங்கோல் = 16 சாண் (verse 44 'எண்ணிரண்டு' reading; land section uses 16-சாண் கோல்)",
+    "computed": "16",
+    "bookStates": "16",
+    "result": "OK",
+    "pages": "pr 133, 139",
+    "note": "consistent with gloss முழம் 2 → சிறுகோல், 4 → பெருங்கோல்"
+   },
+   {
+    "check": "verse 23: மஞ்சாடி as a fraction of கழஞ்சு",
+    "computed": "1/20",
+    "bookStates": "1/20",
+    "result": "OK",
+    "pages": "pr 126, 270",
+    "note": "verse 23 equates மஞ்சாடி=மா, குன்றி=அரைமா, பிளவு=காணி of a கழஞ்சு (interpretation)"
+   },
+   {
+    "check": "verse 23: குன்றி as a fraction of கழஞ்சு",
+    "computed": "1/40",
+    "bookStates": "1/40",
+    "result": "OK",
+    "pages": "pr 126, 270",
+    "note": "verse 23 equates மஞ்சாடி=மா, குன்றி=அரைமா, பிளவு=காணி of a கழஞ்சு (interpretation)"
+   },
+   {
+    "check": "verse 23: பிளவு as a fraction of கழஞ்சு",
+    "computed": "1/80",
+    "bookStates": "1/80",
+    "result": "OK",
+    "pages": "pr 126, 270",
+    "note": "verse 23 equates மஞ்சாடி=மா, குன்றி=அரைமா, பிளவு=காணி of a கழஞ்சு (interpretation)"
+   },
+   {
+    "check": "verse 23: single grain as fraction of கழஞ்சு = அரைக்காணி",
+    "computed": "1/160",
+    "bookStates": "1/160",
+    "result": "OK",
+    "pages": "pr 126"
+   },
+   {
+    "check": "commercial chain சேர் vs book's பலம் table",
+    "computed": "8",
+    "bookStates": "8",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "commercial chain வீசை vs book's பலம் table",
+    "computed": "40",
+    "bookStates": "40",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "commercial chain மணங்கு vs book's பலம் table",
+    "computed": "320",
+    "bookStates": "320",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "commercial chain பொதி vs book's பலம் table",
+    "computed": "3200",
+    "bookStates": "3200",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "commercial chain பாரம் vs book's பலம் table",
+    "computed": "6400",
+    "bookStates": "6400",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "appendix: 1 சேர் in வீசை",
+    "computed": "1/5",
+    "bookStates": "1/5",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "appendix: 1 தூக்கு in வீசை",
+    "computed": "5/4",
+    "bookStates": "5/4",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "appendix: 1 தடை in வீசை",
+    "computed": "2",
+    "bookStates": "2",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "appendix: 1 இடை in வீசை",
+    "computed": "5/2",
+    "bookStates": "5/2",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "appendix: 1 படி in வீசை",
+    "computed": "5/2",
+    "bookStates": "5/2",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "appendix: 1 துலாம் in வீசை",
+    "computed": "5",
+    "bookStates": "5",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "appendix: 1 மணங்கு in வீசை",
+    "computed": "8",
+    "bookStates": "8",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "appendix: 1 பத்திடை in வீசை",
+    "computed": "25",
+    "bookStates": "25",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "appendix: 1 பொதி in வீசை",
+    "computed": "80",
+    "bookStates": "80",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "appendix: 1 பாரம் in வீசை",
+    "computed": "160",
+    "bookStates": "160",
+    "result": "OK",
+    "pages": "pr 663"
+   },
+   {
+    "check": "appendix: 1 வீசை in தூக்கு",
+    "computed": "4/5",
+    "bookStates": "4/5",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 தடை in தூக்கு",
+    "computed": "8/5",
+    "bookStates": "8/5",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 இடை in தூக்கு",
+    "computed": "2",
+    "bookStates": "2",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 படி in தூக்கு",
+    "computed": "2",
+    "bookStates": "2",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 துலாம் in தூக்கு",
+    "computed": "4",
+    "bookStates": "4",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 மணங்கு in தூக்கு",
+    "computed": "32/5",
+    "bookStates": "32/5",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 பத்திடை in தூக்கு",
+    "computed": "20",
+    "bookStates": "20",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 பொதி in தூக்கு",
+    "computed": "64",
+    "bookStates": "64",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 பாரம் in தூக்கு",
+    "computed": "128",
+    "bookStates": "128",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 இடை in படி",
+    "computed": "1",
+    "bookStates": "1",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 தூக்கு in படி",
+    "computed": "1/2",
+    "bookStates": "1/2",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 துலாம் in படி",
+    "computed": "2",
+    "bookStates": "2",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 மணங்கு in படி",
+    "computed": "16/5",
+    "bookStates": "16/5",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 பத்திடை in படி",
+    "computed": "10",
+    "bookStates": "10",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 பொதி in படி",
+    "computed": "32",
+    "bookStates": "32",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 பாரம் in படி",
+    "computed": "64",
+    "bookStates": "64",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 வீசை in துலாம்",
+    "computed": "1/5",
+    "bookStates": "1/5",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 தூக்கு in துலாம்",
+    "computed": "1/4",
+    "bookStates": "1/4",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 படி in துலாம்",
+    "computed": "1/2",
+    "bookStates": "1/2",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 இடை in துலாம்",
+    "computed": "1/2",
+    "bookStates": "1/2",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 மணங்கு in துலாம்",
+    "computed": "8/5",
+    "bookStates": "8/5",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 பத்திடை in துலாம்",
+    "computed": "5",
+    "bookStates": "5",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 பொதி in துலாம்",
+    "computed": "16",
+    "bookStates": "16",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 பாரம் in துலாம்",
+    "computed": "32",
+    "bookStates": "32",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 வீசை in மணங்கு",
+    "computed": "1/8",
+    "bookStates": "1/8",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 தூக்கு in மணங்கு",
+    "computed": "5/32",
+    "bookStates": "5/32",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 படி in மணங்கு",
+    "computed": "5/16",
+    "bookStates": "5/16",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 இடை in மணங்கு",
+    "computed": "5/16",
+    "bookStates": "5/16",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 துலாம் in மணங்கு",
+    "computed": "5/8",
+    "bookStates": "5/8",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 பத்திடை in மணங்கு",
+    "computed": "25/8",
+    "bookStates": "25/8",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 பொதி in மணங்கு",
+    "computed": "10",
+    "bookStates": "10",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 பாரம் in மணங்கு",
+    "computed": "20",
+    "bookStates": "20",
+    "result": "OK",
+    "pages": "pr 664"
+   },
+   {
+    "check": "appendix: 1 பாரம் in சேர்",
+    "computed": "800",
+    "bookStates": "800",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 பொதி in சேர்",
+    "computed": "400",
+    "bookStates": "400",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 பத்திடை in சேர்",
+    "computed": "125",
+    "bookStates": "125",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 மணங்கு in சேர்",
+    "computed": "40",
+    "bookStates": "40",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 துலாம் in சேர்",
+    "computed": "25",
+    "bookStates": "25",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 இடை in சேர்",
+    "computed": "25/2",
+    "bookStates": "25/2",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 படி in சேர்",
+    "computed": "25/2",
+    "bookStates": "25/2",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 வீசை in சேர்",
+    "computed": "5",
+    "bookStates": "5",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 தூக்கு in சேர்",
+    "computed": "25/4",
+    "bookStates": "25/4",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 ராத்தல் in சேர்",
+    "computed": "8/5",
+    "bookStates": "8/5",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 அந்தர் in ராத்தல்",
+    "computed": "112",
+    "bookStates": "225/2",
+    "result": "MISMATCH",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 பாரம் in ராத்தல்",
+    "computed": "500",
+    "bookStates": "500",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 பொதி in ராத்தல்",
+    "computed": "250",
+    "bookStates": "250",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 பத்திடை in ராத்தல்",
+    "computed": "625/8",
+    "bookStates": "225/8",
+    "result": "MISMATCH",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 மணங்கு in ராத்தல்",
+    "computed": "25",
+    "bookStates": "25",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 துலாம் in ராத்தல்",
+    "computed": "125/8",
+    "bookStates": "125/8",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 இடை in ராத்தல்",
+    "computed": "125/16",
+    "bookStates": "125/16",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 படி in ராத்தல்",
+    "computed": "125/16",
+    "bookStates": "125/16",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 தூக்கு in ராத்தல்",
+    "computed": "125/32",
+    "bookStates": "125/32",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 வீசை in ராத்தல்",
+    "computed": "25/8",
+    "bookStates": "25/8",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 சேர் in ராத்தல்",
+    "computed": "5/8",
+    "bookStates": "5/8",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 இடை in பாரம்",
+    "computed": "1/64",
+    "bookStates": "1/64",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 பொதி in பாரம்",
+    "computed": "1/2",
+    "bookStates": "1/2",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 படி in பாரம்",
+    "computed": "1/64",
+    "bookStates": "1/64",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 பத்திடை in பாரம்",
+    "computed": "5/32",
+    "bookStates": "5/32",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 தூக்கு in பாரம்",
+    "computed": "1/128",
+    "bookStates": "1/128",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 மணங்கு in பாரம்",
+    "computed": "1/20",
+    "bookStates": "1/20",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 வீசை in பாரம்",
+    "computed": "1/160",
+    "bookStates": "1/160",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 துலாம் in பாரம்",
+    "computed": "1/32",
+    "bookStates": "1/32",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: 1 பலம் in ராத்தல் (1/20+1/40+1/320)",
+    "computed": "5/64",
+    "bookStates": "5/64",
+    "result": "OK",
+    "pages": "pr 665"
+   },
+   {
+    "check": "appendix: கரசை = 400 மரக்கால் = 9256 ராத்தல் with மரக்கால் = 23⅛+1/80+1/320 ராத்தல்",
+    "computed": "37025/4",
+    "bookStates": "9256",
+    "result": "MISMATCH",
+    "pages": "pr 666",
+    "note": "book rounds 9256¼ to 9256"
+   },
+   {
+    "check": "capacity: கலம் in நாழி",
+    "computed": "96",
+    "bookStates": "96",
+    "result": "OK",
+    "pages": "pr 42; appendix pr 648-652"
+   },
+   {
+    "check": "capacity: கலம் in மரக்கால்",
+    "computed": "12",
+    "bookStates": "12",
+    "result": "OK",
+    "pages": "pr 650"
+   },
+   {
+    "check": "capacity: 1 கலம் = 13,82,400 grains of paddy (pr 151)",
+    "computed": "1382400",
+    "bookStates": "1382400",
+    "result": "OK",
+    "pages": "pr 151"
+   },
+   {
+    "check": "capacity micro (verse 54 footnote, MS 100): 9×8×5 grains = 1 செவிடு",
+    "computed": "360",
+    "bookStates": "360",
+    "result": "OK",
+    "pages": "pr 137-138"
+   },
+   {
+    "check": "appendix: 100 நாழி = 1 கலம் 0 மரக்கால் 4 நாழி",
+    "computed": "4000",
+    "bookStates": "4000",
+    "result": "OK",
+    "pages": "pr 648-649"
+   },
+   {
+    "check": "appendix: 200 நாழி = 2 கலம் 1 மரக்கால் 0 நாழி",
+    "computed": "8000",
+    "bookStates": "8000",
+    "result": "OK",
+    "pages": "pr 648-649"
+   },
+   {
+    "check": "appendix: 60 நாழி = 0 கலம் 7 மரக்கால் 4 நாழி",
+    "computed": "2400",
+    "bookStates": "2400",
+    "result": "OK",
+    "pages": "pr 648-649"
+   },
+   {
+    "check": "appendix: 70 நாழி = 0 கலம் 8 மரக்கால் 6 நாழி",
+    "computed": "2800",
+    "bookStates": "2800",
+    "result": "OK",
+    "pages": "pr 648-649"
+   },
+   {
+    "check": "appendix: 600 நாழி = 6 கலம் 3 மரக்கால் 0 நாழி",
+    "computed": "24000",
+    "bookStates": "24000",
+    "result": "OK",
+    "pages": "pr 648-649"
+   },
+   {
+    "check": "appendix: 700 நாழி = 7 கலம் 3 மரக்கால் 4 நாழி",
+    "computed": "28000",
+    "bookStates": "28000",
+    "result": "OK",
+    "pages": "pr 648-649"
+   },
+   {
+    "check": "appendix: 100 மரக்கால் = 8 கலம் 4 மரக்கால்",
+    "computed": "32000",
+    "bookStates": "32000",
+    "result": "OK",
+    "pages": "pr 650"
+   },
+   {
+    "check": "appendix: 20 மரக்கால் = 1 கலம் 8 மரக்கால்",
+    "computed": "6400",
+    "bookStates": "6400",
+    "result": "OK",
+    "pages": "pr 650"
+   },
+   {
+    "check": "appendix: 200 மரக்கால் = 16 கலம் 8 மரக்கால்",
+    "computed": "64000",
+    "bookStates": "64000",
+    "result": "OK",
+    "pages": "pr 650"
+   },
+   {
+    "check": "appendix: 10 தூணி = 3 கலம் 4 மரக்கால்",
+    "computed": "12800",
+    "bookStates": "12800",
+    "result": "OK",
+    "pages": "pr 651"
+   },
+   {
+    "check": "appendix: 100 தூணி = 33 கலம் 4 மரக்கால்",
+    "computed": "128000",
+    "bookStates": "128000",
+    "result": "OK",
+    "pages": "pr 651"
+   },
+   {
+    "check": "appendix: 20 தூணி = 6 கலம் 8 மரக்கால்",
+    "computed": "25600",
+    "bookStates": "25600",
+    "result": "OK",
+    "pages": "pr 651"
+   },
+   {
+    "check": "editor's metric table: செவிடு = 25 ml",
+    "computed": "25",
+    "bookStates": "25",
+    "result": "OK",
+    "pages": "pr 42"
+   },
+   {
+    "check": "editor's metric table: ஆழாக்கு = 125 ml",
+    "computed": "125",
+    "bookStates": "125",
+    "result": "OK",
+    "pages": "pr 42"
+   },
+   {
+    "check": "editor's metric table: உழக்கு = 250 ml",
+    "computed": "250",
+    "bookStates": "250",
+    "result": "OK",
+    "pages": "pr 42"
+   },
+   {
+    "check": "editor's metric table: உரி = 500 ml",
+    "computed": "500",
+    "bookStates": "500",
+    "result": "OK",
+    "pages": "pr 42"
+   },
+   {
+    "check": "editor's metric table: நாழி = 1000 ml",
+    "computed": "1000",
+    "bookStates": "1000",
+    "result": "OK",
+    "pages": "pr 42"
+   },
+   {
+    "check": "editor's metric table: குறுணி = 8000 ml",
+    "computed": "8000",
+    "bookStates": "8000",
+    "result": "OK",
+    "pages": "pr 42"
+   },
+   {
+    "check": "editor's metric table: தூணி = 32000 ml",
+    "computed": "32000",
+    "bookStates": "32000",
+    "result": "OK",
+    "pages": "pr 42"
+   },
+   {
+    "check": "editor's metric table: கலம் = 96000 ml",
+    "computed": "96000",
+    "bookStates": "96000",
+    "result": "OK",
+    "pages": "pr 42"
+   },
+   {
+    "check": "editor's metric table: மூவுழக்கு 750 ml = 3 உழக்கு",
+    "computed": "750",
+    "bookStates": "750",
+    "result": "OK",
+    "pages": "pr 42"
+   },
+   {
+    "check": "grain count: எள்ளு per செவிடு × 40 = per நாழி",
+    "computed": "115200",
+    "bookStates": "115200",
+    "result": "OK",
+    "pages": "pr 138, 140"
+   },
+   {
+    "check": "grain count: நெல் per செவிடு × 40 = per நாழி",
+    "computed": "14400",
+    "bookStates": "14400",
+    "result": "OK",
+    "pages": "pr 138, 140"
+   },
+   {
+    "check": "grain count: அரிசி per செவிடு × 40 = per நாழி",
+    "computed": "18000",
+    "bookStates": "18000",
+    "result": "OK",
+    "pages": "pr 138, 140"
+   },
+   {
+    "check": "grain count: பயறு per செவிடு × 40 = per நாழி",
+    "computed": "14400",
+    "bookStates": "14800",
+    "result": "MISMATCH",
+    "pages": "pr 138, 140",
+    "note": "per-செவிடு count 360 and per-நாழி count 14,800 disagree"
+   },
+   {
+    "check": "grain count: மிளகு per செவிடு × 40 = per நாழி",
+    "computed": "12800",
+    "bookStates": "2800",
+    "result": "MISMATCH",
+    "pages": "pr 138, 140",
+    "note": "verse 64 reads 'பன்னீராயிரத்து …' (12,800), so the gloss figure 2,800 is probably a misprint"
+   },
+   {
+    "check": "land: மா as fraction of வேலி = fraction மா (1/20)",
+    "computed": "1/20",
+    "bookStates": "1/20",
+    "result": "OK",
+    "pages": "pr 43"
+   },
+   {
+    "check": "land: குழி with a 20-அடி rod = 400 sq ft",
+    "computed": "400",
+    "bookStates": "400",
+    "result": "OK",
+    "pages": "pr 243, 248"
+   },
+   {
+    "check": "land: குழி with a 28-அடி rod = 784 sq ft",
+    "computed": "784",
+    "bookStates": "784",
+    "result": "OK",
+    "pages": "pr 243, 248"
+   },
+   {
+    "check": "time: நாள் = 60 நாழிகை",
+    "computed": "60",
+    "bookStates": "60",
+    "result": "OK",
+    "pages": "pr 130"
+   },
+   {
+    "check": "time: year = 360 நாள் (also stated by editor, pr 9)",
+    "computed": "360",
+    "bookStates": "360",
+    "result": "OK",
+    "pages": "pr 9, 130"
+   },
+   {
+    "check": "time: மாத்திரை per வினாழிகை, system T1 vs T3",
+    "computed": "288",
+    "bookStates": "360",
+    "result": "MISMATCH",
+    "pages": "pr 129, 130",
+    "note": "the three small-time systems disagree (T1 288, T2 192, T3 360)"
+   },
+   {
+    "check": "yuga: கிரேதா யுகம் = 216000 × 8",
+    "computed": "1728000",
+    "bookStates": "1728000",
+    "result": "OK",
+    "pages": "pr 130-131"
+   },
+   {
+    "check": "yuga: திரேதா யுகம் = 216000 × 6",
+    "computed": "1296000",
+    "bookStates": "1296000",
+    "result": "OK",
+    "pages": "pr 130-131"
+   },
+   {
+    "check": "yuga: துவாபர யுகம் = 216000 × 4",
+    "computed": "864000",
+    "bookStates": "864000",
+    "result": "OK",
+    "pages": "pr 130-131"
+   },
+   {
+    "check": "yuga: கலியுகம் = 216000 × 2",
+    "computed": "432000",
+    "bookStates": "432000",
+    "result": "OK",
+    "pages": "pr 130-131"
+   },
+   {
+    "check": "yuga: சதுர்யுகம் total",
+    "computed": "4320000",
+    "bookStates": "4320000",
+    "result": "OK",
+    "pages": "pr 131"
+   },
+   {
+    "check": "numeral parse ௨௲௨௱௨௰௫",
+    "computed": "2225",
+    "bookStates": "2225",
+    "result": "OK",
+    "pages": "pr 24"
+   },
+   {
+    "check": "numeral parse ௰௧௱௲௨௰௨௲௨௱௨௰௫",
+    "computed": "1122225",
+    "bookStates": "1122225",
+    "result": "OK",
+    "pages": "pr 24"
+   },
+   {
+    "check": "numeral parse ௨௱௪௰௧",
+    "computed": "241",
+    "bookStates": "241",
+    "result": "OK",
+    "pages": "pr 38"
+   },
+   {
+    "check": "numeral parse ௨௲௪௱௪௰௧",
+    "computed": "2441",
+    "bookStates": "2441",
+    "result": "OK",
+    "pages": "pr 38"
+   },
+   {
+    "check": "numeral parse ௨௰௪௲௪௱௪௰௧",
+    "computed": "24441",
+    "bookStates": "24441",
+    "result": "OK",
+    "pages": "pr 38"
+   },
+   {
+    "check": "numeral parse ௨௱௪௰௪௲௪௱௪௰௧",
+    "computed": "244441",
+    "bookStates": "244441",
+    "result": "OK",
+    "pages": "pr 38"
+   },
+   {
+    "check": "numeral parse ௨௲௫௱௰௫",
+    "computed": "2515",
+    "bookStates": "2515",
+    "result": "OK",
+    "pages": "pr 39"
+   },
+   {
+    "check": "numeral parse ௱௧",
+    "computed": "101",
+    "bookStates": "101",
+    "result": "OK",
+    "pages": "pr 23"
+   },
+   {
+    "check": "numeral parse ௨௱௨",
+    "computed": "202",
+    "bookStates": "202",
+    "result": "OK",
+    "pages": "pr 23"
+   },
+   {
+    "check": "numeral parse ௲௯௱௯௰௮",
+    "computed": "1998",
+    "bookStates": "1998",
+    "result": "OK",
+    "pages": "constructed"
+   },
+   {
+    "check": "numeral parse ௨௲௫௱௬௰",
+    "computed": "2560",
+    "bookStates": "2560",
+    "result": "OK",
+    "pages": "constructed"
+   },
+   {
+    "check": "2^32 = 429 கோடி 49 லட்சத்து 67296",
+    "computed": "4294967296",
+    "bookStates": "4294967296",
+    "result": "OK",
+    "pages": "pr 150"
+   },
+   {
+    "check": "2^64 as printed: 184477 மகாகோடி 42370 கோடி 95 லட்சம் 50616",
+    "computed": "18446744073709551616",
+    "bookStates": "18447700423709550616",
+    "result": "MISMATCH",
+    "pages": "pr 151",
+    "note": "exact 2^64 = 184467 மகாகோடி 4407370 கோடி 95 லட்சம் 51616; the printed figure differs"
+   },
+   {
+    "check": "2^64 grains in கலம் (book: 13 லட்சத்து 62,400 கோடி 88 லட்சத்து 95610 கலம் …)",
+    "computed": "13343998895912",
+    "bookStates": "13624008895610",
+    "result": "MISMATCH",
+    "pages": "pr 151",
+    "note": "exact quotient of 2^64 by 13,82,400 grains per கலம்; the printed figure does not match (it also does not follow from the printed 2^64)"
+   },
+   {
+    "check": "பாரம் in பலம்: verses (20 துலாம் × 200) vs appendix (6400)",
+    "computed": "4000",
+    "bookStates": "6400",
+    "result": "MISMATCH",
+    "pages": "pr 127; pr 663",
+    "note": "two different பாரம் traditions"
+   }
+  ]
+ }
+}
