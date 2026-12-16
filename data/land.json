@@ -1,0 +1,1643 @@
+{
+ "chapter": "பொருள் பாகுபாடு — அ. நிலம்",
+ "source": "கணக்கதிகாரம் (காரி நாயனார்), சரசுவதி மகால் நூலகப் பதிப்பு 1998; printed pages 170–248 (PDF = printed + 17)",
+ "units": [
+  {
+   "nameTa": "நெல்",
+   "kind": "length",
+   "previous": "எள்",
+   "perPrevious": 8,
+   "note": "நுண்ணளவுச் சங்கிலி: அணு → கதிரெழுதுகள் → பஞ்சித்துகள் → மயிர்முனை → நுண்மணல் → வெண்சிறுகடுகு → எள் → நெல்; ஒவ்வொன்றும் முந்தையதன் 8 மடங்கு. Grain-of-paddy; end of an 8-fold chain starting from the atom (அணு).",
+   "sourcePage": 133,
+   "pdfPage": 150
+  },
+  {
+   "nameTa": "விரல்",
+   "kind": "length",
+   "previous": "நெல்",
+   "perPrevious": 8,
+   "note": "Finger-breadth. 8 நெல் = உத்தம விரல்.",
+   "variants": [
+    {
+     "value": 7,
+     "note": "மத்திம விரல் (7 நெல்)",
+     "sourcePage": 136
+    },
+    {
+     "value": 6,
+     "note": "அதம விரல் (6 நெல்)",
+     "sourcePage": 136
+    }
+   ],
+   "sourcePage": 133,
+   "pdfPage": 150
+  },
+  {
+   "nameTa": "சாண்",
+   "kind": "length",
+   "previous": "விரல்",
+   "perPrevious": 12,
+   "note": "Span = 12 விரல் (verse 45).",
+   "sourcePage": 133,
+   "pdfPage": 150
+  },
+  {
+   "nameTa": "முழம்",
+   "kind": "length",
+   "previous": "சாண்",
+   "perPrevious": 2,
+   "note": "Cubit = 2 சாண் = 24 விரல் (verse 44: 'இருசாண் முழமாகி').",
+   "variants": [
+    {
+     "value": "24 விரல்",
+     "note": "மனை (house) முழம்",
+     "sourcePage": 136
+    },
+    {
+     "value": "25 விரல்",
+     "note": "கோயில் (temple) முழம்",
+     "sourcePage": 136
+    },
+    {
+     "value": "26 விரல்",
+     "note": "அமைச்சர் மனை / பெருங்கோயில் முழம் (verses 52-53 differ)",
+     "sourcePage": 137
+    },
+    {
+     "value": "27 விரல்",
+     "note": "அரசர் மனை / வழி, மடம் (verses 52-53 differ)",
+     "sourcePage": 137
+    }
+   ],
+   "sourcePage": 133,
+   "pdfPage": 150
+  },
+  {
+   "nameTa": "சிறுகோல்",
+   "kind": "length",
+   "previous": "முழம்",
+   "perPrevious": 2,
+   "note": "Small rod = 2 முழம் = 4 சாண் (prose under verse 45). Verse 104 (p.170): small rod is 'half of half' (¼) of the first rod; its old commentary: a man is 8 சாண் tall, the rod is 4 சாண். Verse 105: a rod of 'முழமும் சாணும் பிடியும்' (cubit + span + fist). Used for சிறுகுழி.",
+   "variants": [
+    {
+     "value": "12 முழம்",
+     "note": "நூல் எண் 1938 (footnote 45, p.133)",
+     "sourcePage": 133
+    },
+    {
+     "value": "முழம் + சாண் + பிடி",
+     "note": "verse 105",
+     "sourcePage": 170
+    }
+   ],
+   "sourcePage": 133,
+   "pdfPage": 150
+  },
+  {
+   "nameTa": "பெருங்கோல் (முதற்கோல் / செங்கோல்)",
+   "kind": "length",
+   "previous": "சிறுகோல்",
+   "perPrevious": 4,
+   "note": "Great rod = 4 சிறுகோல் = 16 சாண்; called the 'golden rod with which the Chola measured the world'. Verse 44 apparently makes the small rod a quarter ('செங்கோலிற் காலாய்') of the great rod.",
+   "sourcePage": 133,
+   "pdfPage": 150
+  },
+  {
+   "nameTa": "அடிக்கோல்",
+   "kind": "length",
+   "previous": null,
+   "perPrevious": null,
+   "note": "In the worked problems a rod is named by its length in அடி (feet): 12, 16, 18, 20, 24, 25, 28, 30, 36, 40, 44, 48, 80, 96 அடிக்கோல். The prologue fixes the மா with the 12-அடிக்கோல். The book gives no அடி–சாண் relation.",
+   "sourcePage": 175,
+   "pdfPage": 192
+  },
+  {
+   "nameTa": "கூப்பிடு",
+   "kind": "length",
+   "previous": "கோல்",
+   "perPrevious": 500,
+   "note": "'Call-distance' = 500 கோல்.",
+   "sourcePage": 133,
+   "pdfPage": 150
+  },
+  {
+   "nameTa": "காதம்",
+   "kind": "length",
+   "previous": "கூப்பிடு",
+   "perPrevious": 4,
+   "note": "",
+   "sourcePage": 133,
+   "pdfPage": 150
+  },
+  {
+   "nameTa": "யோசனை",
+   "kind": "length",
+   "previous": "காதம்",
+   "perPrevious": 4,
+   "note": "",
+   "sourcePage": 133,
+   "pdfPage": 150
+  },
+  {
+   "nameTa": "குழி",
+   "kind": "area",
+   "previous": "கோல்",
+   "perPrevious": null,
+   "note": "One square rod (கோலுக்குக் கோல்) of whatever rod was used; the பெருங்குழி appendix tabulates n × n for whole rods, the சிறுகுழி appendix squares of fractions.",
+   "sourcePage": 170,
+   "pdfPage": 187
+  },
+  {
+   "nameTa": "சிறுகுழி",
+   "kind": "area",
+   "previous": "குழி",
+   "perPrevious": null,
+   "note": "Small-rod kuzhi. கணக்கு 1 & 6 (pp.170-175): small-rod squares × ¾ ('மட்டு') × 1/16 (மாகாணி) = standard kuzhi, i.e. 1 small square = 3/64 kuzhi. கணக்கு 48 (p.219): square feet ÷ 16 = kuzhi (a 4-அடி rod).",
+   "variants": [
+    {
+     "value": "3/64 குழி",
+     "note": "கணக்கு 1, 6",
+     "sourcePage": 170
+    },
+    {
+     "value": "16 சதுர அடி",
+     "note": "கணக்கு 48 (verse 135)",
+     "sourcePage": 219
+    }
+   ],
+   "sourcePage": 170,
+   "pdfPage": 187
+  },
+  {
+   "nameTa": "மா",
+   "kind": "area",
+   "previous": "குழி",
+   "perPrevious": 100,
+   "note": "Prologue: '12 அடிக்கோலால் 100 கொண்டது ஒரு மா நிலம்'. Also 1/20 of a வேலி (மா is the fraction 1/20).",
+   "variants": [
+    {
+     "value": 80,
+     "note": "'எண்பது குழி கொண்டது மா நிலமாக' (prologue)",
+     "sourcePage": 117
+    },
+    {
+     "value": 256,
+     "note": "implied by கணக்கு 31 (kuzhi × 1/16 × 1/320 = land fraction, so 1 வேலி = 5120 குழி)",
+     "sourcePage": 194
+    }
+   ],
+   "sourcePage": 117,
+   "pdfPage": 134
+  },
+  {
+   "nameTa": "வேலி",
+   "kind": "area",
+   "previous": "மா",
+   "perPrevious": 20,
+   "note": "Land fractions are fractions of a வேலி: மா = 1/20, காணி = 1/80, முந்திரி = 1/320 (used throughout the tax problems pp.201-221). With the 12-ft rod: 1 வேலி = 2000 குழி = 288,000 sq ft ≈ 6.61 acres.",
+   "sourcePage": 117,
+   "pdfPage": 134
+  },
+  {
+   "nameTa": "காணி",
+   "kind": "area",
+   "previous": "மா",
+   "perPrevious": 0.25,
+   "note": "1/80 வேலி = ¼ மா.",
+   "sourcePage": 213,
+   "pdfPage": 230
+  },
+  {
+   "nameTa": "முந்திரி",
+   "kind": "area",
+   "previous": "காணி",
+   "perPrevious": 0.25,
+   "note": "1/320 வேலி = ¼ காணி. கணக்கு 49 (verse 138, p.220) says obscurely 'குழி 1/320 வேலி' when a காதம் is taken as unit.",
+   "sourcePage": 213,
+   "pdfPage": 230
+  }
+ ],
+ "methods": [
+  {
+   "id": "rectangle_naarchathuram",
+   "titleTa": "நாற்சதுர (செவ்வக) நிலம்",
+   "titleEn": "Rectangular field",
+   "shape": "rectangle",
+   "source": {
+    "printedPage": 171,
+    "pdfPage": 188,
+    "verseNo": 107,
+    "problemNo": 2
+   },
+   "verse": "நன்றாக நாற்சதுரம் ஆனக்கால் நாற்பாற்கும்\nஒன்றாக வேறொன்று கையையுமே — குன்றாமல்\nமுற்கையு மொன்றே மதித்திட்ட கையதனைப்\nபிற்கையால் ஏந்திப் பெருக்கு.",
+   "verseConfidence": "high",
+   "meaningTa": "நான்கு மூலைகளும் நேராக அமைந்த நாற்சதுர நிலத்தில், ஒரு பக்கக் கையையும் அதை ஒட்டிய மற்றொரு பக்கக் கையையும் தவறாமல் அளந்து, ஒன்றை மற்றொன்றால் பெருக்கினால் கிடைப்பதே குழி எண்ணிக்கை.",
+   "meaningEn": "When a field is truly four-square, measure one side and the neighbouring side in rods and multiply one by the other; the product is the area in kuzhi.",
+   "inputs": [
+    {
+     "key": "a",
+     "labelTa": "கீழ்கை / மேல்கை",
+     "labelEn": "East / west side",
+     "unitTa": "கோல்",
+     "default": 10
+    },
+    {
+     "key": "b",
+     "labelTa": "தென்கை / வடகை",
+     "labelEn": "South / north side",
+     "unitTa": "கோல்",
+     "default": 15
+    }
+   ],
+   "formula": "a*b",
+   "modernFormula": null,
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "a": 10,
+     "b": 15
+    },
+    "result": 150,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "கீழ்கை நீளம் 10 கோல் (மேல்கையும் அதே அளவு).",
+    "தென்கை நீளம் 15 கோல் (வடகையும் அதே அளவு).",
+    "15-ஐ 10 + 5 எனப் பிரித்துப் பெருக்கவும்: 10 × 10 = 100, 10 × 5 = 50.",
+    "கூட்டவும்: 100 + 50 = 150 குழி."
+   ],
+   "modernNoteTa": "இது இன்று நாம் பயன்படுத்தும் 'நீளம் × அகலம்' சூத்திரமே. செவ்வக நிலத்துக்கு முழுச் சரி; எடுத்துக்காட்டில் பிழை 0%.",
+   "notes": "Example கணக்கு 2: கீழ்கை/மேல்கை 10, தென்கை/வடகை 15 → 150 (book). Another rectangle (12 × 14 = 168) appears on p.172 as 'இதுவுமது' under verse 108.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "none",
+    "arbitrated": false
+   },
+   "reviewNotes": "Verse 107 compared with the page image: identical apart from the dash style (print has a short hyphen before 'குன்றாமல்', stored text an em dash). Heading in the book: 'நிலம் நாற்சதுரம்', கணக்கு (2). Printed example: 'கீழ்கைகோல், மேல்கைகோல் 10. தென்கைகோல், வடகைகோல் 15 ... ஆக 150 குழி' - inputs, labels, defaults, result and the step split 10x10 + 10x5 all agree. The first reader's note about the second rectangle (12 x 14 = 168 under verse 108 on p.172) is confirmed. modernFormula null is right because the rule is already exact for a true rectangle (assumption: all four corners are right angles). Optional polish only: in modernNoteTa 'செவ்வக நிலத்துக்கு முழுச் சரி' would read more naturally as 'செவ்வக நிலத்துக்கு இது முற்றிலும் சரியானது'. || CHECKS: node on the stored formula a*b. (a=10, b=15) -> 150 (book கணக்கு 2, p.171: 10-10-100, 10-5-50, total 150; repeated in the editor's restatement at the top of p.172). (14, 12) -> 168 (book 'இதுவுமது' on p.172: தென்கை/வடகை 12, மேல்கை/கீழ்கை 14 -> 100 + 40 + 20 + 8 = 168). Own inputs: 7.5 x 4 -> 30; 23 x 31 -> 713. Exact modern area of a rectangle = length x breadth, identical to the rule, so no separate modernFormula is needed. No per-output formulas."
+  },
+  {
+   "id": "square_perunkuzhi",
+   "titleTa": "சதுர நிலம் — பெருங்குழி வாய்பாடு",
+   "titleEn": "Square field (the Perunkuzhi square table)",
+   "shape": "square",
+   "source": {
+    "printedPage": 667,
+    "pdfPage": 684,
+    "verseNo": null,
+    "problemNo": null,
+    "section": "பின்னிணைப்பு 6 — பெருங்குழி"
+   },
+   "verse": null,
+   "verseConfidence": "low",
+   "meaningTa": "நான்கு கையும் சமமான சதுர நிலத்துக்கு, ஒரு கையின் கோல் எண்ணிக்கையை அதனாலேயே பெருக்கினால் குழி கிடைக்கும். நூலின் பின்னிணைப்பில் உள்ள 'பெருங்குழி' வாய்பாடு இந்தப் பெருக்கல்களை எண் வாரியாகத் தருகிறது; பெரிய எண்களைப் பத்துகளாகவும் ஒன்றுகளாகவும் பிரித்துப் பெருக்குகிறது.",
+   "meaningEn": "For a square field multiply the side (in rods) by itself. The book's 'Perunkuzhi' appendix tabulates these squares, working larger numbers by splitting them into tens and units.",
+   "inputs": [
+    {
+     "key": "s",
+     "labelTa": "ஒரு கையின் நீளம்",
+     "labelEn": "Side",
+     "unitTa": "கோல்",
+     "default": 12
+    }
+   ],
+   "formula": "s*s",
+   "modernFormula": null,
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "s": 12
+    },
+    "result": 144,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "கை 12 கோல் → 10 + 2 எனப் பிரிக்கவும்.",
+    "10 × 10 = 100.",
+    "10 × 2 = 20 → 120.",
+    "மீண்டும் 10 × 2 = 20 → 140.",
+    "2 × 2 = 4 → 144 குழி."
+   ],
+   "modernNoteTa": "இது 'பக்கம் × பக்கம்' என்ற இன்றைய சூத்திரமே; பிழை 0%.",
+   "notes": "The appendix opens with an invocation (காப்பு) and has no rule verse, so verse is null. Table entry '12-க்கு 12 குழி': 100, +20 = 120, +20 = 140, +4 = 144. A companion 'சிறுகுழி' table (printed p.670) squares fractions, e.g. ¼ × ¼ = 1/20 1/80 (= 1/16).",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "none",
+    "arbitrated": false
+   },
+   "reviewNotes": "Clean. modernFormula is null, consistent with the file's convention for rules that are already exact (rectangle_naarchathuram is also null); s*s is the exact area. The table itself never names கோல் or நிலம்; that reading comes from the land chapter (p.171: sides in கோல், product in குழி) and is sound. Optional additions to meaningTa: the table runs from 1 to 32, and the split is (a+b)² = a² + ab + ab + b². The notes field's சிறுகுழி example (1/4 x 1/4 = 1/20 + 1/80, p.670) is correct. || CHECKS: Read pdf 684 (printed 667, unnumbered appendix opening), 685-686 (pp.668-669, rest of the table up to 32, ending 'பெருங்குழி முற்றிற்று') and 687 (p.670, சிறுகுழி); also pdf 187-188 (pp.170-171) to confirm the book's கோல் x கோல் = குழி usage and 'கை' for a side. The appendix has only a காப்பு invocation and the table, no rule verse, so verse null is right. Table entry '12-க்கு 12 குழி': 10x10=100; 10x2=20=120; 10x2=20=140; 2x2=4=144, exactly the app's steps. node: s=12 -> 144. Other printed entries: 1 -> 1, 9 -> 81, 10 -> 100, 11 -> 121, 13 -> 169, 19 -> 361, 20 -> 400, 21 -> 441, 25 -> 625, 29 -> 841, 32 -> 1024; all match the print. Fractions against the சிறுகுழி table: 0.25 -> 0.0625 (print 1/20 + 1/80), 0.5 -> 0.25 (print 1/4), 0.75 -> 0.5625 (print 1/2 + 1/20 + 1/80). Exact modern area of a square of side s is s x s, so the error is 0%."
+  },
+  {
+   "id": "quadrilateral_average_sides",
+   "titleTa": "நான்கு கையும் சமமில்லாத நிலம் — எதிர்க்கை சராசரி முறை",
+   "titleEn": "Four unequal sides — averaging opposite sides",
+   "shape": "quadrilateral",
+   "source": {
+    "printedPage": 173,
+    "pdfPage": 190,
+    "verseNo": 109,
+    "problemNo": 4,
+    "examplePrintedPage": 172,
+    "examplePdfPage": 189,
+    "exampleProblemNo": 3
+   },
+   "verse": "கையொடு கையைத் தாக்கி கலந்திரு பிளவு செய்து\nநொய்யதோர் கையை வைத்து பெரியதோர் கையால் மாறில்\nபையர வல்குளாளே பாற்கடல் அதனில் தோன்றும்\nவெய்யவன் கதிர்கள் போல் விளங்கிடும் குழிகள் தானே.",
+   "verseConfidence": "high",
+   "meaningTa": "எதிரெதிரான இரண்டு கைகளைச் சேர்த்து இரண்டாகப் பிளக்கவும் (சராசரி). மற்ற இரண்டு எதிர்க்கைகளுக்கும் அப்படியே செய்யவும். சிறிய சராசரியைப் பெரிய சராசரியால் பெருக்கினால் குழிகள் கடலில் எழும் கதிரவனின் கதிர்கள் போல் தெளிவாகத் தோன்றும் என்கிறது பாடல்.",
+   "meaningEn": "Join each pair of opposite sides and split the sum in two (their average); multiply the smaller average by the larger. The kuzhi, says the verse, then appear as clearly as the rays of the sun rising from the sea.",
+   "inputs": [
+    {
+     "key": "a",
+     "labelTa": "தென்கை",
+     "labelEn": "South side",
+     "unitTa": "கோல்",
+     "default": 20
+    },
+    {
+     "key": "c",
+     "labelTa": "வடகை",
+     "labelEn": "North side (opposite a)",
+     "unitTa": "கோல்",
+     "default": 15
+    },
+    {
+     "key": "b",
+     "labelTa": "கீழ்கை",
+     "labelEn": "East side",
+     "unitTa": "கோல்",
+     "default": 10
+    },
+    {
+     "key": "d",
+     "labelTa": "மேல்கை",
+     "labelEn": "West side (opposite b)",
+     "unitTa": "கோல்",
+     "default": 8
+    }
+   ],
+   "formula": "((a+c)/2)*((b+d)/2)",
+   "modernFormula": "Math.sqrt(((b+c+d-a)/2)*((a+c+d-b)/2)*((a+b+d-c)/2)*((a+b+c-d)/2))",
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "a": 20,
+     "c": 15,
+     "b": 10,
+     "d": 8
+    },
+    "result": 157.5,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "தென்கை 20 + வடகை 15 = 35; பாதி 17½.",
+    "கீழ்கை 10 + மேல்கை 8 = 18; பாதி 9.",
+    "17½ × 9: 10 × 9 = 90, 7 × 9 = 63, ½ × 9 = 4½.",
+    "கூட்ட: 90 + 63 + 4½ = 157½ குழி."
+   ],
+   "modernNoteTa": "நான்கு பக்க நீளங்கள் மட்டும் தெரிந்தால் நிலத்தின் சரியான பரப்பு உறுதியாகாது — அதே பக்கங்களுடன் மூலைகளைச் சாய்த்து வெவ்வேறு வடிவங்கள் அமைக்கலாம். அப்பக்கங்களுக்குச் சாத்தியமான அதிகபட்சப் பரப்பு (நான்கு மூலையும் ஒரு வட்டத்தின் மேல் அமையும்போது — பிரம்மகுப்தர் சூத்திரம்) 151.05 குழி. ஆகவே 157½ என்பது குறைந்தது 4.3% அதிகம். இந்த முறை செவ்வகத்துக்கு மட்டுமே சரியாக வரும்; மற்ற எல்லா நாற்கரங்களுக்கும் உண்மையைவிட அதிகமாகவே காட்டும்.",
+   "notes": "Verse 109 = கணக்கு 4 (MS variant 'கூட்டி' for 'தாக்கி'; alternative last line 'அய்யவ னறியச் சொன்னேன் அங்கதி னடியே மாற'). Its own example (18, 20 / 10, 19, printed answer 247) is used in trapezium_one_end_narrow. The worked example here is கணக்கு 3 (p.172), printed under verse 108 whose wording actually describes the diagonal rule (see rhombus_diagonals). modernFormula = Brahmagupta's cyclic-quadrilateral area, the largest area possible for these four sides, so the real overestimate is at least the % shown. Verse 112 (சிறுகுழி) and verse 111 use the same averaging step.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "none",
+    "arbitrated": false
+   },
+   "reviewNotes": "Verse 109 compared with the page image: identical (the print ends 'தானே(1)' with footnote markers after 'தாக்கி' and 'தோன்றும்'; the stored text ends with a full stop). Footnote 106 variants confirmed ('கூட்டி' for 'தாக்கி'; alternative last line 'அய்யவ னறியச் சொன்னேன் அங்கதி னடியே மாற'). Worked example, labels (தென்கை 20, வடகை 15, கீழ்கை 10, மேல்கை 8), defaults and every step match கணக்கு 3 on p.172. Independent derivation: four side lengths alone do not fix the area; the largest possible area is Brahmagupta's sqrt((s-a)(s-b)(s-c)(s-d)), exact only when the four corners lie on one circle - the stored modernFormula is algebraically that expression, and modernNoteTa states this assumption honestly, so the 'at least 4.3% too much' wording is correct. The claim that the rule is exact only for rectangles and otherwise always too large is also correct: area <= (ab + cd)/2 and <= (bc + da)/2, hence area <= (a+c)(b+d)/4 with equality only when all four angles are right angles. Two things to be aware of, neither an error in this item: (1) the app's own caption for the modern value is 'இன்றைய துல்லியச் சூத்திரப்படி', which for this method is really an upper bound rather than the exact area (the modern note explains it); (2) the formula does not reproduce the printed 247 of verse 109's own example because that printed working is inconsistent (see checks; 247 fits east-west sides 10 and 16, suggesting 19 is a misreading of 16) - whoever checks trapezium_one_end_narrow, which uses that example, should look at this. Optional polish: meaningTa says 'கடலில்' where the verse has 'பாற்கடல்'; 'பாற்கடலில் தோன்றும் கதிரவனின் கதிர்கள் போல்' would be closer. || CHECKS: node on the stored formula ((a+c)/2)*((b+d)/2). (a=20, c=15, b=10, d=8) -> 157.5 (book கணக்கு 3, p.172, both versions: 35 -> 17½, 18 -> 9, 90 + 63 + 4½ = 157½). (12, 12, 14, 14) -> 168 (book 'இதுவுமது', p.172). (15, 15, 10, 10) -> 150 (p.171 rectangle). Verse 109's own example on p.173 (தெற்கு வடக்கு 18 and 20, கீழ்மேல் 10 and 19): formula -> 19 x 14.5 = 275.5, but the book prints 247. The print is internally inconsistent there: it states half of 29 = 14½, yet its partial products (10x10 = 100, 10x9 = 90, 10x2 = 20, 3x9 = 27) add to 237 and the stated 247 equals 19 x 13, which is what the formula gives for east-west sides 10 and 16 -> ((18+20)/2)*((10+16)/2) = 247. Own inputs: (30, 20, 12, 10) -> 275; (7, 9, 5, 6) -> 44. modernFormula (Brahmagupta): worked example -> 151.054 (by hand: s = 26.5, sqrt(6.5 x 11.5 x 16.5 x 18.5) = sqrt(22817.44) = 151.054); difference (157.5 - 151.054)/151.054 = 4.27%. Rectangles 12x14 -> 168 and 10x15 -> 150 (0% difference). (30, 20, 12, 10) -> 244.75; (7, 9, 5, 6) -> 43.18; impossible sides (100, 1, 1, 1) -> NaN (the app hides a non-finite value). No per-output formulas."
+  },
+  {
+   "id": "trapezium_one_end_narrow",
+   "titleTa": "ஒரு தலை குவிந்து ஒரு தலை விரிந்த நிலம்",
+   "titleEn": "Field narrow at one end and wide at the other (trapezium)",
+   "shape": "trapezium",
+   "source": {
+    "printedPage": 174,
+    "pdfPage": 191,
+    "verseNo": 111,
+    "problemNo": 5,
+    "examplePrintedPage": 173,
+    "examplePdfPage": 190,
+    "exampleProblemNo": 4
+   },
+   "verse": "நாற்சதிர மானநிலத்தை குழுக்கு நெடுக்காய்\nசதிரினா லேஅளந் திட்டுவரச் — சீருரைக்\nகூட்டியே மாறக் குழியால் தொகைநகை\nநாடியே நாட்டுங் கணக்கு.",
+   "verseConfidence": "high",
+   "meaningTa": "நாற்கர நிலத்தைக் குறுக்காகவும் நெடுக்காகவும் அளக்க வேண்டும். ஒரு தலை குவிந்து மறுதலை விரிந்த நிலத்தில், குறுக்கே இரண்டு தலைகளிலும் அளந்து கூட்டிப் பாதியாக்கவும்; நெடுக்கே இரண்டு பக்கங்களிலும் அளந்து கூட்டிப் பாதியாக்கவும்; இரண்டு பாதிகளையும் பெருக்கவும்.",
+   "meaningEn": "Measure the field across and along. Where one end narrows and the other widens, measure the width at both ends, add and halve; measure the length along both sides, add and halve; multiply the two halves.",
+   "inputs": [
+    {
+     "key": "a",
+     "labelTa": "விரிந்த தலையின் அகலம்",
+     "labelEn": "Width at the wide end",
+     "unitTa": "கோல்",
+     "default": 19
+    },
+    {
+     "key": "c",
+     "labelTa": "குவிந்த தலையின் அகலம்",
+     "labelEn": "Width at the narrow end",
+     "unitTa": "கோல்",
+     "default": 10
+    },
+    {
+     "key": "b",
+     "labelTa": "ஒரு பக்க நீளம்",
+     "labelEn": "Length along one side",
+     "unitTa": "கோல்",
+     "default": 18
+    },
+    {
+     "key": "d",
+     "labelTa": "மறு பக்க நீளம்",
+     "labelEn": "Length along the other side",
+     "unitTa": "கோல்",
+     "default": 20
+    }
+   ],
+   "formula": "((a+c)/2)*((b+d)/2)",
+   "modernFormula": "((a+c)/2)*Math.sqrt(b*b-Math.pow(((a-c)*(a-c)+b*b-d*d)/(2*(a-c)),2))",
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "a": 19,
+     "c": 10,
+     "b": 18,
+     "d": 20
+    },
+    "result": 275.5,
+    "fromBook": true,
+    "bookResult": 247
+   },
+   "stepsTa": [
+    "குறுக்கு அளவுகள்: 19 + 10 = 29; பாதி 14½.",
+    "நெடுக்கு அளவுகள்: 18 + 20 = 38; பாதி 19.",
+    "19 × 14½ = 275½ குழி.",
+    "நூலில் விடை 247 குழி என்று அச்சாகியுள்ளது. அங்குள்ள பெருக்கல் படிகள் (10×10 = 100, 10×9 = 90, 3×9 = 27 …) 19 × 13 = 247 என்ற கணக்கையே காட்டுகின்றன; ஆனால் 29-இன் பாதி 14½ என்பதால் விதிப்படி வருவது 275½. (சுவடியில் குறுக்கு அளவு 19 அல்ல, 16 ஆக இருந்திருக்கலாம்: 10 + 16 = 26, பாதி 13, 19 × 13 = 247.)"
+   ],
+   "modernNoteTa": "இரு தலைகளும் இணையாக இருந்தால் (சரிவகம்) சரியான பரப்பு = இரு தலை அகலங்களின் சராசரி × அவற்றுக்கு இடையிலான செங்குத்து உயரம். பக்கக் கைகள் சாய்வாக இருப்பதால் உயரத்தைவிட நீளம்; அவற்றின் சராசரியைப் பயன்படுத்துவதால் விடை சற்றுக் கூடுகிறது. எடுத்துக்காட்டில் உண்மைப் பரப்பு 260.97; பாரம்பரிய விடை 275½ — பிழை +5.6%.",
+   "notes": "Verse 111 has no printed number (it sits between 110 and 112; footnote 108); its old prose says to measure the width twice and the length twice, add and halve each, and combine. Example from கணக்கு 4 (verse 109, p.173): one end 'சூரி' (tapering); N-S measures 18 and 20, E-W 10 and 19. The book's partial products 10×10=100, 10×9=90, 10×2=20, 3×9=27 add to 237, and its printed total 247 equals 19 × 13 rather than 19 × 14½ = 275½; treated as a scribal/printing slip. modernFormula assumes a ∥ c and a ≠ c.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "minor",
+    "arbitrated": false
+   },
+   "reviewNotes": "(1) VERSE: the print (p.174, line 1) reads 'குழுக்கு' (ழு), not 'குறுக்கு'. Compared glyph-by-glyph with the two 'குறுக்கு' in the prose directly below and with 'பொழுது' on p.173: the verse glyph is ழு. It is an obvious misprint for குறுக்கு, but the JSON silently normalised it; by the project rule the verse should carry the print reading and the misprint be recorded in notes (correctedVerse gives the print reading; if the team prefers to show குறுக்கு, at least record it). Rest of the verse matches; it is unnumbered between 110 and 112 as the notes say. (2) EXAMPLE: first reader's claims verified (237 vs 247; 247 = 19 x 13). Inputs are as printed and result 275.5 is the rule applied to them, with bookResult 247 recorded, so I accept it, but note a stronger reading: three of the four partial products and the total are exactly 19 x 13, i.e. the half-width was 13, so the manuscript widths were almost certainly 10 and 16 (sum 26); Tamil ௬/௯ are easily confused and '10-2-20' is then a slip for '10-3-30'. Alternative example if wanted: a=16,c=10,b=18,d=20 -> 247 (matches the book's answer; exact trapezium area 229.95, +7.4%). (3) STEPS: step 4 says 'குறிப்பைப் பார்க்கவும்' but the notes field is never shown in the app (methods.js renders only stepsTa/modernNoteTa), so the reference dangles; replaced by a self-contained explanation. (4) The old prose literally says 'ரெண்டு பாதியுங் கூட்டிச் சொல்வது' (add), but the verse's 'மாற' and கணக்கு 4 show multiplication, so meaningTa's 'பெருக்கவும்' is right. modernNote wording 'சற்றுக் கூடுகிறது' holds for the example; for flat trapezia the excess can be large (14,6,5,5: +67%). || CHECKS: Read printed pp.173-175 (pdf 190-192) from the page images, verse word-by-word at native scan resolution. formula ((a+c)/2)*((b+d)/2): book கணக்கு 4 as printed (a=19,c=10,b=18,d=20) -> 275.5 (book prints 247); (16,10,18,20) -> 247; own inputs (14,6,5,5) -> 50, (10,4,10,8) -> 63. The formula follows the verse/prose step by step (halve sum of the two widths, halve sum of the two lengths, multiply). Book's partial products 100+90+20+27 = 237, printed total 247 = 19 x 13; 19 x 14.5 = 275.5. modernFormula (a parallel to c): example -> 260.969, traditional 275.5 is +5.57% (note says 260.97, +5.6%: correct). Verified modernFormula against trapezia built from coordinates: (a=19,c=10,offset 2,h=7) true 101.5 / formula 101.5; (25,7,offset -3,h=11) 176 / 176; (12,5,6.5,4) 34 / 34; right trapezium (10,4,10,8) -> 56; isosceles (14,6,5,5) -> 30; symmetric under swapping a,c and b,d. a=c or impossible side sets give NaN, which the app hides (methods.js only prints finite values)."
+  },
+  {
+   "id": "rhombus_diagonals",
+   "titleTa": "நான்கு கையும் ஒத்த கோண நிலம் — மூலைவிட்ட (கோணங்கோல்) முறை",
+   "titleEn": "Equal-sided skewed field (rhombus) — diagonal rule",
+   "shape": "rhombus",
+   "source": {
+    "printedPage": 172,
+    "pdfPage": 189,
+    "verseNo": 108,
+    "problemNo": 3,
+    "examplePrintedPage": 224,
+    "examplePdfPage": 241,
+    "exampleProblemNo": 53
+   },
+   "verse": "கைநான்கும் ஒத்து சதகோணம் உண்டாகில்\nகூட்டிப் பிளந்துமாறிச் சொல்லாதே — நடுவிரண்டு\nகோணமும் அளந்து ஒன்றோ டொன்றி\nபாதியை மாறிக் குழி.",
+   "verseConfidence": "medium",
+   "meaningTa": "நான்கு கைகளும் சமமாக இருந்தும் நிலம் சாய்ந்து கோணமாக இருந்தால், எதிர்க்கைகளைக் கூட்டிப் பிளந்து பெருக்கும் முறையைப் பயன்படுத்தக் கூடாது. நடுவே செல்லும் இரண்டு கோணங்கோல்களையும் (மூலைவிட்டங்கள்) அளந்து, ஒன்றின் பாதியை மற்றதால் பெருக்க வேண்டும்.",
+   "meaningEn": "If all four sides are equal but the field is skewed, do not add, halve and multiply the sides; measure the two corner-to-corner lines through the middle and multiply half of one by the other.",
+   "inputs": [
+    {
+     "key": "d1",
+     "labelTa": "ஒரு கோணங்கோல் (மூலைவிட்டம்)",
+     "labelEn": "One diagonal",
+     "unitTa": "கோல்",
+     "default": 30
+    },
+    {
+     "key": "d2",
+     "labelTa": "மற்ற கோணங்கோல்",
+     "labelEn": "Other diagonal",
+     "unitTa": "கோல்",
+     "default": 10
+    }
+   ],
+   "formula": "(d1/2)*d2",
+   "modernFormula": null,
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "d1": 30,
+     "d2": 10
+    },
+    "result": 150,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "எடுத்துக்காட்டு: நூல் பக். 224, கணக்கு 53.",
+    "ஒரு கோணங்கோல் 30 → பாதி 15.",
+    "மற்ற கோணங்கோல் 10.",
+    "15 × 10: 10 × 10 = 100, 5 × 10 = 50 → 150 குழி."
+   ],
+   "modernNoteTa": "மூலைவிட்டங்கள் செங்குத்தாக வெட்டிக்கொள்ளும் சாய்சதுரம், பட்டம் போன்ற வடிவங்களுக்கு இது இன்றைய 'd₁ × d₂ ÷ 2' சூத்திரமே; எடுத்துக்காட்டில் பிழை 0%. இதே சாய்சதுரத்துக்கு எதிர்க்கை சராசரி முறையைப் பயன்படுத்தினால் கை 15.81, பரப்பு 250 என வரும் (67% அதிகம்) — அதனால்தான் பாடல் அந்த முறையைத் தடுக்கிறது.",
+   "notes": "Verse 108 ('சதகோணம்' as printed). The manuscript example printed under verse 108 actually applies the averaging rule (used in quadrilateral_average_sides), so the verse/example pairing in the source is inconsistent; the verse wording is followed here. Worked example from கணக்கு 53 (p.224): one கோணங்கோல் 30, half 15, × other கோணங்கோல் 10 = 150 (its two-line verse is fragmentary). கணக்கு 51 (verse 151, p.223) reaches the same 150 from measures 10, 8, 12 (sum 30, half 15) × 10; its geometry is unclear. For a general quadrilateral the exact area is d₁·d₂·sin(θ)/2.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "minor",
+    "arbitrated": false
+   },
+   "reviewNotes": "Verse 108 compared with the page image: identical, including the odd 'சதகோணம்' (kept as printed; probably a misprint or manuscript slip, the item's notes already say so). First reader's claims verified: (1) the example printed under verse 108 is the averaging one (20 + 15 = 35, half 17½; 10 + 8 = 18, half 9; 157½), so the book's verse/example pairing really is inconsistent; (2) கணக்கு 53 on p.224 gives diagonal 30, half 15, x other diagonal 10 = 150 - the stored example, inputs and steps match it exactly; (3) கணக்கு 51 reaches 150 from 10, 8, 12. Reading of the verse: 'ஒன்றோ டொன்றி பாதியை மாறிக் குழி' is terse and could on its own be read as 'join the two, halve, multiply'; the adopted reading (half of one times the other) is the one the book itself works out in கணக்கு 53 and it is also the mathematically exact rule, so meaningTa is accepted. The fragment at verse 110 on p.173 ('பரவுகின்ற கோணத்தைப் பாதிய தாக்கி') points the same way. modernFormula null is right: for a rhombus the rule is exact (assumption: the two diagonals cross at right angles, true for every rhombus and kite). || CHECKS: node on the stored formula (d1/2)*d2. (30, 10) -> 150 (book கணக்கு 53, p.224, both the manuscript and the editor's version: 'ஒரு கோணங் கோல் 30. இதில் பாதி 15. இத்துடன் ஒரு கோணங்கோல் 10 ... 10-10-100, 10-5-50 ஆக 150'). Swapped (10, 30) -> 150. Own inputs: (24, 10) -> 120; (7, 9) -> 31.5. The formula follows the verse step by step: halve one diagonal, multiply by the other. Modern note numbers: side = sqrt(15² + 5²) = sqrt(250) = 15.811; averaging rule 15.811 x 15.811 = 250; (250 - 150)/150 = 66.7%, quoted as 67% - correct. Other book passages: கணக்கு 51 (p.223: 10 + 8 + 12 = 30, half 15, x 10 = 150) has three measures and is not this formula; the example printed directly under verse 108 on p.172 (20, 15, 10, 8 -> 157½) is an averaging example, not a diagonal one. Exact modern area with diagonals as inputs = d1*d2/2 for a rhombus (any quadrilateral with perpendicular diagonals), so no separate modernFormula is needed."
+  },
+  {
+   "id": "triangle_muchathiram",
+   "titleTa": "முச்சதிர (முக்கோண) நிலம்",
+   "titleEn": "Three-sided (triangular) field",
+   "shape": "triangle",
+   "source": {
+    "printedPage": 222,
+    "pdfPage": 239,
+    "verseNo": 150,
+    "problemNo": 50
+   },
+   "verse": "முச்சதிர மாகில் முறையால் இதையளந்து\nஅச்சதிரத் தில்பாதி ஆங்கறிந்து — வச்ச\nஒருவகையான் மாறி ஓதரிய மேனி\nதிருவினையாய் செவ்வனே குழி.",
+   "verseConfidence": "high",
+   "meaningTa": "முச்சதிர (முக்கோண) நிலத்தை முறைப்படி அளந்து, உச்சியில் சந்திக்கும் இரண்டு கைகளைக் கூட்டிப் பாதியாக்கவும்; மூன்றாவது கையான அடிக்கையையும் பாதியாக்கவும்; இரண்டு பாதிகளையும் பெருக்கினால் குழி கிடைக்கும்.",
+   "meaningEn": "Measure the triangle; add the two sides that meet at the apex and halve the sum; halve the third (base) side; multiply the two halves to get the kuzhi.",
+   "inputs": [
+    {
+     "key": "a",
+     "labelTa": "உச்சிக்குச் செல்லும் ஒரு கை (தென்கை)",
+     "labelEn": "Side to apex (south)",
+     "unitTa": "கோல்",
+     "default": 20
+    },
+    {
+     "key": "b",
+     "labelTa": "உச்சிக்குச் செல்லும் மறு கை (வடகை)",
+     "labelEn": "Other side to apex (north)",
+     "unitTa": "கோல்",
+     "default": 20
+    },
+    {
+     "key": "c",
+     "labelTa": "அடிக்கை (கீழ்கை)",
+     "labelEn": "Base (east side)",
+     "unitTa": "கோல்",
+     "default": 10
+    }
+   ],
+   "formula": "((a+b)/2)*(c/2)",
+   "modernFormula": "Math.sqrt(((a+b+c)/2)*((b+c-a)/2)*((a+c-b)/2)*((a+b-c)/2))",
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "a": 20,
+     "b": 20,
+     "c": 10
+    },
+    "result": 100,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "தென்கை 20 + வடகை 20 = 40; பாதி 20.",
+    "கீழ்கை 10; பாதி 5.",
+    "20 × 5 = 100 குழி."
+   ],
+   "modernNoteTa": "சரியான பரப்புக்கு ஹெரான் சூத்திரம் அல்லது 'அடி × உயரம் ÷ 2' வேண்டும். சாய்ந்த பக்கக் கைகள் உயரத்தைவிட நீளமாக இருப்பதால் பாரம்பரிய விடை எப்போதும் கூடுதலாக வரும். எடுத்துக்காட்டில் (20, 20, 10) உண்மைப் பரப்பு 96.82 — பிழை +3.3%. குட்டையான முக்கோணங்களில் பிழை பெரிது: கணக்கு 54 (10, 6, 8) → 32, உண்மை 24 (+33%); கணக்கு 55 (15, 12, 16) → 108, உண்மை 85.45 (+26%).",
+   "notes": "Verse 150, கணக்கு 50 (p.222). Further examples p.224-225: கணக்கு 54 pairs 10 & 6 ('குறுக்கு') and halves 8 ('நெடுக்கு') → 32; கணக்கு 55: (15+12)/2 × 16/2 = 108; கணக்கு 56: (10+10)/2 × 5 = 50 (the 5 is not halved — possibly already half of a base of 10). Which side is treated as the base changes the answer (for 6-8-10: 32, 27 or 35).",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "minor",
+    "arbitrated": false
+   },
+   "reviewNotes": "Calculator, verse, example, steps and every figure in modernNoteTa are correct (modernNoteOk true; correctedModernNoteTa is supplied only to receive the sentence moved out of meaningTa). கணக்கு 56 is the one book example the formula does not reproduce (book: (10+10)/2 x 5 = 50, the 5 not halved); the first reader's note on it is accurate, and since கணக்கு 50, 54 and 55 all halve the third side the formula is the right reading of the rule. UI remark outside the data: the triangle figure prints the short label 'கீழ்கை' (east side) along the bottom edge although the code comment says north is up; harmless, but a compass-minded reader may notice. || CHECKS: Read pp.222-225 (pdf 239-242). Verse 150 checked at native resolution: matches. formula ((a+b)/2)*(c/2): கணக்கு 50 (20,20,10) -> 100 (book 100); கணக்கு 54 (10,6,8) -> 32 (book 32); கணக்கு 55 (15,12,16) -> 108 (book 108); கணக்கு 56 (10,10,5) -> 25, but the book multiplies 10 by an unhalved 5 and prints 50 (formula gives 50 only with c=10). Own: (13,13,10) -> 65; (5,4,3) -> 6.75. modernFormula (Heron, exact for three sides, no assumption needed): (20,20,10) -> 96.825, traditional +3.28%; (10,6,8) -> 24, +33.3%; (15,12,16) -> 85.451, +26.4%; (13,13,10) -> 60; (5,4,3) -> 6. Base choice for 6-8-10 gives 32, 27 or 35 as the notes say. 'Always too large' proved: height onto c <= min(a,b) <= (a+b)/2, never equal for a real triangle."
+  },
+  {
+   "id": "arrow_field_ambu",
+   "titleTa": "அம்பு போன்ற நிலம்",
+   "titleEn": "Arrowhead-shaped field",
+   "shape": "triangle",
+   "source": {
+    "printedPage": 232,
+    "pdfPage": 249,
+    "verseNo": 166,
+    "problemNo": 68
+   },
+   "verse": "அம்பாகி நின்ற நிலங்கள் அளப்பதற்கு\nசெம்பாதி நீளம் செப்பியதால் — அம்பான\nதன்னாலே மாறத் தவள நகைமடவாய்\nஎன்னாளும் குன்றா திரு.",
+   "verseConfidence": "high",
+   "meaningTa": "அம்பின் தலை போன்ற (கூர்முனை கொண்ட) நிலத்துக்கு, அம்புத் தலையின் குறுக்கு அகலத்தில் சரிபாதியை எடுத்து, தலைக்கோட்டிலிருந்து முனை வரையிலான நேர் நீளத்தால் பெருக்கவும்.",
+   "meaningEn": "For a field shaped like an arrowhead, take exactly half the width of the head and multiply it by the straight length from the head-line to the tip.",
+   "inputs": [
+    {
+     "key": "head",
+     "labelTa": "அம்புத் தலைக் குறுக்கு",
+     "labelEn": "Width of the arrowhead",
+     "unitTa": "கோல்",
+     "default": 10
+    },
+    {
+     "key": "len",
+     "labelTa": "நேர் நீளம்",
+     "labelEn": "Straight length to the tip",
+     "unitTa": "கோல்",
+     "default": 10
+    }
+   ],
+   "formula": "(head/2)*len",
+   "modernFormula": null,
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "head": 10,
+     "len": 10
+    },
+    "result": 50,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "அம்புத் தலைக் குறுக்கு 10 → பாதி 5.",
+    "நேர் நீளம் 10.",
+    "5 × 10 = 50 குழி."
+   ],
+   "modernNoteTa": "இது 'அடி × உயரம் ÷ 2' என்ற இன்றைய முக்கோணச் சூத்திரமே. நீளத்தைத் தலைக்கோட்டுக்குச் செங்குத்தாக அளந்தால் பிழை 0%; சாய்ந்த பக்கத்தின் வழியே அளந்தால் விடை சற்றுக் கூடும்.",
+   "notes": "Verse 166 (கணக்கு 68, p.232). Same rule in கணக்கு 69 (verse 167: head 5, length 10 → 25) and கணக்கு 70 (verse 168: head 4, length 10 → 20), p.233. Contrast triangle_muchathiram, which averages the slant sides instead of using a straight length.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "none",
+    "arbitrated": false
+   },
+   "reviewNotes": "Verse 166 matches the print exactly (short dash in print before அம்பான; typographic only). Nuance worth knowing, not an error: the verse itself puts the half next to the length ('செம்பாதி நீளம்', and verse 167 'அரைநீளத் தால்மாறி'), while the prose of all three problems halves the head rod (தலைக்கோல்) and multiplies by the straight length (நேர் நீளங்கோல்); the product is the same, and meaningTa follows the prose. 'தலைக்கோட்டிலிருந்து முனை வரையிலான' is the first reader's sensible gloss of the book's 'நேர் நீளங்கோல்' / 'அம்பு நீளத்தை அளந்த கோல்'; the book gives no figure. modernFormula null is consistent with the other exact rules in this file (rectangle, rhombus). Modern note is mathematically right. || CHECKS: Read p.232-233 (PDF 249-250) from images. node formula (head/2)*len: கணக்கு 68 / verse 166 (head 10, straight length 10) -> 50 (book 5-10-50); கணக்கு 69 / verse 167 (head 5, length 10) -> 25 (book 10x2 = 20, 10x1/2 = 5, 25); கணக்கு 70 / verse 168 (length 10, cross head 4) -> 20 (book 10-2-20). Own inputs: (7, 9) -> 3.5 x 9 = 31.5; (3, 8) -> 12. Modern check: (head/2) x len is exactly base x height / 2 when len is perpendicular to the head line (and equally the half-product-of-diagonals of a dart/kite if the field is notched), so no separate modernFormula is needed."
+  },
+  {
+   "id": "circle_area_vattam",
+   "titleTa": "வட்ட நிலத்தின் பரப்பு",
+   "titleEn": "Round field: area from circumference and diameter",
+   "shape": "circle",
+   "source": {
+    "printedPage": 225,
+    "pdfPage": 242,
+    "verseNo": 154,
+    "problemNo": 57
+   },
+   "verse": "வட்டத் தரைக்கொண்டு விட்டத் தரைமாறப்\nபட்டத் திருக்குணந் தான்பகரில் — திட்ட\nஇருகையால் பாதி யுடனே யதிற்பாதி\nமருவளரும் பூங்குழலே மாறு.",
+   "verseConfidence": "high",
+   "meaningTa": "வட்டத்தின் சுற்றில் பாதியை எடுத்து, விட்டத்தில் பாதியால் பெருக்கினால் வட்ட நிலத்தின் குழி கிடைக்கும்.",
+   "meaningEn": "Take half the circumference and multiply it by half the diameter.",
+   "inputs": [
+    {
+     "key": "C",
+     "labelTa": "வட்டச் சுற்று",
+     "labelEn": "Circumference",
+     "unitTa": "கோல்",
+     "default": 32
+    },
+    {
+     "key": "d",
+     "labelTa": "விட்டம்",
+     "labelEn": "Diameter",
+     "unitTa": "கோல்",
+     "default": 10
+    }
+   ],
+   "formula": "(C/2)*(d/2)",
+   "modernFormula": "Math.PI*d*d/4",
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "C": 32,
+     "d": 10
+    },
+    "result": 80,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "வட்டச் சுற்று 32 → பாதி 16.",
+    "விட்டம் 10 → பாதி 5.",
+    "16 × 5: 10 × 5 = 50, 6 × 5 = 30 → 80 குழி."
+   ],
+   "modernNoteTa": "சுற்றும் விட்டமும் சரியாக அளக்கப்பட்டால் 'பாதிச் சுற்று × பாதி விட்டம்' முழுச் சரியான சூத்திரம் (πr²-க்குச் சமம்). ஆனால் நூலின் எண்கள் π-க்குப் பதில் 3⅕ (= 3.2) என்ற விகிதத்தில் அமைந்தவை (விட்டம் 10 → சுற்று 32). விட்டம் 10 என்பதை வைத்துக் கணக்கிட்டால் உண்மைப் பரப்பு 78.54; பாரம்பரிய விடை 80 — பிழை +1.86%. (சுற்று 32 சரி என்றால் உண்மைப் பரப்பு 81.49 — பிழை −1.8%.)",
+   "notes": "Verse 154, கணக்கு 57 (p.225). Same rule: verse 156 / கணக்கு 59 (d 12½, C 40 → 20 × 6¼ = 125, p.226) and verse 159 / கணக்கு 62 (C 32, d 10 → 80, p.228). Verse 160 / கணக்கு 63 (p.228-229) adds ½ + 1/20 to half of C = 40, multiplies by d = C × (¼ 1/20 1/80) = 12½ and gets 256¾⅛ — about twice this rule's value; unresolved, not used. The prose after verses 155, 157 and 158 multiplies the whole circumference by the whole diameter (320 for d = 10; 500 for d = 12½), i.e. four times this rule's area — treated as an error.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "none",
+    "arbitrated": false
+   },
+   "reviewNotes": "Verse 154 matches the print letter for letter (print uses a short dash before திட்ட; data uses a long dash - typographic only). Rule = half circumference x half diameter, confirmed by the prose of கணக்கு 57, 59 and 62 (62 adds: measure right round and halve, measure across the middle and halve, multiply the two halves). The book states only 'விட்டம் பாதி 5' in கணக்கு 57, so d = 10 is inferred, consistent with the 10 <-> 32 pair in கணக்கு 58, 65, 66. modernFormula pi d^2/4 is exact for a true circle of diameter d (equivalently C^2/(4 pi) if the circumference is the trusted measurement; the note gives both). Only cosmetic remark: the note quotes +1.86% to two decimals but -1.8% to one; -1.83% would be consistent with the sibling methods. First reader's decision to treat the C x d = 320 / 500 'குழி' lines and verse 160 (256 3/4 1/8) as not this rule is sound: they are 4x and about 2x the verse-154 value. || CHECKS: Read p.225-229 (PDF 242-246) from images. node formula (C/2)*(d/2): கணக்கு 57 (C 32, half-diameter 5 i.e. d 10) -> 80 (book 80: 10-5-50, 6-5-30); கணக்கு 59 / verse 156 (d 12.5, C 40) -> 125 (book 20x6=120, 20x1/4=5, 125); கணக்கு 62 / verse 159 (C 32, d 10) -> 80 (book 80). Own inputs: (C 22, d 7) -> 11 x 3.5 = 38.5; (C 44, d 14) -> 22 x 7 = 154; (C 100, d 31.25) -> 781.25. modernFormula PI*d*d/4: d 10 -> 78.5398 (trad 80, +1.8592%); d 12.5 -> 122.7185 (+1.8592%); d 7 -> 38.4845 (+0.04%). Note figures recomputed: pi*25 = 78.54, error +1.86%; 32^2/(4 pi) = 81.4873 -> 81.49, error -1.825% (note prints -1.8%). Claims in the item's notes re-verified on the page: கணக்கு 58 prints 32 x 10 = 320 குழி, கணக்கு 60 and 61 print 40 x 12.5 = 500 குழி (4 x this rule); கணக்கு 63: 40 x (1/4+1/20+1/80) = 12.5, (20 + 1/2 + 1/20) x 12.5 = 256.875 = 256 3/4 1/8 as printed."
+  },
+  {
+   "id": "circle_circumference_from_diameter",
+   "titleTa": "விட்டத்திலிருந்து வட்டச் சுற்று",
+   "titleEn": "Circumference from diameter (ratio 3⅕)",
+   "shape": "circle",
+   "source": {
+    "printedPage": 226,
+    "pdfPage": 243,
+    "verseNo": 157,
+    "problemNo": 60,
+    "examplePrintedPage": 227,
+    "examplePdfPage": 244
+   },
+   "verse": "விட்ட மிரட்டித்து நாலில் வட்டத்தை\nஎட்டால் ஒத்த வட்டத்தன வாகுமென்.",
+   "verseConfidence": "high",
+   "meaningTa": "விட்டத்தை இரட்டித்து, அதில் 'நாலு மா' (4/20 = ⅕) பங்கை எடுத்து, அதை எட்டால் பெருக்கினால் வட்டச் சுற்று கிடைக்கும். அதாவது சுற்று = விட்டம் × 3⅕.",
+   "meaningEn": "Double the diameter, take 'four maa' (4/20 = 1/5) of it and multiply by eight: the circumference is 3⅕ times the diameter.",
+   "inputs": [
+    {
+     "key": "d",
+     "labelTa": "விட்டம்",
+     "labelEn": "Diameter",
+     "unitTa": "கோல்",
+     "default": 12.5
+    }
+   ],
+   "formula": "(2*d)*(4/20)*8",
+   "modernFormula": "Math.PI*d",
+   "outputs": [
+    {
+     "key": "circumference",
+     "labelTa": "வட்டச் சுற்று",
+     "unitTa": "கோல்"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "d": 12.5
+    },
+    "result": 40,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "விட்டம் 12½ → இரட்டிக்க 25.",
+    "25-ல் நாலு மா (⅕): 20 × ⅕ = 4, 5 × ⅕ = 1 → 5.",
+    "5 × 8 = 40 — இதுவே வட்டச் சுற்று."
+   ],
+   "modernNoteTa": "இன்றைய சூத்திரம்: சுற்று = π × விட்டம் (π ≈ 3.1416). நூல் π-க்குப் பதில் 3⅕ = 3.2 பயன்படுத்துகிறது. விட்டம் 12½ க்கு உண்மைச் சுற்று 39.27; பாரம்பரிய விடை 40 — பிழை +1.86%.",
+   "notes": "Verse 157 (கணக்கு 60). Equivalent statements: verse 155 / கணக்கு 58 (2d, plus 3 of its 5 parts: d 10 → 20 + 12 = 32), verse 158 / கணக்கு 61 and verse 161 / கணக்கு 64 (double, × நாலுமா, × 8: 12½ → 40), verse 162 / கணக்கு 65 (d × 3⅕: 10 → 32, p.230). The prose of கணக்கு 58, 60, 61 then multiplies C × d and calls it kuzhi (320, 500) — see circle_area_vattam notes.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "none",
+    "arbitrated": false
+   },
+   "reviewNotes": "Verse 157 (two lines, foot of p.226) matches the print exactly; its worked problem is at the top of p.227 as recorded. The verse says only 'நாலில்'; the prose multiplies by 1/5 and கணக்கு 61 / 64 name it நாலுமா, so the gloss 'நாலு மா (4/20 = 1/5)' is right. Formula follows the verse step by step (double, x 4 maa, x 8 = 3.2 d). The book's prose then goes on to multiply the 40 by the diameter and call 500 'குழி' - correctly left out of this calculator, whose output is the circumference ('இது வட்டமென்று'). In கணக்கு 64 the print's last line says 'விட்டம் 40' where வட்டம் 40 is meant (book slip, not in the data). All equivalent statements listed in the item's notes were re-read and agree. || CHECKS: Read p.226-230 (PDF 243-247) from images. node formula (2*d)*(4/20)*8: கணக்கு 60 / verse 157 (d 12.5) -> 25 -> 5 -> 40 (book: 25; 20x1/5=4, 5x1/5=1, 5; 5x8=40); கணக்கு 61 / verse 158 (d 12.5) -> 40 (book 40); கணக்கு 64 (d 12.5) -> 40 (book 40); கணக்கு 58 / verse 155 (d 10: 20, 20/5 = 4, x3 = 12, + 20) -> 32, formula gives 32; கணக்கு 65 / verse 162 (d 10 x 3 1/5 = 30 + 2) -> 32, formula gives 32. Own inputs: d 7 -> 14 -> 2.8 -> 22.4 (JS 22.400000000000002, the app rounds for display); d 100 -> 200 -> 40 -> 320; d 6.25 -> 20. modernFormula PI*d: d 12.5 -> 39.2699 (trad 40, +1.8592%); d 10 -> 31.4159 (+1.8592%). Note figures recomputed: 39.27 and +1.86% correct."
+  },
+  {
+   "id": "circle_diameter_from_circumference",
+   "titleTa": "வட்டச் சுற்றிலிருந்து விட்டம்",
+   "titleEn": "Diameter from circumference (× 5/16)",
+   "shape": "circle",
+   "source": {
+    "printedPage": 230,
+    "pdfPage": 247,
+    "verseNo": 163,
+    "problemNo": 66
+   },
+   "verse": "ஆங்குசெயும் வட்டத்தை ஆறுமாக் காணிதனில்\nபாங்குடனே மாறும் பயன்விட்டம் — நீங்கி\nமுறுக்கிவிடு வட்டத்தை முன்னோடு நால்மாவில்\nபெருக்கிவிட வட்டமெனப் பேசு.",
+   "verseConfidence": "high",
+   "meaningTa": "வட்டச் சுற்றை 'ஆறு மா காணி' (6/20 + 1/80 = 5/16) என்ற பின்னத்தால் பெருக்கினால் விட்டம் கிடைக்கும். மறுதிசையில், விட்டத்தை 3⅕ ஆல் (மூன்றும் நாலு மாவும்) பெருக்கினால் மீண்டும் சுற்று கிடைக்கும் என்பதையும் பாடலின் பின்பகுதி நினைவூட்டுகிறது.",
+   "meaningEn": "Multiply the circumference by 'six maa and a kaani' (6/20 + 1/80 = 5/16) to get the diameter; the second half of the verse recalls the reverse: multiplying the diameter by three and four maa (3⅕) gives back the circumference.",
+   "inputs": [
+    {
+     "key": "C",
+     "labelTa": "வட்டச் சுற்று",
+     "labelEn": "Circumference",
+     "unitTa": "கோல்",
+     "default": 32
+    }
+   ],
+   "formula": "C*(6/20+1/80)",
+   "modernFormula": "C/Math.PI",
+   "outputs": [
+    {
+     "key": "diameter",
+     "labelTa": "விட்டம்",
+     "unitTa": "கோல்"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "C": 32
+    },
+    "result": 10,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "வட்டச் சுற்று 32. ஆறு மா காணி = ¼ + 1/20 + 1/80.",
+    "32 × ¼: 30 × ¼ = 7½, 2 × ¼ = ½.",
+    "32 × (1/20 + 1/80): 30 → 1¾ ⅛, 2 → ⅛.",
+    "கூட்ட: 7½ + ½ + 1¾ ⅛ + ⅛ = 10 — இதுவே விட்டம்."
+   ],
+   "modernNoteTa": "சரியான விட்டம் = சுற்று ÷ π. சுற்று 32 க்கு உண்மை விட்டம் 10.19; பாரம்பரிய விடை 10 — பிழை −1.83%. (5/16 = 1 ÷ 3.2; ஆகவே இதுவும் π ≈ 3⅕ என்பதன் தலைகீழ்.)",
+   "notes": "Verse 163 (கணக்கு 66, p.230); same in கணக்கு 67 (p.231, 'எதிர்ச் சூத்திரம் ¼ 1/20 1/80'). 'ஆறுமாக் காணி' = 6/20 + 1/80 = 0.3125, which the prose writes as ¼ 1/20 1/80.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "minor",
+    "arbitrated": false
+   },
+   "reviewNotes": "Verse 163 matches the print letter for letter (including 'முன்னோடு நால்மாவில்', kept as printed). Formula, worked example (32 -> 10), steps, page and modern note are all correct; the calculator computes the right thing. Only the wording of the second sentence of meaningTa/meaningEn needs tightening. My corrected text reads the printed 'முன்னோடு நால்மாவில்' as 'three with four maa' = 3 1/5; that is an inference (the print does not say மூன்றோடு), supported by verse 162 and the prose of கணக்கு 65 on p.229-230, and numerically it is the only factor that returns 32 from 10. If a more cautious wording is preferred, keep the first reader's sentence but change 'விட்டத்திலிருந்து' to 'விட்டத்தை' and add '(அதாவது 3⅕ ஆல்)'. || CHECKS: Read p.228-231 (PDF 245-248) from images. node formula C*(6/20+1/80) (= C x 0.3125 exactly in floating point): கணக்கு 66 / verse 163 (C 32) -> 10 (book: 30x1/4 = 7 1/2, 30x(1/20+1/80) = 1 3/4 1/8, 2x1/4 = 1/2, 2x(1/20+1/80) = 1/8, total 10); கணக்கு 67 (C 32, 'எதிர் சூத்திரம்' 1/4 1/20 1/80) -> 10 (book 10); also the intermediate step of கணக்கு 63 (C 40: 10 + 2 + 1/2) -> 12.5, formula gives 12.5. Own inputs: C 80 -> 25; C 16 -> 5; C 22 -> 6.875. Step arithmetic recomputed: 7.5 + 0.5 + 1.875 + 0.125 = 10. modernFormula C/PI: C 32 -> 10.1859 (trad 10, -1.8252%); note's 10.19 and -1.83% correct; 5/16 = 1/3.2 correct."
+  },
+  {
+   "id": "polygon_quarter_perimeter",
+   "titleTa": "ஐங்கோண / அறுகோண நிலம்",
+   "titleEn": "Five- or six-cornered field (quarter-perimeter squared)",
+   "shape": "polygon",
+   "source": {
+    "printedPage": 234,
+    "pdfPage": 251,
+    "verseNo": 170,
+    "problemNo": 72
+   },
+   "verse": "ஐங்கோண மறுகோணம் என்றுவந்த நிலமெல்லாம்\nசூடி வளந்து கூடினதுகை — நாலு\nகூறிட்டு ஒருகூறின் பயதன் னோடே\nதன்னை மாறிகுழி சொல்",
+   "verseConfidence": "medium",
+   "meaningTa": "ஐங்கோண, அறுகோண நிலங்களைச் சுற்றிலும் அளந்து, எல்லாக் கைகளையும் கூட்டி மொத்தச் சுற்றளவைக் காணவும்; அதை நான்கு சம பங்குகளாக்கி, ஒரு பங்கை அதே எண்ணால் பெருக்கினால் குழி கிடைக்கும்.",
+   "meaningEn": "Measure all the way round a five- or six-cornered field; divide the total into four parts and multiply one part by itself.",
+   "inputs": [
+    {
+     "key": "P",
+     "labelTa": "சுற்றளவு (எல்லாக் கைகளும் சேர்த்து)",
+     "labelEn": "Perimeter",
+     "unitTa": "கோல்",
+     "default": 60
+    },
+    {
+     "key": "n",
+     "labelTa": "கோணங்களின் எண்ணிக்கை (நவீன ஒப்பீட்டுக்கு மட்டும்)",
+     "labelEn": "Number of corners (modern comparison only)",
+     "unitTa": "",
+     "default": 6
+    }
+   ],
+   "formula": "(P/4)*(P/4)",
+   "modernFormula": "P*P/(4*n*Math.tan(Math.PI/n))",
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "P": 60,
+     "n": 6
+    },
+    "result": 225,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "சுற்றளவு 60 கோல்.",
+    "நான்கில் ஒரு கூறு: 15.",
+    "15 × 15: 10 × 10 = 100, 10 × 5 = 50, 5 × 10 = 50, 5 × 5 = 25 → 225 குழி."
+   ],
+   "modernNoteTa": "இந்த முறை அதே சுற்றளவு கொண்ட சதுரத்தின் பரப்பையே தருகிறது. எல்லாக் கைகளும் கோணங்களும் சமமான (ஒழுங்கு) ஐங்கோண, அறுகோணங்களுக்கு அதே சுற்றளவு கொண்ட சதுரத்தைவிட அதிகப் பரப்பு உண்டு; எனவே இந்த முறையில் விடை குறைவாக வரும். சுற்று 60 கொண்ட ஒழுங்கு அறுகோணம் 259.81 குழி (பிழை −13.4%); ஒழுங்கு ஐங்கோணம் 247.75 குழி (பிழை −9.2%).",
+   "notes": "Verse 170 (கணக்கு 72, p.234); editor notes the metre is faulty. Line 2 printed 'சூடி வளந்து' — probably 'சூழ அளந்து' (measuring all round). modernFormula assumes a regular polygon. The preceding கணக்கு 71 (verse 169, p.233-234) instead multiplies a quarter of the perimeter by half of it (80 → 20 × 40 = 800), which exceeds even a circle of the same perimeter (≈509), so it is not used.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "minor",
+    "arbitrated": false
+   },
+   "reviewNotes": "All numbers are right; three small slips. (1) Verse: letters match the print exactly, including the odd 'சூடி வளந்து' and 'பயதன் னோடே', but the data ends with a full stop that the print does not have (the print ends 'சொல்' followed by footnote mark 1, the editor's note that the metre is faulty). correctedVerse only drops that full stop; punctuation only, no change of meaning. (2) meaningTa: correct rule (go right round, total, quarter it, square the quarter - the prose says 'சூழ அளந்த கோல் 60. 4-ல் 1-க்கு 15'), reworded for clarity. (3) modernNoteTa: every figure recomputed and correct, but it defines a regular polygon as one with all sides equal; an equal-sided pentagon or hexagon with unequal angles can have less area than the square, so 'கோணங்களும்' is added. modernFormula is exact only for a regular n-gon (stated in the item's notes); with n = 4 it equals the traditional value. The n input feeds only the modern comparison and is not a number from the book (the book says five- or six-cornered, perimeter 60); the app does not guard n below 3, where the comparison line is meaningless - worth a small guard but not a data error. First reader's reading of 'சூடி வளந்து' as 'சூழ அளந்து' and the exclusion of கணக்கு 71 are both justified by the page. || CHECKS: Read p.233-235 (PDF 250-252) from images. node formula (P/4)*(P/4): கணக்கு 72 / verse 170 (perimeter 60) -> 15 x 15 = 225 (book: 10-10-100, 10-5-50, 5-10-50, 5-5-25, 225). This is the only example the book gives for this verse (verse 171 has none; கணக்கு 71 is a different rule: 80 -> 20 x 40 = 800, re-read and confirmed; a circle of perimeter 80 holds only 509.3). Own inputs: P 80 -> 400; P 100 -> 625. modernFormula P*P/(4*n*tan(PI/n)), re-derived independently as n x 1/2 x side x apothem: P 60, n 6 -> 259.8076 (= 3*sqrt(3)/2*10^2), trad 225 is -13.397%; P 60, n 5 -> 247.7487, -9.182%; P 40, n 4 -> 100 = traditional (0%); P 30, n 3 -> 43.30 (traditional 56.25 is +29.9%). Note figures 259.81 / -13.4% / 247.75 / -9.2% all correct."
+  },
+  {
+   "id": "bow_field_segment",
+   "titleTa": "வில் போன்ற நிலம்",
+   "titleEn": "Bow-shaped field (circular segment)",
+   "shape": "segment",
+   "source": {
+    "printedPage": 235,
+    "pdfPage": 252,
+    "verseNo": 172,
+    "problemNo": 73,
+    "examplePrintedPage": 236,
+    "examplePdfPage": 253,
+    "exampleProblemNo": 75
+   },
+   "verse": "அம்புடன் நாணை அரையாக்கி ஆங்கதனை\nஅம்புடனே மாறி அறிந்தக்கால் — கொம்பணையாய்\nவில்லாகி நின்ற நிலங்கள் குழிபிழைத்து\nநில்லா தெனவே நினை.",
+   "verseConfidence": "high",
+   "meaningTa": "வில் போன்ற நிலத்தில் நாண் (இரு முனைகளையும் இணைக்கும் நேர்க்கோடு) நீளத்தையும் அம்பு (நாணின் நடுவிலிருந்து வளைவு வரையிலான உயரம்) நீளத்தையும் சேர்த்துப் பாதியாக்கி, அதை மீண்டும் அம்பால் பெருக்க வேண்டும்; இப்படிச் செய்தால் வில் நிலங்களின் குழிக்கணக்கு பிழைக்காது என்கிறது பாடல்.",
+   "meaningEn": "For a bow-shaped field, add the string (chord) and the arrow (height from the chord's midpoint to the curve), halve, and multiply by the arrow; done this way, says the verse, the kuzhi of bow-fields will not go wrong.",
+   "inputs": [
+    {
+     "key": "c",
+     "labelTa": "நாண் (நேர்க்கோடு)",
+     "labelEn": "String / chord",
+     "unitTa": "கோல்",
+     "default": 12
+    },
+    {
+     "key": "h",
+     "labelTa": "அம்பு (உயரம்)",
+     "labelEn": "Arrow / height of the arc",
+     "unitTa": "கோல்",
+     "default": 3
+    }
+   ],
+   "formula": "((c+h)/2)*h",
+   "modernFormula": "Math.pow((c*c/4+h*h)/(2*h),2)/2*(4*Math.atan(2*h/c)-Math.sin(4*Math.atan(2*h/c)))",
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "c": 12,
+     "h": 3
+    },
+    "result": 22.5,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "நாண் 12 + அம்பு 3 = 15; பாதி 7½.",
+    "7½ × அம்பு 3: 7 × 3 = 21, ½ × 3 = 1½.",
+    "கூட்ட: 22½ குழி."
+   ],
+   "modernNoteTa": "வளைவு ஒரு வட்டத்தின் பகுதி என்றால் சரியான பரப்பை வட்டத்துண்டுச் சூத்திரத்தால் (ஆரம், மையக்கோணம்) காணலாம். நாண் 12, அம்பு 3 க்கு ஆரம் 7½, உண்மைப் பரப்பு 25.16; பாரம்பரிய விடை 22½ — பிழை −10.6% (குறைவு). இதே சூத்திரம் பழஞ்சீனக் கணித நூலான 'ஒன்பது அத்தியாயங்கள்'-இலும் உள்ளது.",
+   "notes": "Verse 172 (கணக்கு 73, p.235); verse 174 / கணக்கு 75 (p.236) states the same rule in two lines ('அம்பையும் நாணையும் அமர்துபாதி யாக்கி அம்புடனே குழிசொல்வது தான்'): கோல் 12 + அம்பு 3 = 15, half 7½, × 3 = 22½ — used as the worked example. கணக்கு 73's own example says arrow 3, string 15 and halves only 15 (7½ × 3 = 22½): consistent with this rule only if 15 is string + arrow; if 15 is the string itself the rule gives 27 (true segment 30.94).",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "minor",
+    "arbitrated": false
+   },
+   "reviewNotes": "Only defect: line 2 of the verse. The print (p.235) reads கொம்பணையாய் with ணை - the same three-loop glyph as in நாணை in line 1, clearly different from the னை of ஆங்கதனை. The JSON silently normalised it to கொம்பனையாய் (the grammatically expected கொம்பு+அனையாய்). Per the keep-the-print rule the verse should read கொம்பணையாய், with the expected form recorded in notes. Meaning unaffected. Everything else verified: rule (string+arrow)/2 x arrow is what verses 172 and 174 say; worked example is கணக்கு 75 as printed; steps right; modern segment formula exact for a circular arc; R=7½, 25.16 and -10.6% right; the Nine Chapters comparison is correct (same (c*s+s²)/2 rule). Optional: add a step-note telling the learner that p.235's own example prints 'நாணங்கோல் 15' meaning string 12 + arrow 3, otherwise someone typing 15 and 3 from p.235 gets 27, not the book's 22½. || CHECKS: Rendered PDF 252-253 (printed 235-236), verse lines up to 16x. node, formula ((c+h)/2)*h: c=12,h=3 (கணக்கு 75, p.236: 'கோல் 12, அம்புக்கோல் 3 ஆகக் கோல் 15க்குப் பாதி 7½', x3) = 22.5 = book 22½ OK. கணக்கு 73 (p.235) prints 'அம்புக்கோல் 3 நாணங்கோல் 15-ல் பாதிக்கோல் 7½ ... 22½'; taken literally (c=15,h=3) the formula gives 27, not 22½ - the 15 has to be 12+3, as கணக்கு 75 spells out. Own inputs: c=10,h=5 -> 37.5 (true semicircle 39.27, -4.5%); c=20,h=2 -> 22 (true 26.88, -18.2%); c=8,h=8 -> 64 (true 67.36, -5.0%). modernFormula (R=(c²/4+h²)/(2h), angle=4*atan(2h/c), R²/2*(angle-sin angle)): c=12,h=3 -> R=7.5, area 25.1604, traditional error -10.57% (note says 25.16, -10.6%: correct). c=15,h=3 -> 30.94 (matches the first reader's note)."
+  },
+  {
+   "id": "drum_field_thudi_maththalam",
+   "titleTa": "துடி / மத்தளம் போன்ற நிலம்",
+   "titleEn": "Drum- or mridangam-shaped field (three widths × length)",
+   "shape": "drum",
+   "source": {
+    "printedPage": 238,
+    "pdfPage": 255,
+    "verseNo": 177,
+    "problemNo": 77
+   },
+   "verse": "துடிக்கும் தளத்துக்கும் மத்தளத் துக்கு\nநெடுங்கை யளந்து குறுங்கைமூன் றளந்து\n...... இடத்தி ரலேவலங் கைநெடுங்\nகையினால் தாக்கிக் குழியாம்.",
+   "verseConfidence": "medium",
+   "meaningTa": "துடி (நடுவில் சிறுத்து இரு தலையும் பெருத்த வடிவம்), தளம், மத்தளம் போன்ற — நீளம் நெடுக அகலம் மாறும் — நிலங்களுக்கு நெடுங்கையை (நடு நீளத்தை) ஒருமுறையும், குறுங்கையை (அகலத்தை) மூன்று இடங்களிலும் — இரு தலைகளிலும் நடுவிலும் — அளக்கவும். மூன்று அகலங்களையும் கூட்டி, அதில் மூன்றில் ஒரு பங்கை நெடுங்கையால் பெருக்கினால் குழி. (பாடலின் மூன்றாம் அடி சிதைந்துள்ளது; 'மூன்றில் ஒரு பங்கு' என்பது உரையில் உள்ளது.)",
+   "meaningEn": "For fields shaped like the thudi (hourglass drum: narrow in the middle, wide at both ends), the 'thalam' or the mathalam drum — fields whose width changes along the length — measure the long side once and the width at three places (both ends and the middle); multiply one-third of the summed widths by the length. (Line 3 of the verse is damaged; the one-third is stated in the commentary.)",
+   "inputs": [
+    {
+     "key": "L",
+     "labelTa": "நெடுங்கை (நடு நீளம்)",
+     "labelEn": "Length through the middle",
+     "unitTa": "கோல்",
+     "default": 15
+    },
+    {
+     "key": "w1",
+     "labelTa": "ஒரு தலை அகலம்",
+     "labelEn": "Width at one end",
+     "unitTa": "கோல்",
+     "default": 12
+    },
+    {
+     "key": "w2",
+     "labelTa": "நடு அகலம்",
+     "labelEn": "Width at the middle",
+     "unitTa": "கோல்",
+     "default": 8
+    },
+    {
+     "key": "w3",
+     "labelTa": "மறு தலை அகலம்",
+     "labelEn": "Width at the other end",
+     "unitTa": "கோல்",
+     "default": 13
+    }
+   ],
+   "formula": "((w1+w2+w3)/3)*L",
+   "modernFormula": "L*(w1+2*w2+w3)/4",
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "L": 15,
+     "w1": 12,
+     "w2": 8,
+     "w3": 13
+    },
+    "result": 165,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "குறுங்கைகள்: 12 + 8 + 13 = 33.",
+    "மூன்றில் ஒன்று: 11.",
+    "நெடுங்கை 15 ஆல் பெருக்க: 10 × 10 = 100, 1 × 10 = 10, 10 × 5 = 50, 1 × 5 = 5 → 165 குழி."
+   ],
+   "modernNoteTa": "அகலங்கள் இரு தலையிலும் நடுவிலும் சம இடைவெளியில் அளக்கப்பட்டு, அவற்றுக்கு இடையே ஓரங்கள் நேராக இருப்பதாகக் கொண்டால் சரியான பரப்பு = நீளம் × (w₁ + 2w₂ + w₃) ÷ 4 = 153.75. பாரம்பரிய விடை 165 — பிழை +7.3%. மூன்று அகலத்துக்கும் சம எடை தருவதால் அகன்ற தலைகள் அதிகம் கணக்கில் சேர்கின்றன. ஓரங்கள் வளைவாக இருந்தால் (சிம்சன் முறை) 142.5 — பிழை +15.8%.",
+   "notes": "Verse 177 (கணக்கு 77, p.238); line 3 is damaged. Same rule: verse 175 lists துடி, முழவு, தோரை, சுளகு, எறும்பு, சூலம்; verse 176 / கணக்கு 76 (p.236-237): widths 18, 12, 30, length 15 → 20 × 15 = 300 (straight-edge model 270, +11%). Prose p.237 describes the shapes (துடி: narrow middle, both ends swollen; முழவு: round ends, long middle; சுளகு: one end round, one square; சூலம்: one end round, both ends spread). Verse 178 / கணக்கு 78 (p.238-239) averages four widths 5, 4, 7, 9 (25 ÷ 4 = 6¼) × 15 = 93¾. Which measured width is the 'middle' is assumed (the narrowest).",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "minor",
+    "arbitrated": false
+   },
+   "reviewNotes": "Verse 177 matches the print (line 3 dots as printed). Formula, both book examples, steps and all quoted percentages verified. The input order end/middle/other end for the printed 12, 8, 13 is supported by p.237 prose ('குறுக்கு முதலும், நடுவிலும் நுனியிலும் மூன்று அளந்து') and by கணக்கு 76 ('தலையும் நடுவும் கடையும்'); it only affects the modern comparison because the traditional rule is symmetric. modernFormula is exact when the three widths are taken at the two ends and exactly halfway, with straight edges in between. Optional addition to the modern note: for a field that bulges in the middle (மத்தளம்) the same equal weighting makes the answer too small (e.g. L=12, widths 4,10,4: 72 against 84). || CHECKS: Rendered PDF 253-256 (printed 236-239), verse 177 at 8x. node, formula ((w1+w2+w3)/3)*L: கணக்கு 77 (p.238) நெடுங்கை 15, widths 12, 8, 13 -> 33, third 11, x15 = 165 = book 165 OK; கணக்கு 76 (p.237) widths 18, 12, 30, length 15 -> 20x15 = 300 = book 300 OK. Own inputs: L=10, 6,6,6 -> 60 (rectangle; modern 60, 0%); L=12, 4,10,4 (barrel) -> 72 vs modern 84 (-14.3%). modernFormula L*(w1+2*w2+w3)/4 (two trapezoids): கணக்கு 77 -> 153.75, traditional error +7.317% (note: 153.75, +7.3% correct); கணக்கு 76 -> 270, +11.1% (notes correct). Simpson L/6*(w1+4*w2+w3) = 142.5, error +15.79% (note: 142.5, +15.8% correct). Step products 10x10=100, 1x10=10, 10x5=50, 1x5=5 = 165 as printed. கணக்கு 78 (four widths 5,4,7,9 -> 6¼ x 15 = 93¾) checked; it is a different rule, not this calculator."
+  },
+  {
+   "id": "irregular_mean_length_width",
+   "titleTa": "வில் / மோதிர வட்ட நிலம் — மூன்று நீளம், மூன்று அகலச் சராசரி",
+   "titleEn": "Irregular (bow / ring) field — mean of three lengths × mean of three widths",
+   "shape": "irregular",
+   "source": {
+    "printedPage": 235,
+    "pdfPage": 252,
+    "verseNo": 173,
+    "problemNo": 74
+   },
+   "verse": "அம்பினால் மூன்று தாக்கும் அளந்துமுப் பிளவு செய்து\nநம்புரை ணளவு மூன்றி நாடிமுப் பிளவு செய்து\nபின்புடன் துகையி ரண்டும் ஏற்றியே கூட்டிச் சொல்லத்\nதும்புசேர் குழலினாளே தோன்றிடுங் குழிகள் தானே.",
+   "verseConfidence": "medium",
+   "meaningTa": "வில், மோதிர வட்டம் போன்ற ஒழுங்கற்ற நிலங்களில், அம்பு திசையில் (குறுக்கே) மூன்று இடங்களில் அளந்து, அந்த மூன்று அளவுகளையும் கூட்டி மூன்றால் வகுக்கவும்; அதே போல நாண் திசையில் (நெடுக்கே) மூன்று இடங்களில் அளந்து, கூட்டி மூன்றால் வகுக்கவும்; பிறகு இந்த இரண்டு சராசரிகளையும் ஒன்றோடொன்று பெருக்கினால் குழி.",
+   "meaningEn": "For irregular fields such as bow- or ring-shaped ones, measure across (the arrow direction) at three places, add the three measures and take a third; do the same along (the string direction); then multiply the two averages to get the kuzhi.",
+   "inputs": [
+    {
+     "key": "l1",
+     "labelTa": "நெடுக்கு அளவு 1",
+     "labelEn": "Length 1",
+     "unitTa": "கோல்",
+     "default": 10
+    },
+    {
+     "key": "l2",
+     "labelTa": "நெடுக்கு அளவு 2",
+     "labelEn": "Length 2",
+     "unitTa": "கோல்",
+     "default": 7
+    },
+    {
+     "key": "l3",
+     "labelTa": "நெடுக்கு அளவு 3",
+     "labelEn": "Length 3",
+     "unitTa": "கோல்",
+     "default": 4
+    },
+    {
+     "key": "w1",
+     "labelTa": "குறுக்கு அளவு 1",
+     "labelEn": "Width 1",
+     "unitTa": "கோல்",
+     "default": 3
+    },
+    {
+     "key": "w2",
+     "labelTa": "குறுக்கு அளவு 2",
+     "labelEn": "Width 2",
+     "unitTa": "கோல்",
+     "default": 4
+    },
+    {
+     "key": "w3",
+     "labelTa": "குறுக்கு அளவு 3",
+     "labelEn": "Width 3",
+     "unitTa": "கோல்",
+     "default": 5
+    }
+   ],
+   "formula": "((l1+l2+l3)/3)*((w1+w2+w3)/3)",
+   "modernFormula": null,
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "l1": 10,
+     "l2": 7,
+     "l3": 4,
+     "w1": 3,
+     "w2": 4,
+     "w3": 5
+    },
+    "result": 28,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "நெடுக்கு அளவுகள்: 10 + 7 + 4 = 21 → மூன்றில் ஒன்று 7.",
+    "குறுக்கு (அம்பு) அளவுகள்: 3 + 4 + 5 = 12 → மூன்றில் ஒன்று 4.",
+    "7 × 4 = 28 குழி."
+   ],
+   "modernNoteTa": "எல்லைக்கோடு தெரியாமல் இதற்குத் துல்லியமான சூத்திரம் இல்லை; இது 'சராசரி நீளம் × சராசரி அகலம்' என்ற நடைமுறை மதிப்பீடு. செவ்வகத்துக்கு முழுச் சரி; வளைந்த நிலங்களில் அளவுகள் எடுக்கப்படும் இடங்களைப் பொறுத்துப் பிழை மாறும். எனவே இந்த எடுத்துக்காட்டுக்குப் பிழை சதவீதம் கணக்கிட இயலாது.",
+   "notes": "Verse 173 (கணக்கு 74, p.235); 'நம்புரை ணளவு' as printed (perhaps 'நாணுரை யளவு'). Same 3 × 3 averaging is prescribed for the ring-shaped field (மோதிர வட்டம், verse 165, p.232, text partly lost, no example). Verse 179 (விசிறி / fan-shaped field, p.239) averages four widths (two at the handle, two at the blade) and three lengths, with no example. Verse 164 (ring, p.231) takes a quarter of the measured circuit and one measure across the middle; too unclear to model.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "minor",
+    "arbitrated": false
+   },
+   "reviewNotes": "Verse 173 matches the print character for character, including the odd 'நம்புரை ணளவு'. Formula, example (28) and steps are right; modernFormula null is appropriate (no exact area from six spot measures) and the modern note is sound. Only the meaning text needs the small wording fix above. The first reader's claim that verse 165 gives the same rule for the ring field is confirmed on p.232. || CHECKS: Rendered PDF 252 (printed 235) up to 8x, and PDF 248-249 (printed 231-232) for verses 164-165. node, formula ((l1+l2+l3)/3)*((w1+w2+w3)/3): book கணக்கு 74 lengths 10,7,4 (21, third 7) and cross measures 3,4,5 (ஆ version; அ version prints them as 3,5,4), 12, third 4 -> 7x4 = 28 = book 28 OK (both orders). Own inputs: 10,10,10 x 4,4,4 -> 40 (exact for a rectangle); 9,12,6 x 2,6,1 -> 9x3 = 27. Verse 165 commentary (p.232) confirms the same three-across / three-along thirds rule for மோதிர வட்டம், with no numbers."
+  },
+  {
+   "id": "curved_band_irai",
+   "titleTa": "இறை போன்ற வளைந்த நிலம் (உள்வளைவு, புறவளைவு)",
+   "titleEn": "'Irai'-like curved field (inner and outer curves)",
+   "shape": "annular-sector",
+   "source": {
+    "printedPage": 239,
+    "pdfPage": 256,
+    "verseNo": 180,
+    "problemNo": 80,
+    "examplePrintedPage": 239,
+    "examplePdfPage": 256
+   },
+   "verse": "இறைபோன்ற நிலமளக்கு மிடத்துடன் வளைவு\nபிறவளைவு கூட பாகஞ் செய்து\nபிறகையும் பாகஞ் செய்து தணிவலே\nமாறி னதுகை யிற்குழி யாமே",
+   "verseConfidence": "low",
+   "meaningTa": "இறை போன்ற வளைந்த நிலத்தை அளக்கும்போது உள்வளைவின் நீளத்தையும் புறவளைவின் நீளத்தையும் கூட்டிப் பாதியாக்க வேண்டும். நூலின் உரை அந்தப் பாதியை மேலும் இருமுறை பாதியாக்கி, முதல் பாதியைக் கடைசி எண்ணால் பெருக்குகிறது (40 → 20 → 10 → 5; 20 × 5 = 100 குழி). பாடலின் மூன்றாம் அடி ('பிறகையும் பாகஞ் செய்து தணிவலே') சிதைந்துள்ளதால் அதன் சரியான பொருள் உறுதியாகத் தெரியவில்லை. நூலில் இரு வளைவுகளின் நீளம் மட்டுமே தரப்பட்டுள்ளது; அகலம் எதுவும் தரப்படவில்லை.",
+   "meaningEn": "For an 'irai'-like curved field, add the inner and outer curve lengths and halve. The book's commentary then halves that figure twice more and multiplies the first half by the last figure (40 → 20 → 10 → 5; 20 × 5 = 100 kuzhi). The verse's third line is corrupt, so its exact meaning is uncertain. The book gives only the two curve lengths; no width is given.",
+   "inputs": [
+    {
+     "key": "Li",
+     "labelTa": "உள்வளைவு",
+     "labelEn": "Inner curve length",
+     "unitTa": "கோல்",
+     "default": 15
+    },
+    {
+     "key": "Lo",
+     "labelTa": "புறவளைவு (வெளி வளைவு)",
+     "labelEn": "Outer curve length",
+     "unitTa": "கோல்",
+     "default": 25
+    }
+   ],
+   "formula": "((Li+Lo)/2)*((Li+Lo)/8)",
+   "modernFormula": null,
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "Li": 15,
+     "Lo": 25
+    },
+    "result": 100,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "உள்வளைவு 15 + புறவளைவு 25 = 40.",
+    "40-இல் பாதி: 20.",
+    "20-இல் பாதி: 10; 10-இல் பாதி: 5.",
+    "20 × 5 = 100 குழி."
+   ],
+   "modernNoteTa": "நூலின் உரை இரு வளைவுகளின் நீளத்தை மட்டுமே பயன்படுத்துகிறது: (உள்வளைவு + புறவளைவு)² ÷ 16. அதாவது இரு வளைவுகளின் மொத்த நீளத்தில் கால் பங்கைத் தன்னாலேயே பெருக்குவது; முனைகள் கூராகச் சேரும் வடிவில் அந்த மொத்தமே சுற்றளவு என்பதால், இது அதே சுற்றளவுள்ள சதுரத்தின் பரப்பு. வளைவுகளின் நீளம் மட்டும் தெரிந்தால் பரப்பைத் துல்லியமாகக் கணக்கிட இயலாது; ஆகவே இது ஒரு தோராய மதிப்பீடு. ஒரே அகலமுள்ள வளைந்த பட்டைக்கு (வளையத் துண்டு) சரியான சூத்திரம்: இரு வளைவுகளின் சராசரி × அகலம். 15, 25 வளைவுகளுக்கு அகலம் 5 கோல் என்றால் (உள் ஆரம் 7½, வெளி ஆரம் 12½, மையக்கோணம் 2 ரேடியன்) பரப்பு சரியாக 100 — நூலின் விடையும் அதுவே; அகலம் 10 என்றால் 200, அகலம் 2½ என்றால் 50. இரு முனைகளிலும் கூராகச் சேரும் பிறை வடிவில் (15, 25 நீளமுள்ள இரு வட்ட வளைவுகள்) முனைகளுக்கு இடையிலான தூரத்தைப் பொறுத்து உண்மைப் பரப்பு ஏறத்தாழ 32 முதல் 99 குழி வரை மாறும்.",
+   "notes": "Verse 180 (கணக்கு 80, p.239; சுவடி 736(a)); editor's footnote 202 says the metre is faulty. Verse kept exactly as printed. The sense of 'இறை' here is uncertain (possibly a variant of 'பிறை', crescent); 'மிடத்துடன் வளைவு' may be 'மிடத்து உள்வளைவு'; the verse's 'பிறவளைவு' appears as 'புற வளைவு' in the editor's restatement (ஆ, top of p.240). The manuscript working (அ, foot of p.239) and the restatement agree: உள்வளைவு 15 + பிறவளைவு 25 = 40; half 20; 'இதில் பாதி 10'; 'இதில் பாதி 5'; 20 × 5 = 100. Only the two curve lengths are given; no width is printed. The calculator therefore follows the working literally: ((Li+Lo)/2) × ((Li+Lo)/8) = ((Li+Lo)/4)², the same perimeter-only style as verse 170 (p.234, same manuscript). The verse's third line ('பிறகையும் பாகஞ் செய்து தணிவலே') is corrupt; it may once have meant 'halve the other side (the width) too', i.e. mean curve × half-width, but the print does not say so and that reading is not used. An earlier version of this item assumed two end widths of 5 and 5; those numbers are not in the book and were removed. Numerical checks: a uniform band (annular sector r=7½, R=12½, angle 2 rad) with arcs 15 and 25 has width 5 and area exactly 100; a pointed crescent of circular arcs 15 and 25 on a common chord is at most about 8.2 wide and its area lies between about 31.8 and 99.2.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "major",
+    "arbitrated": true
+   },
+   "reviewNotes": "The verse itself matches the print exactly and the page is right; the editor's footnote 202 says the metre is faulty. The problem is the rule. The calculator teaches 'mean of the two curves x mean of two end widths' and shows a worked example with end widths 5 and 5 under fromBook:true, with a step '5 + 5 = 10; பாதி 5'. None of that is in the book: both printed versions of the working use only 15 and 25 and get 5 by halving 20 twice. The first reader's reading is mathematically neat (exact for a uniform band; their 7½ / 12½ / 2-radian check is right, as is the 8-kol crescent-width bound) but it is a reconstruction that replaces the commentary's explicit derivation. Two ways to fix: (1) preferred, follow the print - two inputs, the corrected formula, example, steps, meaning and modern note given here; e1 and e2 must also be dropped from the inputs and from the figure mapping, which this schema cannot express. (2) If the team keeps the four-input reconstruction, at minimum set workedExample.fromBook to false and say in meaningTa and stepsTa that the end widths are an assumption and that the book derives 5 as half of half of 20. The existing modern note is mathematically correct for reading (A); the replacement text is for the corrected rule. Small extra: source.examplePrintedPage is 240, but the manuscript example (அ) is at the foot of p.239; p.240 only carries the editor's restatement (ஆ). || CHECKS: Rendered PDF 256-257 (printed 239-240), verse and working up to 8x. The book's working, printed twice and identically (அ on p.239, ஆ on p.240): உள்வளைவு 15 + பிறவளைவு (ஆ: புற வளைவு) 25 = 40; பாதி 20; 'இதில் பாதி கோல் 10'; 'இதில் பாதி கோல் 5'; 20-5-100. No width of any kind is printed. node: JSON formula ((Li+Lo)/2)*((e1+e2)/2) with Li=15, Lo=25, e1=5, e2=5 -> 100, but only because e1 and e2 were assumed to fit. The commentary's literal rule ((Li+Lo)/2)*((Li+Lo)/8) -> 20 x 5 = 100 from the book's two numbers alone. Own inputs, JSON formula: Li=10,Lo=20,e1=4,e2=6 -> 75; Li=30,Lo=30,e1=e2=7 -> 210 (rectangle). Commentary rule: (10,30) -> 100; (12,20) -> 64; always equal to ((Li+Lo)/4)². Modern note arithmetic: annular sector r=7.5, R=12.5, angle 2 rad -> arcs 15 and 25, area 100 (correct). First reader's crescent claim checked numerically: a pointed crescent of circular arcs 15 and 25 on a common chord has width at most 8.20 (claim 'about 8' correct) and true area between about 31.8 and 99.2 depending on the chord. || ARBITER: formula: accept-checker — Page images (PDF 256 = p.239 foot, manuscript working அ; PDF 257 = p.240 top, editor's restatement ஆ) both read: உள்வளைவு 15, பிற/புற வளைவு 25, ஆக 40, பாதி 20, 'இதில் பாதி (கோல்) 10', 'இதில் பாதி (கோல்) 5', 20-5-100, 100 குழி. Only two measurements are printed; no width of any kind. The file's formula ((Li+Lo)/2)*((e1+e2)/2) needs two end widths the book never gives. node: book 15,25 -> file formula 100 only with the invented e1=e2=5 (and 0 if the ends are pointed, e=0); checker formula 100 from the two printed numbers alone, reproducing every printed intermediate (40, 20, 10, 5). Further inputs: (10,30) -> checker 100, file 100 with e=5,5 but 200 with e=10,10; (12,20) -> checker 64, file 80 with e=5,5; (10,20,e 4,6) -> file 75 vs checker 56.25; (30,30,e 7,7) -> file 210 vs checker 225. Checker formula always equals ((Li+Lo)/4)^2. It also matches the perimeter-only style of the same manuscript 736(a) on p.234 (verse 170: 60 -> 15 x 15 = 225; கணக்கு 71: 80 -> 20 x 40 = 800), which I read on PDF 251. The first reader's own note admits the widths were 'assumed 5 and 5'. Follow the print. modernFormula stays null (two arc lengths do not determine an area: an annular sector with arcs 15 and 25 has area 200/angle = 200, 100, 63.7, 50 for angle 1, 2, pi, 4 rad). stepsTa must be replaced by finalStepsTa. | workedExample: accept-checker — The file's example lists e1=5, e2=5 under fromBook:true and its step 2 says 'இரு முனை அகலம் 5 + 5 = 10; பாதி 5'. Neither width nor that addition is on p.239 or p.240; the book gets 10 and 5 as 'half of this' twice from 20. With the two printed inputs 15 and 25 the corrected formula gives 20 x 5 = 100, the book's result, so fromBook:true is then truthful. | other: accept-checker — KEY: inputs (complete replacement array). e1 'ஒரு முனை அகலம்' and e2 'மறு முனை அகலம்' are not quantities the book gives and the corrected formula does not use them, so they are removed. Label: the verse and the manuscript working on p.239 print 'பிறவளைவு', the editor's restatement on p.240 prints 'புற வளைவுக் கோல்', so 'புறவளைவு (வெளி வளைவு)' is the clear modern label. No view in app/js/views uses the 'shape' field for a figure, so no figure mapping has to change; 'shape' can stay. | other: other — KEY: meaningTa (finalText) and meaningEn (finalTextEn). Checker is right on substance: the file's meaning states as the rule 'add the two end widths and halve', which is a conjecture about the corrupt third line; the printed commentary (both அ and ஆ) never mentions a width and obtains the multiplier 5 by halving 20 twice. I use the checker's content but drop its gloss 'பிறை போன்ற' (that இறை = பிறை is itself only the first reader's guess; the print says இறை) and say 'no width is given' rather than 'measured'. | other: other — KEY: modernNoteTa. The file's note is arithmetically correct but describes the discarded four-input rule ('mean curve × width is exact, error 0%'), so it must be replaced once the formula follows the print. I verified the checker's numbers in Python: pointed crescent of circular arcs 15 and 25 on a common chord has area from 31.83 (chord -> 0) to 99.16 (chord -> 15) and mid-width at most 8.20; annular sector r=7.5, R=12.5, 2 rad has arcs 15 and 25 and area exactly 100; width 10 (1 rad) gives 200, width 2.5 (4 rad) gives 50. One correction to the checker's text: 'quarter of the perimeter' is true only when the ends are pointed (then Li+Lo is the whole perimeter), so the note says 'quarter of the total length of the two curves' and states that condition. I also kept the first reader's correct uniform-band fact (width 5 -> exactly 100) because it explains when the book's answer is exact. | other: accept-checker — KEY: titleTa (finalText) and titleEn (finalTextEn). The file's title glosses இறை as 'வளைந்த பட்டை' (a band of uniform width), which presupposes the width reading that the print does not support. The checker's neutral title names only what the book gives: an inner and an outer curve. | other: accept-checker — KEY: source (complete replacement object). On the image of PDF 256 the manuscript's worked example (அ: 'உள்வளைவு கோல் 15 ... 20—5—100, ஆதலால் 100 குழி என்று சொல்வது', footnote 202, சுவடி 736(a)) sits entirely at the foot of printed p.239, directly under the verse. PDF 257 (p.240) carries only the editor's restatement ஆ. So examplePrintedPage 240 / examplePdfPage 257 should be 239 / 256 (or the two example keys can simply be dropped, as other same-page items do). Verse page 239 and verse text are correct as in the file; I re-read all four lines against the print. | other: other — KEY: notes (complete replacement). The file's note says 'the second factor's source is not stated', which is wrong: the print states it ('இதில் பாதி' twice), as the checker says. The note must also record the new deliberate choice (literal two-input rule, no widths) and that the alternative width reading is conjecture. All figures in it were recomputed by me (100; 8.20; 31.83 to 99.16). | modernFormula: keep-original — Not disputed by the checker; confirmed. modernFormula stays null: with only an inner and an outer curve length there is no exact modern area (annular sector with arcs 15 and 25: 200, 100, 63.7 or 50 for angle 1, 2, pi or 4 rad; pointed crescent: 31.8 to 99.2). The comparison belongs in modernNoteTa, not in a formula."
+  },
+  {
+   "id": "small_rod_chirukuzhi",
+   "titleTa": "சிறுகுழி அளத்தல் — சிறுகோல் அளவைக் குழியாக்குதல்",
+   "titleEn": "Small-rod measurement (chirukuzhi) to standard kuzhi",
+   "shape": "quadrilateral",
+   "source": {
+    "printedPage": 174,
+    "pdfPage": 191,
+    "verseNo": 112,
+    "problemNo": 6
+   },
+   "verse": "அளந்தகை நான்கும் அளவறிந்து கூட்டிப்\nபிளந்து பெரியதனால் பெருக்கி — அளந்ததனை\nமட்டினால் தாக்கி மாகாணி யிற்கழிக்க\nவிட்டோர் விளங்குங் குழி.",
+   "verseConfidence": "high",
+   "meaningTa": "சிறுகோலால் அளந்த நான்கு கைகளின் அளவையும் அறிந்து, எதிர்க்கைகளைக் கூட்டிப் பிளந்து, ஒன்றைப் பெரியதால் பெருக்கவும். அந்த எண்ணை 'மட்டு' (¾) ஆல் பெருக்கி, பிறகு மாகாணி (1/16) ஆல் பெருக்கினால் தெளிவான குழி கிடைக்கும்.",
+   "meaningEn": "Know the four sides measured with the small rod; average opposite sides and multiply. Multiply that by the rod allowance 'mattu' (¾) and then by maakaani (1/16) to obtain plain kuzhi.",
+   "inputs": [
+    {
+     "key": "a",
+     "labelTa": "தென்கை",
+     "labelEn": "South side",
+     "unitTa": "சிறுகோல்",
+     "default": 16
+    },
+    {
+     "key": "c",
+     "labelTa": "வடகை",
+     "labelEn": "North side",
+     "unitTa": "சிறுகோல்",
+     "default": 16
+    },
+    {
+     "key": "b",
+     "labelTa": "கீழ்கை",
+     "labelEn": "East side",
+     "unitTa": "சிறுகோல்",
+     "default": 12
+    },
+    {
+     "key": "d",
+     "labelTa": "மேல்கை",
+     "labelEn": "West side",
+     "unitTa": "சிறுகோல்",
+     "default": 12
+    },
+    {
+     "key": "mattu",
+     "labelTa": "மட்டு (நூல் தரும் பெருக்கெண்; சிறுகுழிக்கு ¾)",
+     "labelEn": "Rod allowance factor",
+     "unitTa": "",
+     "default": 0.75
+    }
+   ],
+   "formula": "((a+c)/2)*((b+d)/2)*mattu/16",
+   "modernFormula": null,
+   "outputs": [
+    {
+     "key": "area",
+     "labelTa": "பரப்பு",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "a": 16,
+     "c": 16,
+     "b": 12,
+     "d": 12,
+     "mattu": 0.75
+    },
+    "result": 9,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "எதிர்க்கை சராசரிகள்: (16 + 16) ÷ 2 = 16; (12 + 12) ÷ 2 = 12.",
+    "16 × 12 = 192 (சிறுகோல் சதுரங்கள்).",
+    "மட்டு ¾ ஆல்: 192 × ¾ = 144.",
+    "மாகாணி (1/16 = 1/20 + 1/80) ஆல்: 100 → 6¼, 40 → 2½, 4 → ¼; கூட்ட 9 குழி."
+   ],
+   "modernNoteTa": "இந்த விதியில் புதிதாக வருவது அலகு மாற்றம். சிறுகோல் பெருங்கோலின் கால் பங்கு (பாடல் 104) என்பதால் ஒரு சிறுகோல் சதுரம் பெருங்குழியின் 1/16 (மாகாணி). அதற்கு மேல் 'மட்டு ¾' ஆல் பெருக்கச் சொல்வதன் காரணத்தை நூல் விளக்கவில்லை. ஒரு ஊகம்: பாடல் 105 கூறும் சிறுகோல் (முழம் + சாண் + பிடி) முழு 4 சாணைவிடச் சற்றுக் குறைவு; பிடியை அரைச் சாண் எனக் கொண்டால் கோல் 3½ சாண், (3½ ÷ 4)² ≈ 0.77 ≈ ¾. மொத்தத்தில் ஒரு சிறுகோல் சதுரம் = ¾ × 1/16 = 3/64 குழி. கைகளின் சராசரியைப் பெருக்கும் பகுதி, நிலம் செவ்வகமாக இருந்தால் மட்டுமே துல்லியம்; எடுத்துக்காட்டில் எதிர்க்கைகள் சமம் (16, 12) — மூலைகளும் செங்கோணம் என்றால் அந்தப் பகுதியில் பிழை இல்லை.",
+   "notes": "Verse 112 (கணக்கு 6, p.174-175); MS variants: 'மாறி' for 'பெருக்கி', 'நலந்திகழும்/வளந்திகழும்' for 'அளந்ததனை', 'சட்டமாய்' for 'விட்டோர்', last line 'சிட்டோர் குழியெனவே சாற்று'. The book prints the east/west side as '12 ¾' meaning 12 with mattu ¾. கணக்கு 1 (verse 106, p.170-171): 12 × 15 = 180 → ×¾ = 135 → ×1/16 = 8 ¼ ⅛ 1/20 1/80 (= 8 7/16) — formula gives 8.4375 ✓. Related 'பெருங்குழி' rule, கணக்கு 27-28 (verse 118, p.190-191): multiply by mattu ¾ + 3/16 = 15/16 instead; its example (sides 45 and 60) multiplies 45 × 65 = 2925 and prints 2742 1/160, whereas 2925 × 15/16 = 2742 3/16 — two slips, so not modelled. The meaning of 'மட்டு' is not explained in the text.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "minor",
+    "arbitrated": false
+   },
+   "reviewNotes": "Calculator, verse, example and steps are right. Two slips in modernNoteTa: (a) 'எதிர்க்கைகள் சமம் என்பதால் ... பிழை இல்லை (0%)' is not sufficient — equal opposite sides only give a parallelogram, whose area is a·b·sin θ; it is exact only with right angles. (b) the ¾ speculation silently assumes பிடி = ½ சாண் ('சுமார் 3½ சாண்'); the book gives no size for பிடி, and with the usual 4 விரல் the figure would be 0.69, so the assumption must be stated (kept as a labelled guess in the corrected text). Also 'இது வடிவத்துக்கான தோராயம் அல்ல' overstated, since the rule still averages opposite sides. Print detail: the manuscript text on p.174 prints the east/west side as '102 ¾' (editor's restatement on p.175 has '12 ¾'), and ends '16க்கு 16 மட்டு ¾ குழி 9' — both evident slips for 12; the JSON's reading (12, mattu ¾) is right. Footnote 109 variants in the notes field verified. || CHECKS: Read pp.170-171, 174-175, 190-191 (pdf 187-188, 191-192, 207-208). Verse 112 checked at native resolution: matches. formula ((a+c)/2)*((b+d)/2)*mattu/16: கணக்கு 6 (16,16,12,12, 3/4) -> 9 (book 9; 192 x 3/4 = 144; 144/16 = 6 1/4 + 2 1/2 + 1/4 = 9); கணக்கு 1 (12,12,15,15, 3/4) -> 8.4375 = book's 8 1/4 1/8 1/20 1/80 (180 -> 135 -> 8 7/16); own (10,14,7,9, 3/4) -> 4.5; (20,24,10,14, 3/4) -> 12.375; (8,8,8,8, mattu 1) -> 4. Notes' claim on கணக்கு 27 verified: 45 x 65 = 2925, x 15/16 = 2742.1875 (book prints 2742 1/160). (3.5/4)^2 = 0.766; with பிடி = 4 விரல் (1/3 சாண்) it would be (3 1/3 / 4)^2 = 0.694."
+  },
+  {
+   "id": "rod_conversion_kuzhimaaral",
+   "titleTa": "குழிமாறல் — வேறு அடிக்கோலுக்குக் குழி மாற்றுதல்",
+   "titleEn": "Re-expressing kuzhi for a rod of different length",
+   "shape": "any",
+   "source": {
+    "printedPage": 175,
+    "pdfPage": 192,
+    "verseNo": 113,
+    "problemNo": 7,
+    "examplePrintedPage": 178,
+    "examplePdfPage": 195,
+    "exampleProblemNo": 11
+   },
+   "verse": "அடிக்கடியாங் கோலதனை ஆனகை தாக்குமாகில்\nஅப்படியே ஆங்கதனை மாறி — அடிக்கிலக்கு\nமேலிலக்க மீந்தவனை வேண்டிமுன் சொன்னகுழி\nகோலி(ல்)வைக்கத் தோன்றுங் குழி.",
+   "verseConfidence": "high",
+   "meaningTa": "ஒரு அடிக்கோலால் அளந்த குழியை வேறு அடிக்கோலின் குழியாக மாற்ற, இரண்டு கோல்களின் அடியையும் தனித்தனியே அடியால் பெருக்கி (சதுரமாக்கி), பழைய கோலின் சதுரத்தைப் புதிய கோலின் சதுரத்தால் வகுத்து, அந்த ஈவால் முன்பு சொன்ன குழியைப் பெருக்க வேண்டும்.",
+   "meaningEn": "To re-express kuzhi counted with one rod in terms of another, square each rod's length in feet, divide the old square by the new one, and multiply the given kuzhi by that quotient.",
+   "inputs": [
+    {
+     "key": "K",
+     "labelTa": "பழைய கோலால் வந்த குழி",
+     "labelEn": "Kuzhi with the first rod",
+     "unitTa": "குழி",
+     "default": 100
+    },
+    {
+     "key": "L1",
+     "labelTa": "பழைய கோலின் நீளம்",
+     "labelEn": "Length of the first rod",
+     "unitTa": "அடி",
+     "default": 36
+    },
+    {
+     "key": "L2",
+     "labelTa": "புதிய கோலின் நீளம்",
+     "labelEn": "Length of the new rod",
+     "unitTa": "அடி",
+     "default": 24
+    }
+   ],
+   "formula": "K*(L1*L1)/(L2*L2)",
+   "modernFormula": null,
+   "outputs": [
+    {
+     "key": "kuzhi",
+     "labelTa": "புதிய கோலில் குழி",
+     "unitTa": "குழி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "K": 100,
+     "L1": 36,
+     "L2": 24
+    },
+    "result": 225,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "36 அடிக்கோல் → 36 × 36 = 1296; 24 அடிக்கோல் → 24 × 24 = 576.",
+    "1296 ÷ 576 = 2¼ (அல்லது 36 ÷ 24 = 1½; 1½ × 1½ = 2¼).",
+    "100 குழி × 2¼: 100 × 2 = 200, 100 × ¼ = 25.",
+    "விடை: 225 குழி."
+   ],
+   "modernNoteTa": "பரப்பு நீள அலகின் சதுரத்துக்கு ஏற்ப மாறும் என்பதால் இது இன்றைய அலகு மாற்ற முறையே; பிழை 0%. கணக்கு 7-ல் (16 அடி → 12 அடி) ஓலையின் விடை 177¾ 1/20 1/80 (= 177.81), சரியான 177.78-இலிருந்து 0.02% மட்டுமே வேறுபடுகிறது.",
+   "notes": "Verse 113 (குழிமாறல் கணக்கு 7, p.175-176): 16-ft rod 100 kuzhi → 12-ft rod; ratio 1¾ 1/40 1/320, the MS multiplies to 177¾ 1/20 1/80 and the editor corrects to 177¾ 1/40 1/320. Other examples: கணக்கு 8 (96 → 12 ft: 6400), 9 (18-ft rod → printed '20' but worked with 24: 56¼), 10 (24 → 48: 25), 11 (36 → 24: 225, used here), 12 & 29 (12 → 16: 56¼), 13 (80 → 40 ft, 50 kuzhi → 200). கணக்கு 34 (verse 122) combines this with a price proportion.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "none",
+    "arbitrated": false
+   },
+   "reviewNotes": "Clean. All seven book examples reproduce; direction (old rod squared over new rod squared) agrees with கணக்கு 7, 12 and 13. The 0.02% figure in modernNoteTa is right. Observation for the notes field only: the editor's 'correction' on p.176 (177 3/4 + 1/40 + 1/320) is not what the stated quotient times 100 gives — the manuscript's 177 3/4 1/20 1/80 is the correct product of its rounded quotient; the editor's value merely happens to be nearer the exact 177.78. Optional wording polish, not an error: meaningTa/modernNoteTa use 'சதுரம்/சதுரமாக்கி' for the square of a number; 'வர்க்கம்' (the verse-114 word, and the school term) would be more precise. || CHECKS: Read pp.175-180 (pdf 192-197). Verse 113 checked at native resolution: matches, including 'கோலி(ல்)வைக்கத்'. formula K*(L1*L1)/(L2*L2): கணக்கு 7 (100,16,12) -> 177.778 (MS 177 3/4 1/20 1/80 = 177.8125; (1 3/4 + 1/40 + 1/320) x 100 = 177.8125 exactly; difference from exact +0.0195%); கணக்கு 8 (100,96,12) -> 6400 (book 6400); கணக்கு 9 (100,18,24) -> 56.25 (book 56 1/4; question prints 20 but works with 24; with 20 it would be 81); கணக்கு 10 (100,24,48) -> 25; கணக்கு 11 (100,36,24) -> 225; கணக்கு 12 and 29 (100,12,16) -> 56.25; கணக்கு 13 (50,80,40) -> 200. Own: (64,10,5) -> 256; (30,12,18) -> 13.33. Steps: 36x36 = 1296, 24x24 = 576, 1296/576 = 2.25, 100 x 2.25 = 225."
+  },
+  {
+   "id": "unknown_rod_length",
+   "titleTa": "அளந்த கோலின் அடி அறிதல்",
+   "titleEn": "Finding the length of an unknown rod",
+   "shape": "any",
+   "source": {
+    "printedPage": 180,
+    "pdfPage": 197,
+    "verseNo": 114,
+    "problemNo": 14
+   },
+   "verse": "கோலடி மாறி குழிதனைப் பெருக்கி\nகோலடி அறியா குழிதனக் கீய்ந்து\nவாரிய கோலை வர்க்கஞ் செய்ய\nசீரிய கோலும் சிறந்த தாமே.",
+   "verseConfidence": "high",
+   "meaningTa": "தெரிந்த கோலின் அடியை அடியால் பெருக்கி, அந்தக் கோலால் வந்த குழியால் பெருக்கவும்; அதை அளவு தெரியாத கோலால் வந்த குழியால் வகுக்கவும்; ஈவின் வர்க்கமூலமே அந்தக் கோலின் அடி.",
+   "meaningEn": "Square the known rod's length, multiply by the kuzhi it gave, divide by the kuzhi given by the unknown rod, and take the square root: that is the unknown rod's length.",
+   "inputs": [
+    {
+     "key": "L1",
+     "labelTa": "தெரிந்த கோலின் நீளம்",
+     "labelEn": "Known rod length",
+     "unitTa": "அடி",
+     "default": 16
+    },
+    {
+     "key": "K1",
+     "labelTa": "தெரிந்த கோலால் குழி",
+     "labelEn": "Kuzhi with the known rod",
+     "unitTa": "குழி",
+     "default": 100
+    },
+    {
+     "key": "K2",
+     "labelTa": "தெரியாத கோலால் குழி",
+     "labelEn": "Kuzhi with the unknown rod",
+     "unitTa": "குழி",
+     "default": 25
+    }
+   ],
+   "formula": "Math.sqrt(L1*L1*K1/K2)",
+   "modernFormula": null,
+   "outputs": [
+    {
+     "key": "rod",
+     "labelTa": "தெரியாத கோலின் நீளம்",
+     "unitTa": "அடி"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "L1": 16,
+     "K1": 100,
+     "K2": 25
+    },
+    "result": 32,
+    "fromBook": true
+   },
+   "stepsTa": [
+    "16 × 16 = 256.",
+    "256 × 100 = 25600.",
+    "25600 ÷ 25 = 1024.",
+    "1024-இன் வர்க்கமூலம்: 32 × 32 = 1024 → 32 அடிக்கோல்."
+   ],
+   "modernNoteTa": "இது அலகு மாற்ற விதியின் தலைகீழ் வடிவம்; முழுச் சரி, பிழை 0%. பாடலில் 'வர்க்கம் செய்ய' என்பது இங்கு வர்க்கமூலம் எடுப்பதைக் குறிக்கிறது.",
+   "notes": "Verse 114 (கணக்கு 14, p.180-181). More examples: கணக்கு 15 (verse 115: 12 ft, 100 → 9 kuzhi ⇒ 40 ft), 16 (verse 116: 40 ft, 200 → 50 ⇒ 80), 17 (verse 117: 8 ft, 20000 → 200 ⇒ 80; MS says 40 and the editor flags the error), 18 (12 ft — printed 14 — 100 → 25 ⇒ 24), 19 (24, 100 → 64 ⇒ 30), 20 (36, 100 → 16 ⇒ 90), 21 (44, 64 → 25 ⇒ 70 ¼ 3/20 = 70.4), 22 (rent variant ⇒ 36), 23 & 30 (several rods combined ⇒ 73½, 36⅛).",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "none",
+    "arbitrated": false
+   },
+   "reviewNotes": "Clean. Every example from கணக்கு 14 to 22 reproduces, and the editor's own restatement on p.181 ('இதன் வர்க்கமூலத்தைக் காண') confirms that 'வர்க்கஞ் செய்ய' means taking the square root here, as modernNoteTa says. The notes-field statements about கணக்கு 17 and 18 are accurate. Optional label polish only: 'தெரிந்த கோலால் குழி' / 'தெரியாத கோலால் குழி' would read more naturally as 'தெரிந்த கோலால் அளந்த குழி' / 'அளவு தெரியாத கோலால் அளந்த குழி'. || CHECKS: Read pp.180-187 (pdf 197-204). Verse 114 checked at native resolution: matches. formula Math.sqrt(L1*L1*K1/K2): கணக்கு 14 (16,100,25) -> 32 (book: 256, 25600, 1024, 32); 15 (12,100,9) -> 40; 16 (40,200,50) -> 80; 17 (8,20000,200) -> 80 (MS says 40, editor shows 80; with the verse's 400 kuzhi it would be 56.57); 18 (12,100,25) -> 24 (question prints 14, working uses 12; 14 would give 28); 19 (24,100,64) -> 30; 20 (36,100,16) -> 90; 21 (44,64,25) -> 70.4 = book's 70 1/4 3/20; 22 (24, 100 x 1 1/8 = 112.5, 50) -> 36 (book 36). Own: (10,81,36) -> 15; (20,50,200) -> 10. Steps: 16x16 = 256; x100 = 25600; /25 = 1024; sqrt = 32."
+  },
+  {
+   "id": "obstacle_deduction_utkurai",
+   "titleTa": "உட்குறை நிலம் — மரம், கிணறு, மேடு கழிவு",
+   "titleEn": "Deducting obstacles (stumps, trees, wells, mounds) inside a field",
+   "shape": "any",
+   "source": {
+    "printedPage": 241,
+    "pdfPage": 258,
+    "verseNo": 182,
+    "problemNo": 83,
+    "examplePrintedPage": 245,
+    "examplePdfPage": 262,
+    "exampleProblemNo": 85
+   },
+   "verse": "கருது நிலந்தனில் கட்டைமரம் கிணறு\nநிரவி கலமேடு நின்றால் — உரியதனில்\nகண்டஅடி அந்நிலத்தின் கோல்கணக் காக்கி\nகொண்டதனைத் தாக்கியே கூறு.",
+   "verseConfidence": "high",
+   "meaningTa": "நிலத்தின் நடுவே மரக்கட்டை, மரம், கிணறு, மேடு போன்றவை நின்றால், அவற்றின் குறுக்கு, நெடுக்கு அளவுகளை அடியில் அளந்து, அந்த நிலத்தை அளந்த கோலின் அடியால் வகுத்துக் கோல் கணக்காக்கவும்; இரண்டையும் பெருக்கி வரும் குழியை நிலத்திலிருந்து கழிக்கவும்.",
+   "meaningEn": "When stumps, trees, wells or mounds stand inside a field, measure each one's breadth and length in feet, turn them into rods using the rod the field was measured with, multiply, and deduct that kuzhi from the field.",
+   "inputs": [
+    {
+     "key": "K",
+     "labelTa": "நிலத்தின் மொத்தக் குழி",
+     "labelEn": "Total kuzhi of the field",
+     "unitTa": "குழி",
+     "default": 100
+    },
+    {
+     "key": "L",
+     "labelTa": "அளந்த கோலின் நீளம்",
+     "labelEn": "Rod length",
+     "unitTa": "அடி",
+     "default": 40
+    },
+    {
+     "key": "x",
+     "labelTa": "தடையின் குறுக்கு",
+     "labelEn": "Obstacle breadth",
+     "unitTa": "அடி",
+     "default": 20
+    },
+    {
+     "key": "y",
+     "labelTa": "தடையின் நெடுக்கு",
+     "labelEn": "Obstacle length",
+     "unitTa": "அடி",
+     "default": 20
+    },
+    {
+     "key": "n",
+     "labelTa": "தடைகளின் எண்ணிக்கை",
+     "labelEn": "Number of such obstacles",
+     "unitTa": "",
+     "default": 1
+    }
+   ],
+   "formula": "K - n*(x/L)*(y/L)",
+   "modernFormula": null,
+   "outputs": [
+    {
+     "key": "net",
+     "labelTa": "பயிர் நிலம் (கழிவு போக)",
+     "unitTa": "குழி"
+    },
+    {
+     "key": "deduction",
+     "labelTa": "கழிவு",
+     "unitTa": "குழி",
+     "formula": "n*(x/L)*(y/L)"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "K": 100,
+     "L": 40,
+     "x": 20,
+     "y": 20,
+     "n": 1
+    },
+    "result": 99.75,
+    "fromBook": true,
+    "bookDeduction": 0.25
+   },
+   "stepsTa": [
+    "கிணறு குறுக்கு 20 அடி ÷ 40 = ½ கோல்.",
+    "நெடுக்கு 20 அடி ÷ 40 = ½ கோல்.",
+    "½ × ½ = ¼ குழி — இதுவே கிணற்றுக்கான கழிவு (நூலில் அச்சான விடை).",
+    "இந்தக் கிணற்றை மட்டும் கழித்தால்: 100 − ¼ = 99¾ குழி. (இந்தக் கழித்தல் நூலில் இல்லை; அதே கணக்கில் ஒரு கல்லும் உள்ளது — அதன் கழிவைத் தனியாகக் கணக்கிட வேண்டும்.)"
+   ],
+   "modernNoteTa": "தடையின் அடித்தளம் செவ்வகமாக இருந்தால் இது முழுச் சரி (பிழை 0%). கிணறு வட்டமாக இருந்து அதன் விட்டத்தையே குறுக்கு, நெடுக்காகக் கொண்டால் கழிவு சற்று அதிகம் — வட்டம் அந்தச் சதுரத்தின் π/4 ≈ 79% மட்டுமே.",
+   "notes": "Verse 182 heads the உட்குறை நிலம் section (p.241). கணக்கு 83 (p.241-243): 20-ft rod, 100 stumps of 1 × 1 ft → 100/400 = ¼ kuzhi ✓. கணக்கு 84 (p.243-245): 30-ft rod, trees 7½ × 10½ ft and 9 × 9 ft. கணக்கு 85 (p.245-246): 40-ft rod, well 20 × 20 ft → ¼ ✓ (used here); its stone 15 × 25 ft is printed as ¼ 3/20 3/80 (= 0.4375) but (15/40)(25/40) = 15/64 ≈ 0.234 — book error. கணக்கு 86 (p.246-248): 28-ft rod, 1000 stumps each of 1, ¾, ½, ¼ ft; editor finds errors and gets ≈ 2.39 kuzhi. Related கணக்கு 48 (verse 135, p.219-220): 6 ft × 3 ft = 18 ÷ 16 = 1⅛ kuzhi (i.e. a 4-ft rod).",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "minor",
+    "arbitrated": false
+   },
+   "reviewNotes": "Verse 182 matches the print (the print ends with a comma, the JSON with a full stop - immaterial). Rule, formula, per-output formula, inputs and units all agree with the verse and its prose (feet divided by the rod's feet, across and along, multiplied, deducted), and every sound book example is reproduced. Two small points. (1) The arithmetic in stepsTa is right, but the last line gives a net of 99¾ as if it were the book's answer: கணக்கு 85 prints only the well's deduction ¼, and the same problem has a second obstacle (the stone), so the book's own field would not net to 99¾. workedExample already records bookDeduction 0.25, so I left it as is and only reworded the steps. (2) modernNoteTa is mathematically correct, but 'சற்று அதிகம்' understates a 27% overstatement; the replacement text is a wording improvement, not a maths fix. All the first reader's notes checked out: stone slip, கணக்கு 83/84/86 figures, கணக்கு 48. || CHECKS: Rendered PDF 258-265 (printed 241-248) and 236-237 (printed 219-220). node, formula K - n*(x/L)*(y/L) and per-output deduction n*(x/L)*(y/L): கணக்கு 85 well (p.245) K=100, L=40, 20x20 ft, n=1 -> deduction 0.25 = book ¼ OK, net 99.75 (not printed). கணக்கு 83 (p.241-243) L=20, 100 stumps of 1x1 ft -> 0.25 = book ¼ OK. கணக்கு 84 (p.243-245) L=30: tree 7½ x 10½ ft -> 0.0875 = book 1/20 + 3/80 OK; tree 9x9 ft -> 0.09 (book text garbled: it takes 9 ft as 1/5 kol). கணக்கு 85 stone 15x25 ft -> 15/64 = 0.2344; book prints ¼ 3/20 3/80 = 0.4375 - book arithmetic slip confirmed ((¼+⅛)(½+⅛) = 15/64). கணக்கு 86 (p.246-248) L=28, 1000 stumps each of 1, ¾, ½, ¼ ft -> 1.2755 + 0.7175 + 0.3189 + 0.0797 = 2.3916 = editor's 1875/784 = 2.39 OK (the old commentary's 4½ 3/20 3/80 1/40 = 4.7125 and crop land 95.3125 are flagged wrong by the editor). கணக்கு 48 (p.219) 6x3 ft with L=4 -> 1.125 = book 1⅛ OK. Own inputs: K=10, L=12, 6x24 ft, n=2 -> deduction 2, net 8; K=20, L=16, 16x16 ft, n=3 -> deduction 3, net 17. π/4 = 0.7854 (79%) correct; a square on the diameter overstates a round well by 27.3%."
+  },
+  {
+   "id": "kuzhi_to_maa_veli",
+   "titleTa": "குழியை மா, வேலியாக மாற்றுதல்",
+   "titleEn": "Converting kuzhi to maa and veli",
+   "shape": "conversion",
+   "source": {
+    "printedPage": 193,
+    "pdfPage": 210,
+    "verseNo": 121,
+    "problemNo": 31,
+    "examplePrintedPage": 193,
+    "examplePdfPage": 210
+   },
+   "verse": "ஒ[ரு]கை நிலமாக்கி உத்தநிலந் தன்னை\nவருசையுடன் தாக்கி வைத்திராய் — பொருவழி சேர்\nகணங்குழலாய் கனிந்த மென்முலையாய் யென்றாய்\nநிலைநாற் செந்தே னே.",
+   "verseConfidence": "low",
+   "meaningTa": "குழியை, ஒரு மாவுக்கு உரிய குழி எண்ணிக்கையால் வகுத்தால் மா; மாவை இருபதால் வகுத்தால் வேலி. '12 அடிக்கோலால் குழி 100 கொண்டது மா; இப்படி 20 கொண்டது ஒரு வேலி' என்பது சோழ மண்டல வழக்கு என்று நூலின் உரை (பக். 139) சொல்கிறது; 80 குழி கொண்ட மா (பக். 117), 256 குழி கொண்ட அளவு (பக். 139) என வேறு வழக்குகளையும் நூல் குறிப்பிடுகிறது. மா (1/20), காணி (1/80), முந்திரி (1/320) என்ற பின்னப் பெயர்களே வேலியின் பகுதிகளைக் குறிக்கும் நில அளவுப் பெயர்களாகவும் வழங்குகின்றன. கணக்கு 31-ன் பாடலும் அதன் உரையும், குழி எண்ணாமலேயே ஒரு கையை மாகாணியாலும் (1/16) முந்திரியாலும் (1/320) பெருக்கி, பிறகு மறு கையால் பெருக்கி நேரடியாக 'நிலம்' சொல்லும் வழியைக் காட்டுகின்றன.",
+   "meaningEn": "Divide kuzhi by the number of kuzhi in one maa to get maa, and maa by 20 to get veli. The book's prose (p.139) gives '100 kuzhi by the 12-foot rod = 1 maa; 20 such = 1 veli' as the Chola-country usage, and also mentions an 80-kuzhi maa (p.117) and a 256-kuzhi unit (p.139). The fraction names maa (1/20), kaani (1/80) and munthiri (1/320) double as parts of a veli. The verse of problem 31 and its commentary show a shortcut: multiply one side by maakaani (1/16) and munthiri (1/320), then by the other side, to state the 'land' directly without counting kuzhi.",
+   "inputs": [
+    {
+     "key": "K",
+     "labelTa": "குழி",
+     "labelEn": "Kuzhi",
+     "unitTa": "குழி",
+     "default": 625
+    },
+    {
+     "key": "kpm",
+     "labelTa": "ஒரு மாவுக்குக் குழி",
+     "labelEn": "Kuzhi per maa",
+     "unitTa": "குழி",
+     "default": 100
+    }
+   ],
+   "formula": "K/(kpm*20)",
+   "modernFormula": null,
+   "outputs": [
+    {
+     "key": "veli",
+     "labelTa": "வேலி",
+     "unitTa": "வேலி"
+    },
+    {
+     "key": "maa",
+     "labelTa": "மா",
+     "unitTa": "மா",
+     "formula": "K/kpm"
+    }
+   ],
+   "workedExample": {
+    "inputs": {
+     "K": 625,
+     "kpm": 256
+    },
+    "result": 0.1220703125,
+    "fromBook": true,
+    "bookResultTa": "1/10 1/80 1/160 1/320 கீழ் 1/16 (நிலம்)"
+   },
+   "stepsTa": [
+    "25 × 25 கோல் சதுர நிலம் = 625 குழி.",
+    "கணக்கு 31 வழி: ஒரு கை 25 × மாகாணி (1/16) = 1 ½ 1/16; அதை முந்திரி (1/320) ஆல் பெருக்கி, மறு கை 25 ஆல் பெருக்க 1/10 1/80 1/160 1/320 கீழ் 1/16 நிலம்.",
+    "அது 625 × 1/16 × 1/320 = 625 ÷ 5120 = 0.12207. 'நிலம்' என்பதை வேலி என்று கொண்டால், இக்கணக்கில் ஒரு வேலி = 5120 குழி, ஒரு மா = 5120 ÷ 20 = 256 குழி (இது நூலில் நேரடியாகச் சொல்லப்படவில்லை; கணக்கிலிருந்து பெறப்பட்டது).",
+    "சோழ மண்டல வழக்குப்படி (12 அடிக்கோல், மா = 100 குழி): 625 ÷ 100 = 6¼ மா; 6¼ ÷ 20 = 5/16 வேலி."
+   ],
+   "modernNoteTa": "இது அலகு மாற்றம்; தோராயம் இல்லை (பிழை 0%). 12 அடிக்கோலில் 1 குழி = 144 சதுர அடி ≈ 13.38 ச.மீ.; 1 மா = 100 குழி ≈ 1338 ச.மீ. (≈ 0.33 ஏக்கர்); 1 வேலி = 20 மா ≈ 2.68 ஹெக்டேர் (≈ 6.61 ஏக்கர்) — தமிழகத்தில் இன்றும் வழங்கும் வேலி அளவோடு ஒத்துப்போகிறது.",
+   "notes": "Prologue prose (printed p.117): '12 அடிக்கோலால் 100 கொண்டது ஒரு மா நிலம்' and also 'எண்பது குழி கொண்டது மா நிலமாக' (80-kuzhi maa); 20 maa = 1 veli follows from maa = 1/20. Worked example = கணக்கு 31 (verse 121, p.193-195): 25 × 25 rods × 1/16 × 1/320 = 1/10 1/80 1/160 1/320 கீழ் 1/16 (the ஆ prose misprints 1/10 as 1/5); the unit is called just 'நிலம்' — taken to be the veli, which implies 5120 kuzhi per veli, i.e. kpm = 256. Verse 121's first word is unclear ('ஒத்துகை'?), and its link to the method is inferred from the prose. Verse 146 (காதம் × காதம் → × 2000 → வேலி) and கணக்கு 49 (verse 138: 'குழி 1/320 வேலி') are too obscure to model.",
+   "review": {
+    "by": "second checker: formulas re-run on the book examples and compared with the page image",
+    "severity": "minor",
+    "arbitrated": false
+   },
+   "reviewNotes": "VERSE: lines 2-4 match the print. First word: the print (p.193) has ஒ + ONE damaged glyph (looks like ந with a stray dot) + கை. The stored 'ஒத்துகை' needs two glyphs there, so it cannot be the print's reading. The parallel verse 138 on p.220 begins clearly 'ஒருகை நிலமாக்கி', and the prose of problem 31 says 'ஒரு கை கோல் 25' / 'ஒருகை கோல் 25', so the intended word is ஒருகை. I give it as 'ஒ[ரு]கை' (square brackets = restoration, the book's own convention); the bracket is not in the print, and verseConfidence should stay low. PAGE: source.printedPage 117 (pdf 134) holds only the prologue sentence '12 அடிக்கோலால் 100 கொண்டது ஒரு மா நிலம்' (and 'எண்பது குழி கொண்டது மா'); the quoted verse 121 and its worked problem are on p.193-195 (pdf 210-212), and the clearest statement of the rule is the prose under verses 59-60 on p.139 (pdf 156). FORMULA/EXAMPLE: correct. The result 625/5120 is what the book prints; K=625 and kpm=256 are derived, not printed (the problem deliberately avoids stating kuzhi), and 'நிலம் = வேலி, so 1 maa = 256 kuzhi' is an inference. It is a reasonable one: verse 60 on p.139 names a 256-kuzhi figure for another region and its prose mentions 'குழி 256 கொண்டது', and problem 49 calls the same kind of result 'வேலி'. Step 3 stated it as fact, so I reworded it; no arithmetic was wrong. The item's notes should also record that the closing sentence of part (அ) on p.194 reprints the answer as '1/10 1/80 1/320 கீழ் 1 1/16' (1/160 dropped), besides the 1/5 misprint in part (ஆ); the 'ஆக' line used by the app is the correct one. Optional: label the second output 'மொத்த மா' so it is not read as a remainder after veli, and hint the usual kpm values (100, 80, 256). MODERN NOTE: all figures right, on the unstated assumption that the old அடி equals the modern foot. modernFormula null is right for a unit conversion. || CHECKS: Pages read as images: pdf 134 (p.117), 135, 156 (p.139), 210-212 (p.193-195), 237 (p.220). node: workedExample K=625,kpm=256 -> veli 0.1220703125, maa 2.44140625 (stored result 0.1220703125 OK). Book's problem 31 redone by hand from the print: 25 x 1/16 = 1 1/2 1/16 (1.5625); x 1/320; x 25 -> 1/16 + 1/80 + 1/320 + 1/40 + 1/160 + 1/80 + (1/320)(1/16) = 39/320 + 1/5120 = 625/5120 = 1/10 + 1/80 + 1/160 + 1/320 + keezh 1/16 = 0.1220703125, identical to the formula. Default K=625,kpm=100 -> 0.3125 veli (=5/16), 6.25 maa (step 4 OK). Own inputs: K=2000,kpm=100 -> 1 veli, 20 maa; K=5120,kpm=256 -> 1 veli, 20 maa; K=80,kpm=80 -> 0.05 veli, 1 maa. Problem 49 (verse 138, p.220, 'kuzhi 1/320 veli') would need kpm=16 (1/(16x20)=1/320): obscure, rightly not modelled. Modern note recomputed with 1 adi = 0.3048 m: 144 sq ft = 13.378 m2; 100 kuzhi = 1337.8 m2 = 0.3306 acre; 2000 kuzhi = 2.6756 ha = 6.61 acres: all as quoted."
+  }
+ ]
+}

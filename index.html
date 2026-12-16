@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>கணக்கதிகாரம் — தமிழர் கணிதம்</title>
+  <meta name="description" content="கணக்கதிகாரம் நூலை அடிப்படையாகக் கொண்ட தமிழ்க் கணிதச் செயலி: தமிழ் எண்கள், பின்னங்கள், அளவைகள், கணக்கு முறைகள், புதிர்க் கணக்குகள்.">
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="கணக்கதிகாரம்">
+  <link rel="preload" href="fonts/AnekTamil-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=cf4be16e41">
+</head>
+<body>
+  <a class="skip" href="#main">உள்ளடக்கத்துக்குச் செல்</a>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <img class="brand-mark" src="icons/icon-192.png" width="40" height="40" alt="">
+      <span class="brand-text">
+        <strong>கணக்கதிகாரம்</strong>
+        <small>தமிழர் கணிதம்</small>
+      </span>
+    </a>
+    <span class="top-actions">
+    <button class="lang-toggle" id="installBtn" type="button" hidden title="செயலியாக நிறுவு / Install app">⤓ நிறுவு</button>
+    <button class="lang-toggle" id="langToggle" type="button" aria-pressed="false" title="ஆங்கில விளக்கம் காட்டு / Show English">EN</button>
+    </span>
+  </header>
+
+  <div class="navbar">
+  <nav class="tabs" aria-label="பகுதிகள்">
+    <a href="#/numbers" data-route="numbers">எண்கள்</a>
+    <a href="#/fractions" data-route="fractions">பின்னங்கள்</a>
+    <a href="#/tables" data-route="tables">வாய்ப்பாடு</a>
+    <a href="#/measures" data-route="measures">அளவைகள்</a>
+    <a href="#/methods" data-route="methods">கணக்கு முறைகள்</a>
+    <a href="#/puzzles" data-route="puzzles">புதிர்கள்</a>
+    <a href="#/practice" data-route="practice">பயிற்சி</a>
+    <a href="#/history" data-route="history">வரலாறு</a>
+    <a href="#/about" data-route="about">நூல் பற்றி</a>
+  </nav>
+  </div>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="foot">
+    <p>காரி நாயனாரின் <cite>கணக்கதிகாரம்</cite> (கி.பி. 15ஆம் நூற்றாண்டு) நூலைத் தழுவியது.</p>
+  </footer>
+
+  <script src="js/tamil.js?v=cf4be16e41"></script>
+  <script src="js/data.js?v=cf4be16e41"></script>
+  <script src="js/app.js?v=cf4be16e41"></script>
+  <script src="js/views/home.js?v=cf4be16e41"></script>
+  <script src="js/views/numbers.js?v=cf4be16e41"></script>
+  <script src="js/views/fractions.js?v=cf4be16e41"></script>
+  <script src="js/views/tables.js?v=cf4be16e41"></script>
+  <script src="js/views/measures.js?v=cf4be16e41"></script>
+  <script src="js/views/methods.js?v=cf4be16e41"></script>
+  <script src="js/puzzle-art.js?v=cf4be16e41"></script>
+  <script src="js/views/puzzles.js?v=cf4be16e41"></script>
+  <script src="js/views/practice.js?v=cf4be16e41"></script>
+  <script src="js/views/history.js?v=cf4be16e41"></script>
+  <script src="js/views/about.js?v=cf4be16e41"></script>
+  <script>App.start();</script>
+</body>
+</html>

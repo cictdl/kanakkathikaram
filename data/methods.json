@@ -1,0 +1,1989 @@
+[
+ {
+  "id": "pumpkin-seeds",
+  "titleTa": "பூசணிக்காய் விதை கணக்கு",
+  "titleEn": "Seeds in a pumpkin, counted without cutting it",
+  "section": "பொது",
+  "source": {
+   "printedPage": 159,
+   "pdfPage": 176
+  },
+  "verse": "கீற்றெண்ணி முற்றித்துக் கீழாறி னாற்பெருக்கி\nவேற்றஞ்சு தன்னில் மிகப்பெருக்க-பார்த்ததிலே\nபாதி யதின்மூன்றில் மத்தவிதை யாகும்\nபூசணிக்காய் தோறும் விரை.",
+  "verseConfidence": "high",
+  "meaningTa": "காயை உடைக்காமலேயே அதனுள் உள்ள விதைகளைச் சொல்லும் முறை இது. பூசணிக்காயின் மேல் நீளவாட்டில் ஓடும் கீற்றுகளை (பள்ளக் கோடுகளை) முதலில் எண்ண வேண்டும். அந்த எண்ணை மூன்றால் பெருக்கி, பிறகு ஆறால் பெருக்கி, அதன் பின் ஐந்தால் பெருக்க வேண்டும். கிடைத்த தொகையில் பாதியை எடுத்து அதை மறுபடியும் மூன்றால் பெருக்கினால் வருவதே காயினுள் உள்ள விதைகளின் எண்ணிக்கை என்று பாடல் சொல்கிறது.",
+  "meaningEn": "A way to state the number of seeds without breaking the pumpkin. Count the ridges (the lengthwise grooves) on its surface. Multiply that count by 3, then by 6, then by 5. Take half of the result and multiply it by 3 again; the verse says this is the number of seeds inside.",
+  "inputs": [
+   {
+    "key": "ridges",
+    "labelTa": "கீற்றுகளின் எண்ணிக்கை",
+    "labelEn": "Number of ridges on the pumpkin",
+    "unitTa": "கீற்று",
+    "default": 10
+   }
+  ],
+  "formula": "({seeds: ridges*3*6*5/2*3, seedsAlt: ridges*3*4*5/2*3})",
+  "outputs": [
+   {
+    "key": "seeds",
+    "labelTa": "விதைகள் (பாடலின் முறை)",
+    "unitTa": "விதை"
+   },
+   {
+    "key": "seedsAlt",
+    "labelTa": "விதைகள் (மற்றொரு சுவடியின் முறை)",
+    "unitTa": "விதை"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "ridges": 10
+   },
+   "result": {
+    "seeds": 1350,
+    "seedsAlt": 900
+   },
+   "fromBook": true
+  },
+  "stepsTa": [
+   "கீற்றுகள்: 10",
+   "10 × 3 = 30",
+   "30 × 6 = 180",
+   "180 × 5 = 900",
+   "900 இன் பாதி = 450",
+   "450 × 3 = 1350 — விதைகள் 1350",
+   "மற்றொரு சுவடியின் முறை: 10 × 3 = 30; 30 × 4 = 120; 120 × 5 = 600; பாதி 300; 300 × 3 = 900"
+  ],
+  "modernNoteTa": "மொத்தத்தில் இது கீற்று ஒன்றுக்கு 135 விதை (3 × 6 × 5 ÷ 2 × 3 = 135) என்ற நேர்விகிதக் கணக்கு. ஒவ்வொரு கீற்றுப் பகுதியிலும் ஏறக்குறைய ஒரே அளவு விதை இருக்கும் என்ற அனுபவ அடிப்படையிலான மதிப்பீடு (empirical estimate) இது; காயின் அளவு, வகை, முதிர்ச்சி ஆகியவற்றைப் பொறுத்து உண்மை எண்ணிக்கை மாறும். இரண்டு சுவடிகள் வெவ்வேறு பெருக்கிகளைத் தருவதும் (135, 90) இது ஒரு தோராயக் கணக்கு என்பதையே காட்டுகிறது.",
+  "notes": "Verse 88 (ms 736a). Book's example: 10 ridges -> 1350 (printed pp.159-160). Another manuscript (678), quoted on printed p.160, multiplies by 3, 4, 5 instead of 3, 6, 5 and gets 900 for 10 ridges; the editor points out the disagreement (fn 84). Output 'seedsAlt' reproduces that variant. The editor notes the verse's metre is faulty (fn 83); the word 'மத்தவிதை' is printed as such and its sense is unclear. Footnote variant readings were not adopted.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse 88 matches the print character for character ('கீற்றெண்ணி முற்றித்துக் கீழாறி னாற்பெருக்கி / வேற்றஞ்சு தன்னில் மிகப்பெருக்க-பார்த்ததிலே / பாதி யதின்மூன்றில் மத்தவிதை யாகும் / பூசணிக்காய் தோறும் விரை.'), footnote markers dropped. The first reader's claims hold: fn 83 gives ms 736(a) and says the metre is faulty; fn 84 (ms 678) records the 1350 versus 900 disagreement. The final 'multiply by 3' rests on the commentary; the verse's own third line is obscure. It is supported by ms 678's 'இதை முற்றிக்க 300—3—900' and by footnote variants (அ) and (ஆ) ('அரைசெய்து முற்றித்தால்'), although variant (இ) reads 'பாதிதள்ளி மூன்றிற் பகிர' (divide by three); following the two worked computations is the right choice. Modern note arithmetic is right (3x6x5/2x3 = 135; 3x4x5/2x3 = 90). Optional only: the title could take the sandhi 'விதைக் கணக்கு'; the book's own heading is 'பூசணி விதை கணக்கு'. || CHECKS: Read printed pp.159-160 (pdf 176-177) with 3.2x to 6x crops. Book example, ms 736a (p.159, restated p.160): 10 ridges -> x3 = 30 -> x6 = 180 -> x5 = 900 -> half 450 -> x3 = 1350; formula seeds(10) = 1350. Other manuscript, ms 678 (p.160): 10 -> x3 = 30 -> x4 = 120 -> x5 = 600 -> half 300 -> x3 ('இதை முற்றிக்க') = 900; formula seedsAlt(10) = 900. Own inputs: 7 -> 945 and 630; 12 -> 1620 and 1080; 13 -> 1755 and 1170; 1 -> 135 and 90. JavaScript evaluates ridges*3*6*5/2*3 left to right, i.e. exactly the verse's order (x3, x6, x5, halve, x3) = 135 per ridge; the variant is 90 per ridge."
+ },
+ {
+  "id": "jackfruit-segments",
+  "titleTa": "பலாச்சுளை கணக்கு",
+  "titleEn": "Segments in a jackfruit, counted without cutting it",
+  "section": "பொது",
+  "source": {
+   "printedPage": 161,
+   "pdfPage": 178
+  },
+  "verse": "பலவின் சுளையறிய வேண்டிதிரேல் ஆங்கு\nசிறுமுள்ளுக் காம்பரு கெண்ணி—அறுகாக\nஆறிற் பெருக்கியே ஐந்தினுக் கீய்ந்திடவே\nவேறெண்ண லேண்டாம் சுளை",
+  "verseConfidence": "high",
+  "meaningTa": "பலாப்பழத்தை அறுக்காமலேயே சுளைகளின் எண்ணிக்கையை அறியும் வழி. காம்பின் அருகில், அதைச் சுற்றிலும் உள்ள சிறு முட்களை எண்ணி, அந்த எண்ணை ஆறால் பெருக்கி, ஐந்தால் வகுத்தால் சுளைகளின் எண்ணிக்கை கிடைக்கும்; சுளைகளைத் தனியாக எண்ணிப் பார்க்க வேண்டியதில்லை என்கிறது பாடல். (நான்காம் அடியில் அச்சில் உள்ள 'லேண்டாம்' என்பது 'வேண்டாம்' என்பதன் அச்சுப்பிழை.)",
+  "meaningEn": "A way to know the number of segments (bulbs) without cutting the jackfruit. Count the small spikes in the ring around the stalk, multiply by 6 and divide by 5; the verse says the segments then need not be counted separately. (In line 4 the print reads 'லேண்டாம்', a misprint for 'வேண்டாம்'.)",
+  "inputs": [
+   {
+    "key": "thorns",
+    "labelTa": "காம்பைச் சுற்றியுள்ள முட்களின் எண்ணிக்கை",
+    "labelEn": "Spikes counted around the stalk",
+    "unitTa": "முள்",
+    "default": 100
+   }
+  ],
+  "formula": "thorns*6/5",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "சுளைகள்",
+    "unitTa": "சுளை"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "thorns": 100
+   },
+   "result": 120,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "காம்பைச் சுற்றிய முட்கள்: 100",
+   "100 × 6 = 600",
+   "600 ÷ 5 = 120",
+   "சுளைகள் 120"
+  ],
+  "modernNoteTa": "இது முள் ஒன்றுக்கு 1.2 சுளை என்ற நேர்விகித (proportional) அனுபவ மதிப்பீடு. பலாப்பழம் பல சிறு பூக்கள் சேர்ந்து உருவாகும் கூட்டுக்கனி; தோலின் முட்கள் அப்பூக்களின் முனைகள் என்பதால் முள்ளுக்கும் சுளைக்கும் தொடர்பு இருக்கலாம் என்ற கவனிப்பிலிருந்து வந்த விதியாக இருக்கலாம். ஆனால் இது சோதித்து நிறுவப்பட்ட துல்லிய விதி அல்ல; ஒரு சிறு பகுதியை எண்ணி முழுவதையும் மதிப்பிடும் (sampling) சிந்தனையின் பழைய வடிவமாகக் கொள்ளலாம்.",
+  "notes": "Verse 90 (nool 1899), printed p.161. Verse 89 (printed p.160) states the same rule; its third line is printed 'அத்தினால் மாறி', where the sense (and verse 90) requires 'ஆறினால்' (by six). Book's example (ms 736a): 100 spikes -> 120 segments (printed p.161). In verse 90 line 4 the print has 'லேண்டாம்', normalised to 'வேண்டாம்'.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse 90 (நூல் எண் 1899, fn 86) is on p.161 as stated. Lines 1-3 match the print exactly. Line 4 is printed 'வேறெண்ண லேண்டாம் சுளை'; the app has 'வேண்டாம்'. The first reader disclosed this normalisation in notes, but the rule for this check is to keep the book's reading even when it is an evident misprint, so the corrected verse restores 'லேண்டாம்'; the meaning of the verse is unaffected. Footnote 1 gives the variant 'வருவதை' for 'அறுகாக'. The first reader's claim about verse 89 is confirmed: p.160 prints 'அத்தினால் மாறி அஞ்சினா லாய', where the sense needs 'ஆறினால்'. Formula, worked example (fn 85: ms 736a), steps and modern note (6/5 = 1.2 per spike; jackfruit as a multiple fruit) are correct. Optional only: the title could take the sandhi 'பலாச்சுளைக் கணக்கு'; the book's heading is 'பலாச்சுளை கணக்கு'. || CHECKS: Read printed pp.160-161 (pdf 177-178) with 3.4x to 6x crops. Book example, ms 736a (p.161): 100 spikes around the stalk -> x6 = 600 -> divided by 5 ('100—5—500, 20—5—100 ஆக 600. ஈவு 120') -> 120 segments; formula(100) = 120. The editor's restatement on the same page gives 120 again. Own inputs: 5 -> 6; 250 -> 300; 37 -> 44.4; 83 -> 99.6. The formula thorns*6/5 is the verse's 'ஆறிற் பெருக்கியே ஐந்தினுக் கீய்ந்திடவே' in that order."
+ },
+ {
+  "id": "series-sum",
+  "titleTa": "படியடி இலக்கம் காணல் (1 முதல் n வரை கூட்டல்)",
+  "titleEn": "Sum of the numbers 1 to n (stepped total)",
+  "section": "பொது",
+  "source": {
+   "printedPage": 157,
+   "pdfPage": 174
+  },
+  "verse": "ஒன்றா யொருபத் தொருநூத் தாயிரமாய்\nநின்றபதி னாயிரமாய் நேரே — குன்றாமல்\nபாதியாய் நின்ற தொகைக்குப்பய னெண்ணுடனே\nஆதியாய்ப் பெருக்கி அறி.",
+  "verseConfidence": "high",
+  "meaningTa": "ஒன்று, இரண்டு, மூன்று என்று படிப்படியாக ஏறும் எண்களை ஒரு குறிப்பிட்ட எண் வரை கூட்டினால் வரும் மொத்தத்தைக் காணும் முறை. கடைசி எண்ணில் பாதியை எடுத்து, அதைக் 'கடைசி எண்ணுடன் ஒன்று கூட்டிய தொகையால்' பெருக்க வேண்டும். பத்து, நூறு, ஆயிரம், பத்தாயிரம் என எந்த அளவுக்கும் இது பொருந்தும் என்கிறது பாடல். உரையின் சில கணக்குகள் (50 பேர், 60 பேர்) இதையே சற்று மாற்றிச் செய்கின்றன: கடைசி எண்ணின் பாதியுடன் அரை கூட்டி, வந்ததைக் கடைசி எண்ணால் பெருக்குகின்றன (50 இன் பாதி 25; 25½ × 50 = 1275). இரண்டு வழியிலும் விடை ஒன்றே.",
+  "meaningEn": "Finds the total of the numbers 1, 2, 3 … up to a chosen last number. Take half of the last number and multiply it by (last number + 1). The verse says this holds whether the count runs to ten, a hundred, a thousand or ten thousand. Two of the book's examples (50 and 60 people) do the same thing in a different order: add ½ to half of the last number and multiply by the last number (half of 50 is 25; 25½ × 50 = 1275). Both ways give the same total.",
+  "inputs": [
+   {
+    "key": "n",
+    "labelTa": "கடைசி எண்",
+    "labelEn": "Last number of the series",
+    "unitTa": "",
+    "default": 10
+   }
+  ],
+  "formula": "n/2*(n+1)",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "கூட்டுத்தொகை",
+    "unitTa": ""
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "n": 10
+   },
+   "result": 55,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "கடைசி எண்: 10",
+   "10 இன் பாதி = 5",
+   "10 + 1 = 11",
+   "5 × 11 = 55 — 1 முதல் 10 வரை கூட்டுத்தொகை 55"
+  ],
+  "modernNoteTa": "இது கூட்டுத்தொடரின் (arithmetic series) கூட்டுத்தொகை வாய்பாடு: 1 + 2 + … + n = n(n + 1) ÷ 2. தொடரின் முதல் எண்ணையும் கடைசி எண்ணையும், இரண்டாம் எண்ணையும் இறுதிக்கு முந்தைய எண்ணையும் என இணை சேர்த்தால் ஒவ்வொரு இணையின் கூட்டுத்தொகையும் n + 1 ஆகிறது; n இரட்டை எண்ணானால் அப்படிப்பட்ட இணைகள் n ÷ 2 உள்ளன. n ஒற்றை எண்ணானால் நடுவில் இணையில்லாமல் நிற்கும் எண் (n + 1) ÷ 2, அதாவது அரை இணை; ஆகவே அப்போதும் மொத்தம் (n ÷ 2) × (n + 1) தான். உரையின் மற்றொரு வழியான (n ÷ 2 + ½) × n என்பதும் இதே வாய்பாடுதான்.",
+  "notes": "Verse 87 (ms 1832), printed p.157. Book's examples (printed pp.157-159): 10 -> 55, 20 -> 210, 50 -> 1275, 60 -> 1830, 100 -> 5050; all reproduced by the formula. One example is phrased as the total number of 'steps' (அடி) for 50 people.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse 87 matches the print exactly (including 'தொருநூத்' and 'தொகைக்குப்பய னெண்ணுடனே'); page 157 is right, heading 'படியடி இலக்கம் காணல்', ms 1832 (fn 82). Formula, worked example (10 -> 55, the book's கணக்கு 1) and steps are all correct. The only slips are small: the modern note says there are 'n ÷ 2' pairs, which is literally true only for even n (for n = 5 there are two pairs and a middle 3), and the meaning omits the commentary's second ordering. The first reader's note says one example is phrased as 'அடி' for people; in fact two are (50 and 60). || CHECKS: Read printed pp.157-159 (pdf 174-176) with 3.2x and 5x crops. All five book examples through the formula n/2*(n+1): 10 -> 55 (book: half 5, 10+1 = 11, 5x11 = 55); 20 -> 210 (half 10, 21, 210); 50 -> 1275 (book works it as (25 + ½) x 50 = 1000 + 250 + 25); 60 -> 1830 (book: (30 + ½) x 60 = 1800 + 30); 100 -> 5050 (half 50, 101, 5000 + 50). Own inputs against a brute-force sum: 7 -> 28, 13 -> 91, 99 -> 4950, 1000 -> 500500, 10000 -> 50005000, 1 -> 1; all equal. The commentary's alternative ordering (n/2 + ½) x n gives identical values for every case tried."
+ },
+ {
+  "id": "table-sum",
+  "titleTa": "எண் வாய்பாட்டுத் தொகை (வாய் இலக்கம்)",
+  "titleEn": "Total of all entries in one row of the multiplication table",
+  "section": "பொது",
+  "source": {
+   "printedPage": 143,
+   "pdfPage": 160
+  },
+  "verse": "ஓதிய வாயி லுறுவாய்த் துகை தன்னை\nஆறினால் மாறி யமந்தபொருள் தன்னை\nஐந்தினா லாய பங்கனைத் தோன்றும்\nஇந்த அலகு நிலை",
+  "verseConfidence": "medium",
+  "meaningTa": "வாய்பாட்டில் (பெருக்கல் அட்டவணையில்) ஒரு எண்ணின் வரிசையில் உள்ள எல்லாப் பெருக்குத் தொகைகளையும் கூட்டினால் எவ்வளவு என்று காணும் முறை. அட்டவணையின் கடைசி வரியான '100 × அந்த எண்' என்பதை ஆறால் பெருக்கி, அதிலிருந்து அந்த எண்ணின் ஐந்து மடங்கைக் கழித்தால் மொத்தம் கிடைக்கும்.",
+  "meaningEn": "Finds the total of all the products in one number's row of the traditional multiplication table. Take the last entry, 100 × n, multiply it by 6, and subtract 5 × n.",
+  "inputs": [
+   {
+    "key": "n",
+    "labelTa": "வாய்பாட்டு எண் (எத்தனையாம் வாய்பாடு)",
+    "labelEn": "Which table (n)",
+    "unitTa": "",
+    "default": 5
+   }
+  ],
+  "formula": "n*100*6 - n*5",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "வாய்பாட்டின் மொத்தத் தொகை",
+    "unitTa": ""
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "n": 5
+   },
+   "result": 2975,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "அஞ்சாம் வாய்பாடு: n = 5",
+   "100 × 5 = 500",
+   "500 × 6 = 3000",
+   "5 × 5 = 25",
+   "3000 − 25 = 2975"
+  ],
+  "modernNoteTa": "பழைய எண்சுவடி வாய்பாடு 1 × n முதல் 10 × n வரையும், பிறகு 20 × n, 30 × n … 100 × n வரையும் அமையும். 1 முதல் 10 வரை கூட்டினால் 55; 20, 30 … 100 ஆகியவற்றைக் கூட்டினால் 540; மொத்தம் 595. ஆகவே அட்டவணையின் கூட்டுத்தொகை 595 × n = 600 × n − 5 × n. பங்கீட்டு விதியும் (distributive law) கூட்டுத்தொடர் கூட்டலும் இதன் அடிப்படை.",
+  "notes": "Verse 70 (ms 736a), printed p.143. Book's examples: table 5 -> 2975, table 8 -> 4760 (p.143), table 1 -> 595 (pp.143-144, verse 71); all reproduced. The old gloss adds that the rule does not suit the 10th table, 1, 2 and the fraction tables, yet verse 71 applies it to table 1; the rule presupposes a table running 1-10 and then 20, 30 ... 100. For the fraction/large tables of verses 72-73 the table runs to 1000 and the book's analogue is 6 x 1000 x n - 5n (not implemented). The word 'யமந்தபொருள்' is uncertain; 'துகை' follows the footnote reading (print shows a broken glyph).",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse 70 checked glyph by glyph at high zoom. 'துகை' in line 1: the type is worn (the loop of த is reduced to specks, so it can look like நு), but the arm and under-tail match the 'து' of the footnote's 'துகைதனை / துஞ்சாமல்' and not the 'நு' on p.138, so 'துகை' is the right reading. Line 3 'பங்கனைத்': the letter is identical in shape to the 'னை' of 'தன்னை' in the lines above, so the stored reading stands, although the sense is 'பங்கு களைய' (remove the five-fold part), as the footnote variant 'பயன் களையத்' shows. Formula follows the verse step by step (100 x n, times 6, minus 5 x n) and matches all three printed examples. Two misprints in the book do not affect the app: '6இல் பெருக்க 48000' for 4800 in the table-8 example (p.143), and '10 x 6 = 60' for 100 x 6 = 600 (p.144). Optional, not an error: (1) meaningTa could say in one clause that the old table runs 1-10 and then 20, 30 ... 100, since a learner thinking of a modern 1-10 table will otherwise not see why the last row is 100 x n (at present this is only in the modern note); (2) the old gloss's remark that the rule 'does not suit' tables 10, 1 and 2 is not mentioned; mathematically 595 x n holds for every n and the book itself applies it to table 1 in verse 71, so leaving it out is harmless. || CHECKS: Pages read as images: pdf 160 (p.143) and pdf 161 (p.144). node on every book example: n=5 -> 2975 (book: 100x5 = 500, x6 = 3000, less 5x5 = 25 -> 2975); n=8 -> 4760 (book: 800, x6, less 8x5 = 40 -> 4760); n=1 -> 595 (verse 71, p.143-144: 100, x6 = 600, less 5 -> 595). Own inputs checked against a direct sum of the traditional table (1n..10n, then 20n, 30n..100n): n=3 -> 1785 = direct 1785; n=7 -> 4165 = 4165; n=10 -> 5950 = 5950; n=2 -> 1190 = 1190. Modern note: 1+..+10 = 55; 20+30+..+100 = 540; 55+540 = 595; 595n = 600n - 5n, correct. Verse 72 (fraction tables running to 1000): 6x1000x(1/320) - 5x(1/320) = 18.734375 = direct sum of 1..10, 20..100, 200..1000 times 1/320 = book's 18 1/2 1/5 1/40 1/160 1/320: the item's note about 6x1000xn - 5n is right."
+ },
+ {
+  "id": "think-of-a-number",
+  "titleTa": "நினைத்த எண்ணைக் கூறுதல்",
+  "titleEn": "Telling the number someone has in mind",
+  "section": "பொது",
+  "source": {
+   "printedPage": 156,
+   "pdfPage": 173
+  },
+  "verse": "முன்னரை ஒன்றாகும் முற்பட்டது நீக்கிப்\nபின்னரை ரெண்டாகப் பேசுங்கால் - நின்றலக்கம்\nஒன்பதில் நான்கும் உடனே அரைகூட்டி\nமுன்விரும்பி னோர்க்கு மொழி.",
+  "verseConfidence": "high",
+  "meaningTa": "ஒருவர் மனதில் நினைத்த எண்ணை அவர் சொல்லாமலேயே கண்டுபிடிக்கும் விளையாட்டு. நினைத்த எண்ணை மூன்றால் பெருக்கிப் பாதியாக்கச் சொல்ல வேண்டும்; அப்போது அரை மிஞ்சினால் அது 'முன்னரை' — அதைக் குறித்துக்கொண்டு, அரையை விட்டுவிடச் சொல்ல வேண்டும். வந்த எண்ணை மீண்டும் மூன்றால் பெருக்கிப் பாதியாக்கச் சொல்ல வேண்டும்; அப்போது அரை மிஞ்சினால் அது 'பின்னரை' — அதையும் விட்டுவிட வேண்டும். இறுதியில் நின்ற எண்ணில் ஒன்பது எத்தனை முறை அடங்கும் என்று கேட்க வேண்டும். ஒவ்வொரு ஒன்பதுக்கும் நான்கு என்று கணக்கிட்டு, அரைகளுக்கு உரிய எண்ணைக் கூட்டினால் நினைத்த எண் வரும். நூலின் உரையில் உள்ள எடுத்துக்காட்டுகளின்படி முன்னரை மட்டும் வந்தால் 3, பின்னரை மட்டும் வந்தால் 2, இரண்டும் வந்தால் 1 கூட்ட வேண்டும்; இங்குள்ள கணிப்பான் இந்த முறையையே பின்பற்றுகிறது. பாடலோ 'முன்னரை ஒன்று, பின்னரை இரண்டு' என்கிறது: அரையை விட்டுவிடாமல் அடுத்த முழு எண்ணாக உயர்த்திக்கொண்டு இதே கணக்கைச் செய்தால், முன்னரைக்கு 1, பின்னரைக்கு 2 (இரண்டும் வந்தால் 1 + 2 = 3) என்று கூட்டினாலே விடை சரியாக வரும்.",
+  "meaningEn": "A game for finding the number someone has in mind without being told it. Ask them to multiply it by 3 and halve it; if a half is left over, that is the 'first half' — note it and have them drop the half. Ask them to multiply the result by 3 and halve again; a half left over now is the 'second half', and it too is dropped. Finally ask how many nines the remaining number contains. Count 4 for each nine and add the number that goes with the halves. In the book's worked examples, which this calculator follows, you add 3 if only the first half occurred, 2 if only the second, and 1 if both. The verse itself says 'the first half is one, the second half is two': that fits the variant in which a half is rounded up to the next whole number instead of being dropped — then adding 1 for a first half and 2 for a second half (3 when both occur) gives the right answer.",
+  "inputs": [
+   {
+    "key": "nines",
+    "labelTa": "இறுதி எண்ணில் அடங்கும் ஒன்பதுகள் (9 ஆல் வகுத்த ஈவு)",
+    "labelEn": "How many nines in the final number (quotient by 9)",
+    "unitTa": "",
+    "default": 1
+   },
+   {
+    "key": "firstHalf",
+    "labelTa": "முதல் பாதியாக்கலில் அரை வந்ததா? (1 = ஆம், 0 = இல்லை)",
+    "labelEn": "Half left over at the first halving? (1 = yes, 0 = no)",
+    "unitTa": "",
+    "default": 1
+   },
+   {
+    "key": "secondHalf",
+    "labelTa": "இரண்டாம் பாதியாக்கலில் அரை வந்ததா? (1 = ஆம், 0 = இல்லை)",
+    "labelEn": "Half left over at the second halving? (1 = yes, 0 = no)",
+    "unitTa": "",
+    "default": 1
+   }
+  ],
+  "formula": "4*nines + (firstHalf && secondHalf ? 1 : firstHalf ? 3 : secondHalf ? 2 : 0)",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "நினைத்த எண்",
+    "unitTa": ""
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "nines": 1,
+    "firstHalf": 1,
+    "secondHalf": 1
+   },
+   "result": 5,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "நினைத்த எண் 5 (கணிப்பவருக்குத் தெரியாது)",
+   "5 × 3 = 15; பாதி 7½ — அரை மிஞ்சியது: முன்னரை உண்டு; 7 ஐ வைத்துக்கொள்க",
+   "7 × 3 = 21; பாதி 10½ — அரை மிஞ்சியது: பின்னரை உண்டு; 10 ஐ வைத்துக்கொள்க",
+   "10 இல் 9 ஒருமுறை அடங்கும் → ஒன்பதுகள் 1",
+   "1 × 4 = 4; இரண்டு அரையும் வந்ததால் 1 கூட்ட → 5"
+  ],
+  "modernNoteTa": "நினைத்த எண்ணை x = 4k + r (r = 0, 1, 2, 3) என்று எழுதலாம். இருமுறை '3 ஆல் பெருக்கிப் பாதியாக்கி அரையை விடு' என்று செய்தபின் கிடைப்பது 9k உடன் 0, 1, 4 அல்லது 6 ஆகும்; எனவே 9 ஆல் வகுத்த ஈவு சரியாக k. எந்தப் படியில் அரை மிஞ்சியது என்பது மீதி r ஐக் காட்டுகிறது (r = 1 இல் இரண்டும், r = 2 இல் பின்னரை மட்டும், r = 3 இல் முன்னரை மட்டும்). இது வகுத்தல்-மீதி (modular arithmetic) அடிப்படையிலான எண் புதிர்; எந்த இயல் எண்ணுக்கும் சரியாக வேலை செய்யும்.",
+  "notes": "Verse 86 (printed p.156); the procedure and examples are on printed pp.154-157 (ms 736a). Book's examples: 5 (both halves, one nine) -> 5; 3 (first half only, no nine) -> 3; 10 (second half only, two nines) -> 10; 100 (no halves, 25 nines) -> 100; all reproduced. The verse's own wording ('முன்னரை ஒன்றாகும் ... பின்னரை ரெண்டாக') does not obviously match the corrections used in the worked examples (both -> 1, first only -> 3, second only -> 2); the formula follows the examples, which are mathematically correct for every whole number (checked for 1-10000). The book says the same trick works for a weekday, star or year someone has chosen.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse 86 matches the print exactly (including 'ரெண்டாகப் பேசுங்கால் - நின்றலக்கம்'); page 156 is right. The formula implements the commentary's procedure (pp.154-157, ms 736a) and reproduces all four printed examples; it is exact for every whole number. The first reader's note that the verse 'does not obviously match' the examples is correct, and the mismatch is explained above: the verse encodes the round-up variant, the commentary the drop-the-half variant. The general statement on p.157 confirms the commentary's values ('முன் ½ வந்தால் 3 ... பின் அரை வந்தால் 2 லக்கம் கூட்ட'), and example 1 gives 'ரெண்டு பாதியிலேயும் வந்தால் 1 கூட்ட'. The manuscript version of example 1 misprints the second halving as 7½ (it is 10½, as the editor's restatement has it); the app's steps correctly use 10½. Yes/no inputs typed as 1/0 work; any non-zero value counts as yes. || CHECKS: Read printed pp.154-157 (pdf 171-174) with 3.2x and 5x crops. Book examples through the formula: 5 (15 -> 7½ drop ½ -> 7 -> 21 -> 10½ drop ½ -> 10; one nine, both halves) -> 4x1+1 = 5; 3 (9 -> 4½ -> 4 -> 12 -> 6; no nine, first half only) -> 3; 10 (30 -> 15 -> 45 -> 22½; two nines, second half only) -> 4x2+2 = 10; 100 (300 -> 150 -> 450 -> 225; 25 nines, no half) -> 100. Numbers named in the general statement on pp.156-157 (1, 10, 100, 200, 300, 500, 1000, and 12, 27, 60) all come back correctly. Own inputs: 7 -> nines 1, first half only -> 7; 18 -> nines 4, second half only -> 18. Simulated the drop-the-half procedure for every x from 0 to 100000 and fed the result to the formula: 0 mismatches. Residues after the two steps: x = 4k+r gives 9k+0, 9k+1 (both halves), 9k+4 (second only), 9k+6 (first only), as the modern note says. Extra test of the verse's literal values (first half = 1, second half = 2, added): under drop-the-half 50000 mismatches in 0..100000; under round-the-half-up 0 mismatches (residues 9k+0, 9k+3 first only, 9k+5 second only, 9k+8 both)."
+ },
+ {
+  "id": "remainder-puzzle",
+  "titleTa": "மீதிகளிலிருந்து எண்ணைக் காணல் (பரிபாஷை கணக்கு)",
+  "titleEn": "Finding a number from its remainders on division by 3, 5 and 7",
+  "section": "பொது",
+  "source": {
+   "printedPage": 168,
+   "pdfPage": 185
+  },
+  "verse": "தண்டு திருத்திய கொம்பு கால்நீக்கி தறித்தெடுத்துத்\nதுண்ட மெடுத்த படியே திருந்திய துகையதனைப்\nபண்டு படித்த கவிக்கீ ழிலக்கம் பகுந்துதாக்க\nகண்ட யெழுத்தை முதலெழுத் தாகக் கருதுவரே.",
+  "verseConfidence": "medium",
+  "meaningTa": "இந்தப் பாடல் மறைமொழியில் (பரிபாஷையில்) அமைந்தது; அதன் முழுப் பொருள் தெளிவாக இல்லை. பாடலின் கீழ் அச்சிடப்பட்டுள்ள குறிப்பிலிருந்து தெரியும் செயல்முறை இது: நினைத்த எண்ணை 3 ஆல் வகுத்தால் வரும் மீதியில் ஒவ்வொரு ஒன்றுக்கும் 70, 5 ஆல் வகுத்தால் வரும் மீதியில் ஒவ்வொரு ஒன்றுக்கும் 21, 7 ஆல் வகுத்தால் வரும் மீதியில் ஒவ்வொரு ஒன்றுக்கும் 15 என்று எடுத்துக் கூட்ட வேண்டும். தொகை மிகுதியாக இருந்தால் கழிக்க வேண்டிய எண்ணை அச்சு 45 என்று தருகிறது; ஆனால் 105 ஐக் (தேவையான முறை) கழித்தால்தான் விடை சரியாக வரும் என்பதால் இங்கே 105 கொள்ளப்பட்டுள்ளது. தொகை குறைவாக இருந்தால் 105 ஐக் கூட்ட வேண்டும் என்றும் குறிப்பு சொல்கிறது. இப்படிச் சரிசெய்தால் நினைத்த எண் கிடைக்கும்.",
+  "meaningEn": "The verse is in coded language (பரிபாஷை) and its full sense is not clear. The note printed beneath it gives this procedure: for each unit of remainder on dividing the number by 3 take 70, for each unit of remainder on dividing by 5 take 21, and for each unit of remainder on dividing by 7 take 15, and add. For a total that is too large the print says to subtract 45, but the answer only comes out right with 105 (subtracted as often as needed), so 105 is used here; if the total is too small the note says to add 105. The result is the number thought of.",
+  "inputs": [
+   {
+    "key": "r3",
+    "labelTa": "3 ஆல் வகுத்த மீதி",
+    "labelEn": "Remainder on division by 3",
+    "unitTa": "",
+    "default": 2
+   },
+   {
+    "key": "r5",
+    "labelTa": "5 ஆல் வகுத்த மீதி",
+    "labelEn": "Remainder on division by 5",
+    "unitTa": "",
+    "default": 3
+   },
+   {
+    "key": "r7",
+    "labelTa": "7 ஆல் வகுத்த மீதி",
+    "labelEn": "Remainder on division by 7",
+    "unitTa": "",
+    "default": 2
+   }
+  ],
+  "formula": "({sum: 70*r3 + 21*r5 + 15*r7, number: (70*r3 + 21*r5 + 15*r7) % 105})",
+  "outputs": [
+   {
+    "key": "sum",
+    "labelTa": "70, 21, 15 கொண்டு பெருக்கிக் கூட்டிய தொகை",
+    "unitTa": ""
+   },
+   {
+    "key": "number",
+    "labelTa": "நினைத்த எண் (105 க்குக் கீழ்)",
+    "unitTa": ""
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "r3": 2,
+    "r5": 3,
+    "r7": 2
+   },
+   "result": {
+    "sum": 233,
+    "number": 23
+   },
+   "fromBook": false
+  },
+  "stepsTa": [
+   "நினைத்த எண் 23 என்க (கணிப்பவருக்குத் தெரியாது)",
+   "3 ஆல் வகுத்த மீதி 2 → 2 × 70 = 140",
+   "5 ஆல் வகுத்த மீதி 3 → 3 × 21 = 63",
+   "7 ஆல் வகுத்த மீதி 2 → 2 × 15 = 30",
+   "140 + 63 + 30 = 233",
+   "233 − 105 = 128; 128 − 105 = 23 — நினைத்த எண் 23"
+  ],
+  "modernNoteTa": "இது 'சீன மீதித் தேற்றம்' (Chinese Remainder Theorem) எனப்படும் கருத்தின் நேரடிப் பயன்பாடு. 70 என்பது 5 ஆலும் 7 ஆலும் வகுபடும், 3 ஆல் வகுத்தால் மீதி 1; 21 என்பது 3, 7 ஆல் வகுபடும், 5 ஆல் வகுத்தால் மீதி 1; 15 என்பது 3, 5 ஆல் வகுபடும், 7 ஆல் வகுத்தால் மீதி 1. ஆகவே கூட்டுத்தொகை மூன்று மீதிகளையும் சரியாகக் காக்கிறது; 105 (= 3 × 5 × 7) இன் மடங்குகளைக் கழித்தால் 105 க்குக் குறைவான ஒரே விடை கிடைக்கும். இதே 70, 21, 15 என்ற பெருக்கிகள் பழைய சீனக் கணித நூலான 'சுன்சி சுவான்சிங்'கிலும் (Sunzi Suanjing) உள்ளன.",
+  "notes": "Verse 97 (ms 250), printed p.168. The editor says the meaning is not clear and gives no explanation (fn 99); the verse appears to encode the numbers (the note's 'முன் ½ மூணு', 'பின் ½ மூணு', 'முன் ¼' etc. seem to point into the verse) and that coding is not interpreted here. The prose note gives multipliers 70, 21, 15 and 'add 105 if short'; for the excess case the print reads 'subtract 45', but 105 is required mathematically (possibly a misreading of a Tamil numeral). No worked example in the book; the example (remainders 2, 3, 2 -> 23) is constructed. The JS % returns 0 when the number is a multiple of 105.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse 97 compared with the page image line by line: identical to the stored verse. Prose note read at 6x zoom: 'முன் ½ மூணு. மூணுக்கு மிச்சம் ஒண்ணுக்கு 70. பின் ½ மூணு, ஐந்துக்கு மிச்சம் ஒண்ணுக்கு 21. முன் ½யும் ஏழுக்கு மிச்சம் ஒண்ணுக்கு 15. பின் ½யும் ஒண்ணு அதிகம் கண்டால் ஒண்ணுக்கு 45 கழிக்க குறைச்சல் கண்டால் 105 கூட்டவும்.' All four fraction signs are ½; the item's internal notes field quotes the third as 'முன் ¼', which is a misreading (not learner-facing). First reader's claim confirmed: the print has 45 and 105 is the value that works; footnote 99 does say the content is not clear and no explanation is given. Worked example (2,3,2 -> 23) is honestly marked fromBook:false; it is in fact the classic Sunzi Suanjing problem, consistent with the modern note. Modern note checked: CRT statement, the three divisibility/remainder facts and 105 = 3x5x7 are all correct. Optional improvement, not an error: remainders (0,0,0) return 0 although the output label says 'நினைத்த எண் (105 க்குக் கீழ்)'; the book's 'if short, add 105' would give 105 there. If wanted, use number: ((70*r3 + 21*r5 + 15*r7) % 105) || 105 and relabel the output 'நினைத்த எண் (1 முதல் 105 வரை)' - both must change together. Input labels could also carry the valid ranges (0-2, 0-4, 0-6); the app accepts any number. || CHECKS: node on the stored formula. workedExample (r3=2, r5=3, r7=2) -> sum 233, number 23 (matches stored result; 23 mod 3,5,7 = 2,3,2). Exhaustive: every n from 0 to 104 fed with its own three remainders returns n (0 mismatches). Own inputs: n=52 (1,2,3) -> sum 157 -> 52; n=104 (2,4,6) -> sum 314 -> 104; n=1 (1,1,1) -> 106 -> 1; n=100 (1,0,2) -> 100 -> 100. Edge: (0,0,0) -> sum 0, number 0 (a thought-of 105 comes back as 0). The print's literal 'subtract 45' tested: 233 -> 188 -> 143 -> 98 (not 23); 157 -> 112 -> 67 (not 52); so 45 cannot work and 105 is required. Multipliers: 70 mod 3 = 1, 21 mod 5 = 1, 15 mod 7 = 1, each divisible by the other two divisors. The book prints no worked example for this rule (OCR search of the whole book for the 70/21/15 remainder rule finds only p.168). No per-output formulas."
+ },
+ {
+  "id": "chessboard-paddy",
+  "titleTa": "சதுரங்க அறைகளுக்கு நெல் இரட்டித்தல்",
+  "titleEn": "Paddy doubled on every square of a chessboard",
+  "section": "பொது",
+  "source": {
+   "printedPage": 150,
+   "pdfPage": 167
+  },
+  "verse": "எட்டெட் டரையினெல் லிரட்டித்த லக்கமதை\nஇட்டமுள மானே இயம்பிடிற் - திட்டமுடன்\nஇரண்டை யறுகால் பெருக்கும் இலக்கம்\nதிரண்ட கலப்படுத்திச் செப்பு.",
+  "verseConfidence": "high",
+  "meaningTa": "எட்டுக்கு எட்டு (64) அறைகள் கொண்ட சதுரங்கப் பலகையில் அறைக்கு அறை நெல்லை இரட்டித்துக்கொண்டே போனால் வரும் நெல்லின் எண்ணிக்கையைக் கண்டு, அதைக் கலக் கணக்காக்கிச் சொல் என்கிறது பாடல். வழி: இரண்டை இரண்டால் பெருக்க 4; நான்கை நான்கால் பெருக்க 16; இப்படி ஒவ்வொரு முறையும் வந்த எண்ணை அதே எண்ணால் பெருக்குவதை ஆறு முறை செய்தால் 64 அறைகளுக்கான எண் கிடைக்கும். உரை, 360 நெல் ஒரு செவிடு என்றும் ஒரு கலத்துக்கு 13,82,400 நெல் என்றும் கொண்டு, அந்த எண்ணைக் கலம், மரக்கால், நாழி, உழக்கு, தனி நெல் என்று பிரித்துச் சொல்கிறது. நூலின் அச்சில் இந்தப் பெரிய எண்களின் சில இலக்கங்கள் பிழையாக உள்ளன (மரக்கால் 'இரண்டு' என்று உள்ளது; சரியானது 6); இங்கே சரியாகக் கணக்கிட்ட எண்கள் தரப்பட்டுள்ளன.",
+  "meaningEn": "On an 8 × 8 chessboard, paddy is doubled from square to square; the verse asks for the resulting number of grains, expressed in kalam. The method: 2 × 2 = 4, 4 × 4 = 16, and so on, each time multiplying the result by itself; six such squarings give the number for 64 squares. The gloss takes 360 grains to a sevidu and 1,382,400 grains to a kalam, and states the total in kalam, marakkal, naazhi, uzhakku and loose grains. Some digits of these large numbers are misprinted in the book (it prints 'two marakkal' where the correct figure is 6); the values shown here are computed correctly.",
+  "inputs": [
+   {
+    "key": "squares",
+    "labelTa": "அறைகளின் எண்ணிக்கை",
+    "labelEn": "Number of squares",
+    "unitTa": "அறை",
+    "default": 64
+   }
+  ],
+  "formula": "({grains: 2n**BigInt(Math.max(0, Math.floor(squares))), kalam: 2n**BigInt(Math.max(0, Math.floor(squares))) / 1382400n, marakkal: Number((2n**BigInt(Math.max(0, Math.floor(squares))) % 1382400n) / 115200n), naazhi: Number((2n**BigInt(Math.max(0, Math.floor(squares))) % 115200n) / 14400n), uzhakku: Number((2n**BigInt(Math.max(0, Math.floor(squares))) % 14400n) / 3600n), looseGrains: Number(2n**BigInt(Math.max(0, Math.floor(squares))) % 3600n)})",
+  "outputs": [
+   {
+    "key": "grains",
+    "labelTa": "நெல் — நூலின் கணக்குப்படி (2^அறைகள்)",
+    "unitTa": "நெல்"
+   },
+   {
+    "key": "kalam",
+    "labelTa": "கலம்",
+    "unitTa": ""
+   },
+   {
+    "key": "marakkal",
+    "labelTa": "மரக்கால்",
+    "unitTa": ""
+   },
+   {
+    "key": "naazhi",
+    "labelTa": "நாழி",
+    "unitTa": ""
+   },
+   {
+    "key": "uzhakku",
+    "labelTa": "உழக்கு",
+    "unitTa": ""
+   },
+   {
+    "key": "looseGrains",
+    "labelTa": "மீதி தனி நெல்",
+    "unitTa": "நெல்"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "squares": 64
+   },
+   "result": {
+    "grains": 18446744073709552000,
+    "kalam": 13343998895912,
+    "marakkal": 6,
+    "naazhi": 7,
+    "uzhakku": 3,
+    "looseGrains": 16
+   },
+   "fromBook": true
+  },
+  "stepsTa": [
+   "2 × 2 = 4",
+   "4 × 4 = 16",
+   "16 × 16 = 256",
+   "256 × 256 = 65,536",
+   "65,536 × 65,536 = 4,29,49,67,296 (429 கோடியே 49 லட்சத்து 67,296)",
+   "4,29,49,67,296 × 4,29,49,67,296 = 1,84,46,74,40,73,70,95,51,616 நெல் (ஆறாவது பெருக்கல்; இதுவே 2^64)",
+   "ஒரு கலத்துக்கு 13,82,400 நெல் என்று வகுக்க: 1,33,43,99,88,95,912 கலம்; மீதி 8,02,816 நெல்",
+   "மீதி 8,02,816 நெல் = 6 மரக்கால் (6,91,200) + 7 நாழி (1,00,800) + 3 உழக்கு (10,800) + 16 நெல்"
+  ],
+  "modernNoteTa": "இது அடுக்குப் பெருக்கம் (exponential growth). அறைக்கு அறை இரட்டிப்பதால் n ஆம் அறையில் 2^(n−1) நெல் இருக்கும்; 64 அறைகளின் கூட்டுத்தொகை சரியாக 2^64 − 1. நூல் 2^64 என்றே எடுத்துக்கொள்கிறது (வேறுபாடு ஒரு நெல் மட்டுமே). 'இரண்டை ஆறு முறை வர்க்கமாக்குதல்' என்பது விரைவுப் பெருக்க முறை (repeated squaring): 2 → 4 → 16 → 256 → 65,536 → 4,294,967,296 → 2^64; 63 பெருக்கல்களுக்குப் பதிலாக ஆறே பெருக்கல்கள்.",
+  "notes": "Verse 79 (nool 1899), printed p.150; working on pp.150-151. Factors used inside the formula: 1 kalam = 13,82,400 grains of paddy (stated on printed p.151); hence 1 marakkal = 1,15,200, 1 naazhi = 14,400 (verse 63, printed p.140), 1 uzhakku = 3,600 (1 kalam = 12 marakkal, 1 marakkal = 8 naazhi, 1 naazhi = 4 uzhakku: verse 56, printed p.138). The book uses 2^64, not 2^64 - 1. Its printed digits differ from the correct values: 2^64 is printed as '184477 மகாகோடி 42370 கோடி 95 லட்சம் 50616' (correct: 184467 மகாகோடி 4407370 கோடி 95 லட்சம் 51616) and the kalam total as '13 லட்சத்து 62,400 கோடியும் 88 லட்சத்து 95610 கலம், இரண்டு மரக்கால்' (correct: 13 லட்சத்து 34,399 கோடி 88 லட்சத்து 95,912 கலம், 6 மரக்கால்); the tail '7 நாழி மூவுழக்கு தனிநெல் 16' matches exactly, which confirms the method and conversion factors. JS doubles hold 2^64 exactly; the derived kalam is exact here but would lose precision for squares > ~73.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse 79 matches the print character for character; page 150 is right. Every arithmetic step in stepsTa is correct. stepsOk is false only because the steps mix Western digit grouping (13,343,998,895,912) with Indian grouping (13,82,400; 8,02,816), while the calculator output just above shows 1,33,43,99,88,95,912; the corrected steps use Indian grouping throughout. I verified each of the first reader's claims: the book's printed grain total, kalam total and 'இரண்டு மரக்கால்' are corrupt, the tail '7 நாழி மூவுழக்கு தனிநெல் 16' matches 2^64 exactly, and the conversion factors agree with pp.138 and 140. The worked example is the book's problem with the arithmetic corrected, so fromBook:true is acceptable provided the learner is told (see corrected meaning). Modern note is mathematically right (2^(n-1) on square n, sum 2^64 - 1, six squarings instead of 63 multiplications); it silently assumes one grain on the first square, and 'முதல் அறையில் ஒரு நெல் என்று தொடங்கினால்' could be added. Verses 80 and 81 (இதுவுமது, p.151) carry no worked numbers. || CHECKS: Read printed pp.150-151 (pdf 167-168) at 1.8x and 3.2x crops; units cross-checked on pp.138 and 140 (pdf 155, 157). node: formula(64) -> grains 2^64 = 18446744073709551616 (app prints it exactly through BigInt), kalam 13343998895912, marakkal 6, naazhi 7, uzhakku 3, looseGrains 16. BigInt cross-check identical: 2^64 mod 1382400 = 802816 = 6x115200 + 7x14400 + 3x3600 + 16. Six squarings 2 -> 4 -> 16 -> 256 -> 65536 -> 4294967296 -> 2^64 confirmed (verse: 'இரண்டை யறுகால் பெருக்கும்'). Own inputs: 20 -> 1048576 grains = 0 kalam 9 marakkal 0 naazhi 3 uzhakku 976 grains; 32 -> 4294967296 = 3106 kalam 10 marakkal 5 naazhi 2 uzhakku 1696 grains; 1 -> 2 grains. All squares 1..74 equal the exact BigInt values; from 75 the kalam output is wrong (75: 27328509738828964 vs true 27328509738828965; 80 and 100 also wrong); grains, marakkal, naazhi, uzhakku, looseGrains stay exact. Book print (p.150-151): '184477 மகாகோடி 42370 கோடியும் 95 லட்சமும் 50616' (true 2^64 = 184467 மகாகோடி 4407370 கோடி 95 லட்சம் 51616); kalam printed '13 லட்சத்து 62,400 கோடியும் 88 லட்சத்து 95610 கலம், இரண்டு மரக்கால் 7 நாழி மூவுழக்கு தனிநெல் 16' (true 13,34,399 கோடி 88,95,912 கலம், 6 மரக்கால் 7 நாழி 3 உழக்கு 16 நெல்). 2^64-1 would leave 15 loose grains, so the book does use 2^64. Units: p.138 'நெல் 360 கொண்டது 1 செவிடு', verse 56 (2 உழக்கு = உரி, 2 உரி = நாழி, 8 நாழி = குறுணி, 4 குறுணி = தூணி, 3 தூணி = கலம்), p.140 'நெல் 14,400 கொண்டது நாழி' -> 12 x 8 x 14400 = 13,82,400 per kalam, exactly as p.151 states."
+ },
+ {
+  "id": "bronze-brass",
+  "titleTa": "வெண்கலமும் பித்தளையும் செய்தல்",
+  "titleEn": "Making bronze and brass",
+  "section": "பொது",
+  "source": {
+   "printedPage": 168,
+   "pdfPage": 185
+  },
+  "verse": "எட்டெடை செம்பில் இரண்டெடை ஈயமிடில்\nதிட்டமாய் வெண்கலமாஞ் சேர்த்துருக்கில் - இட்டமுடன்\nஏழரையின் முப்பலத் துத்தத்தை யேறியிட\nதாழ்வரவே பித்தளையாந் தான்.",
+  "verseConfidence": "high",
+  "meaningTa": "எட்டு எடை செம்புக்கு இரண்டு எடை ஈயம் சேர்த்து உருக்கினால் வெண்கலம் கிடைக்கும்; ஏழரை எடை செம்புக்கு மூன்று எடை துத்தம் சேர்த்து உருக்கினால் பித்தளை கிடைக்கும் என்று பாடல் கூறுகிறது. இந்த விகிதங்களைக் கொண்டு, கையிலுள்ள செம்புக்கு எவ்வளவு சேர்க்க வேண்டும், மொத்தக் கலவை எவ்வளவு வரும் என்று கணக்கிடலாம்.",
+  "meaningEn": "The verse says: melt 8 parts by weight of copper with 2 parts of tin (ஈயம்) to get bronze, and 7½ parts of copper with 3 parts of zinc (துத்தம்) to get brass. With these ratios one can work out how much to add to any amount of copper and how much alloy results.",
+  "inputs": [
+   {
+    "key": "copperBronze",
+    "labelTa": "வெண்கலத்துக்கான செம்பு",
+    "labelEn": "Copper for bronze",
+    "unitTa": "பலம்",
+    "default": 8
+   },
+   {
+    "key": "copperBrass",
+    "labelTa": "பித்தளைக்கான செம்பு",
+    "labelEn": "Copper for brass",
+    "unitTa": "பலம்",
+    "default": 7.5
+   }
+  ],
+  "formula": "({tin: copperBronze*2/8, bronze: copperBronze + copperBronze*2/8, zinc: copperBrass*3/7.5, brass: copperBrass + copperBrass*3/7.5})",
+  "outputs": [
+   {
+    "key": "tin",
+    "labelTa": "சேர்க்க வேண்டிய ஈயம்",
+    "unitTa": "பலம்"
+   },
+   {
+    "key": "bronze",
+    "labelTa": "கிடைக்கும் வெண்கலம்",
+    "unitTa": "பலம்"
+   },
+   {
+    "key": "zinc",
+    "labelTa": "சேர்க்க வேண்டிய துத்தம்",
+    "unitTa": "பலம்"
+   },
+   {
+    "key": "brass",
+    "labelTa": "கிடைக்கும் பித்தளை",
+    "unitTa": "பலம்"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "copperBronze": 8,
+    "copperBrass": 7.5
+   },
+   "result": {
+    "tin": 2,
+    "bronze": 10,
+    "zinc": 3,
+    "brass": 10.5
+   },
+   "fromBook": true
+  },
+  "stepsTa": [
+   "வெண்கலம்: செம்பு 8 பலம் → ஈயம் 8 × 2 ÷ 8 = 2 பலம் → மொத்தம் 8 + 2 = 10 பலம்",
+   "பித்தளை: செம்பு 7½ பலம் → துத்தம் 7½ × 3 ÷ 7½ = 3 பலம் → மொத்தம் 7½ + 3 = 10½ பலம்"
+  ],
+  "modernNoteTa": "இது விகிதம் (ratio), விகிதசமம் (proportion) பற்றிய கணக்கு. வெண்கல விகிதம் 8 : 2 = 4 : 1, அதாவது 80% செம்பு, 20% வெள்ளீயம்; இது மணி செய்யும் வெண்கலத்துக்கு (சுமார் 78% செம்பு) அருகில் உள்ளது. பித்தளை விகிதம் 7½ : 3 = 5 : 2, அதாவது ஏறக்குறைய 71% செம்பு, 29% துத்தநாகம்; இன்றும் பரவலாகப் பயன்படும் 70 : 30 பித்தளையை ஒத்தது.",
+  "notes": "Verse 96, printed p.168 (the gloss after it restates the two ratios in palam). The book states only the ratios with the example quantities (8+2, 7.5+3); totals are computed. 'ஈயம்' usually means lead in modern Tamil; for bronze, tin (வெள்ளீயம்) is meant. Footnote 98 (source nool 1958) records a variant line 'ஓரேழு செம்பில் ஒரு மூன்று துத்தமிடில்', i.e. 7 copper : 3 zinc for brass. Footnote variants not adopted.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse 96 compared with the page image: identical (the print carries footnote markers 1 and 2 after 'யேறியிட' and 'தான்', correctly dropped). Gloss as printed: 'எட்டுப்பலஞ் செம்பில் இரண்டுபலம் ஈயம் இட்டு உருக்கினால் வெண்கலமாம். ஏழரைப்பலம் செம்பிலே மூன்று பலம் துத்தம் இட்டு உருக்கினால் பித்தளையாம்.' Footnote 98 variant confirmed ('ஓரேழு செம்பில் ஒரு மூன்று துத்தமிடில் / பாரறிய பித்தளையாம் பார்'). Title equals the book heading. workedExample fromBook:true is acceptable: the quantities 8 -> 2 and 7½ -> 3 are printed; only the totals 10 and 10½ are our own sums (the book does not print them) - worth knowing but not wrong. Unit: the verse says 'எடை' for bronze and 'பலம்' for brass, the gloss says பலம் throughout, so பலம் as the unit is fine; meaningTa uses 'எடை' while the inputs say பலம் (harmless, it is a ratio). Modern note facts hold: bell metal is about 78-80% copper; 70:30 brass is the common cartridge brass. 'ஈயம்' is rightly explained as வெள்ளீயம் (tin) in the modern note. || CHECKS: node on the stored formula. (copperBronze=8, copperBrass=7.5) -> tin 2, bronze 10, zinc 3, brass 10.5 (book p.168: 8 palam copper + 2 palam tin; 7½ palam copper + 3 palam zinc). Own inputs: (40, 15) -> tin 10, bronze 50, zinc 6, brass 21; (1, 1) -> 0.25, 1.25, 0.4, 1.4. So tin = copper x 2/8 and zinc = copper x 3/7.5 exactly as the verse's ratios. Percentages in the modern note: 8/10 = 80% copper, 20% tin; 7.5/10.5 = 71.4% copper, 3/10.5 = 28.6% zinc; 7½ : 3 = 5 : 2. Footnote-98 variant 7 : 3 = 70% copper (not adopted). No per-output formulas."
+ },
+ {
+  "id": "naazhi-weight",
+  "titleTa": "ஒரு நாழிப் பொருளின் எடை (நீர், மண், மணல், நெல், அரிசி, உப்பு)",
+  "titleEn": "Weight of a naazhi of water, soil, sand, paddy, rice and salt",
+  "section": "பொது",
+  "source": {
+   "printedPage": 141,
+   "pdfPage": 158
+  },
+  "verse": "அஞ்சே கழஞ்சிடை ஆழாக்கு கற்பூரம்\nகொஞ்சார் கிளிமொழியார் கோகிலமே — மிஞ்சாது\nநன்றான தண்ணிக்கு நாழிபலம் 12 மென்றாகி\nஒன்றிரண்டா மென்றே உரை\n\nமண்ணு மணலுமொழி நாழி வைத்தயிடை\nஎண்ணிற் பதினே ழிருபதாம்—தெண்ணரிய (நெல்லரிசி)\nஐங்காலும் ஐயரையும் அத்துடனே பத்தாறு\nபஞ்ஞாறு முன்பின் பலம்.",
+  "verseConfidence": "high",
+  "meaningTa": "ஒரே அளவு (ஒரு நாழி) கொண்ட வெவ்வேறு பொருள்களின் எடை வேறுபடும் என்பதை இப்பாடல்கள் சொல்கின்றன. நல்ல தண்ணீர் நாழிக்கு 12 பலம்; உரையின்படி மத்திம (நடுத்தர) தண்ணீர் 13 பலம், அதம (தாழ்ந்த) தண்ணீர் 17 பலம். (பாடல் '12 என்றாகி ஒன்று இரண்டாம்' என்று மட்டுமே சொல்வதால் 12 + 1 = 13, 12 + 2 = 14 என்றும் பொருள் கொள்ளலாம்; இங்கு நூலின் உரையில் அச்சாகியுள்ள 17 பின்பற்றப்படுகிறது.) மண் நாழிக்கு 17 பலம், மணல் 20 பலம், நெல் 11¼ பலம், அரிசி 12½ பலம், உப்பு 16 பலம். நாழிகளின் எண்ணிக்கையால் பெருக்கினால் மொத்த எடை கிடைக்கும். (ஐந்து கழஞ்சு எடையுள்ள கற்பூரம் ஓர் ஆழாக்கு அளவு என்றும் முதல் பாடல் சொல்கிறது.)",
+  "meaningEn": "These verses state that one naazhi (a fixed volume) of different substances weighs differently: good water 12 palam; per the prose gloss, middling water 13 and poor water 17 (the verse itself only says '12, then one, two', which could also mean 13 and 14; the 17 printed in the gloss is followed here); soil 17, sand 20, paddy 11¼, rice 12½, salt 16 palam. Multiply by the number of naazhi for the total weight. (The first verse also says 5 kalanju of camphor fill one aazhaakku.)",
+  "inputs": [
+   {
+    "key": "naazhi",
+    "labelTa": "நாழிகளின் எண்ணிக்கை",
+    "labelEn": "Number of naazhi",
+    "unitTa": "நாழி",
+    "default": 1
+   }
+  ],
+  "formula": "({waterGood: naazhi*12, waterMedium: naazhi*13, waterPoor: naazhi*17, soil: naazhi*17, sand: naazhi*20, paddy: naazhi*11.25, rice: naazhi*12.5, salt: naazhi*16})",
+  "outputs": [
+   {
+    "key": "waterGood",
+    "labelTa": "நல்ல (உத்தமத்) தண்ணீர்",
+    "unitTa": "பலம்"
+   },
+   {
+    "key": "waterMedium",
+    "labelTa": "மத்திமத் தண்ணீர்",
+    "unitTa": "பலம்"
+   },
+   {
+    "key": "waterPoor",
+    "labelTa": "அதமத் தண்ணீர்",
+    "unitTa": "பலம்"
+   },
+   {
+    "key": "soil",
+    "labelTa": "மண்",
+    "unitTa": "பலம்"
+   },
+   {
+    "key": "sand",
+    "labelTa": "மணல்",
+    "unitTa": "பலம்"
+   },
+   {
+    "key": "paddy",
+    "labelTa": "நெல்",
+    "unitTa": "பலம்"
+   },
+   {
+    "key": "rice",
+    "labelTa": "அரிசி",
+    "unitTa": "பலம்"
+   },
+   {
+    "key": "salt",
+    "labelTa": "உப்பு",
+    "unitTa": "பலம்"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "naazhi": 1
+   },
+   "result": {
+    "waterGood": 12,
+    "waterMedium": 13,
+    "waterPoor": 17,
+    "soil": 17,
+    "sand": 20,
+    "paddy": 11.25,
+    "rice": 12.5,
+    "salt": 16
+   },
+   "fromBook": true
+  },
+  "stepsTa": [
+   "நாழி: 1",
+   "நல்ல தண்ணீர்: 1 × 12 = 12 பலம்; மத்திமம் 13; அதமம் 17",
+   "மண்: 1 × 17 = 17 பலம்",
+   "மணல்: 1 × 20 = 20 பலம்",
+   "நெல்: 1 × 11¼ = 11¼ பலம்",
+   "அரிசி: 1 × 12½ = 12½ பலம்",
+   "உப்பு: 1 × 16 = 16 பலம்"
+  ],
+  "modernNoteTa": "ஒரே கன அளவுக்கு வெவ்வேறு எடை என்பது அடர்த்தி (density = நிறை ÷ கன அளவு) என்ற கருத்தின் முன்வடிவம்; மொத்த எடை = கன அளவு × ஓரலகு கன அளவின் எடை என்பது நேர்விகிதம். நீரின் தரத்தை எடையால் பிரிப்பது பழைய வழக்கம்; ஆனால் 12 முதல் 17 வரையிலான வேறுபாடு, நீரில் கரைந்த பொருள்களால் உண்மையில் ஏற்படக்கூடிய அடர்த்தி மாற்றத்தை விட மிகப் பெரியது. எனவே இதை ஒரு மரபுவழி வகைப்பாடாகவே கொள்ள வேண்டும்.",
+  "notes": "Verses 66 (ms 736a) and 67 (ms 736a), printed p.141; the verse prints the number 12 in digits. The water grades 13 (middling) and 17 (poor) come from the prose gloss; the verse's 'ஒன்றிரண்டாம்' might rather suggest 13 and 14. Paddy 11¼ and rice 12½ follow the prose and the verse's 'ஐங்கால்' (+1¼) and 'ஐயரை' (+2½) added to ten; footnote 65 records another reading of 6 palam (paddy) and 10 palam (rice).",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Both verses match the print exactly, including the digits '12' inside verse 66 and the editor's bracketed '(நெல்லரிசி)' in verse 67. Every number in the formula is the printed gloss's number, so the calculator reproduces the book. The one real concern is waterPoor = 17: it is what the book prints, but it disagrees with the verse's 'one, two'. I kept the formula (print fidelity) and added the caveat to meaningTa; a decision for the owner is whether to show 14 instead, or both. If the formula is changed to 14, the worked example, step 2 and the modern note's '12 முதல் 17' must change with it. Footnote 65 variants (paddy 6, rice 10 palam in another manuscript) are correctly left out and correctly described in the item's notes. Modern note is sound. || CHECKS: Page read as image: pdf 158 (p.141), verses 66-67, both prose glosses and footnotes 63-65. node: naazhi=1 -> waterGood 12, waterMedium 13, waterPoor 17, soil 17, sand 20, paddy 11.25, rice 12.5, salt 16 = exactly the printed prose ('உத்தமத் தண்ணீர் பலம் 12 ... மத்திமத் தண்ணீர் பலம் 13 ... அதமத் தண்ணீர் பலம் 17'; 'பலம் 17 நாழி மண்; பலம் 20 நாழி மணல்; பலம் 11¼ நாழி நெல்லு; பலம் 12½ நாழி அரிசி; பலம் 16 நாழி உப்பு'). Verse 67 arithmetic: ஐங்கால் = 5 x 1/4 = 1 1/4, ஐயரை = 5 x 1/2 = 2 1/2, each added to பத்து -> 11 1/4 and 12 1/2; பதினேழ், இருபது = 17, 20; பத்தாறு = 16. Own inputs: naazhi=2 -> 24, 26, 34, 34, 40, 22.5, 25, 32; naazhi=8 -> 96, 104, 136, 136, 160, 90, 100, 128. Modern note check: 17/12 = 1.417 (41.7% denser than 'good' water) and 13/12 = 1.083, against about 2.5% for sea water and about 20% for saturated brine, so 'far larger than dissolved matter can cause' is true."
+ },
+ {
+  "id": "grains-per-naazhi",
+  "titleTa": "ஒரு நாழிக்கு எண்ணிக்கை (எள், நெல், அரிசி)",
+  "titleEn": "Number of grains in a naazhi of sesame, paddy and rice",
+  "section": "பொது",
+  "source": {
+   "printedPage": 140,
+   "pdfPage": 157
+  },
+  "verse": "நூறா யிரத்தொரு பத்தய்யா யிரத்திரு\nநூறுஎள்ளு மொருநாழி நெல்லிதனைக் — கூறுங்கால்\nஎட்டெட்டு நெல்லிலக்க மாக்கிஏழு லரிசிபத்\nதெட்டெண் ணாயிரமாம் பார்.",
+  "verseConfidence": "high",
+  "meaningTa": "ஒரு நாழி அளவில் எத்தனை மணிகள் இருக்கும் என்று பாடல் சொல்கிறது: எள் 1,15,200; நெல் 14,400 (எள்ளின் எண்ணிக்கையில் எட்டில் ஒன்று); அரிசி 18,000. எத்தனை நாழி என்பதால் பெருக்கினால் மொத்த எண்ணிக்கை கிடைக்கும்.",
+  "meaningEn": "The verse gives the number of grains in one naazhi: sesame 115,200; paddy 14,400 (one-eighth of the sesame count); rice 18,000. Multiply by the number of naazhi for the total count.",
+  "inputs": [
+   {
+    "key": "naazhi",
+    "labelTa": "நாழிகளின் எண்ணிக்கை",
+    "labelEn": "Number of naazhi",
+    "unitTa": "நாழி",
+    "default": 1
+   }
+  ],
+  "formula": "({sesame: naazhi*115200, paddy: naazhi*14400, rice: naazhi*18000})",
+  "outputs": [
+   {
+    "key": "sesame",
+    "labelTa": "எள்",
+    "unitTa": "மணி"
+   },
+   {
+    "key": "paddy",
+    "labelTa": "நெல்",
+    "unitTa": "மணி"
+   },
+   {
+    "key": "rice",
+    "labelTa": "அரிசி",
+    "unitTa": "மணி"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "naazhi": 1
+   },
+   "result": {
+    "sesame": 115200,
+    "paddy": 14400,
+    "rice": 18000
+   },
+   "fromBook": true
+  },
+  "stepsTa": [
+   "நாழி: 1",
+   "எள்: 1 × 1,15,200 = 1,15,200 மணி",
+   "நெல்: 1,15,200 ÷ 8 = 14,400 மணி",
+   "அரிசி: 1 × 18,000 = 18,000 மணி"
+  ],
+  "modernNoteTa": "இது எண்ணும் அலகுக்கும் அளக்கும் அலகுக்கும் இடையிலான நேர்விகித மாற்றம். மணி சிறியதானால் ஒரு அளவுக்குள் அதிக எண்ணிக்கை அடங்கும்; எள் மணியின் கன அளவு நெல் மணியின் ஏறக்குறைய எட்டில் ஒரு பங்கு என்பதே இந்த எண்களின் பொருள். இவை சராசரி மதிப்புகள்; தானிய வகை, ஈரப்பதம் ஆகியவற்றைப் பொறுத்து மாறும்.",
+  "notes": "Verse 63 (ms 736a), printed p.140; the prose under verse 64 and a second verse (ms 1832) give the same three figures. Consistent with verse 57 (printed p.138: per செவிடு sesame 2880, paddy 360, rice 450) if 1 naazhi = 40 செவிடு. Verse 64 also gives பயறு (14,800), அவரை and மிளகு, but for அவரை and மிளகு the verse and prose disagree (verse 'ஓராயிரத்தொண்ணூறு', 'பன்னீராயிரத்தொண்ணூறு'; prose 1,800 and 2,800; verse 57 implies 12,800 for pepper), so they are omitted.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse 63 matches the print character for character (including 'மாக்கிஏழு லரிசிபத்'). All three figures confirmed from four places in the book. The first reader's notes are accurate: verse 64's payaru 14,800, and the verse/prose disagreement for avarai and milagu that justified leaving them out. The verse itself gives paddy only through the 'எட்டு' relation; the explicit 14,400 is in the prose, the variant reading and the second verse, so meaningTa is fair. Modern note: 115,200 / 14,400 = 8 exactly, so 'one-eighth the volume' is right. Optional language polish only (not an error): the last sentence of meaningTa, 'எத்தனை நாழி என்பதால் பெருக்கினால் மொத்த எண்ணிக்கை கிடைக்கும்', reads more naturally as 'நாழிகளின் எண்ணிக்கையால் பெருக்கினால் மொத்த மணிகளின் எண்ணிக்கை கிடைக்கும்.' (same wording as the naazhi-weight item). || CHECKS: Pages read as images: pdf 157 (p.140) and pdf 155 (p.138, verse 57 and footnote 55). node: naazhi=1 -> sesame 115200, paddy 14400, rice 18000 = prose under verse 64 ('எள்ளு 1,15,200 ... நெல் 14,400 ... அரிசி 18000') and the second verse 'இதுவுமது' (14,400 / 18,000 / 1,15,200) and footnote variant (ஈரேழ் நானூறு = 14,400; ஈரொன்பான் = 18,000). Verse arithmetic: 100,000 + 10,000 + 5,000 + 200 = 115,200; 115,200 / 8 = 14,400; பத்தெட்டெண்ணாயிரம் = 18,000. Cross-check with p.138 per-sevidu counts x 40 sevidu per naazhi: 2880x40 = 115,200; 360x40 = 14,400; 450x40 = 18,000 (all agree; footnote 55: 9 x 8 x 5 = 360 paddy per sevidu). Own inputs: naazhi=2 -> 230400 / 28800 / 36000; naazhi=0.5 -> 57600 / 7200 / 9000."
+ },
+ {
+  "id": "saka-kali-year",
+  "titleTa": "சாலிவாகன சக ஆண்டும் கலியுக ஆண்டும் காணல்",
+  "titleEn": "Finding the Saka and Kali-yuga years from the 60-year cycle",
+  "section": "பொது",
+  "source": {
+   "printedPage": 149,
+   "pdfPage": 166
+  },
+  "verse": "கண்டனா டுடனே காலமொரு நூறும்\nதெண்டிரைசூழ் தில்லை மறையோரு - ஒண்டொடியாய்\nஒன்பது மாண்டு மோரெழு பதுங்கூட்டி\nநண்பா கலியுக நாள்.\n\nஅடைந்த இருபதுடன் அறுபதையுந் தான்பெருக்கி\nநடந்த வருவித்ததை நாடி — துடர்ந்து\n...... சகார்த்தமாங் கலியுக மாமவை\nஎண்கலி கூட்ட வந்து.",
+  "verseConfidence": "medium",
+  "meaningTa": "அறுபது ஆண்டுச் சுழற்சியின் (பிரபவ முதல் அட்சய வரை) உதவியால் சாலிவாகன சக ஆண்டையும் கலியுக ஆண்டையும் காணும் முறை. முடிந்துபோன முழுச் சுழற்சிகளின் எண்ணிக்கையை (நூலின் எடுத்துக்காட்டில் 20) அறுபதால் பெருக்கி, நடப்புச் சுழற்சியில் பிரபவ முதல் நடப்பு ஆண்டு வரை எண்ணிய ஆண்டுகளைக் கூட்டி, அதனுடன் 349 ஐக் கூட்டினால் சக ஆண்டு. சக ஆண்டுடன் நூறு, தில்லை மறையோர் எண்ணிக்கையாகிய மூவாயிரம், ஒன்பது, எழுபது ஆகியவற்றைக் கூட்டினால் — அதாவது 3179 ஐக் கூட்டினால் — கலியுக ஆண்டு கிடைக்கும் என்கிறது முதல் பாடல். (அப்பாடலின் பழைய உரை 'ஓர் எழுபது' என்பதை 1-உம் 70-உம் என்று பிரித்து 3180 எனக் கொள்கிறது; ஆனால் நூலின் எடுத்துக்காட்டே 'கலி 3179' என்று கூட்டுகிறது; பஞ்சாங்க வழக்கும் 3179 தான்.)",
+  "meaningEn": "Uses the 60-year cycle (Prabhava … Akshaya) to obtain the Shalivahana Saka year and the Kali-yuga year. Multiply the number of completed cycles (20 in the book's example) by 60, add the position of the current year counted from Prabhava, and add 349: that is the Saka year. The first verse says that adding a hundred, three thousand (the traditional number of the Tillai priests), nine and seventy — 3179 in all — to the Saka year gives the Kali year. (The old gloss splits 'one seventy' into 1 and 70 and arrives at 3180, but the book's own worked example adds 'Kali 3179', which is also the almanac value.)",
+  "inputs": [
+   {
+    "key": "cycles",
+    "labelTa": "சகம் 349-க்குப் பின் முடிந்த அறுபதாண்டுச் சுழற்சிகள் (நூலின் காலம்: 20; 1987-இல் தொடங்கிய சுழற்சிக்கு: 26)",
+    "labelEn": "Completed 60-year cycles",
+    "unitTa": "சுழற்சி",
+    "default": 20
+   },
+   {
+    "key": "yearInCycle",
+    "labelTa": "நடப்புச் சுழற்சியில் ஆண்டின் வரிசை எண் (பிரபவ = 1 … அட்சய = 60)",
+    "labelEn": "Position of the current year in the cycle (Prabhava = 1)",
+    "unitTa": "ஆண்டு",
+    "default": 40
+   }
+  ],
+  "formula": "({saka: 60*cycles + yearInCycle + 349, kali: 60*cycles + yearInCycle + 349 + 3179})",
+  "outputs": [
+   {
+    "key": "saka",
+    "labelTa": "சாலிவாகன சக ஆண்டு",
+    "unitTa": "ஆண்டு"
+   },
+   {
+    "key": "kali",
+    "labelTa": "கலியுக ஆண்டு",
+    "unitTa": "ஆண்டு"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "cycles": 20,
+    "yearInCycle": 40
+   },
+   "result": {
+    "saka": 1589,
+    "kali": 4768
+   },
+   "fromBook": true
+  },
+  "stepsTa": [
+   "முடிந்த சுழற்சிகள் 20 → 20 × 60 = 1200",
+   "பிரபவ முதல் பராபவ வரை 40 ஆண்டுகள் → 1200 + 40 = 1240",
+   "1240 + 349 = 1589 — சக ஆண்டு",
+   "100 + 3000 + 9 + 70 = 3179",
+   "1589 + 3179 = 4768 — கலியுக ஆண்டு (நூலில் இது '1768' என்று அச்சாகியுள்ளது; அது அச்சுப்பிழை)"
+  ],
+  "modernNoteTa": "இது மாறாத இடைவெளிகளைக் கூட்டும் நேரியல் (linear) கணக்கு: ஒரு சுழற்சி 60 ஆண்டு என்பதால் ஆண்டு எண் = 60 × சுழற்சி + சுழற்சியில் நிலை + மாறிலி. கலி − சகம் = 3179 என்ற இடைவெளி இன்றும் பஞ்சாங்கங்களில் வழங்குகிறது. நூலின் எடுத்துக்காட்டு (சகம் 1589, பராபவ ஆண்டு) கி.பி. 1666–67 ஐச் சுட்டுகிறது; அப்போது 20 சுழற்சிகள் முடிந்திருந்தன. 1987-இல் பிரபவ ஆண்டுடன் தொடங்கிய இன்றைய சுழற்சிக்கு 26 என்று இட வேண்டும் (எ.கா. 2026–27 பராபவ ஆண்டு: 26, 40 → சகம் 1949, கலி 5128). இக்கணக்கு நடப்பு ஆண்டை எண்ணுகிறது; இன்றைய பஞ்சாங்கங்கள் கழிந்த ஆண்டுகளைக் குறிப்பதால் (2026–27: சகம் 1948, கலி 5127) இதன் விடை அவற்றைவிட ஒன்று கூடுதலாக இருக்கும்.",
+  "notes": "Verse 76 (ms 678, printed p.149) gives Kali = Saka + 100 + 3000 + 9 + 70 = Saka + 3179; verse 78 (printed p.150, one line illegible) and its example give Saka = 60 x 20 + 40 + 349 = 1589, and then 'கலி 3179' added. The book prints the Kali total as '1768' (1589 + 3179 = 4768; likely a misprint). The old prose under verse 76 lists 10 + 3000 + 9 + 1 + 70 and the modern gloss says 3180; neither matches the verse, which is followed here. Verse 77 (printed p.149) multiplies 59 by 60 (footnote variant: 21) and adds 349; it is not used. 'cycles' is counted in the author's reckoning: 20 in the example (~1666 CE); for the cycle that began with Prabhava in 1987 one would enter 26. The result may differ by one from modern almanacs (elapsed vs current year).",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Both verses (76 on p.149, 78 on p.150) match the print exactly, including the dotted lacuna in verse 78. The verse field joins two verses from two pages; printedPage 149 is right for the first, the second and the worked example are on p.150. Formula and arithmetic are correct and reproduce the book's Saka 1589. The first reader's choices hold up: 3179 (not the gloss's 3180) is confirmed by p.150 and by the calendar; the printed Kali total '1768' is a misprint for 4768. Because the app shows 4768 as 'from the book', I added the misprint remark to the last step (the only change to the steps; no arithmetic was wrong). Modern note: nothing in it is false, but 'ஒன்று கூடியோ குறைந்தோ' is imprecise: the result is always one MORE than the elapsed-year figure almanacs print (checked for 1666-67, 1987-88 and 2026-27), and the note lacked the cycle number needed for today (26). The corrected note supplies both. Its 2026-27 example assumes the usual Tamil cycle (Prabhava 1987-88, so Parabhava 2026-27) and almanac values Saka 1948 / Kali 5127, which I computed rather than looked up. || CHECKS: Pages read as images: pdf 166 (p.149, verses 76-77 with glosses) and pdf 167 (p.150, verse 78 and example). node: cycles=20, yearInCycle=40 -> saka 1589, kali 4768. Book p.150: '60-ஐயும் 20-ஐயும் பெருக்க 1200 ... பராபவ மட்டும் வருடம் 40 ... 349 ... சகாப்தம் 1589' (OK), then 'கலி 3179 ... கலியும் 1768' (printed 1768; 1589 + 3179 = 4768, so 1768 is a misprint). Verse 76 sum: 100 + 3000 + 9 + 70 = 3179; old gloss as printed 10 + 3000 + 9 + 1 + 70 = 3090 (3180 if its '10' is 100); editor's modern gloss says 3180. Independent check of the constant: Kali - Saka = 3179 (e.g. Saka 1948 = Kali 5127), so 3179 is right. Parabhava is the 40th cycle year (OK). Own inputs: cycles=26, year=1 (Prabhava 1987-88) -> 1910 / 5089, almanac elapsed years 1909 / 5088; cycles=26, year=40 (Parabhava 2026-27) -> 1949 / 5128, almanac 1948 / 5127; cycles=21, year=5 -> 1614 / 4793. The formula is always exactly one more than the elapsed-year figure of modern almanacs (it counts the current year). Book example: Parabhava 1666-67 CE, elapsed Saka 1588, book 1589: same +1. Verse 77's 59 x 60 = 3540 is unusable; its footnote variant 21 x 60 + 349 = 1609 is a later cycle (correctly not used)."
+ },
+ {
+  "id": "gold-equivalent",
+  "titleTa": "மாற்று மாறும்போது பொன்னின் எடை",
+  "titleEn": "Equivalent weight of gold at another fineness (மாற்று)",
+  "section": "பொன்",
+  "source": {
+   "printedPage": 249,
+   "pdfPage": 266
+  },
+  "verse": "ஒக்கும் பொன்னாக ஒன்றிரண்டு தாழ்ந்தவற்றின்\nமிக்க மதியால் விளம்பென்றால் — அக்கணக்குச்\nசொன்னதனை மாற்றாகத் தொகையாக்கிச் செவ்வைக்கே\nஇன்னதனைப் பொன்னென் றியம்பு.",
+  "verseConfidence": "high",
+  "meaningTa": "மாற்றுக் குறைந்த பொன், அதற்கு ஒத்த செவ்வைப் பொன்னாக (10 மாற்றுப் பொன்னாக) எவ்வளவு எடை ஆகும் என்று காணும் முறை. பொன்னின் எடையை அதன் மாற்றால் பெருக்கி, செவ்வை எனப்படும் 10-ஆல் வகுக்க வேண்டும் என்பது இப்பாடலின் விதி. அடுத்த பாடல் (184) இதையே எந்த மாற்றுக்கும் விரிவாக்குகிறது: இருக்கும் பொன்னின் மாற்றையும் எடையையும் பெருக்கி, வேண்டிய மாற்றால் வகுத்தால், அதே அளவு தூய பொன் கொண்ட புதிய எடை கிடைக்கும். உயர்ந்த மாற்றுக்குக் கணக்கிட்டால் எடை குறையும்; தாழ்ந்த மாற்றுக்குக் கணக்கிட்டால் எடை கூடும்.",
+  "meaningEn": "Finds what gold of a lower fineness (மாற்று) amounts to as equivalent standard gold (செவ்வை = 10 மாற்று): the verse says to multiply the weight by its fineness and divide by 10. The next verse (184) extends this to any fineness: multiply the present fineness by the weight and divide by the desired fineness; the new weight holds the same amount of pure gold. Converting to a higher fineness gives less weight, to a lower fineness more.",
+  "inputs": [
+   {
+    "key": "maatru1",
+    "labelTa": "இருக்கும் பொன்னின் மாற்று",
+    "labelEn": "Fineness of the gold in hand",
+    "unitTa": "மாற்று",
+    "default": 8
+   },
+   {
+    "key": "weight1",
+    "labelTa": "இருக்கும் பொன்னின் எடை",
+    "labelEn": "Weight of the gold in hand",
+    "unitTa": "பணவிடை",
+    "default": 2
+   },
+   {
+    "key": "maatru2",
+    "labelTa": "வேண்டிய மாற்று",
+    "labelEn": "Fineness wanted",
+    "unitTa": "மாற்று",
+    "default": 10
+   }
+  ],
+  "formula": "maatru1*weight1/maatru2",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "வேண்டிய மாற்றில் பொன்னின் எடை",
+    "unitTa": "பணவிடை"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "maatru1": 8,
+    "weight1": 2,
+    "maatru2": 10
+   },
+   "result": 1.6,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "8 மாற்றில் 2 பணவிடை பொன்",
+   "8 × 2 = 16",
+   "16 ÷ 10 = 1⅗ = 1½ + 1/10 பணவிடை — 10 மாற்றில்"
+  ],
+  "modernNoteTa": "தூய பொன்னின் அளவு (மாற்று × எடை ÷ 10) மாறாது; எனவே மாற்று × எடை ஒரு மாறிலி. இது எதிர் விகிதம் (inverse proportion): மாற்று இரட்டித்தால் எடை பாதியாகும். இந்நூலில் 10 மாற்று 'செவ்வை' (முழுத் தரம்) எனக் கொள்ளப்படுகிறது — இன்றைய கேரட் அளவு (24 கேரட் = தூயது) போன்ற ஒரு தர அளவுகோல்.",
+  "notes": "Verse 183 (nool 1899), printed p.249: 8 மாற்று 2 பணவிடை -> 10 மாற்று gives 1½ + 1/10 (= 1.6). Verse 184 (printed pp.249-250) states the same rule; its example 8 மாற்று 1 -> 7 மாற்று gives 8/7 = 1.142857..., which the book writes as 1 + 1/10 + 3/80 + 1/160 (= 1.14375, rounded in the fraction system). Further examples: கணக்கு 27-29 (printed pp.267-268): 10/10 -> 8 gives 12.5; 10/100 -> 8 gives 125 (ms 680 prints 25; the editor corrects it); 8/100 -> 10 gives 80; all reproduced.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse matches the print character for character (p.249, fn 1 'நூல் எண்: 1899'). Formula, example, steps, units (பணவிடை) and modern note (inverse proportion; 10 மாற்று = செவ்வை per the commentary) are all correct. Only the meaning text needs the small change above. Error in the first reader's notes field: for கணக்கு 28 it says 'ms 680 prints 25; the editor corrects it' - footnote 29 (p.267) actually says the manuscript miscalculated and gave 125 1/2, the right answer being 125. Two further book examples the notes omit, both reproduced: கணக்கு 12 (p.257) 8 மாத்து 111 -> 10 = 88 3/4 + 1/20, and கணக்கு 14 (p.258) 8 மாத்து 100 -> 10 = 80. For verse 184's example the app will show 8/7 = 1.142857 while the book prints the rounded 1 + 1/10 + 3/80 + 1/160 = 1.14375. || CHECKS: Read pdf 266-267 (pr. 249-250) and every problem of the பொன் section, pdf 266-286 (pr. 249-269). node, formula maatru1*weight1/maatru2: v183 p.249 (8 மாத்து, 2 பணவிடை -> 10) = 1.6, book 'ஒண்ணரை ரெண்டுமா' = 1 1/2 + 1/10 = 1.6 OK. v184 p.250 (8, 1 -> 7) = 1.142857; book 1 + 1/10 + 3/80 + 1/160 = 1.14375 (its own check product is 8 1/160), i.e. book value is a rounded fraction. கணக்கு 12 p.257 (8, 111 -> 10) = 88.8, book 88 3/4 + 1/20 OK. கணக்கு 14 p.258 (8, 100 -> 10) = 80 OK. கணக்கு 27 p.267 (10, 10 -> 8) = 12.5 OK. கணக்கு 28 p.267 (10, 100 -> 8) = 125 OK. கணக்கு 29 p.268 (8, 100 -> 10) = 80 OK. Own inputs: (9, 20 -> 6) = 30; (7.5, 4 -> 10) = 3; both equal maatru x weight / wanted maatru. Defaults equal the worked-example inputs. Steps: 8x2 = 16; 16/10 = 1 3/5 = 1 1/2 + 1/10 OK."
+ },
+ {
+  "id": "gold-price",
+  "titleTa": "மாற்றுக்கேற்ற பொன் விலை",
+  "titleEn": "Price of gold according to its fineness and weight",
+  "section": "பொன்",
+  "source": {
+   "printedPage": 252,
+   "pdfPage": 269
+  },
+  "verse": "மாத்திற் கழஞ்சுபொன்னில் மாறும் விலையுரைத்து\nமாத்திற் கழஞ்சுபின்னே மாற்றென்ன-யேற்றவிலை\nமுன்கழஞ்சுக் கீந்து நடுமாற் றுடன்பெருக்கிப்\nபின்கழஞ்சுக் கீந்து பிழை.",
+  "verseConfidence": "high",
+  "meaningTa": "குறிப்பிட்ட மாற்றும் எடையும் உள்ள பொன்னின் விலை தெரிந்தால், வேறு மாற்றிலும் வேறு எடையிலும் உள்ள பொன்னின் விலையைக் காணும் முறை. தெரிந்த விலையை முதல் பொன்னின் மாற்றாலும் எடையாலும் வகுத்தால், ஒரு மாற்றில் ஓர் எடைக்கான விலை கிடைக்கும்; அதை இரண்டாம் பொன்னின் மாற்றாலும் எடையாலும் பெருக்க வேண்டும். (பாடலின் கடைசி அடியில் வரும் 'பின்கழஞ்சுக் கீந்து' என்பதை நூலின் உரை, பின்னால் சொன்ன எடையால் பெருக்குவதாகவே கணக்கிடுகிறது.)",
+  "meaningEn": "If the price of gold of a given fineness and weight is known, find the price of gold of another fineness and weight: divide the known price by the first gold's fineness and weight to get the price of one unit of weight at one மாற்று, then multiply by the second gold's fineness and weight. (The book's commentary works the last line's 'பின்கழஞ்சுக் கீந்து' as multiplying by the second weight.)",
+  "inputs": [
+   {
+    "key": "maatru1",
+    "labelTa": "விலை தெரிந்த பொன்னின் மாற்று",
+    "labelEn": "Fineness of the priced gold",
+    "unitTa": "மாற்று",
+    "default": 10
+   },
+   {
+    "key": "weight1",
+    "labelTa": "விலை தெரிந்த பொன்னின் எடை",
+    "labelEn": "Weight of the priced gold",
+    "unitTa": "பொன் (எடை)",
+    "default": 1
+   },
+   {
+    "key": "price1",
+    "labelTa": "அதன் விலை",
+    "labelEn": "Its price",
+    "unitTa": "பணம்",
+    "default": 12
+   },
+   {
+    "key": "maatru2",
+    "labelTa": "வாங்கும் பொன்னின் மாற்று",
+    "labelEn": "Fineness of the gold to be priced",
+    "unitTa": "மாற்று",
+    "default": 9
+   },
+   {
+    "key": "weight2",
+    "labelTa": "வாங்கும் பொன்னின் எடை",
+    "labelEn": "Weight of the gold to be priced",
+    "unitTa": "பொன் (எடை)",
+    "default": 2
+   }
+  ],
+  "formula": "price1*maatru2*weight2/(maatru1*weight1)",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "விலை",
+    "unitTa": "பணம்"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "maatru1": 10,
+    "weight1": 1,
+    "price1": 12,
+    "maatru2": 9,
+    "weight2": 2
+   },
+   "result": 21.6,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "10 மாற்றுப் பொன் 1 க்கு 12 பணம்",
+   "12 ÷ 10 = 1⅕ (ஒரு மாற்றுக்கு)",
+   "1⅕ × 9 = 10⅘ — 9 மாற்றுப் பொன் 1 க்கு",
+   "10⅘ × 2 = 21⅗ = 21½ + 1/10 பணம்"
+  ],
+  "modernNoteTa": "விலை தூய பொன்னின் அளவுக்கு (மாற்று × எடை) நேர்விகிதம் என்ற எண்ணத்தில் அமைந்த கூட்டு மூவர் விதி (compound rule of three): விலை₂ = விலை₁ × (மாற்று₂ × எடை₂) ÷ (மாற்று₁ × எடை₁).",
+  "notes": "Verse 188 (nool 1899), printed p.252; example on p.253 gives 21½ + 1/10 (= 21.6), reproduced. The verse's last line reads literally as 'divide by the later kalanju', but the worked example multiplies by the second weight (2); the formula follows the example (weight1 = 1 there). Other book examples: கணக்கு 22 (printed pp.263-264): 7 மாற்று 5 பொன் = 57 பணம -> 10 மாற்று 100 பொன் gives 1628.57 (book: 1628 plus a chain of small fractions); கணக்கு 30 (printed pp.268-269): 10 மாற்று 1 பொன் = 14 பணம் -> 8 மாற்று gives 11.2 (OCR of the book's fraction unclear).",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse matches the print exactly (p.252; example runs on to p.253, fn 6 'நூல் எண்; 1899'). Formula, example, steps and I/O are correct; the mathematics of the modern note is correct. Language problem: 'கூட்டு மூவர் விதி' - 'மூவர்' means 'three persons', and 'மூவர் விதி' is not a Tamil term for the rule of three. Corrected text above uses a neutral phrase. The same wrong term 'மூவர் விதி' occurs in two other methods in methods.json (outside my five) and should be fixed there too. Older Tamil arithmetic usage, as I recall it from the Tamil Lexicon / Winslow, is 'முத்தொகை வினா' (rule of three) and 'ஐந்தொகை வினா' (double rule of three) - I did not check a copy, so confirm before using those words. First reader's note about the verse's last line ('ஈந்து' worked as multiplication by the second weight) is verified: the commentary says 'இதை 2-ல் பெருக்க'. Their note on கணக்கு 30 ('OCR unclear') can be settled: the print reads 11 1/5 on p.268 and p.269. || CHECKS: Read pdf 269-270 (pr. 252-253), 280-281 (pr. 263-264), 285-286 (pr. 268-269). node, formula price1*maatru2*weight2/(maatru1*weight1): v188 example p.252-253 (10 மாத்து, பொன் 1, பணம் 12 -> 9 மாத்து, பொன் 2) = 21.6; book: 12/10 = 'ஒன்றே நாலுமா' 1 1/5, x9 = 10 3/4 + 1/20, x2 = 21 1/2 + இரண்டுமா (1/10) = 21.6 OK. கணக்கு 22 p.263-264 (7 மாத்து, 5 பொன், 57 பணம் -> 10 மாத்து, 100 பொன்) = 1628.5714; book sets 7x5 = 35, 100x10 = 1000, x57 = 57000, /35 = 1628 + 1/2 + 1/20 + 1/80 + 1/160 + 1/320 = 1628.571875 OK (rounded fractions). கணக்கு 30 p.268-269 (10, 1, 14 -> 8, 1) = 11.2; book 11 1/5 OK. Own inputs: (8, 4, 64 -> 6, 3) = 36 (64/32 = 2 per unit, x18); identity (10, 2, 30 -> 10, 2) = 30. Literal reading of the last line as a division (12/10 x 9 / 2 = 5.4) does NOT give the book's 21.6, so the formula correctly follows the commentary. Steps: 12/10 = 1 1/5; x9 = 10 4/5; x2 = 21 3/5 = 21 1/2 + 1/10 OK."
+ },
+ {
+  "id": "gold-mixing",
+  "titleTa": "பல மாற்றுப் பொன்னைச் சேர்த்து உருக்கினால் வரும் மாற்று",
+  "titleEn": "Fineness of a melt of golds of different fineness",
+  "section": "பொன்",
+  "source": {
+   "printedPage": 253,
+   "pdfPage": 270
+  },
+  "verse": "மாத்துப் பொன்னதனைக் கூட்டி யுருக்கிவைத்தே\nமாத்தா மென்று வினவினால் — மாத்தை\nமற்றந்த பொன்னால் மாறியவன் சொன்ன\nபொற்றொகைக் கீய்ந்து புகல்.",
+  "verseConfidence": "high",
+  "meaningTa": "வெவ்வேறு மாற்றுள்ள பொன் துண்டுகளைச் சேர்த்து உருக்கினால் வரும் கலவையின் மாற்றைக் காணும் முறை. ஒவ்வொரு துண்டின் மாற்றையும் அதன் எடையால் பெருக்கி, அவற்றை எல்லாம் கூட்டி, எல்லாப் பொன்னின் மொத்த எடையால் வகுக்க வேண்டும்.",
+  "meaningEn": "Finds the fineness of the alloy obtained by melting together pieces of gold of different fineness: multiply each piece's fineness by its weight, add these products, and divide by the total weight of all the gold.",
+  "inputs": [
+   {
+    "key": "m1",
+    "labelTa": "முதல் பொன்னின் மாற்று",
+    "labelEn": "Fineness of piece 1",
+    "unitTa": "மாற்று",
+    "default": 10
+   },
+   {
+    "key": "w1",
+    "labelTa": "முதல் பொன்னின் எடை",
+    "labelEn": "Weight of piece 1",
+    "unitTa": "கழஞ்சு",
+    "default": 10
+   },
+   {
+    "key": "m2",
+    "labelTa": "இரண்டாம் பொன்னின் மாற்று",
+    "labelEn": "Fineness of piece 2",
+    "unitTa": "மாற்று",
+    "default": 8
+   },
+   {
+    "key": "w2",
+    "labelTa": "இரண்டாம் பொன்னின் எடை",
+    "labelEn": "Weight of piece 2",
+    "unitTa": "கழஞ்சு",
+    "default": 10
+   },
+   {
+    "key": "m3",
+    "labelTa": "மூன்றாம் பொன்னின் மாற்று",
+    "labelEn": "Fineness of piece 3",
+    "unitTa": "மாற்று",
+    "default": 6
+   },
+   {
+    "key": "w3",
+    "labelTa": "மூன்றாம் பொன்னின் எடை",
+    "labelEn": "Weight of piece 3",
+    "unitTa": "கழஞ்சு",
+    "default": 10
+   },
+   {
+    "key": "m4",
+    "labelTa": "நான்காம் பொன்னின் மாற்று",
+    "labelEn": "Fineness of piece 4",
+    "unitTa": "மாற்று",
+    "default": 4
+   },
+   {
+    "key": "w4",
+    "labelTa": "நான்காம் பொன்னின் எடை",
+    "labelEn": "Weight of piece 4",
+    "unitTa": "கழஞ்சு",
+    "default": 10
+   },
+   {
+    "key": "m5",
+    "labelTa": "ஐந்தாம் பொன்னின் மாற்று (இல்லையேல் 0)",
+    "labelEn": "Fineness of piece 5 (0 if none)",
+    "unitTa": "மாற்று",
+    "default": 0
+   },
+   {
+    "key": "w5",
+    "labelTa": "ஐந்தாம் பொன்னின் எடை (இல்லையேல் 0)",
+    "labelEn": "Weight of piece 5 (0 if none)",
+    "unitTa": "கழஞ்சு",
+    "default": 0
+   }
+  ],
+  "formula": "({maatru: (m1*w1 + m2*w2 + m3*w3 + m4*w4 + m5*w5)/(w1 + w2 + w3 + w4 + w5), totalWeight: w1 + w2 + w3 + w4 + w5})",
+  "outputs": [
+   {
+    "key": "maatru",
+    "labelTa": "கலவையின் மாற்று",
+    "unitTa": "மாற்று"
+   },
+   {
+    "key": "totalWeight",
+    "labelTa": "கலவையின் மொத்த எடை",
+    "unitTa": "கழஞ்சு"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "m1": 10,
+    "w1": 10,
+    "m2": 8,
+    "w2": 10,
+    "m3": 6,
+    "w3": 10,
+    "m4": 4,
+    "w4": 10,
+    "m5": 0,
+    "w5": 0
+   },
+   "result": {
+    "maatru": 7,
+    "totalWeight": 40
+   },
+   "fromBook": true
+  },
+  "stepsTa": [
+   "10 × 10 = 100",
+   "8 × 10 = 80",
+   "6 × 10 = 60",
+   "4 × 10 = 40",
+   "100 + 80 + 60 + 40 = 280",
+   "மொத்த எடை 10 + 10 + 10 + 10 = 40",
+   "280 ÷ 40 = 7 மாற்று"
+  ],
+  "modernNoteTa": "இது எடையிட்ட சராசரி (weighted average). கலவையில் உள்ள தூய பொன், ஒவ்வொரு துண்டிலும் இருந்த தூய பொன்னின் கூட்டுத்தொகைக்குச் சமம் என்ற பொருள்காப்பு (conservation) விதியே இதன் அடிப்படை. எல்லாத் துண்டுகளும் ஒரே எடையானால் இது சாதாரணச் சராசரியாகிவிடும்.",
+  "notes": "Verse 189 (ms 736a), printed p.253; example (pp.253-254): 10, 8, 6, 4 மாற்று, 10 each -> 280/40 = 7, reproduced. Verse 190 (printed p.254) states the same rule with five pieces 10, 9, 8, 7, 6 கழஞ்சு at 10, 9, 8, 7, 6 மாற்று -> 330/40 = 8¼ (reproduced with m5 = w5 = 6 etc.); the same result recurs as கணக்கு 18 (p.260) and கணக்கு 19 (two 1-varaagan pieces at 10 and 8 -> 9, p.261). Leave m5 and w5 at 0 when there are only four pieces.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse matches the print exactly (p.253, fn 7 'சுவடி எண் 736(a)'). Formula, meaning, example, steps and the mathematics of the modern note are all correct; first reader's claims on v190, கணக்கு 18 and 19 are verified. Only a language point: 'பொருள்காப்பு (conservation) விதி' is a coinage; school Tamil uses 'அழிவின்மை விதி' for a conservation law, so a reworded note is given above (optional, mathematics unchanged). Observations, no change required: (1) the v189 problem states the weights as '10 பொன்' while the commentary totals them as 'கழஞ்சு 40' and v190 uses கழஞ்சு throughout, so the app's unit கழஞ்சு is defensible; the result does not depend on the unit. (2) Entering மாற்று 0 with a weight represents added silver and reproduces கணக்கு 13 and 26 - these two extra book examples could be added to the notes field. (3) If every weight is 0 the formula returns NaN; the defaults avoid this. || CHECKS: Read pdf 270-272 (pr. 253-255), 274-275 (pr. 257-258), 277-278 (pr. 260-261), 283-284 (pr. 266-267). node, formula {maatru: sum(m*w)/sum(w), totalWeight: sum(w)}: v189 p.253-254 (10, 8, 6, 4 மாத்து, 10 each) = 7 / 40; book 100+80+60+40 = 280, 'கழஞ்சு 40-க்கு ஈய', ஈவு 7 OK. v190 p.254-255 and கணக்கு 18 p.260-261 (10/10, 9/9, 8/8, 7/7, 6/6) = 8.25 / 40; book 330/40 = 8 1/4 OK. கணக்கு 19 p.261 (10 and 8 மாத்து, 1 வராகன் each) = 9 / 2 OK. கணக்கு 13 p.257-258 (10 மாத்து 10 பொன் + 2 1/2 silver, entered as மாற்று 0) = 8 / 12.5; book 8 OK. கணக்கு 26 p.266-267 (10 மாத்து 19 பணவிடை + 1 பணவிடை silver, as corrected by the editor) = 9.5 / 20; book 9 1/2 OK (as literally printed in அ, '20 பணவிடை வெள்ளி', the formula gives 4.87; fn 27 marks the misprint). Own inputs: (9 x 3, 6 x 1) = 33/4 = 8.25; (10 x 2, 7 x 3, 5 x 5) = 66/10 = 6.6. All weights 0 gives NaN (0/0). Steps: 100, 80, 60, 40; sum 280; weight 40; 280/40 = 7 OK. Modern note: plain mean of 10, 8, 6, 4 = 7, equal to the weighted result for equal weights OK."
+ },
+ {
+  "id": "silver-added",
+  "titleTa": "மாற்றுக் குறையச் சேர்த்த வெள்ளியின் அளவு",
+  "titleEn": "How much silver was melted in, from the drop in fineness",
+  "section": "பொன்",
+  "source": {
+   "printedPage": 252,
+   "pdfPage": 269
+  },
+  "verse": "அன்னமென் நடையி னாளே அருந்ததி அனைய மாதே\nபொன்னுடன் புகுந்த வெள்ளி புக்கது தோன்று வண்ணஞ்\nசொன்னபொன் மாத்தால் மாறிச் சுருக்கிய மாத்துக் கீய\nபின்னைமுன் சொண்ணம் நீக்கிப் பிறந்தது வெள்ளி யாமே",
+  "verseConfidence": "high",
+  "meaningTa": "மாற்றும் எடையும் தெரிந்த பொன்னில், எடை தெரியாத சிறிது வெள்ளியைச் சேர்த்து உருக்கியதால் மாற்று குறைந்தது; சேர்ந்த வெள்ளி எவ்வளவு என்று காணும் முறை. பொன்னின் எடையை அதன் முதல் மாற்றால் பெருக்கி, உருக்கிய பின் கண்ட (குறைந்த) மாற்றால் வகுத்தால் கலவையின் மொத்த எடை வரும்; அதிலிருந்து முதலில் இருந்த பொன்னின் எடையை நீக்கினால் மிஞ்சுவது சேர்ந்த வெள்ளி.",
+  "meaningEn": "Gold of known fineness had an unknown amount of silver melted into it and its fineness fell; find the silver. Multiply the gold's weight by its original fineness and divide by the new (lower) fineness to get the alloy's total weight; take away the original gold and what remains is the silver.",
+  "inputs": [
+   {
+    "key": "maatru1",
+    "labelTa": "முதல் மாற்று",
+    "labelEn": "Original fineness",
+    "unitTa": "மாற்று",
+    "default": 10
+   },
+   {
+    "key": "gold",
+    "labelTa": "பொன்னின் எடை",
+    "labelEn": "Weight of the gold",
+    "unitTa": "பொன் (எடை)",
+    "default": 10
+   },
+   {
+    "key": "maatru2",
+    "labelTa": "உருக்கிய பின் கண்ட மாற்று",
+    "labelEn": "Fineness found after melting",
+    "unitTa": "மாற்று",
+    "default": 8
+   }
+  ],
+  "formula": "({totalWeight: maatru1*gold/maatru2, silver: maatru1*gold/maatru2 - gold})",
+  "outputs": [
+   {
+    "key": "totalWeight",
+    "labelTa": "கலவையின் மொத்த எடை",
+    "unitTa": "பொன் (எடை)"
+   },
+   {
+    "key": "silver",
+    "labelTa": "சேர்ந்த வெள்ளி",
+    "unitTa": "பொன் (எடை)"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "maatru1": 10,
+    "gold": 10,
+    "maatru2": 8
+   },
+   "result": {
+    "totalWeight": 12.5,
+    "silver": 2.5
+   },
+   "fromBook": true
+  },
+  "stepsTa": [
+   "10 × 10 = 100",
+   "100 ÷ 8 = 12½ — கலவையின் எடை",
+   "12½ − 10 = 2½ — சேர்ந்த வெள்ளி"
+  ],
+  "modernNoteTa": "தூய பொன்னின் அளவு மாறாது: மாற்று₁ × பொன் = மாற்று₂ × (பொன் + வெள்ளி). வெள்ளி மாற்றுக்கு எதையும் சேர்ப்பதில்லை என்று கொள்ளப்படுகிறது. இதிலிருந்து வெள்ளி = பொன் × (மாற்று₁ − மாற்று₂) ÷ மாற்று₂ — எதிர் விகிதத்தின் ஒரு பயன்பாடு.",
+  "notes": "Verse 187 (ms 736a), printed p.252: 10 மாற்று, 10 பொன், becomes 8 மாற்று -> silver 2½ (the book names the unit வராகனிடை in the answer although the gold is given in பொன்; the answer is in the same unit as the gold). Same problem again as verse 191/கணக்கு 9 (p.255), கணக்கு 25 (p.266). Other examples: கணக்கு 11 (p.256): 8 மாற்று 9 -> 6 மாற்று gives 3, reproduced; கணக்கு 21 (p.262): 9 மாற்று 100 -> 6 gives 50 (editor's correction, fn 22); கணக்கு 17 (p.260) states 11 கழஞ்சு but computes with 10 (2½); with 11 the rule gives 2.75.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse matches the print exactly (p.252, fn 5 'சுவடி எண் 736 (a)'; no closing full stop in the print either). The rule in the verse - gold x மாற்று, divide by the reduced மாற்று, then remove the earlier gold ('பின்னைமுன் சொண்ணம் நீக்கி') - is exactly the formula. The commentary on p.252 words the subtraction as 'முன்மாத்து 10-ஐ கழிக்க', but the verse and v191/கணக்கு 25 subtract the gold weight (both are 10 there), so the formula is right. Missing from the first reader's notes field and worth recording: (1) கணக்கு 20 (pp.261-262, ms 1832): 10 மாத்து 10 பொன் -> 7 மாத்து; the book gives the quotient of about 14 2/7 as the silver, not subtracting the 10 பொன்; by the verse's rule the silver is 4 2/7, which is what the app shows (its totalWeight equals the book's figure). (2) கணக்கு 31 (p.269, ms 680) is a corrupt copy of the same problem ('100 மாத்து'), with editor's footnote 32. The first reader's claims on கணக்கு 11, 17, 21 and 25 are all verified. Units: the problem gives the gold in பொன் and answers in விராகனிடை (v187) or கழஞ்சு (v191, கணக்கு 25); the app's single unit 'பொன் (எடை)' is acceptable. Only change proposed: the wording of the first sentence of meaningTa (English text is already clear). || CHECKS: Read pdf 268-269 (pr. 251-252), 272-273 (pr. 255-256), 276-279 (pr. 259-262), 283 (pr. 266), 286 (pr. 269). node, formula {totalWeight: maatru1*gold/maatru2, silver: totalWeight - gold}: v187 p.252 (10 மாத்து, 10 பொன் -> 8 மாத்து) = 12.5 / 2.5; book 100/8 = 12 1/2, less 10 = 2 1/2 விராகனிடை OK. Same data again v191/கணக்கு 9 p.255 (2 1/2 கழஞ்சு) and கணக்கு 25 p.266 OK. கணக்கு 11 p.256 (8, 9 -> 6) = 12 / 3; book 72/6 = 12, ஏற்றம் 3 OK. கணக்கு 21 p.262 (9, 100 -> 6) = 150 / 50; book '150—100—50' and fn 22 OK. கணக்கு 17 p.260 (10, 11 -> 8) = 13.75 / 2.75; book states 11 கழஞ்சு but multiplies 10x10 and answers 2 1/2. கணக்கு 20 p.261-262 (10, 10 -> 7) = 14.2857 / 4.2857; book prints the quotient 14 1/4 + 1/40 + 1/160 (+ கீழ்வாய்) = about 14 2/7 as 'வெள்ளி புகுந்தது' without subtracting the 10 பொன். கணக்கு 15 p.259 (7 1/2 மாத்து, result 6 மாத்து and 15 பணவிடை; book: gold 12, silver 3): formula with (7.5, 12 -> 6) = 15 / 3 consistent. Inverse problem v186 p.251 (gold 150, silver 100, 10 -> 6): formula (10, 150 -> 6) = 250 / 100 consistent. கணக்கு 31 p.269 (corrupt '100 மாத்து', 10 பொன் -> 8): formula 125 / 115 = editor's fn 32 value. Own inputs: (9, 8 -> 9) = 8 / 0; (10, 6 -> 5) = 12 / 6. Steps: 10x10 = 100; 100/8 = 12 1/2; 12 1/2 - 10 = 2 1/2 OK. Modern note: m1*g = m2*(g+s) gives s = g(m1-m2)/m2 = 10x2/8 = 2.5 OK."
+ },
+ {
+  "id": "unknown-maatru",
+  "titleTa": "மாற்று அறியாத பொன்னின் மாற்றைக் காணல்",
+  "titleEn": "Finding the unknown fineness of gold by refining it",
+  "section": "பொன்",
+  "source": {
+   "printedPage": 255,
+   "pdfPage": 272
+  },
+  "verse": "மாத்தறியா தின்னதனைப் பொன்னுருக்க வாணுதலாய்!\nதோற்றிய செம்பொன் சொன்னதொகை - மாத்துரையீர்!\nவன்பொன்னின் மாற்றாலே மாறி யவன்நிலையே\nமுன்பொன்னாய் வித்து மொழி.",
+  "verseConfidence": "high",
+  "meaningTa": "மாற்று தெரியாத பொன்னை உருக்கிச் சுத்தம் செய்தபோது, தெரிந்த மாற்றில் குறைந்த எடையுள்ள பொன் கிடைத்தால், முதல் பொன்னின் மாற்றைக் காணும் முறை. கிடைத்த பொன்னின் எடையை அதன் மாற்றால் பெருக்கி, உருக்கிய பொன்னின் எடையால் வகுக்க வேண்டும்.",
+  "meaningEn": "Gold of unknown fineness is melted (refined) and yields a smaller weight of gold of known fineness; find the original fineness. Multiply the weight obtained by its fineness and divide by the weight that was melted.",
+  "inputs": [
+   {
+    "key": "weightBefore",
+    "labelTa": "உருக்கிய பொன்னின் எடை",
+    "labelEn": "Weight of gold melted",
+    "unitTa": "பொன் (எடை)",
+    "default": 8
+   },
+   {
+    "key": "weightAfter",
+    "labelTa": "உருக்கியபின் கிடைத்த பொன்னின் எடை",
+    "labelEn": "Weight of gold obtained",
+    "unitTa": "பொன் (எடை)",
+    "default": 7
+   },
+   {
+    "key": "maatruAfter",
+    "labelTa": "கிடைத்த பொன்னின் மாற்று",
+    "labelEn": "Fineness of the gold obtained",
+    "unitTa": "மாற்று",
+    "default": 10
+   }
+  ],
+  "formula": "maatruAfter*weightAfter/weightBefore",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "முதல் பொன்னின் மாற்று",
+    "unitTa": "மாற்று"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "weightBefore": 8,
+    "weightAfter": 7,
+    "maatruAfter": 10
+   },
+   "result": 8.75,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "கிடைத்தது 10 மாற்றில் 7 பொன் → 10 × 7 = 70",
+   "உருக்கியது 8 பொன் → 70 ÷ 8 = 8¾",
+   "முதல் பொன்னின் மாற்று 8¾"
+  ],
+  "modernNoteTa": "இது பொன் மதிப்பீட்டின் (assaying) அடிப்படைக் கணக்கு: உருக்குவதற்கு முன்னும் பின்னும் தூய பொன் அளவு சமம் என்பதால் மாற்று₁ × எடை₁ = மாற்று₂ × எடை₂; ஆகவே மாற்று₁ = மாற்று₂ × எடை₂ ÷ எடை₁.",
+  "notes": "Verse 192, printed p.255; example on p.256 (ms 736a): 8 பொன் of unknown மாற்று melted gives 7 பொன் at 10 மாற்று -> 8¾, reproduced.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Clean. Verse 192 matches the print exactly, including both exclamation marks (p.255); the worked problem is on p.256 (fn 10 'சுவடி எண்: 736 (a)'), as the first reader says. The verse's rule - multiply the obtained fine gold by its மாற்று and divide by the earlier gold - is what the formula and meaningTa state. Labels, the unit 'பொன் (எடை)' and the defaults (8, 7, 10) follow the book's example. This is the only example of this rule in the section. || CHECKS: Read pdf 272-273 (pr. 255-256) and searched the rest of the section (to pr. 269) for other problems of this type: none. node, formula maatruAfter*weightAfter/weightBefore: v192 example p.256 ('மாத்தறியாதே 8 பொன்னுருக்க 10 மாத்திலே 7 பொன் கண்டுது') = 8.75; book 10x7 = 70, divided by 8: 8x8 = 64, 8 x 3/4 = 6, ஈவு 8 3/4 OK. Own inputs: (12 melted, 9 obtained at 10) = 90/12 = 7.5; (20 melted, 15 obtained at 8) = 120/20 = 6. Steps: 10x7 = 70; 70/8 = 8 3/4 OK. Modern note: m1*w1 = m2*w2, so m1 = m2*w2/w1 = 10x7/8 = 8.75 OK."
+ },
+ {
+  "id": "palanquin-share",
+  "titleTa": "பல்லக்குக்காரர்களுக்குப் பொன் பகிர்தல்",
+  "titleEn": "Sharing a purse of gold among palanquin bearers in proportion",
+  "section": "பொன்",
+  "source": {
+   "printedPage": 270,
+   "pdfPage": 287
+  },
+  "verse": "பல்லக்குக் காரருக்குப் பொன்பகிர வேண்டில்\nவில்லொரு கிழியால் தாக்கி - நிலமான\nநாட்டிகை நற்கிழியை மாறியபின் இலக்கைகளைக்\nகூட்டியதற் கீய்ந்து கொள்.",
+  "verseConfidence": "high",
+  "meaningTa": "பல்லக்குத் தூக்குபவர்களுக்கு ஆண்டுதோறும் உரிய பங்கு (இலக்கை) ஆளுக்கு ஆள் வேறுபடும்போது, ஒரு கிழியாகக் கிடைத்த பொன்னை அந்தப் பங்கு விகிதத்தில் பகிர்ந்து கொடுக்கும் முறை. ஒவ்வொருவரின் இலக்கையையும் மொத்தப் பொன்னால் பெருக்கி, எல்லோருடைய இலக்கைகளின் கூட்டுத்தொகையால் வகுத்தால் அவரவர் பங்கு கிடைக்கும்.",
+  "meaningEn": "When palanquin bearers have different yearly entitlements, a purse of gold is shared in proportion to them: multiply each bearer's entitlement by the total gold and divide by the sum of all the entitlements.",
+  "inputs": [
+   {
+    "key": "total",
+    "labelTa": "பகிர வேண்டிய மொத்தப் பொன்",
+    "labelEn": "Total gold to share",
+    "unitTa": "பொன்",
+    "default": 1000
+   },
+   {
+    "key": "s1",
+    "labelTa": "முதலாமவர் இலக்கை",
+    "labelEn": "Entitlement of bearer 1",
+    "unitTa": "கழஞ்சு",
+    "default": 10
+   },
+   {
+    "key": "s2",
+    "labelTa": "இரண்டாமவர் இலக்கை",
+    "labelEn": "Entitlement of bearer 2",
+    "unitTa": "கழஞ்சு",
+    "default": 9
+   },
+   {
+    "key": "s3",
+    "labelTa": "மூன்றாமவர் இலக்கை",
+    "labelEn": "Entitlement of bearer 3",
+    "unitTa": "கழஞ்சு",
+    "default": 8
+   },
+   {
+    "key": "s4",
+    "labelTa": "நான்காமவர் இலக்கை",
+    "labelEn": "Entitlement of bearer 4",
+    "unitTa": "கழஞ்சு",
+    "default": 7
+   },
+   {
+    "key": "s5",
+    "labelTa": "ஐந்தாமவர் இலக்கை",
+    "labelEn": "Entitlement of bearer 5",
+    "unitTa": "கழஞ்சு",
+    "default": 6
+   }
+  ],
+  "formula": "({share1: total*s1/(s1+s2+s3+s4+s5), share2: total*s2/(s1+s2+s3+s4+s5), share3: total*s3/(s1+s2+s3+s4+s5), share4: total*s4/(s1+s2+s3+s4+s5), share5: total*s5/(s1+s2+s3+s4+s5)})",
+  "outputs": [
+   {
+    "key": "share1",
+    "labelTa": "முதலாமவர் பங்கு",
+    "unitTa": "பொன்"
+   },
+   {
+    "key": "share2",
+    "labelTa": "இரண்டாமவர் பங்கு",
+    "unitTa": "பொன்"
+   },
+   {
+    "key": "share3",
+    "labelTa": "மூன்றாமவர் பங்கு",
+    "unitTa": "பொன்"
+   },
+   {
+    "key": "share4",
+    "labelTa": "நான்காமவர் பங்கு",
+    "unitTa": "பொன்"
+   },
+   {
+    "key": "share5",
+    "labelTa": "ஐந்தாமவர் பங்கு",
+    "unitTa": "பொன்"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "total": 1000,
+    "s1": 10,
+    "s2": 9,
+    "s3": 8,
+    "s4": 7,
+    "s5": 6
+   },
+   "result": {
+    "share1": 250,
+    "share2": 225,
+    "share3": 200,
+    "share4": 175,
+    "share5": 150
+   },
+   "fromBook": true
+  },
+  "stepsTa": [
+   "இலக்கைகள் 10 + 9 + 8 + 7 + 6 = 40",
+   "முதலாமவர்: 1000 × 10 = 10,000; 10,000 ÷ 40 = 250",
+   "இரண்டாமவர்: 1000 × 9 ÷ 40 = 225",
+   "மூன்றாமவர்: 1000 × 8 ÷ 40 = 200",
+   "நான்காமவர்: 1000 × 7 ÷ 40 = 175",
+   "ஐந்தாமவர்: 1000 × 6 ÷ 40 = 150",
+   "சரிபார்ப்பு: 250 + 225 + 200 + 175 + 150 = 1000"
+  ],
+  "modernNoteTa": "இது விகிதப் பங்கீடு (proportional division) — கூட்டுத் தொழிலில் லாபத்தை முதலீட்டு விகிதத்தில் பகிர்வதைப் போன்றது. ஒவ்வொருவர் பங்கும் மொத்தத்தில் 'தன் இலக்கை ÷ எல்லா இலக்கைகளின் கூட்டுத்தொகை' என்ற பின்னம்.",
+  "notes": "Verse 195, printed p.270; example (ms 736a) on pp.270-271 reproduced. Verse 185 (கணக்கு 3, printed p.250) uses the same arithmetic: five golds of 10, 9, 8, 7, 6 மாற்று making 1000 பணம் in all -> 250 for the 10-மாற்று piece. Set unused bearers to 0.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse 195 matches the print character for character (4 lines, ' - ' in line 2). Rule = each இலக்கை x purse / sum of இலக்கைகள், exactly as verse and commentary (ms 736a) give it. Units as printed (இலக்கை in கழஞ்சு, purse in பொன்). Optional polish only, not errors: (1) 'ஆண்டுதோறும் உரிய பங்கு (இலக்கை)' would read more clearly as 'ஆண்டு ஊதியம் (இலக்கை)', because 'பங்கு' is also used for the answer; the commentary says 'ஆண்டொன்றுக்கு லக்கை 10 கழஞ்சு பொன்னுடையான்'. (2) The app does not display the notes field, so the hint 'set unused bearers to 0' never reaches the learner; all five at 0 gives NaN. || CHECKS: Rendered PDF 287-288 (printed 270-271) and PDF 267 (printed 250) and read the images. node on the JSON formula: book example total=1000, s=10,9,8,7,6 -> 250, 225, 200, 175, 150 (book p.270-271: 1000x10=10,000; /40 = 250; then 225, 200, 175, 150; 'ஆக 1000'). Defaults give the same. Own inputs: total=600, s=1,2,3,0,0 -> 100, 200, 300, 0, 0; total=770, s=5,4,3,2,1 -> 256.667, 205.333, 154, 102.667, 51.333 (sum 770); total=100, s=3,3,3,0,0 -> 33.333 each. Cross-check claimed in notes (verse 185, printed p.250: golds of 10,9,8,7,6 மாற்று, 1000 பணம் -> 10,000/40 = 250) confirmed on the page image. No per-output formulas."
+ },
+ {
+  "id": "gold-paddy-compound",
+  "titleTa": "பொன்னுக்கு நெல் — மாற்று, எடை, அளக்கும் மரக்கால் மூன்றும் மாறும்போது (கூட்டு விகிதம்)",
+  "titleEn": "Paddy for gold when fineness, weight and measure all change (compound proportion)",
+  "section": "பொன்",
+  "source": {
+   "printedPage": 271,
+   "pdfPage": 288
+  },
+  "verse": "ஒன்றிரண் டானால் மாறி உயர்ந்தகா லேற்றி வைத்துப்\nபின்னதை மூன்று நாலால் பெருக்கியதை நின்ற தன்னை\nஎண்பதில் மாறிக் கொண்டு இழக்கப் படும்பொ ருளுக்கு\nநின்றதற் கீந்து பெற்ற நெல்லென செப்பலாமே.",
+  "verseConfidence": "high",
+  "meaningTa": "ஒரு மாற்றுள்ள குறிப்பிட்ட எடைப் பொன்னுக்கு, இத்தனை நாழி கொள்ளும் மரக்காலால் (நாழிக்கால்) அளந்து இத்தனை கலம் நெல் கிடைக்கும் என்றால், வேறு மாற்றுள்ள வேறு எடைப் பொன்னுக்கு, வேறு அளவுள்ள மரக்காலால் அளந்தால் எத்தனை கலம் கிடைக்கும் என்று காணும் முறை. முதல் மாற்று, முதல் பொன், இரண்டாம் மரக்காலின் நாழி அளவு ஆகிய மூன்றையும் பெருக்கி வகுத்தியாக வைத்துக்கொள்ள வேண்டும். பிறகு முதல் மரக்காலின் நாழி அளவு, முதல் நெல், இரண்டாம் மாற்று, இரண்டாம் பொன் ஆகிய நான்கையும் பெருக்கி வந்த தொகையை அந்த வகுத்தியால் வகுக்க வேண்டும்.",
+  "meaningEn": "If a certain weight of gold of one fineness fetches so many kalam of paddy when measured with a marakkal (naazhi-kaal) holding so many naazhi, how many kalam does a different weight of gold of another fineness fetch when measured with a marakkal of another size? Set aside (first fineness × first gold × naazhi of the second measure) as the divisor, and divide (naazhi of the first measure × first paddy × second fineness × second gold) by it.",
+  "inputs": [
+   {
+    "key": "maatru1",
+    "labelTa": "முதல் பொன்னின் மாற்று",
+    "labelEn": "Fineness of the first gold",
+    "unitTa": "மாற்று",
+    "default": 10
+   },
+   {
+    "key": "gold1",
+    "labelTa": "முதல் பொன்னின் எடை",
+    "labelEn": "Weight of the first gold",
+    "unitTa": "பொன்",
+    "default": 10
+   },
+   {
+    "key": "measure1",
+    "labelTa": "முதல் நெல்லை அளந்த மரக்காலின் கொள்ளளவு (நாழிக்கால்)",
+    "labelEn": "First measure",
+    "unitTa": "நாழி",
+    "default": 12
+   },
+   {
+    "key": "paddy1",
+    "labelTa": "அதற்குக் கிடைத்த நெல்",
+    "labelEn": "Paddy received for the first gold",
+    "unitTa": "கலம்",
+    "default": 500
+   },
+   {
+    "key": "maatru2",
+    "labelTa": "இரண்டாம் பொன்னின் மாற்று",
+    "labelEn": "Fineness of the second gold",
+    "unitTa": "மாற்று",
+    "default": 8
+   },
+   {
+    "key": "gold2",
+    "labelTa": "இரண்டாம் பொன்னின் எடை",
+    "labelEn": "Weight of the second gold",
+    "unitTa": "பொன்",
+    "default": 7
+   },
+   {
+    "key": "measure2",
+    "labelTa": "இரண்டாம் நெல்லை அளக்கும் மரக்காலின் கொள்ளளவு (நாழிக்கால்)",
+    "labelEn": "Second measure",
+    "unitTa": "நாழி",
+    "default": 8
+   }
+  ],
+  "formula": "paddy1*measure1*maatru2*gold2/(maatru1*gold1*measure2)",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "இரண்டாம் பொன்னுக்குக் கிடைக்கும் நெல்",
+    "unitTa": "கலம்"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "maatru1": 10,
+    "gold1": 10,
+    "measure1": 12,
+    "paddy1": 500,
+    "maatru2": 8,
+    "gold2": 7,
+    "measure2": 8
+   },
+   "result": 420,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "10 × 10 = 100; 100 × 8 = 800 — வகுத்தி",
+   "12 × 500 = 6000",
+   "6000 × 8 = 48,000",
+   "48,000 × 7 = 3,36,000",
+   "3,36,000 ÷ 800 = 420 கலம்"
+  ],
+  "modernNoteTa": "இது பல அளவுகள் ஒரே நேரத்தில் மாறும் கூட்டு விகிதக் கணக்கு (compound proportion). ஏழு அளவுகள் தெரிந்திருக்க எட்டாவதைக் காண்பதால் இது 'எழுதொகை' (rule of seven) வகை; முத்தொகை, ஐந்து தொகை, எழுதொகை என்ற பெயர்களை இந்நூலே குறிப்பிடுகிறது. நெல்லின் உண்மையான அளவு (கலங்களின் எண்ணிக்கை × மரக்காலின் கொள்ளளவு) தூய பொன்னின் அளவுக்கு (மாற்று × எடை) நேர் விகிதத்தில் இருக்கும்; மரக்கால் பெரிதானால் அதே நெல்லுக்குக் கலங்களின் எண்ணிக்கை குறையும் — இது எதிர் விகிதம். இவற்றை ஒன்றாகச் சேர்த்தால் இந்த வாய்பாடு கிடைக்கிறது.",
+  "notes": "Verse 196 (பொன் கணக்கு 35), printed pp.271-272; example (ms 680) reproduced (420). The problem states a 12-naazhi measure and the working uses 12 (500 x 12 = 6000), but the concluding sentence and the modern restatement say '10 நாழி'; 12 is needed for 420. The working multiplies by 'the 8' twice: the first (in 800) is the second measure (8 naazhi), the second ('5ஆவது சொன்ன 8') is the second fineness (8 மாற்று).",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse 196(அ) matches the print exactly. Formula, worked example (420, ms 680) and all five steps are right. The ambiguity the first reader resolved (two 8s) is resolved correctly: the verse says multiply 1st x 2nd by the 'கால்' and set aside, so the 8 in 800 is the second measure and '5ஆவது சொன்ன 8' is the second மாற்று; the other assignment would be physically wrong. Problems are terminology only: (a) 'அளவுகோல்' in title, meaning, labels and modern note; (b) modern note's 'ஐவர் / எழுவர் விதி': 'ஐவர்/எழுவர்' mean five/seven persons, and with seven known quantities this is the rule of seven only, not the rule of five. The book itself (printed p.118, PDF 135, checked on the image) names the rules 'முத்தொகை, ஐந்து தொகை, எழுதொகை, ஒன்பது தொகை ...', so its own term is used in the corrected note. The proportionality reasoning in the note is mathematically correct. || CHECKS: Rendered PDF 288-289 (printed 271-272), read verse 196 and both workings at 3-6x. node on the JSON formula: book example (10 மாற்று, 10 பொன், 12-நாழிக்கால், 500 கலம்; 8 மாற்று, 7 பொன், 8-நாழிக்கால்) -> 420 (book: 10x10=100; x8=800 set aside; 12x500=6000; x8=48,000; x7=3,36,000; /800 = 420). With the '10 நாழி' printed in the book's concluding sentence and in the editor's restatement the formula gives 350, so 12 (as in the problem statement and the working) is the right datum; first reader's note confirmed. Own inputs: identical second set (10,10,8,500 -> 10,10,8) -> 500; (9 மாற்று, 4 பொன், 8 நாழி, 60 கலம் -> 6 மாற்று, 12 பொன், 16 நாழி) -> 60 (gold value doubles, measure doubles, count unchanged); (10,1,8,100 -> 5,1,4) -> 100 (half the value, half-size measure). Direct in மாற்று x எடை, inverse in measure size, as the verse's set-aside divisor (1st x 2nd x கால்) requires."
+ },
+ {
+  "id": "paddy-price",
+  "titleTa": "நெல் விலை (பணத்துக்கு இத்தனை கலம் மரக்கால்)",
+  "titleEn": "Price of paddy from a rate per panam",
+  "section": "நெல்",
+  "source": {
+   "printedPage": 273,
+   "pdfPage": 290
+  },
+  "verse": "நன்றாகக் கால்பார்க்கில் கலமாக்கித் தன்னுடைய\nமேலான மரக்கால் தான்கூட்டி—முன்னெதிரே\nசொல்லுகின்ற நெல்மரக்கால் தானாக்கி தூமொழியாய்\nவெல்லத்தை...ணமாக மிக்கு.",
+  "verseConfidence": "medium",
+  "meaningTa": "ஒரு பணத்துக்கு இத்தனை கலம், இத்தனை மரக்கால் நெல் என்று விலை சொல்லப்பட்டால், மொத்த நெல்லுக்கு எத்தனை பணம் என்று காணும் முறை. விலையையும் மொத்த நெல்லையும் மரக்காலாக மாற்ற வேண்டும் (ஒரு கலம் = 12 மரக்கால்); பிறகு மொத்த மரக்காலை, ஒரு பணத்துக்குக் கிடைக்கும் மரக்காலால் வகுக்க வேண்டும்.",
+  "meaningEn": "If paddy sells at so many kalam and marakkal per panam, find the price of a given quantity: convert both the rate and the quantity to marakkal (1 kalam = 12 marakkal), then divide the total marakkal by the marakkal per panam.",
+  "inputs": [
+   {
+    "key": "kalam",
+    "labelTa": "வாங்கும் நெல்",
+    "labelEn": "Paddy to be bought",
+    "unitTa": "கலம்",
+    "default": 80
+   },
+   {
+    "key": "rateKalam",
+    "labelTa": "ஒரு பணத்துக்கு — கலம்",
+    "labelEn": "Rate per panam: kalam part",
+    "unitTa": "கலம்",
+    "default": 1
+   },
+   {
+    "key": "rateMarakkal",
+    "labelTa": "ஒரு பணத்துக்கு — மரக்கால்",
+    "labelEn": "Rate per panam: marakkal part",
+    "unitTa": "மரக்கால்",
+    "default": 8
+   }
+  ],
+  "formula": "kalam*12/(rateKalam*12 + rateMarakkal)",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "விலை",
+    "unitTa": "பணம்"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "kalam": 80,
+    "rateKalam": 1,
+    "rateMarakkal": 8
+   },
+   "result": 48,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "80 கலம் × 12 = 960 மரக்கால்",
+   "ஒரு பணத்துக்கு 1 கலம் 8 மரக்கால் = 12 + 8 = 20 மரக்கால்",
+   "960 ÷ 20 = 48 பணம்"
+  ],
+  "modernNoteTa": "இரண்டு அளவுகளையும் ஒரே அலகுக்கு மாற்றிப் பின் வகுக்கும் மூவர் விதி (rule of three) அல்லது அலகு முறை (unitary method). கலவை அலகுகளை (கலம் + மரக்கால்) முதலில் சிறிய அலகாக்கிக் கொள்வது இன்றைய அலகு மாற்றக் கணக்குகளைப் போன்றதே.",
+  "notes": "Verse 202 (ms 678), printed p.273; one word in line 4 is illegible. Example on p.274: rate '12 + 8 மரக்கால்' (1 kalam 8 marakkal = 20 marakkal) per panam, 80 kalam -> 48 panam, reproduced. Conversion factor inside the formula: 1 கலம் = 12 மரக்கால் (stated in the working on printed p.274; also verse 56, printed p.138, and printed p.167).",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse 202 matches the print exactly, including the lacuna 'வெல்லத்தை...ணமாக'. Formula, example and steps are right. The book prints the rate as '12+8 மரக்கால்' (editor: 20 மரக்கால்); the JSON enters it as 1 கலம் 8 மரக்கால், which is the same quantity and fits the verse ('கலமாக்கித் ... மரக்கால் தான்கூட்டி'), so fromBook:true is fair. Only issue is language in modernNoteTa (mathematics is correct): 'மூவர் விதி' literally means 'rule of three persons' and is not a Tamil term for the rule of three; the book's own name is 'முத்தொகை' (printed p.118). The school term for unitary method is 'ஓரலகு முறை', not 'அலகு முறை'. 'மூவர் விதி' occurs in five methods (gold-price, paddy-price, paddy-to-rice, rice-to-paddy, measure-price), so a global replacement is advisable. || CHECKS: Rendered PDF 290-291 (printed 273-274; p.273 is a section-opening page with no printed number), read verse 202 at 4x and both workings. node on the JSON formula: book example 80 கலம் at 1 கலம் 8 மரக்கால் per பணம் -> 48 (book: 80 கலம் = 960 மரக்கால்; /20; 40x20=800, 8x20=160; ஈவு 48). Editor's restatement '20 மரக்கால்' entered as rateKalam=0, rateMarakkal=20 -> 48. Own inputs: 10 கலம் at 2 கலம் per பணம் -> 5; 35 கலம் at 7 மரக்கால் per பணம் -> 420/7 = 60. 1 கலம் = 12 மரக்கால் confirmed from the working (80 கலம் = 960 மரக்கால்) and verse 56 on printed p.138 (8 நாழி = குறுணி, 4 குறுணி = தூணி, 3 தூணி = கலம்)."
+ },
+ {
+  "id": "paddy-to-rice",
+  "titleTa": "நெல்லுக்கு அரிசி (குத்தினால் வரும் அரிசி)",
+  "titleEn": "Rice obtained from paddy (husking yield)",
+  "section": "அரிசி",
+  "source": {
+   "printedPage": 279,
+   "pdfPage": 296
+  },
+  "verse": "நொல்லோ டரிசி நிறையுணர வேண்டுதிரேல்\nசொல்லாலே சொல்தனைத் தான்மாறி—நல்லதொரு\nமாகாணி யிற்கழிக்க வாணுதலாய் வந்ததுவே\nகாகாணி மோசமில்லை காண்",
+  "verseConfidence": "high",
+  "meaningTa": "குறிப்பிட்ட அளவு நெல்லைக் குத்தினால் இவ்வளவு அரிசி வரும் என்று தெரிந்தால், பெரிய அளவு நெல்லுக்கு எவ்வளவு அரிசி வரும் என்று காணும் முறை. மொத்த நெல்லின் அளவை, மாதிரியில் கிடைத்த அரிசியின் அளவால் பெருக்கி, மாதிரியாகக் குத்திய நெல்லின் அளவால் வகுக்க வேண்டும். நூலின் எடுத்துக்காட்டில் 2 மரக்கால் (16 நாழி) நெல்லுக்கு 7 நாழி அரிசி; ஆகவே 7 ஆல் பெருக்கி, பதினாறில் ஒன்றாகிய மாகாணியால் பெருக்குகிறது (அதாவது 16 ஆல் வகுக்கிறது). இப்படிச் செய்தால் ஒரு காணி அளவும் தவறாது என்கிறது பாடல்.",
+  "meaningEn": "Knowing that a certain quantity of paddy yields a certain quantity of rice when pounded, find the rice from a larger quantity of paddy: multiply the paddy by the rice yield and divide by the paddy pounded. In the book's example 2 marakkal (16 naazhi) of paddy give 7 naazhi of rice, so it multiplies by 7 and then by one-sixteenth (மாகாணி). The verse says the answer is then exact to a kaani.",
+  "inputs": [
+   {
+    "key": "paddyKalam",
+    "labelTa": "குத்த வேண்டிய நெல்",
+    "labelEn": "Paddy to be husked",
+    "unitTa": "கலம்",
+    "default": 100
+   },
+   {
+    "key": "paddyNaazhi",
+    "labelTa": "மாதிரியாகக் குத்திய நெல்",
+    "labelEn": "Sample of paddy husked",
+    "unitTa": "நாழி",
+    "default": 16
+   },
+   {
+    "key": "riceNaazhi",
+    "labelTa": "அதிலிருந்து வந்த அரிசி",
+    "labelEn": "Rice obtained from the sample",
+    "unitTa": "நாழி",
+    "default": 7
+   }
+  ],
+  "formula": "({riceKalam: paddyKalam*riceNaazhi/paddyNaazhi, kalam: Math.floor(paddyKalam*riceNaazhi/paddyNaazhi), marakkal: (paddyKalam*riceNaazhi/paddyNaazhi - Math.floor(paddyKalam*riceNaazhi/paddyNaazhi))*12})",
+  "outputs": [
+   {
+    "key": "riceKalam",
+    "labelTa": "அரிசி (கலத்தில், பின்னத்துடன்)",
+    "unitTa": "கலம்"
+   },
+   {
+    "key": "kalam",
+    "labelTa": "அரிசி — முழுக் கலம்",
+    "unitTa": "கலம்"
+   },
+   {
+    "key": "marakkal",
+    "labelTa": "அரிசி — மீதி மரக்கால்",
+    "unitTa": "மரக்கால்"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "paddyKalam": 100,
+    "paddyNaazhi": 16,
+    "riceNaazhi": 7
+   },
+   "result": {
+    "riceKalam": 43.75,
+    "kalam": 43,
+    "marakkal": 9
+   },
+   "fromBook": true
+  },
+  "stepsTa": [
+   "100 × 7 = 700",
+   "700 × மாகாணி (1/16) = 43¾ கலம்",
+   "¾ கலம் × 12 = 9 மரக்கால்",
+   "அரிசி 43 கலம் 9 மரக்கால்"
+  ],
+  "modernNoteTa": "இது மூவர் விதி (rule of three): அரிசி = நெல் × (மாதிரி அரிசி ÷ மாதிரி நெல்). இங்கு விளைவு விகிதம் 7/16, அதாவது கன அளவில் ஏறக்குறைய 44%. உமியும் தவிடும் நீங்குவதால் அரிசியின் அளவு குறைகிறது; இன்றும் அரைவை ஆலைகளில் 'அரைவை விளைவு' (milling yield) என்ற பெயரில் இதே கணக்கு பயன்படுகிறது.",
+  "notes": "Verse 197 (nool 1899), printed p.279; example reproduced (43 கலம் 9 மரக்கால்). The print's first word looks like 'நொல்லோ'; read 'நெல்லோ'. Factors: 2 மரக்கால் = 16 நாழி (printed pp.279, 282; 1 மரக்கால் = 8 நாழி, verse 56, printed p.138); 1 கலம் = 12 மரக்கால் (used in the 'marakkal' output; printed p.138, p.274). Other book examples with other yields: verse 199 (16 -> 6 naazhi): 37½ கலம் = 37 கலம் 6 மரக்கால் (p.280); 5 -> 2 naazhi: 10 கலம் -> 4, 100 கலம் -> 40 (pp.281-282); all reproduced by changing the sample inputs. In கணக்கு 7 (p.282) 'குறுணி' is glossed as 2 மரக்கால் but the working divides by 8 (i.e. treats it as 8 naazhi).",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "VERSE: the print's first word is clearly 'நொல்லோ' (checked at 7x), an evident misprint for 'நெல்லோ'; the JSON verse field carries the emended 'நெல்லோ' (the item's notes say so). Under the rule 'match the print exactly, keep misprints and say so in notes', the verse field should carry the print reading, given in correctedVerse; if the emended form is preferred for learners, show it as an explicit editorial correction, e.g. 'நொல்லோ [நெல்லோ]'. The rest of the verse matches; the '(அ)' after 'காண்' is the editor's variant marker (footnote: 'காணியுங் குறையாதவாறு') and is rightly left out. Formula, worked example (43 கலம் 9 மரக்கால், நூல் எண் 1899) and steps are correct, and all five book examples reproduce. The verse fixes the divisor at மாகாணி (1/16) because the sample is always 2 மரக்கால் = 16 நாழி; the calculator generalises this as an input (default 16), which meaningTa explains. First reader's remark on கணக்கு 7 confirmed: the editor glosses குறுணி as 2 மரக்கால், but the working divides by 8 (குறுணி = 8 நாழி, as in verse 56). கணக்கு 8 on p.283 on the contrary says 'குறுணி ஆவது 16'. Language: 'மூவர் விதி' replaced by the book's own 'முத்தொகை' (printed p.118); 'அரைவை விளைவு' is an invented term (usual spelling அரவை) and has been rephrased. || CHECKS: Rendered PDF 296-300 (printed 279-283), read verse 197 at 4-7x and every example in the அரிசி section. node on the JSON formula (sample in நாழி): கணக்கு 1 (100 கலம், 16 -> 7) -> 43.75 = 43 கலம் 9 மரக்கால் (book: 100x7=700; x மாகாணி = 43 3/4; 43 கலம் 9 மரக்கால்); verse 199 / கணக்கு 3 (100, 16 -> 6) -> 37.5 = 37 கலம் 6 மரக்கால் (book same); verse 200 / கணக்கு 4 (10 கலம், 5 -> 2) -> 4 (book 4 கலம்); கணக்கு 5 (100, 5 -> 2) -> 40 (book 40); கணக்கு 7 (100, குறுணி = 8 -> 3) -> 37.5 = 37 கலம் 6 மரக்கால் (book: 300/8 = 37 1/2). Own inputs: (50, 16 -> 8) -> 25 கலம் 0 மரக்கால்; (7, 3 -> 1) -> 2.3333 = 2 கலம் 4.000000000000002 மரக்கால் (floating-point noise; the app rounds to 4 decimals). kalam = floor and marakkal = fraction x 12 are consistent with riceKalam. 7/16 = 43.75%, so the note's 'about 44%' is right."
+ },
+ {
+  "id": "rice-to-paddy",
+  "titleTa": "அரிசிக்கு வேண்டிய நெல்",
+  "titleEn": "Paddy needed for a required quantity of rice",
+  "section": "அரிசி",
+  "source": {
+   "printedPage": 279,
+   "pdfPage": 296
+  },
+  "verse": "அரிசியால் நெல் வேண்டில் ஆய்ந்த பொருள் தன்னை\nவரிசையால் மாறி அரிசிதனை—............\nஈரெட்டால் மாறி இசைந்தபொருள் தனையே\nஅறுவர்க் கீய்ந்தே உரை",
+  "verseConfidence": "medium",
+  "meaningTa": "குறிப்பிட்ட அளவு அரிசி பெற எவ்வளவு நெல் குத்த வேண்டும் என்று காணும் முறை. வேண்டிய அரிசியை, மாதிரியாகக் குத்திய நெல்லின் அளவால் (பாடலில் ஈரெட்டு, அதாவது 16 நாழி) பெருக்கி, அதிலிருந்து வந்த அரிசியின் அளவால் (பாடலில் 6 நாழி — 'அறுவர்க்கு ஈய்ந்து') வகுக்க வேண்டும்.",
+  "meaningEn": "Find how much paddy must be pounded to obtain a required quantity of rice: multiply the rice required by the quantity of paddy in the sample (twice eight = 16 naazhi in the verse) and divide by the rice that sample gave (six naazhi in the verse: 'give to six').",
+  "inputs": [
+   {
+    "key": "riceKalam",
+    "labelTa": "வேண்டிய அரிசி",
+    "labelEn": "Rice required",
+    "unitTa": "கலம்",
+    "default": 75
+   },
+   {
+    "key": "paddyNaazhi",
+    "labelTa": "மாதிரியாகக் குத்திய நெல்",
+    "labelEn": "Sample of paddy husked",
+    "unitTa": "நாழி",
+    "default": 16
+   },
+   {
+    "key": "riceNaazhi",
+    "labelTa": "அதிலிருந்து வந்த அரிசி",
+    "labelEn": "Rice obtained from the sample",
+    "unitTa": "நாழி",
+    "default": 6
+   }
+  ],
+  "formula": "riceKalam*paddyNaazhi/riceNaazhi",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "குத்த வேண்டிய நெல்",
+    "unitTa": "கலம்"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "riceKalam": 75,
+    "paddyNaazhi": 16,
+    "riceNaazhi": 6
+   },
+   "result": 200,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "75 × 16 = 1200",
+   "1200 ÷ 6 = 200",
+   "குத்த வேண்டிய நெல் 200 கலம்"
+  ],
+  "modernNoteTa": "முந்தைய (நெல்லுக்கு அரிசி) கணக்கின் தலைகீழ் — அதே விளைவு விகிதத்தை எதிர்த்திசையில் பயன்படுத்தும் மூவர் விதி: நெல் = அரிசி × (மாதிரி நெல் ÷ மாதிரி அரிசி).",
+  "notes": "Verse 198 (ms 736a), printed p.279; half of line 2 is missing. The verse's numbers (×16, ÷6) match the example in கணக்கு 6 (printed p.282, ms 736a): 2 மரக்கால் (16 naazhi) of paddy give 6 naazhi of rice; 75 kalam of rice need 200 kalam of paddy, reproduced. Other examples: கணக்கு 2 (p.280): 16 -> 8 naazhi, 10 kalam rice -> 20 kalam paddy; கணக்கு 8 (p.283): 16 -> 5, 100 kalam rice -> 320 kalam paddy; both reproduced by changing the sample inputs.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse 198 (ms 736a) matches the print exactly, including the missing half-line shown as dots. The verse's own numbers (x ஈரெட்டு = 16, / அறுவர் = 6) are those of கணக்கு 6 from the same manuscript, so the worked example and defaults (75, 16, 6 -> 200) are well chosen and fromBook:true is correct; the verse is on printed p.279 and the example on p.282. Formula, steps and inputs are right. Only issue is language in modernNoteTa (mathematics is correct): 'மூவர் விதி' means 'rule of three persons'; the book's own term is 'முத்தொகை' (printed p.118). 'முந்தைய (நெல்லுக்கு அரிசி) கணக்கின்' depends on list order and 'விளைவு விகிதம்' is unclear, so both are rephrased. || CHECKS: Rendered PDF 296-300 (printed 279-283), read verse 198 at 4-6x and all inverse examples. node on the JSON formula: கணக்கு 6, p.282 (75 கலம் அரிசி, 2 மரக்கால் = 16 நாழி -> 6 நாழி) -> 200 (book: 75x16 = 1200; /6 = 200 கலம் நெல்); கணக்கு 2, p.280 (10 கலம் அரிசி, 16 -> 8) -> 20 (book 160/8 = 20); கணக்கு 8, p.283 (100 கலம் அரிசி, 16 -> 5) -> 320 (book 1600/5 = 320). Own inputs: (43.75 கலம் அரிசி, 16 -> 7) -> 100 (inverse of the verse-197 example); (40, 5 -> 2) -> 100 (inverse of கணக்கு 5). Steps: 75x16 = 1200; 1200/6 = 200, both right."
+ },
+ {
+  "id": "remeasure",
+  "titleTa": "வேறு காலால் (அல்லது பல கால்களைச் சேர்த்து) அளந்தால் வரும் எண்ணிக்கை",
+  "titleEn": "Re-measuring grain with a different measure, or several measures used together",
+  "section": "கால்",
+  "source": {
+   "printedPage": 287,
+   "pdfPage": 304
+  },
+  "verse": "கால்களெல்லாங் கூட்டிக் கடுகி யளக்கையிலே\nமேல்கொள்வகை வேண்டி வினவினால்—கால் கொள்ளப்\nபெற்றநெல்லைக் காலாலே மாறிப் பிறழாமல்\nஉற்றதொகைக் கீந்தே உரை.",
+  "verseConfidence": "high",
+  "meaningTa": "ஒரு காலால் (நெல் அளக்கும் மரக்கால் போன்ற அளவைப் பாத்திரம்; அதன் கொள்ளளவு நாழியில் சொல்லப்படும்) அளந்து பெற்ற நெல்லை, வேறு கொள்ளளவுள்ள காலால் — அல்லது பல கால்களை ஒன்றாகச் சேர்த்து ஒரே அளவாகக் கொண்டு — அளந்தால் எவ்வளவு வரும் என்று காணும் முறை. பெற்ற நெல்லின் எண்ணிக்கையை அதை அளந்த காலின் அளவால் பெருக்கி, புதிய கால்களின் அளவுகளைக் கூட்டிய தொகையால் வகுக்க வேண்டும்.",
+  "meaningEn": "Grain received by one measure (கால்) is to be measured with another measure — or with several measures used together as one; find how many measurings result. Multiply the count received by the size of the measure it was received in, and divide by the total size of the new measure(s).",
+  "inputs": [
+   {
+    "key": "count1",
+    "labelTa": "பெற்ற நெல்",
+    "labelEn": "Grain received",
+    "unitTa": "கலம்",
+    "default": 100
+   },
+   {
+    "key": "measure1",
+    "labelTa": "அதை அளந்த காலின் அளவு",
+    "labelEn": "Size of the measure it was received in",
+    "unitTa": "நாழி",
+    "default": 8
+   },
+   {
+    "key": "m1",
+    "labelTa": "புதிய கால் 1",
+    "labelEn": "New measure 1",
+    "unitTa": "நாழி",
+    "default": 6
+   },
+   {
+    "key": "m2",
+    "labelTa": "புதிய கால் 2 (இல்லையேல் 0)",
+    "labelEn": "New measure 2 (0 if none)",
+    "unitTa": "நாழி",
+    "default": 7
+   },
+   {
+    "key": "m3",
+    "labelTa": "புதிய கால் 3 (இல்லையேல் 0)",
+    "labelEn": "New measure 3 (0 if none)",
+    "unitTa": "நாழி",
+    "default": 8
+   },
+   {
+    "key": "m4",
+    "labelTa": "புதிய கால் 4 (இல்லையேல் 0)",
+    "labelEn": "New measure 4 (0 if none)",
+    "unitTa": "நாழி",
+    "default": 9
+   },
+   {
+    "key": "m5",
+    "labelTa": "புதிய கால் 5 (இல்லையேல் 0)",
+    "labelEn": "New measure 5 (0 if none)",
+    "unitTa": "நாழி",
+    "default": 10
+   }
+  ],
+  "formula": "count1*measure1/(m1 + m2 + m3 + m4 + m5)",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "புதிய காலால் (கால்களால்) அளந்தால் வரும் எண்ணிக்கை",
+    "unitTa": "கலம்"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "count1": 100,
+    "measure1": 8,
+    "m1": 6,
+    "m2": 7,
+    "m3": 8,
+    "m4": 9,
+    "m5": 10
+   },
+   "result": 20,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "100 × 8 = 800",
+   "புதிய கால்கள்: 6 + 7 + 8 + 9 + 10 = 40 நாழி",
+   "800 ÷ 40 = 20 — நூலின் விடை: 'இருபது தடவைகளிலே அளப்பான்'; அதாவது 40 நாழிக் கூட்டுக் காலால் அளந்தால் வரும் எண்ணிக்கை 20"
+  ],
+  "modernNoteTa": "மொத்தக் கன அளவு = எண்ணிக்கை × அளவுகோலின் அளவு என்பது மாறாது; எனவே எண்ணிக்கை அளவுகோலின் அளவுக்கு எதிர் விகிதத்தில் (inverse proportion) மாறும். பல கால்களை ஒன்றாகப் பயன்படுத்துவது, அவற்றின் அளவுகளைக் கூட்டிய ஒரே பெரிய காலுக்குச் சமம்.",
+  "notes": "Verse 207 (ms 736a), printed p.287; example reproduced (20). The book calls the answer 20 'turns' (தடவைகள்); strictly the result is in the same counting unit as the input. For a single new measure put its size in m1 and 0 in m2-m5: e.g. கால் கணக்கு 2 (printed p.285): 900 kalam by an 8-naazhi measure re-measured by a 7-naazhi measure -> 1028.571...; the book gives 1028½ + 1/20 + 1/80 + 1/160 + 1/320 (= 1028.571875, rounded in the fraction system) and its conversion of the remainder into marakkal/uzhakku looks inconsistent. கணக்கு 11-12 (pp.291-292): 100 kalam, 5 -> 4 naazhi gives 125; 4 -> 5 gives 80; both reproduced. Verse 206 (p.285, partly illegible) heads that single-measure problem.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Arithmetic and verse are right; the number 20 is what the book prints. The slip is presentation: the step says 'இருபது தடவையில் அளந்து முடியும்' while the output unit is கலம், and the label carries both. Step arithmetic is correct; stepsOk is false only for that closing phrase (kept the book's wording in quotes in the correction). The item's notes field is accurate but should also record கணக்கு 10 (book prints 64 by dividing by 5; the rule gives 160 for a 2-நாழி measure). 'அளவுகோல்' replaced by 'கால்' in title, meaning and modern note; the note's mathematics was already correct. || CHECKS: Read pdf 304 (printed 287) at zoom 1.8 and 3.4 and pdf 302-309 (pp.285-292). Verse 207 compared letter by letter: identical (the print breaks line 2 after 'கால்' and sets 'கொள்ளப்' on a turnover line). node: formula(100, 8, 6,7,8,9,10) = 20; book: 100x8=800, 6+7+8+9+10=40, 800/40=20, 'இருபது தடவைகளிலே அளப்பான்'. கணக்கு 2 (pp.285-286: 900 கலம், 8 -> 7 நாழி): formula 1028.5714; book 1028 1/2 + 1/20 + 1/80 + 1/160 + 1/320 = 1028.571875 (rounded in the fraction system). கணக்கு 11 (100 கலம், 5 -> 4): 125, book 125. கணக்கு 12 (100 கலம், 4 -> 5): 80, book 80. கணக்கு 10 (p.291: 40 கலம், 8-நாழி -> '2 நாழிக்கால்'): formula 160, but the book divides by 5 and prints 64 (editor's fn 10 flags it; formula with 5 gives 64). கணக்கு 3/8 (500 கலம் by 6 re-measured as 800 கலம்; measure = 3 3/4): cross-check formula(500, 6, 3.75) = 800. Own inputs: (60, 10, 5, 10, 0,0,0) -> 40; (12, 8, 8, 0,0,0,0) -> 12 (identity). All-zero new measures give Infinity (edge case only)."
+ },
+ {
+  "id": "measure-price",
+  "titleTa": "அளக்கும் கால் (மரக்கால்) மாறும்போது நெல்லின் விலை",
+  "titleEn": "Price of paddy when the measure changes (compound rule of three)",
+  "section": "கால்",
+  "source": {
+   "printedPage": 284,
+   "pdfPage": 301
+  },
+  "verse": "ஆதியுட னாறாய் அமர்ந்ததனை அஞ்சாமல்\nநீதியுடன் கால்தன்னை நேர்மாறி—மாதே\nஇரண்டுமுதல் ஐந்தளவும் ஏற்றமாய் மாறித்\nதிரண்டதனை யீந்தவர்க்குச் செப்பு.",
+  "verseConfidence": "high",
+  "meaningTa": "ஒரு காலால் (நெல் அளக்கும் மரக்கால் போன்ற அளவைப் பாத்திரம்; அதன் கொள்ளளவு நாழியில் சொல்லப்படும்) அளந்த இத்தனை கலம் நெல்லுக்கு இவ்வளவு பணம் என்றால், வேறு கொள்ளளவுள்ள காலால் அளந்த வேறு எண்ணிக்கைக் கலத்துக்கு எவ்வளவு பணம் என்று காணும் முறை. முதல் காலின் அளவையும் முதல் கல எண்ணிக்கையையும் பெருக்கி, அதை வகுக்கும் எண்ணாக (வகுத்தியாக) நிறுத்த வேண்டும்; பிறகு இரண்டாம் கல எண்ணிக்கை × இரண்டாம் காலின் அளவு × முதல் விலை என்பதை அதனால் வகுக்க வேண்டும்.",
+  "meaningEn": "If so many kalam measured with one measure cost so much, find the price of another number of kalam measured with a different measure: set aside (first count × first measure size) as divisor and divide (second count × second measure size × first price) by it.",
+  "inputs": [
+   {
+    "key": "measure1",
+    "labelTa": "முதல் காலின் அளவு",
+    "labelEn": "Size of the first measure",
+    "unitTa": "நாழி",
+    "default": 8
+   },
+   {
+    "key": "kalam1",
+    "labelTa": "முதல் நெல் அளவு",
+    "labelEn": "First quantity of paddy",
+    "unitTa": "கலம்",
+    "default": 80
+   },
+   {
+    "key": "price1",
+    "labelTa": "அதன் விலை",
+    "labelEn": "Its price",
+    "unitTa": "பணம்",
+    "default": 14
+   },
+   {
+    "key": "measure2",
+    "labelTa": "இரண்டாம் காலின் அளவு",
+    "labelEn": "Size of the second measure",
+    "unitTa": "நாழி",
+    "default": 9
+   },
+   {
+    "key": "kalam2",
+    "labelTa": "இரண்டாம் நெல் அளவு",
+    "labelEn": "Second quantity of paddy",
+    "unitTa": "கலம்",
+    "default": 50
+   }
+  ],
+  "formula": "price1*kalam2*measure2/(kalam1*measure1)",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "இரண்டாம் நெல்லின் விலை",
+    "unitTa": "பணம்"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "measure1": 8,
+    "kalam1": 80,
+    "price1": 14,
+    "measure2": 9,
+    "kalam2": 50
+   },
+   "result": 9.84375,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "80 × 8 = 640 — வகுத்தி",
+   "50 × 9 = 450",
+   "450 × 14 = 6300",
+   "6300 ÷ 640 = 9 27/32",
+   "= 9 + ¾ + 1/20 + 3/80 + 1/160 பணம் (பழைய பின்ன முறையில்)"
+  ],
+  "modernNoteTa": "உண்மையான நெல் அளவு = கல எண்ணிக்கை × காலின் அளவு; விலை அதற்கு நேர்விகிதம். ஆகவே விலை₂ = விலை₁ × (கலம்₂ × கால்₂) ÷ (கலம்₁ × கால்₁) — கூட்டு மூவர் விதி (compound rule of three).",
+  "notes": "Verse 205 (ms 736a), printed p.284; example (pp.284-285) gives 9 + 3/4 + 1/20 + 3/80 + 1/160 = 9.84375 exactly, reproduced. In கால் கணக்கு 7 (printed pp.289-290: 8-naazhi measure, 80 kalam = 126 பொன்; 9-naazhi measure, 50 kalam) the book's working is muddled; this rule gives 88.59, while the editor's suggested answer (179⅕, fn 7) is not reproduced by it (it equals 126 x 640/450, i.e. the ratio inverted). கணக்கு 13 (p.292-293): 8-naazhi, 8 kalam = 4 பணம் -> 10-naazhi, 10 kalam gives 6.25.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Learner-facing numbers are right. Two things to fix. (1) The item's notes field says கணக்கு 13 'gives 6.25' without saying the book prints 2.56 there: the book multiplies 8x8x4=256 and divides by 10x10=100, the inverse of verse 205's rule. 6.25 is the economically sensible answer (more grain costs more), so the formula should stay, but the notes must record that this book example is NOT reproduced. Also add to notes that கணக்கு 7's '126' is 14x9 and its printed answer equals கணக்கு 1's. (2) Language: 'அளவுகோல்' for a grain measure (title, meaningTa) and 'கூட்டு மூவர் விதி' in modernNoteTa ('மூவர்' means three persons; unnatural for 'rule of three') - corrected texts supplied; the mathematics of the note is correct. Printed p.284 carries no page number (section opening) but p.285 follows, so the page is right. || CHECKS: Read pdf 301-302 (printed 284-285) at zoom 1.8 and 3.2, plus the whole கால் section pdf 303-310 (pp.286-293). Verse 205 compared letter by letter with the print: identical. node: formula(measure1 8, kalam1 80, price1 14, measure2 9, kalam2 50) = 9.84375; book: 80x8=640, 50x9=450, x14=6300, /640 = 9 + 3/4 + 1/20 + 3/80 + 1/160 = 9.84375 (partial products 5400+360+450+30+30+2+22.5+1.5+3.75+0.25 = 6300). The அ) text on p.284 prints the quotient with 1/80 where the working and the ஆ) text on p.285 have 3/80. கணக்கு 6 (p.288, 20 காசுப்படி, 5 துலாம், 48 பணம் -> 25 காசுப்படி, 7 துலாம்): formula 84, book 84. கணக்கு 7 (pp.289-290, stated as 126 பொன்): formula 88.59375; but the book's working multiplies 14x9=126, x50=6300, /640 and prints 9 3/4 1/20 3/80 1/160, i.e. it is கணக்கு 1 again with price 14 (formula with 14 = 9.84375); editor's fn 179 1/5 = 126x640/450 is the inverted ratio. கணக்கு 13 (pp.292-293: 8-நாழி கால், 8 கலம், 4 பணம் -> 10-நாழி கால், 10 கலம்): formula 6.25, but the BOOK PRINTS 2.56 (8x8=64, x4=256, 10x10=100, 256/100 = 2 1/2 + 1/20 + 1/160 + 1/320 + கீழ் 1/5). Own inputs: (8,100,50,8,200) -> 100 (double quantity, double price); (6,30,10,12,30) -> 20 (double measure, double price). Steps: 6300/640 = 9 27/32, 27/32 = 0.84375 = 3/4+1/20+3/80+1/160, all correct."
+ },
+ {
+  "id": "sluice-fill-time",
+  "titleTa": "பல மதகுகளை ஒன்றாகத் திறந்தால் நீர் பாய்ந்து முடியும் நேரம்",
+  "titleEn": "Time for several sluices of a tank, opened together, to let the water through",
+  "section": "நீர்",
+  "source": {
+   "printedPage": 294,
+   "pdfPage": 311
+  },
+  "verse": "ஒருநாளின் நாழிகையை ஒல்லா மதகின்\nவருநாழி கைக்கீந்து மானே—தருமிலக்கம்\nசேர்ந்ததற்கு வேறான தின்னாழி கைக்கீந்து\nபார்த்ததினம் பேரே பகர்.",
+  "verseConfidence": "high",
+  "meaningTa": "ஒரு ஏரிக்குப் பல மதகுகள்; ஒவ்வொன்றையும் தனியே திறந்தால் நீர் முழுதும் பாய்ந்து முடிய வெவ்வேறு நேரம் ஆகும். எல்லா மதகுகளையும் ஒரே நேரத்தில் திறந்தால் எவ்வளவு நேரத்தில் முடியும் என்று காணும் முறை. ஒரு நாளின் 60 நாழிகையை ஒவ்வொரு மதகின் நேரத்தாலும் வகுத்து (ஒரு நாளில் அந்த மதகு எத்தனை ஏரியளவு நீரைப் பாய்ச்சும் என்பது), அவற்றைக் கூட்டி, அந்தக் கூட்டுத்தொகையால் 60 ஐ மீண்டும் வகுத்தால் விடை கிடைக்கும்.",
+  "meaningEn": "A tank has several sluices; each alone would let the whole tank through in a different time. Find the time when all are opened together: divide the 60 naazhigai of a day by each sluice's time (how many tankfuls it would pass in a day), add these, and divide 60 by the sum.",
+  "inputs": [
+   {
+    "key": "t1",
+    "labelTa": "முதல் மதகு தனியே பாய எடுக்கும் நேரம்",
+    "labelEn": "Time for sluice 1 alone",
+    "unitTa": "நாழிகை",
+    "default": 4
+   },
+   {
+    "key": "t2",
+    "labelTa": "இரண்டாம் மதகு (இல்லையேல் 0)",
+    "labelEn": "Time for sluice 2 alone (0 if none)",
+    "unitTa": "நாழிகை",
+    "default": 6
+   },
+   {
+    "key": "t3",
+    "labelTa": "மூன்றாம் மதகு (இல்லையேல் 0)",
+    "labelEn": "Time for sluice 3 alone (0 if none)",
+    "unitTa": "நாழிகை",
+    "default": 12
+   },
+   {
+    "key": "t4",
+    "labelTa": "நான்காம் மதகு (இல்லையேல் 0)",
+    "labelEn": "Time for sluice 4 alone (0 if none)",
+    "unitTa": "நாழிகை",
+    "default": 0
+   }
+  ],
+  "formula": "60/((t1 > 0 ? 60/t1 : 0) + (t2 > 0 ? 60/t2 : 0) + (t3 > 0 ? 60/t3 : 0) + (t4 > 0 ? 60/t4 : 0))",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "எல்லா மதகும் சேர்ந்து எடுக்கும் நேரம்",
+    "unitTa": "நாழிகை"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "t1": 4,
+    "t2": 6,
+    "t3": 12,
+    "t4": 0
+   },
+   "result": 2,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "60 ÷ 4 = 15",
+   "60 ÷ 6 = 10",
+   "60 ÷ 12 = 5",
+   "15 + 10 + 5 = 30",
+   "60 ÷ 30 = 2 — இரண்டு நாழிகையில் பாய்ந்து முடியும்"
+  ],
+  "modernNoteTa": "இது 'வேலை–நேரம்' (work–rate) கணக்கு: ஒவ்வொரு மதகின் ஓட்ட வீதம் 1/t; சேர்த்துத் திறந்தால் வீதங்கள் கூடும்: 1/T = 1/t₁ + 1/t₂ + …. நூல் ஒரு நாளின் 60 நாழிகையை அடிப்படையாக எடுக்கிறது. 60 பல எண்களால் மீதியின்றி வகுபடுவதால் (இங்கே 4, 6, 12) பெரும்பாலும் முழு எண்களிலேயே கணக்கிடலாம்; மதகின் நேரம் 60-ஐ மீதியின்றி வகுக்காதபோது பின்னம் வரும் (எ.கா. 60 ÷ 40 = 1½). 60-க்குப் பதில் வேறு எந்த எண்ணை எடுத்தாலும் விடை மாறாது.",
+  "notes": "Verse 208 (nool 1899), printed p.294; example (4, 6, 12 naazhigai -> 2) reproduced. கணக்கு 2 (pp.295-296): 10, 20, 30, 40 -> 4⅘ naazhigai, reproduced. கணக்கு 4 (p.297): 1, 2, 3, 4 naazhigai -> this rule gives 0.48 naazhigai (28.8 vinaadi); the editor notes the book's answer there is wrong. கணக்கு 6 (p.299): 3¾, 7½, 15, 30 -> the rule gives 2 naazhigai, whereas the print reads 20. Up to four sluices; enter 0 for an absent sluice.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse, page, rule, formula, example and steps all check out, and the notes field's claims about கணக்கு 2, 4 and 6 are accurate. One slip: modernNoteTa says taking 60 lets the sum be done 'in whole numbers without fractions'. That holds only when every time divides 60; the book's very next problem has 60/40 = 1 1/2 and a sum of 12 1/2. The 1/T = sum of 1/t statement is correct. The title is understandable but reads as if the sluices themselves flow; a clearer wording is offered (optional). In meaningTa '60 ஐ' is better written '60-ஐ'. Printed p.294 carries no number (section opening); p.295 follows. || CHECKS: Read pdf 311 (printed 294) at zoom 1.8 and 3.4 and pdf 312-316 (pp.295-299). Verse 208 compared letter by letter: identical. node: formula(4, 6, 12, 0) = 2; book: 60/4=15, 60/6=10, 60/12=5, sum 30, 60/30 = 2 நாழிகை. கணக்கு 2 (pp.295-296: 10, 20, 30, 40; the first value is a lacuna in the statement but the working uses 10): formula 4.8; book 6+3+2+1 1/2 = 12 1/2, 60/12.5 = 4 3/4 1/20 = 4.8, and the editor's 120/25 = 4 4/5. கணக்கு 4 (p.297: 1, 2, 3, 4): formula 0.48 நாழிகை = 28.8 வினாடி (editor: 720/25 = 28 20/25 வினாடி); the manuscript's own answer 1/4 1/40 3/80 1/320 = 0.315625 is wrong, as the editor says. கணக்கு 6 (p.299: 3 3/4, 7 1/2, 15, 30): formula 2; print reads '20 நாழிகை', but its working is per 2 நாழிகை (32000+16000+8000+4000 = 60000 குழி, with misprinted 30,000 and 4000), so 2 is right. கணக்கு 3 (p.297) omits one sluice and gives no working; not testable. Own inputs: (5,0,0,0) -> 5; (6,3,0,0) -> 2. All zeros -> Infinity (edge case)."
+ },
+ {
+  "id": "stone-split",
+  "titleTa": "பெருங்கல்லை முறிகளாக வெட்டுதல்",
+  "titleEn": "How many slabs can be cut from a block of stone",
+  "section": "கல்",
+  "source": {
+   "printedPage": 300,
+   "pdfPage": 317
+  },
+  "verse": "முறித்தறிய வேண்டில் முதற்காலால் மாறி\nநிறுத்தியதை நேரிழையாய் நேர்ந்து—முறித்தறிய\nவந்தவகைக் கல்லை முறையால் வருவதற்கு\nமுந்தினதிற் கீந்து மொழி",
+  "verseConfidence": "high",
+  "meaningTa": "ஒரு பெரிய கற்பாறையை, குறிப்பிட்ட நீளம், அகலம், கனம் கொண்ட பலகைக் கற்களாக (முறிகளாக) வெட்டினால் எத்தனை கிடைக்கும் என்று காணும் முறை. பெரிய கல்லின் நீளம், அகலம், கனம் மூன்றையும் பெருக்கி நிறுத்தி, வேண்டிய முறியின் நீளம், அகலம், கனம் மூன்றின் பெருக்கத்தால் அதை வகுக்க வேண்டும்.",
+  "meaningEn": "Find how many slabs of a given length, breadth and thickness can be cut from a large block: multiply the block's length, breadth and thickness, and divide by the product of the slab's three dimensions.",
+  "inputs": [
+   {
+    "key": "L",
+    "labelTa": "பெருங்கல்லின் நீளம்",
+    "labelEn": "Length of the block",
+    "unitTa": "முழம்",
+    "default": 20
+   },
+   {
+    "key": "W",
+    "labelTa": "பெருங்கல்லின் அகலம்",
+    "labelEn": "Breadth of the block",
+    "unitTa": "முழம்",
+    "default": 20
+   },
+   {
+    "key": "H",
+    "labelTa": "பெருங்கல்லின் கனம்",
+    "labelEn": "Thickness of the block",
+    "unitTa": "சாண்",
+    "default": 40
+   },
+   {
+    "key": "l",
+    "labelTa": "முறியின் நீளம்",
+    "labelEn": "Length of a slab",
+    "unitTa": "முழம்",
+    "default": 20
+   },
+   {
+    "key": "w",
+    "labelTa": "முறியின் அகலம்",
+    "labelEn": "Breadth of a slab",
+    "unitTa": "முழம்",
+    "default": 10
+   },
+   {
+    "key": "h",
+    "labelTa": "முறியின் கனம்",
+    "labelEn": "Thickness of a slab",
+    "unitTa": "சாண்",
+    "default": 4
+   }
+  ],
+  "formula": "(L*W*H)/(l*w*h)",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "கிடைக்கும் முறிகள்",
+    "unitTa": "முறி"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "L": 20,
+    "W": 20,
+    "H": 40,
+    "l": 20,
+    "w": 10,
+    "h": 4
+   },
+   "result": 20,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "20 × 20 = 400",
+   "400 × 40 = 16,000",
+   "20 × 10 = 200",
+   "200 × 4 = 800",
+   "16,000 ÷ 800 = 20 முறி"
+  ],
+  "modernNoteTa": "இது கன அளவுகளின் விகிதம் (ratio of volumes): கன அளவு = நீளம் × அகலம் × உயரம். இரண்டு கற்களுக்கும் ஒவ்வொரு பரிமாணத்திலும் ஒரே அலகைப் பயன்படுத்த வேண்டும். ஒவ்வொரு பக்கமும் சரியாக வகுபடும் என்றும், வெட்டும்போது வீணாகும் பகுதி இல்லை என்றும் கொள்ளப்படுகிறது; இல்லையெனில் உண்மையில் கிடைப்பது குறைவாக இருக்கும்.",
+  "notes": "Verse 209 (ms 736a), printed p.300; example reproduced (20). Units as in the book: length and breadth in முழம், thickness in சாண், the same on both sides so no conversion is needed. கல் கணக்கு 2 (p.301): a 1000 x 1000 x 1000 முழம் block cut into 1-முழம் cubes gives 100 கோடி (10^9), reproduced. Verse 210 (p.303, stone measured as length x breadth x 16 விரல் x 1/16 x 1/8) was left out because its unit is unclear.",
+  "review": {
+   "by": "second checker: formulas re-run on the book examples and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Clean. Units are as printed (length and breadth in முழம், thickness in சாண், same on both sides); கணக்கு 2 uses முழம் for all three, which the ratio handles. The notes field's claims (கணக்கு 2 = 100 கோடி; verse 210 on p.303 is a different rule) are correct. Optional nit only: 'மூன்றின் பெருக்கத்தால்' could be 'மூன்றின் பெருக்குத்தொகையால்' for a modern reader. Printed p.300 carries no number (section opening); p.301 follows. || CHECKS: Read pdf 317 (printed 300) at zoom 1.8 and 3.4 and pdf 318-320 (pp.301-303). Verse 209 compared letter by letter: identical, including no full stop after 'மொழி'. node: formula(L 20, W 20, H 40, l 20, w 10, h 4) = 20; book: 20x20=400, x40=16000; 20x10=200, x4=800; 16000/800 = 20 முறி. (The print has two slips in the working: 'கனமாக 40 சாணுக்குப் பெருக்க 200-4-800' and '800 x 200 - 10000'; the intended 200x4=800 and 800x20=16000 are what the app shows.) கணக்கு 2 (p.301: 1000x1000x1000 முழம் into 1-முழம் cubes): formula 1,000,000,000 = 100 கோடி, as printed. Own inputs: (6,4,2 / 3,2,1) -> 8; (10,10,10 / 3,3,3) -> 37.04, while only 27 whole pieces can actually be cut, which is the caveat modernNoteTa already states."
+ }
+]

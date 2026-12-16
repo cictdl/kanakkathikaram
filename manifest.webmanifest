@@ -1,0 +1,25 @@
+{
+  "name": "கணக்கதிகாரம் — தமிழர் கணிதம்",
+  "short_name": "கணக்கதிகாரம்",
+  "description": "Tamil mathematics from the Kanakkathikaram: numerals, fractions, measures, methods and puzzles.",
+  "lang": "ta",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f2f2f7",
+  "theme_color": "#f2f2f7",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "புதிர்க் கணக்குகள்", "url": "./index.html#/puzzles" },
+    { "name": "பயிற்சி", "url": "./index.html#/practice" },
+    { "name": "எண் மாற்றி", "url": "./index.html#/numbers" }
+  ]
+}

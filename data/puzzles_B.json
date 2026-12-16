@@ -1,0 +1,880 @@
+[
+ {
+  "id": "broken-pearl-necklace-1",
+  "titleTa": "அறுந்த முத்துமாலை",
+  "titleEn": "The Broken Pearl Necklace",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 593,
+   "pdfPage": 610
+  },
+  "verse": "கோத்த முத்தணி குங்குமக் கொங்கையார்\nகூறுங் காதல் குலாவும் கலவியில்\nஆர்த்த பாரிலொன் றஞ்சிலொன் றாறிலொன்\nறமளி மெத்தையில் மிதந்திடும் மூன்றிலொன்\nறேத்த கணவன்பால் ஈரஞ்சும் ஈரெட்டும்\nஏலவார் குழல்கையினில் எட்டி லொன்று\nஓர்த்த நூலில் எழுபத்தி ரண்டுமே\nஉலகுள் ளோரிதைப் பகுந்திட வேணுமே.",
+  "verseConfidence": "high",
+  "problemTa": "ஓர் அரசியின் முத்துமாலை அறுந்து, முத்துகள் நாலா பக்கமும் சிதறின. மொத்த முத்துகளில் 1/5 பங்கும் 1/6 பங்கும் தரையில் விழுந்தன. 1/3 பங்கு மெத்தையின் மேல் விழுந்தது. 1/10 பங்கும் 1/16 பங்கும் அரசனின் (கணவரின்) கையில் விழுந்தன. 1/8 பங்கு அரசியின் கையிலேயே இருந்தது. நூலில் 72 முத்துகள் மட்டும் கோத்தபடியே மீந்திருந்தன. மாலையில் மொத்தம் எத்தனை முத்துகள் இருந்தன? தரையில், மெத்தையில், அரசன் கையில், அரசி கையில் ஒவ்வொன்றிலும் எத்தனை முத்துகள்?",
+  "problemEn": "A queen's pearl necklace snaps and the pearls scatter. Of all the pearls, one-fifth and one-sixth fall on the floor, one-third lands on the bed, one-tenth and one-sixteenth fall into the hands of the king (her husband), and one-eighth stays in the queen's own hand. Only 72 pearls are still on the string. How many pearls did the necklace have, and how many ended up on the floor, on the bed, with the king and with the queen?",
+  "answerFields": [
+   {
+    "key": "totalPearls",
+    "labelTa": "மாலையில் இருந்த மொத்த முத்துகள்",
+    "unitTa": "முத்துகள்",
+    "value": 5760
+   },
+   {
+    "key": "floor",
+    "labelTa": "தரையில் விழுந்தவை (1/5 + 1/6)",
+    "unitTa": "முத்துகள்",
+    "value": 2112
+   },
+   {
+    "key": "bed",
+    "labelTa": "மெத்தையில் விழுந்தவை (1/3)",
+    "unitTa": "முத்துகள்",
+    "value": 1920
+   },
+   {
+    "key": "king",
+    "labelTa": "அரசன் கையில் விழுந்தவை (1/10 + 1/16)",
+    "unitTa": "முத்துகள்",
+    "value": 936
+   },
+   {
+    "key": "queen",
+    "labelTa": "அரசி கையில் இருந்தவை (1/8)",
+    "unitTa": "முத்துகள்",
+    "value": 720
+   }
+  ],
+  "solutionStepsTa": [
+   "சிதறிய பங்குகள்: 1/5, 1/6, 1/3, 1/10, 1/16, 1/8. இவற்றைக் கூட்ட வேண்டும்.",
+   "பகுதிகளின் மீச்சிறு பொது மடங்கு (மீ.சி.ம) 240; அதைப் பொதுப் பகுதியாகக் கொள்க: 1/5 = 48/240, 1/6 = 40/240, 1/3 = 80/240, 1/10 = 24/240, 1/16 = 15/240, 1/8 = 30/240.",
+   "கூட்டுத்தொகை = (48 + 40 + 80 + 24 + 15 + 30)/240 = 237/240.",
+   "நூலில் மீந்த பங்கு = 1 − 237/240 = 3/240 = 1/80.",
+   "1/80 பங்கு = 72 முத்துகள். எனவே மொத்தம் = 72 × 80 = 5760 முத்துகள்.",
+   "தரை: 5760 ÷ 5 = 1152, 5760 ÷ 6 = 960; மொத்தம் 1152 + 960 = 2112.",
+   "மெத்தை: 5760 ÷ 3 = 1920.",
+   "அரசன்: 5760 ÷ 10 = 576, 5760 ÷ 16 = 360; மொத்தம் 576 + 360 = 936.",
+   "அரசி: 5760 ÷ 8 = 720.",
+   "சரிபார்ப்பு: 2112 + 1920 + 936 + 720 + 72 = 5760. ✔"
+  ],
+  "traditionalMethodTa": "சுவடியின் வழி: மீந்த 72-ஐ 3-ஆல் வகுத்து (24), அதை 240-ஆல் பெருக்கினால் 5760 — அதாவது 240 பங்கில் 3 பங்கு நூலில் தங்கியது என்ற அடிப்படை. இரண்டாம் வெண்பா ஒரு குறுக்கு வழியைக் குறிப்பதாகத் தெரிகிறது: 'ஓராண்டு நாள்' (360) என்பதை 'நானான்கு' (4 × 4 = 16) ஆல் பெருக்கினால் 360 × 16 = 5760.",
+  "hintTa": "எல்லாப் பின்னங்களையும் கூட்டி, நூலில் மீந்தது மொத்தத்தில் எத்தனையாவது பங்கு என்று கண்டுபிடியுங்கள்.",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer 5760 matches. The book prints the one-fifth share as 1052 (twice, p.594); it must be 1152 — the book's own subtotal 5688 (+72 = 5760) only works with 1152, so it is a misprint. The editor's modern restatement leaves out the 1/10 share, but the verse ('ஈரஞ்சும் ஈரெட்டும்' = 1/10 and 1/16 to the husband) and the working include it. Reading verse 246 as 360 × 16 is my interpretation (medium confidence). Variant verse 247 (p.595) leaves 54 pearls on the string → 4320 pearls. Manuscript 678.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Checked printed pp.593-595 (pdf 610-612) at zoom 5. Verses 245 and 246 match the print character for character (sandhi run-ons 'றஞ்சிலொன் றாறிலொன் / றமளி ... மூன்றிலொன் / றேத்த', dash before சீராண்டு). Book working (manuscript 678): 72/3 = 24; 24 x 240 = 5760; shares 1920, 1052 [sic], 960, 720, 576, 360, 'ஆக முத்து 5688', + 72 = 5760. Misprint claim verified: '1052' is printed twice on p.594 (manuscript working and editor's restatement); 5760/5 = 1152, and the book's own subtotal 5688 only works with 1152 (with 1052 it would be 5588). The stored floor figure 2112 uses 1152, hence 'book-slip-documented'; the total 5760 matches. The editor's prose restatement on p.594 does omit the 1/10 share, while the verse ('ஈரஞ்சும் ஈரெட்டும்') and the working include it - notes correct. Variant verse 247 on p.595 (manuscript 250): 54 on the string, total 4320 - correct. stepsOk is false for TERMINOLOGY only: every number in the steps is right, but step 2 calls 240 'பொது வகுத்தி', which in school Tamil means a common DIVISOR (as in மீப்பெரு பொது வகுத்தி = HCF); 240 is the LCM of the denominators / common denominator (பொதுப் பகுதி). A learner could confuse HCF and LCM; corrected step 2 supplied, other steps unchanged. The same wrong term appears in puzzles_B.json 'coconuts-1' step 2 ('பொது வகுத்தி 72'), outside my six. traditionalMethodTa verified (72/3 = 24, x 240 = 5760; 360 x 16 = 5760); its 'இரண்டாம் வெண்பா' means the second verse, which is the only venba - the first is an eight-line stanza - trivial wording, left as is. The 360 x 16 reading of verse 246 remains the first reader's interpretation, labelled as such.",
+  "verseAnswer": "பாராண்ட மன்னனவன் பார்த்தந் தமளியிலே\nஓராண்டு நாளைக் குறுதிகேள் — சீராண்டு\nநானான்கி லேபெருக்கி நன்றாய்த் தொகைசேர்க்கில்\nஆனாதே முத்துவட மாம்."
+ },
+ {
+  "id": "ants-eat-sesame-1",
+  "titleTa": "எள் தின்ற எறும்புகள்",
+  "titleEn": "The Ants that Ate the Sesame",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 574,
+   "pdfPage": 591
+  },
+  "verse": "ஆய்ந்தகல எள்ளை உலத்தினேன் அவ்வெள்ளை\nஈய்ந்த எறும்புதின்று ஏறித்து — வாய்ந்ததொரு\nஓரெறும்பு தன்வயித்தில் ஓரஞ்செள்ளு உண்டாச்சு\nசீர்கலமும் தின்றஎறும்பு செப்பு.",
+  "verseConfidence": "high",
+  "problemTa": "ஒருவர் ஒரு கலம் எள்ளை வெயிலில் காய வைத்தார். எறும்புகள் வந்து அந்த எள் முழுவதையும் தின்றுவிட்டன. ஓர் எறும்பின் வயிற்றைப் பார்த்தபோது அதில் 5 எள் இருந்தது. ஒவ்வோர் எறும்பும் 5 எள் தின்றது என்று கொண்டால், மொத்தம் எத்தனை எறும்புகள் வந்திருக்கும்? (பழைய அளவு: 1 நாழி எள்ளில் 1,15,200 எள் மணிகள்; 1 கலம் = 96 நாழி.)",
+  "problemEn": "Someone spread one kalam of sesame seed out in the sun to dry, and ants came and ate all of it. When one ant's stomach was examined, it held 5 seeds. If every ant ate 5 seeds, how many ants must have come? (Old measures: one naazhi of sesame holds 115,200 seeds; 1 kalam = 96 naazhi.)",
+  "answerFields": [
+   {
+    "key": "ants",
+    "labelTa": "எறும்புகளின் எண்ணிக்கை",
+    "unitTa": "எறும்புகள்",
+    "value": 2211840
+   }
+  ],
+  "solutionStepsTa": [
+   "1 கலம் = 96 நாழி.",
+   "1 கலம் எள் = 96 × 1,15,200 = 1,10,59,200 எள் மணிகள்.",
+   "ஒவ்வோர் எறும்பும் 5 எள்: 1,10,59,200 ÷ 5 = 22,11,840.",
+   "விடை: 22,11,840 எறும்புகள் (2,211,840)."
+  ],
+  "traditionalMethodTa": null,
+  "hintTa": "முதலில் ஒரு கலத்தில் எத்தனை எள் மணிகள் என்று கணக்கிடுங்கள்.",
+  "difficulty": 1,
+  "verified": true,
+  "notes": "Book answer 22,11,840 matches. The count 1 naazhi = 115,200 sesame seeds is the book's convention (1 sevidu = 2,880 seeds, 40 sevidu = 1 naazhi); 1 kalam = 12 marakkal = 96 naazhi. Related versions: prose puzzle 108 (p.502: 10 kalam, 3 seeds per ant → 3,68,64,000 ants) and verses 163/179 (8 kalam + 1 thooni). Manuscript 678.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read printed p.574 (PDF 591) from the image at high zoom. Verse 224 matches the print exactly, including 'தின்றஎறும்பு' written as one word and 'வயித்தில்'. Book prose: a kalam of sesame was dried, ants ate it, one ant had five seeds; take 1,15,200 sesame seeds to the naazhi and divide by the five eaten, giving 22,11,840 ants. The editor's working: 1,15,200 x 96 = 1,10,59,200; divided by 5 = 22,11,840. Stored answer, steps and the measures quoted in problemTa all agree with the page and with my arithmetic. The prose says 'some ants ate', while the verse says the whole kalam was eaten; problemTa rightly follows the verse. Only finding: the English wording 'carried off' against the Tamil 'ate' (corrected English supplied). traditionalMethodTa is null although the commentary does give a method; nothing wrong is stated, but it could optionally be filled, for example: 'சுவடியின் முறை: ஒரு நாழி எள்ளுக்கு 1,15,200 எள் என்று கொண்டு, கலத்திலுள்ள மொத்த எள்ளை ஓர் எறும்பு தின்ற 5-ஆல் வகுக்க 22,11,840 எறும்புகள்.' The notes' arithmetic checks (2,880 x 40 = 1,15,200; 10 kalam at 3 seeds = 3,68,64,000), and puzzle 179 on p.578 is indeed the 8 kalam + 1 thooni version; I did not re-read p.502."
+ },
+ {
+  "id": "lotus-pond-1",
+  "titleTa": "தாமரை வளரும் நாட்கள்",
+  "titleEn": "How Long Does the Lotus Take?",
+  "categoryTa": "தொகை கணக்குகள்",
+  "categoryEn": "Quantity and unit-conversion problems",
+  "source": {
+   "printedPage": 540,
+   "pdfPage": 557
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு சுனை (குளம்) 800 கோல் ஆழம் உடையது. அதன் அடியிலிருந்து ஒரு தாமரைத் தண்டு நாள்தோறும் ஓர் எள்ளின் அளவு மட்டுமே வளர்கிறது. தாமரை நீர்மட்டத்தை எட்ட எத்தனை நாள் ஆகும்? அளவுகள்: 1 கோல் = 16 சாண்; 1 சாண் = 12 விரல்; 1 விரல் = 8 நெல்; 1 நெல் = 8 எள்.",
+  "problemEn": "A pond is 800 kol deep. A lotus stem growing from the bottom rises by only the width of one sesame seed each day. How many days does it take to reach the surface? Measures: 1 kol = 16 saan (spans); 1 saan = 12 viral (finger-widths); 1 viral = 8 nel (paddy grains); 1 nel = 8 el (sesame seeds).",
+  "answerFields": [
+   {
+    "key": "days",
+    "labelTa": "தேவைப்படும் நாட்கள்",
+    "unitTa": "நாட்கள்",
+    "value": 9830400
+   }
+  ],
+  "solutionStepsTa": [
+   "ஆழத்தை எள் அளவாக மாற்ற வேண்டும்; ஒவ்வொரு படியிலும் பெருக்குக.",
+   "800 கோல் × 16 = 12,800 சாண்.",
+   "12,800 சாண் × 12 = 1,53,600 விரல்.",
+   "1,53,600 விரல் × 8 = 12,28,800 நெல்.",
+   "12,28,800 நெல் × 8 = 98,30,400 எள்.",
+   "நாளுக்கு 1 எள் வளர்வதால் 98,30,400 நாட்கள் (9,830,400).",
+   "வியப்புக்காக: 360 நாள் ஆண்டு என்றால் இது சுமார் 27,307 ஆண்டுகள்!"
+  ],
+  "traditionalMethodTa": null,
+  "hintTa": "கோலிலிருந்து எள் வரை ஒவ்வோர் அலகாகப் பெருக்கிச் செல்லுங்கள்.",
+  "difficulty": 1,
+  "verified": true,
+  "notes": "Book answer 98,30,400 days matches. The book takes 1 kol = 16 saan (= 8 muzham); the editor remarks that a 12-muzham kol was also in use, which would give a different answer. Manuscript 678.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 557-558 (printed 540-541), puzzle 135 'தாமரைப்பூ கணக்கு'. Manuscript: 'ஒரு சுனை 800 கோல் ஆழம் உள்ளது. ஒரு தாமரை நாள் ஒன்றுக்கு எள்கிடை வளருமானால் ... நாளெத்தனையிலே வளருமென்றால்'; 'ஒரு கோல் = 16 சாண்'; 800 × 16 = 12,800; × 12 விரல் = 1,53,600; × 8 நெல் = 12,28,800; × 8 எள்ளு = 98,30,400 நாள் (footnote 145 = manuscript 678). Editor: கோல் = 8 முழம் (remarks a 12-முழம் கோல் also exists), 800×8×2×12×8×8 = 98,30,400. problemTa gives exactly these conversion factors; stored answer, every step and the aside (9,830,400 ÷ 360 = 27,306.67 ≈ 27,307 years) are correct. problemEn matches. Difficulty remark only (not flagged): this is rated 1 while the structurally identical pit-digger-wages-1 is rated 2; defensible because that one adds a rate step, but the two could be aligned if consistency is wanted."
+ },
+ {
+  "id": "cat-drinks-milk-1",
+  "titleTa": "பூனை குடிக்கும் பால்",
+  "titleEn": "How Much Milk Does a Tiny Cat Drink?",
+  "categoryTa": "தொகை கணக்குகள்",
+  "categoryEn": "Quantity and unit-conversion problems",
+  "source": {
+   "printedPage": 535,
+   "pdfPage": 552
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு முழுப் பூனை 6 1/20 படி பால் குடிக்கிறது. ஒரு பூனையின் 1/320 பங்கு மட்டுமே உள்ள 'முந்திரிப் பூனை' (பழைய தமிழ்க் கணக்கில் 1/320 என்ற பின்னத்துக்கு 'முந்திரி' என்று பெயர்) அதே கணக்கில் எவ்வளவு பால் குடிக்கும்? விடையைச் செவிட்டில் தருக. (1 படி = 40 செவிடு)",
+  "problemEn": "A whole cat drinks 6 1/20 padi of milk. At the same rate, how much would a 'mundiri cat' — only 1/320 of a cat (in old Tamil arithmetic the fraction 1/320 is called 'mundiri') — drink? Give the answer in sevidu (1 padi = 40 sevidu).",
+  "answerFields": [
+   {
+    "key": "milk",
+    "labelTa": "குடிக்கும் பால்",
+    "unitTa": "செவிடு",
+    "value": 0.75625,
+    "valueText": "121/160 செவிடு (= 3/4 + 1/160 செவிடு)"
+   }
+  ],
+  "solutionStepsTa": [
+   "6 1/20 படி = 120/20 + 1/20 = 121/20 படி.",
+   "1/320 பங்கு: 121/20 × 1/320 = 121/6400 படி.",
+   "செவிடாக மாற்ற 40-ஆல் பெருக்குக: 121/6400 × 40 = 121/160 செவிடு.",
+   "121/160 = 120/160 + 1/160 = 3/4 + 1/160 செவிடு.",
+   "தசம எண்ணில்: 121 ÷ 160 = 0.75625 செவிடு."
+  ],
+  "traditionalMethodTa": null,
+  "hintTa": "முதலில் கலப்புப் பின்னத்தை (6 1/20) தகா பின்னமாக மாற்றுங்கள்.",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer '3/4 + 1/160 sevidu' (manuscript text) matches. The editor's last line prints 3/4 + 1/60 — a typo for 1/160 (the line above it shows 121/160). The book treats padi and naazhi as the same measure (40 sevidu). 1/320 (முந்திரி) is the smallest named fraction in the traditional system. Manuscript 1832.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 552 (printed 535; running head misprinted '435') at 3.5x, puzzle 128 'பூனை பால் குடிக்கும் கணக்கு'. Manuscript: 'முழுப்பூனை 6 1/20 படி பால் குடித்தால் 1/320 பூனை எத்தனை பால் குடிக்கும் என்றால், 6 1/20 — 1/320 — ¾ — 1/160 செவிடு' (footnote 138 = manuscript 1832). Editor: 1/320 × 121/20 = 121/6400 படி; (1 படி = 40 செவிடு); × 40 = 121/160 = ¾ + 1/160; final line prints '¾ + 1/60 செவிடு'. Verified the notes' claim: 121/160 − 3/4 = 1/160 exactly, so 1/60 is a typo in the editor's last line; manuscript value and the line above it both say 1/160. Stored 0.75625 agrees. All five steps correct. Only issue is the unexplained 'முந்திரிப் பூனை' label (suggested gloss supplied; optional). Also the item's English notes call 1/320 'the smallest named fraction in the traditional system' — not accurate (கீழ்முந்திரி, இம்மி etc. are smaller; முந்திரி is the smallest of the upper series); internal note only, not learner-facing."
+ },
+ {
+  "id": "messengers-race-1",
+  "titleTa": "முன்னே சென்ற தூதனைப் பிடித்தல்",
+  "titleEn": "The Second Messenger Catches Up",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 567,
+   "pdfPage": 584
+  },
+  "verse": "தூதுவ ரைந்துடன் துடருநாள் சொல்லில்\nவாதைகெடச் சொல்கிறேன் வாணுதலாய் —",
+  "verseConfidence": "medium",
+  "problemTa": "ஒரு தூதன் நாளொன்றுக்கு 15 காதம் நடப்பான். அவன் 10 நாட்களுக்கு முன்பே புறப்பட்டுவிட்டான். அதன் பிறகு, நாளொன்றுக்கு 25 காதம் நடக்கும் இன்னொரு தூதன் அதே வழியில் அவனைப் பின்தொடர்கிறான். இரண்டாவது தூதன் புறப்பட்டு எத்தனை நாளில் முதல் தூதனைச் சந்திப்பான்?",
+  "problemEn": "A messenger who walks 15 kaatham a day set out 10 days earlier. A second messenger, walking 25 kaatham a day, then follows along the same road. In how many days after setting out does the second messenger catch up with the first?",
+  "answerFields": [
+   {
+    "key": "days",
+    "labelTa": "சந்திக்க ஆகும் நாட்கள்",
+    "unitTa": "நாட்கள்",
+    "value": 15
+   }
+  ],
+  "solutionStepsTa": [
+   "முதல் தூதன் 10 நாளில் சென்ற தூரம்: 15 × 10 = 150 காதம். இதுவே தொடக்க இடைவெளி.",
+   "ஒவ்வொரு நாளும் இடைவெளி குறைவது: 25 − 15 = 10 காதம்.",
+   "இடைவெளி மறைய: 150 ÷ 10 = 15 நாட்கள்.",
+   "சரிபார்ப்பு: இரண்டாமவன் 25 × 15 = 375 காதம்; முதலாமவன் 15 × (10 + 15) = 375 காதம். ✔"
+  ],
+  "traditionalMethodTa": "வெண்பா சொல்லும் விதி: முன்னதாகப் புறப்பட்ட நாட்களால் (10) முதல் தூதனின் நாள் நடையைப் (15 காதம்) பெருக்கி (150), அதை இருவரின் நாள் நடை வேறுபாட்டால் (10) வகுக்க வேண்டும் — ஈவு 15 நாள்.",
+  "hintTa": "முதல் தூதன் எவ்வளவு முன்னே இருக்கிறான், ஒவ்வொரு நாளும் அந்த இடைவெளி எவ்வளவு குறைகிறது?",
+  "difficulty": 1,
+  "verified": true,
+  "notes": "Book answer 15 days matches. The first line of the verse is obscure in places; the procedure is clear from lines 3–4 and the manuscript working. Manuscript 736a.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 584-585 (printed 567-568), puzzle 167 / verse 217. Verse compared at high zoom: all four lines match ('தூதுவ ரைந்துடன் துடருநாள் சொல்லில் / வாதைகெடச் சொல்கிறேன் வாணுதலாய்— தூதுவரின் / முற்பட்ட நாளினால் காதத்தை முன்பெருக்கிப் / பட்டென நாளுக்கு யீய.'); 'சொல்கிறேன்' is heavily inked but legible; the print has no space before the dash (typographic only). Book prose: 15 kaatham a day, 10 days ahead, second messenger 25 kaatham a day; working 15×10 = 150, excess 10 kaatham, quotient 15 days - same as problemTa, stored answer and steps (re-computed, including the 375 = 375 check). Manuscript 736a confirmed (footnote 10). traditionalMethodTa is correct in substance; the only nuance is attribution: the verse itself says just 'நாளுக்கு யீய', and the divisor (speed difference 10) is made explicit by the commentary, so an optional reworded version is supplied. The Tamil fix is one word ('நாட்களுக்கு'); problemEn needs no change. Nothing here would mislead a learner.",
+  "verseAnswer": "தூதுவரின்\nமுற்பட்ட நாளினால் காதத்தை முன்பெருக்கிப்\nபட்டென நாளுக்கு யீய."
+ },
+ {
+  "id": "king-learns-verses-1",
+  "titleTa": "பாடல் கற்று மறக்கும் மன்னன்",
+  "titleEn": "The King Who Learns and Forgets Verses",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 568,
+   "pdfPage": 585
+  },
+  "verse": "இரண்டுநாள் மூன்றுகவி யோதின மன்னர்\nமூன்றுநாள் இரண்டு கவிமறப்பான் — தோன்றும்\nஎழுநூறும் ஓதினா லெத்தனை யென்றால்",
+  "verseConfidence": "high",
+  "problemTa": "ஒரு மன்னன் 2 நாளில் 3 பாடல்களைக் கற்றுக்கொள்கிறான்; ஆனால் 3 நாளில் 2 பாடல்களை மறந்துவிடுகிறான். கற்றலும் மறத்தலும் இடைவிடாமல், ஒவ்வொன்றும் அதனதன் சீரான வேகத்தில் நடக்கின்றன என்று கொள்க. 700 பாடல்கள் அவன் நினைவில் நிலைக்க எத்தனை நாள் ஆகும்?",
+  "problemEn": "A king learns 3 verses every 2 days, but forgets 2 verses every 3 days. Assume learning and forgetting both go on continuously, each at its own steady rate. How many days will it take until 700 verses stay in his memory?",
+  "answerFields": [
+   {
+    "key": "days",
+    "labelTa": "தேவைப்படும் நாட்கள்",
+    "unitTa": "நாட்கள்",
+    "value": 840
+   }
+  ],
+  "solutionStepsTa": [
+   "நாளொன்றுக்குக் கற்பது: 3 ÷ 2 = 3/2 பாடல்.",
+   "நாளொன்றுக்கு மறப்பது: 2 ÷ 3 = 2/3 பாடல்.",
+   "நிகர லாபம்: 3/2 − 2/3 = 9/6 − 4/6 = 5/6 பாடல் ஒரு நாளுக்கு.",
+   "700 பாடல்களுக்கு: 700 ÷ 5/6 = 700 × 6/5 = 840 நாட்கள்.",
+   "சரிபார்ப்பு: 840 நாளில் கற்றவை 840 × 3/2 = 1260; மறந்தவை 840 × 2/3 = 560; 1260 − 560 = 700. ✔"
+  ],
+  "traditionalMethodTa": "வெண்பா/சுவடியின் முறை: 3 × 2 = 6; 700 × 6 = 4200; இதை (3 + 2) = 5 ஆல் வகுக்க 840 நாள். இங்கு 3 × 3 − 2 × 2 = 5 = 3 + 2 என்பதால் இந்தக் குறுக்கு வழி சரியான விடையைத் தருகிறது.",
+  "hintTa": "ஒரு நாளில் கற்பதிலிருந்து ஒரு நாளில் மறப்பதைக் கழியுங்கள்.",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer 840 matches. The verse's rule 'divide by 3 + 2' works only because 3² − 2² = (3 + 2)(3 − 2) and 3 − 2 = 1; the general method is the net daily rate. Book title: 'மன்னர் கவியோதினக் கணக்கு' — this is the only king/poem puzzle in the range and it is about learning and forgetting verses, not about rewarding poets. Manuscript 736a.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read printed pp.568-569 (PDF 585-586) from the image. Verse 218 matches the print character for character, including the print's 'நழவுநாள்' (probably a misprint for நழுவுநாள்; correctly kept as printed, but the item's notes do not mention it). Book prose (p.569): learns 3 songs in 2 days, forgets 2 in 3 days, 700 songs in how many days; working 3x2=6, 700x6=4200, divided by 3+2=5 gives 840. Stored answer 840 = book = my result. The steady-rate assumption is stated inside problemTa itself and makes the answer unique. All steps check (3/2-2/3=5/6; 700x6/5=840; 1260-560=700). traditionalMethodTa matches the commentary, and its remark that 3x3-2x2=5=3+2 is arithmetically right. Only finding: the slightly ambiguous phrase 'ஒரே சீரான வேகத்தில்' (corrected text supplied; the English already says 'both at a steady rate', so the English change is optional). Step 3 uses 'நிகர லாபம்' (net profit); 'நிகர அதிகரிப்பு' would be more natural but is not wrong.",
+  "verseAnswer": "நழவுநாள் மூன்றுரண்டுக் கீய்."
+ },
+ {
+  "id": "elephant-herd-1",
+  "titleTa": "யானைக் கூட்டம்",
+  "titleEn": "The Herd of Elephants",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 571,
+   "pdfPage": 588
+  },
+  "verse": "புனமூன்றில் மேய்ந்து வழிஐந்திற், சென்று\nஇனமான எழுகுளநீர் உண்டு — கணமான\nகாவொன் பதிற்சென்று காடவர்கோன் பட்டணத்தில்\nபோதுவா சல்பத்தில் புக்கு.",
+  "verseConfidence": "medium",
+  "problemTa": "ஒரு யானைக் கூட்டம் முதலில் 3 புனங்களில் (மேய்ச்சல் நிலங்களில்) சமமாகப் பிரிந்து மேய்ந்தது. பிறகு அந்த ஒவ்வொரு குழுவும் 5 வழிகளில் சமமாகப் பிரிந்து சென்றது; அப்படிப் பிரிந்த ஒவ்வொரு சிறு குழுவும் 7 குளங்களில் சமமாகப் பிரிந்து நீர் குடித்தது; அவற்றில் ஒவ்வொரு குழுவும் 9 சோலைகளில் சமமாகப் பிரிந்து நின்றது; கடைசியாக அவற்றில் ஒவ்வொரு குழுவும் நகரின் 10 வாசல்களில் சமமாகப் பிரிந்து உள்ளே நுழைந்தது. எந்தப் பிரிவிலும் மீதி இல்லை. கூட்டத்தில் குறைந்தது எத்தனை யானைகள் இருந்திருக்க வேண்டும்?",
+  "problemEn": "A herd of elephants first splits equally among 3 grazing fields. Each group then splits equally along 5 paths, each of those equally among 7 ponds to drink, each of those equally among 9 groves, and finally each group splits equally among the city's 10 gates. No split ever leaves a remainder. What is the smallest possible size of the herd?",
+  "answerFields": [
+   {
+    "key": "elephants",
+    "labelTa": "யானைகளின் குறைந்தபட்ச எண்ணிக்கை",
+    "unitTa": "யானைகள்",
+    "value": 9450
+   }
+  ],
+  "solutionStepsTa": [
+   "ஒவ்வொரு பிரிவும் முந்தைய குழுவை மீண்டும் பிரிக்கிறது; கடைசிக் குழு ஒவ்வொன்றிலும் குறைந்தது 1 யானை இருக்க வேண்டும்.",
+   "பின்னோக்கிக் கணக்கிடுக: ஒரு வாசல் வழியாக 1 யானை → 10 வாசல்களுக்கு 1 × 10 = 10.",
+   "9 சோலைகள்: 10 × 9 = 90.",
+   "7 குளங்கள்: 90 × 7 = 630.",
+   "5 வழிகள்: 630 × 5 = 3150.",
+   "3 புனங்கள்: 3150 × 3 = 9450.",
+   "அதாவது 3 × 5 × 7 × 9 × 10 = 9450 யானைகள்."
+  ],
+  "traditionalMethodTa": "சுவடியின் முறை: புனம் 3, வழி 5, குளம் 7, இடம் 9, வாசல் 10 — இவற்றை வரிசையாகப் பெருக்க 3 × 5 = 15, × 7 = 105, × 9 = 945, × 10 = 9450.",
+  "hintTa": "கடைசியில் ஒவ்வொரு வாசல் வழியாகவும் ஒரு யானை செல்கிறது என்று வைத்துப் பின்னோக்கிப் பெருக்குங்கள்.",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer 9450 matches. The verse only lists 3 fields, 5 paths, 7 tanks, 9 groves (கா; the manuscript prose says 9 trees) and 10 gates; the book's answer is their product. That product is the minimum only under the 'each group splits again' reading stated here — if the whole herd merely had to divide evenly by each number, the least answer would be LCM = 630. Footnoted variant readings: நெறியைந்தில், நினைவினால், கட்டுண்டு நிற்கவே, அம்பலத்தில், கோமன்னர் கூட்டக் களிறு. Manuscript 7369.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read printed pp.571-572 (PDF 588-589) from the image at high zoom. Verse 221: the only difference from the print is a comma. The print reads 'வழிஐந்திற்(1), சென்று', with a comma after footnote marker 1; the stored verse omits it. It is very likely a typesetting accident (it splits the sandhi ஐந்திற் சென்று), so this is a strict-fidelity point, not a change of meaning; apply or ignore as policy dictates. Everything else, including the final full stop, matches. Book prose: some elephants grazed in 3 fields, went by 5 paths, drank at 7 tanks, stood under 9 trees and split through 10 gates; working 3x5=15, x7=105, x9=945, x10=9450. Stored answer 9450 = book. The notes' claim is verified: the book only multiplies; the 'each group splits again' reading and the word 'least' are additions by the first reader (declared in notes), and under that reading 9450 is the unique minimum, whereas the plain divisibility reading would give 630. The editor's own restatement on p.572 ends 'the number of elephants that first set out = 9450', consistent with the nested reading. Footnote variants and manuscript number 7369 are as the notes say (the print's verse has no marker 3 although footnote 3 exists). Steps 10, 90, 630, 3150, 9450 all correct. The hint is acceptable, though 'one elephant through each gate' is true per last-level group, not for the whole herd."
+ },
+ {
+  "id": "horses-ten-forts-1",
+  "titleTa": "பத்துக் கோட்டைக் குதிரைகள்",
+  "titleEn": "Horses Through the Ten Forts",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 559,
+   "pdfPage": 576
+  },
+  "verse": "பத்து மதிலுடையார் பார்வேந்தன் வாசலுக்கு\nவைத்த மதிலளவே வாசலாம் — அத்திநீர்\nஉண்ணப்போம் போதும் வரும்போதுந் தான்சரியாய்\nஎண்ணுங்கோள்",
+  "verseConfidence": "medium",
+  "problemTa": "ஓர் அரசனின் நகரைச் சுற்றிப் பத்துக் கோட்டை மதில்கள் உள்ளன. முதல் கோட்டைக்கு 1 வாசல், இரண்டாவதற்கு 2 வாசல்கள், மூன்றாவதற்கு 3 … பத்தாவதற்கு 10 வாசல்கள். நண்பகலில் ஒரு குதிரைக் கூட்டம் தண்ணீர் குடிக்கப் புறப்படுகிறது. ஒவ்வொரு கோட்டையிலும் கூட்டம் முழுவதும் அந்தக் கோட்டையின் வாசல்கள் வழியாகச் சம எண்ணிக்கையில் பிரிந்து செல்கிறது (2-ஆம் கோட்டையில் 2 சம பங்கு, 3-ஆம் கோட்டையில் 3 சம பங்கு, …); எங்கும் மீதி இல்லை. குதிரைகள் குறைந்தது எத்தனை? அப்போது பத்தாம் கோட்டையின் ஒவ்வொரு வாசல் வழியாகவும் எத்தனை குதிரைகள் செல்லும்?",
+  "problemEn": "A king's city has ten walls (forts). The 1st has 1 gate, the 2nd has 2 gates, … the 10th has 10 gates. At noon a herd of horses goes out to drink. At every fort the whole herd divides equally among that fort's gates (2 equal parts at the 2nd fort, 3 at the 3rd, and so on), with nothing left over anywhere. What is the smallest possible number of horses, and how many pass through each gate of the 10th fort?",
+  "answerFields": [
+   {
+    "key": "horses",
+    "labelTa": "குதிரைகளின் குறைந்தபட்ச எண்ணிக்கை",
+    "unitTa": "குதிரைகள்",
+    "value": 2520
+   },
+   {
+    "key": "perGateFort10",
+    "labelTa": "பத்தாம் கோட்டையில் ஒரு வாசலுக்கு",
+    "unitTa": "குதிரைகள்",
+    "value": 252
+   }
+  ],
+  "solutionStepsTa": [
+   "குதிரைகளின் எண்ணிக்கை 1, 2, 3, …, 10 ஆகிய எல்லா எண்களாலும் மீதியின்றி வகுபட வேண்டும். அதாவது மீச்சிறு பொது மடங்கு (மீ.சி.ம.) வேண்டும்.",
+   "பகாக் காரணிகள்: 8 = 2³, 9 = 3², 5, 7 (மற்ற எண்கள் இவற்றுக்குள் அடங்கும்: 4 = 2², 6 = 2 × 3, 10 = 2 × 5).",
+   "மீ.சி.ம. = 2³ × 3² × 5 × 7 = 8 × 9 × 5 × 7 = 2520.",
+   "பத்தாம் கோட்டை: 2520 ÷ 10 = 252 குதிரைகள் ஒவ்வொரு வாசலுக்கும்.",
+   "சரிபார்ப்பு: 2520 ÷ 2 = 1260, ÷ 3 = 840, ÷ 4 = 630, ÷ 5 = 504, ÷ 6 = 420, ÷ 7 = 360, ÷ 8 = 315, ÷ 9 = 280, ÷ 10 = 252 — எல்லாம் முழு எண்கள். ✔"
+  ],
+  "traditionalMethodTa": "வெண்பா 'ஏழாண்டு' என்று குறிப்பு தருகிறது: ஆண்டுக்கு 360 நாள் என்று கொண்டால் 7 × 360 = 2520 — இதுவே குதிரைகளின் எண்ணிக்கை.",
+  "hintTa": "1 முதல் 10 வரை எல்லா எண்களாலும் வகுபடும் மிகச் சிறிய எண் எது?",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer 2520 (and 1260, 840, …, 252 per gate) matches. The book treats each fort as splitting the whole herd, so the answer is LCM(1..10). Footnoted variants: 'நன்கரிக்கு, பட்டணத்தில்', 'தத்துபரி', 'யொக்கநீ ருண்ணப்போம் யொக்கநீ ருண்டுவரும்', 'மிக்கஏ மாண்டில் பரி' — so the verse text is uncertain in places. Manuscript 736(a).",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 576-578 (printed 559-561), puzzle 161 / verse 211. Verse compared with the print at high zoom: all four lines match the stored text. One glyph is badly under-inked: the தனிச்சொல் prints as 'அ?திநீர்' where the middle letter could be taken for 'க்'; 'அத்திநீர்' is the only reading that keeps the எதுகை (பத்து / வைத்த / அத்தி) and is kept - verseConfidence 'medium' is appropriate. Book prose: forts 1..10 with 1..10 gates, herd leaves at noon and splits into 2, 3 ... 10; answer 'ஏழாண்டு' = 7×360 = 2520, with 1260, 840, 630, 504, 420, 360, 315, 280, 252 - identical to the stored steps (all re-computed). The 'least' condition is supported by the editor's own remark on p.561 that 2520 is the அதமப் பொது மடங்கு of 1..10, so 'குறைந்தது' is not an undeclared addition; with it the answer is unique (my search shows 5040, 7560 ... otherwise). Internal notes typo (not learner-facing): footnote 4 variant is printed 'மிக்கஏ ழாண்டில் பரி', the item's notes have 'மிக்கஏ மாண்டில் பரி'. Other footnote variants and manuscript 736(a) confirmed. problemEn already agrees with the corrected Tamil.",
+  "verseAnswer": "ஏழாண் டிருந்து."
+ },
+ {
+  "id": "coconuts-1",
+  "titleTa": "தேங்காய்க் கணக்கு",
+  "titleEn": "Sharing the Coconuts",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 561,
+   "pdfPage": 578
+  },
+  "verse": "ஒருமையுடன் சிலதேங்காய் கொண்டு வந்தேன்\nஒக்கநின்ற மங்கையர்க்குப் பாதி யீய்ந்தேன்\nபெருமையுடன் பாட்டனுக்கு நாலி லொன்று\nபெத்தெடுத்த தாயார்க்கு எட்டி லொன்று\nவிருதுடைய தம்பியர்க்கு ஒன்பதி லொன்று\nமிஞ்சினது ஒருதேங்காய் வேறே இல்லை\nஇரவுபகல் பன்னிரண்டு நாளைக் குள்ளே\nஇதையறிந்தோர் கணக்கென்று இயம்ப லாமே",
+  "verseConfidence": "high",
+  "problemTa": "ஒருவர் சில தேங்காய்களைக் கொண்டு வந்தார். மொத்தத்தில் பாதியை மனைவிக்கும், 1/4 பங்கைத் தாத்தாவுக்கும், 1/8 பங்கைத் தாய்க்கும், 1/9 பங்கைத் தம்பிக்கும் கொடுத்தார். கடைசியில் ஒரே ஒரு தேங்காய்தான் மீதி இருந்தது. அவர் கொண்டு வந்த தேங்காய்கள் எத்தனை?",
+  "problemEn": "A man brought home some coconuts. He gave half of them to his wife, a quarter to his grandfather, an eighth to his mother and a ninth to his younger brother (all fractions of the whole). Exactly one coconut was left. How many coconuts did he bring?",
+  "answerFields": [
+   {
+    "key": "coconuts",
+    "labelTa": "கொண்டு வந்த தேங்காய்கள்",
+    "unitTa": "தேங்காய்கள்",
+    "value": 72
+   }
+  ],
+  "solutionStepsTa": [
+   "கொடுத்த பங்குகள்: 1/2 + 1/4 + 1/8 + 1/9.",
+   "பொது வகுத்தி 72: 36/72 + 18/72 + 9/72 + 8/72 = 71/72.",
+   "மீதி = 1 − 71/72 = 1/72 பங்கு.",
+   "1/72 பங்கு = 1 தேங்காய் → மொத்தம் 72 தேங்காய்கள்.",
+   "சரிபார்ப்பு: 36 + 18 + 9 + 8 + 1 = 72. ✔"
+  ],
+  "traditionalMethodTa": null,
+  "hintTa": "கொடுத்த பின்னங்களைக் கூட்டி, மீதியான ஒரு தேங்காய் எத்தனையாவது பங்கு என்று பாருங்கள்.",
+  "difficulty": 1,
+  "verified": true,
+  "notes": "Book answer 72 matches. 'மங்கையர்' has the footnoted variant 'கன்னியர்'; the old prose and the editor take it as the wife. The sister puzzle 182 (கற்பூரப் பழம், p.580–581) uses the same fractions with 5 left over → 360. Manuscript 295.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 578-579 (printed 561-562), puzzle 162 / verse 212. All eight verse lines compared with the print at high zoom and match exactly (சிலதேங்காய், மங்கையர்க்குப், யீய்ந்தேன், பெத்தெடுத்த, தம்பியர்க்கு, நாளைக் குள்ளே, இயம்ப லாமே); the print indents alternate lines, which the stored text does not show - harmless. Footnote variant 'கன்னியர்' and manuscript 295 confirmed. Book prose: wife half, பாட்டனார் 1/4, mother 1/8, younger brother 1/9, one left; 'கொண்டு வந்த காய் 72' - same as problemTa and the stored answer. Editor's working 36+18+9+8 = 71/72, remainder 1/72 → 72 agrees with the stored steps (re-computed). traditionalMethodTa is null, which is right: the old text only states the answer. Cross-reference in notes verified: puzzle 182 கற்பூரப் பழக் கணக்கு on printed p.580 gives 360. problemEn agrees with problemTa ('மொத்தத்தில்' = 'all fractions of the whole')."
+ },
+ {
+  "id": "oil-mongers-1",
+  "titleTa": "எண்ணெய் வாணியர் பங்கு",
+  "titleEn": "The Oil-Mongers' Fair Share",
+  "categoryTa": "தனித்த கணக்குகள்",
+  "categoryEn": "Standalone puzzles",
+  "source": {
+   "printedPage": 522,
+   "pdfPage": 539
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "இரண்டு எண்ணெய் வணிகர்கள் சேர்ந்து 8 படி எண்ணெய் வாங்கி, 8 படிக் கலசத்தில் நிரப்பி வருகிறார்கள். அவர்களிடம் காலியான 5 படிக் கலசம் ஒன்றும் 3 படிக் கலசம் ஒன்றும் உள்ளன; அளவுப் படி எதுவும் இல்லை. வழியில் சண்டை வந்ததால் எண்ணெயைச் சரிபாதியாகப் பிரிக்க வேண்டும்: முடிவில் 8 படிக் கலசத்தில் 4 படியும் 5 படிக் கலசத்தில் 4 படியும் இருக்க வேண்டும் (3 படிக் கலசம் காலியாக இருக்க வேண்டும்). ஒரு கலசத்திலிருந்து இன்னொன்றுக்கு ஊற்றலாம் — ஊற்றும் கலசம் காலியாகும் வரை அல்லது பெறும் கலசம் நிறையும் வரை மட்டும். (அ) ஒவ்வொருவருக்கும் எத்தனை படி கிடைக்கும்? (ஆ) இந்த நிலையை அடையக் குறைந்தபட்சம் எத்தனை முறை ஊற்ற வேண்டும்?",
+  "problemEn": "Two oil merchants carry 8 padi of oil in an 8-padi jar. They also have an empty 5-padi jar and an empty 3-padi jar, but no measuring cup. After a quarrel they must split the oil exactly in half, so that in the end the 8-padi jar holds 4 padi and the 5-padi jar holds 4 padi (the 3-padi jar is empty). Oil may be poured from one jar into another only until the first is empty or the second is full. (a) How much does each get? (b) What is the least number of pourings needed to reach this state?",
+  "answerFields": [
+   {
+    "key": "share",
+    "labelTa": "ஒவ்வொருவரின் பங்கு",
+    "unitTa": "படி",
+    "value": 4
+   },
+   {
+    "key": "minPours",
+    "labelTa": "குறைந்தபட்ச ஊற்றல்கள்",
+    "unitTa": "முறை",
+    "value": 7
+   }
+  ],
+  "solutionStepsTa": [
+   "மொத்தம் 8 படி; சரிபாதி = 8 ÷ 2 = 4 படி ஒவ்வொருவருக்கும். எனவே முடிவில் 8 படிக் கலசத்தில் 4 படி, 5 படிக் கலசத்தில் 4 படி, 3 படிக் கலசம் காலி.",
+   "கலச நிலையை (8-படி, 5-படி, 3-படி) என்று எழுதுவோம். தொடக்கம்: (8, 0, 0). அடைய வேண்டிய நிலை: (4, 4, 0).",
+   "1) 8 → 5: (3, 5, 0)",
+   "2) 5 → 3: (3, 2, 3)",
+   "3) 3 → 8: (6, 2, 0)",
+   "4) 5 → 3: (6, 0, 2)",
+   "5) 8 → 5: (1, 5, 2)",
+   "6) 5 → 3: (1, 4, 3) — 5 படிக் கலசத்தில் 4 படி வந்துவிட்டது; ஆனால் மீதி 4 படி இரண்டு கலசங்களில் (1 + 3) பிரிந்து இருக்கிறது. இன்னும் ஒரு ஊற்றல் தேவை.",
+   "7) 3 → 8: (4, 4, 0) — 8 படிக் கலசத்தில் 4, 5 படிக் கலசத்தில் 4, 3 படிக் கலசம் காலி. முடிந்தது!",
+   "முதல் ஊற்றலுக்கு இரண்டே வழிகள்: 5 படிக் கலசத்தை நிரப்புவது (மேலே உள்ள வழி, 7 ஊற்றல்கள்) அல்லது 3 படிக் கலசத்தை நிரப்புவது (சுவடியின் வழி, 8 ஊற்றல்கள்). அடையக்கூடிய 16 நிலைகளையும் சோதித்தால் (கணினித் தேடல்) 7-க்குக் குறைவான ஊற்றல்களில் (4, 4, 0) நிலையை அடைய இயலாது. விடை: ஒவ்வொருவருக்கும் 4 படி; குறைந்தபட்சம் 7 ஊற்றல்கள்."
+  ],
+  "traditionalMethodTa": "சுவடியின் முறை (8 ஊற்றல்கள்): 8-படியிலிருந்து 3-படிக் கலசத்தை நிரப்பி அதை 5-படியில் ஊற்றுதல், மீண்டும் 3-படியை நிரப்பி 5-படியை நிறைத்தல் (3-படியில் 1 மீதி), 5-படியை 8-படியில் கொட்டுதல், 3-படியில் உள்ள 1-ஐ 5-படியில் ஊற்றுதல், கடைசியாக 8-படியிலிருந்து 3-படியை நிரப்பி அதை 5-படியில் ஊற்றுதல் → 4 + 4.",
+  "hintTa": "8-படிக் கலசத்திலிருந்து 5-படியை நிரப்பித் தொடங்கிப் பாருங்கள்.",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer (split into 4 + 4) matches; the book's own sequence uses 8 pourings: (8,0,0)→(5,0,3)→(5,3,0)→(2,3,3)→(2,5,1)→(7,0,1)→(7,1,0)→(4,1,3)→(4,4,0). The 'least number of pourings = 7' question is my addition, verified by breadth-first search (not stated in the book). Related puzzles 115 (10 marakkal with 4- and 3-marakkal pots) and 116 (10, 7, 3 pots). Manuscript 2238.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "major",
+   "arbitrated": true
+  },
+  "reviewNotes": "Read printed pp.521-525 (pdf 538-542): puzzle 117 'எண்ணெய் வாணியர் கணக்கு (3)', footnote 127 = manuscript 2238. Book: two men, jars of 8, 5 and 3 padi, 8 padi of oil bought (for 2 panam), quarrel on the way, share the oil; result 4 padi each. The book's own sequence, in the text on pp.522-523 and the editor's diagram on pp.524-525, is (8,0,0)->(5,0,3)->(5,3,0)->(2,3,3)->(2,5,1)->(7,0,1)->(7,1,0)->(4,1,3)->(4,4,0) = 8 pourings, exactly as the item notes and traditionalMethodTa say. The book does not ask for a minimum; the 'least number of pourings' question is the first reader's addition (declared in notes) - for that field the book gives no answer, hence bookAgreement is recorded for the 4+4 split only. My BFS confirms 7 for the end state (4,4,0) and that all seven listed steps are right, and the hint (start by filling the 5-padi jar) points along the unique shortest path. The defect is the missing end-state condition, which makes the added question non-unique (6 vs 7); the book's diagrams always finish with the two halves gathered in two jars (4+4 here, 5+5 in puzzle 116), which supports adding that condition. No verse. || ARBITER: problemTa: accept-checker — Checker is right. My own BFS over jars (8,5,3) from (8,0,0) gives 16 reachable states; (4,4,0) is first reached at 7 pourings by exactly one shortest path, but (1,4,3) is reached at 6 pourings and already has 4 padi in the 5-padi jar and 1+3 = 4 in the other two. The file's problemTa only says 'split exactly in half' and never names the finished state, so 6 is a defensible reading and a learner typing 6 would be marked wrong. Page images (printed pp.522-525, pdf 539-542, puzzle 117, footnote 127 = manuscript 2238) show the book itself finishing with the two halves gathered in two jars: its text ends by pouring the 3-padi jar onto the 1 padi in the 5-padi jar, and the diagram on p.525 goes (4,1,3) -> '4+4', i.e. it does not stop at (4,1,3) although that also has 4 in one jar. So adding the end-state condition follows the book. I kept the checker's condition but worded it as 'all the oil in the 8- and 5-padi jars in equal amounts, 3-padi jar empty' instead of printing '4 padi ... 4 padi', because the checker's wording states the answer to question (a) inside the problem. Steps are unchanged in substance (all seven transitions verified legal); step 1/2 now name the target state, step 6 explains why 6 pourings is not yet finished, and the last step notes the two possible first moves (fill the 5 -> 7 pours; fill the 3 -> 8 pours, the book's route), both confirmed by BFS. | uniqueness: accept-checker — Computed three readings of the goal with BFS: exact state (4,4,0) -> minimum 7; 'two jars hold 4 each' -> 7; 'some jar holds exactly 4 (the rest being the other half)' -> 6 via (1,4,3). As the file's statement stands, minPours is therefore not unique (6 or 7). share = 4 is unique in every reading. The defect is cured by the statement fix in the problemTa decision (end state specified), after which 7 is the unique minimum with a single shortest path (8,0,0)->(3,5,0)->(3,2,3)->(6,2,0)->(6,0,2)->(1,5,2)->(1,4,3)->(4,4,0); no change to the answer values is needed. | answerFields: keep-original — Both values stand: share = 8/2 = 4 padi, which is the book's result (p.523: each gets 4 padi; p.525 diagram '4+4'); minPours = 7 is the BFS minimum for the end state (4,4,0) once that state is named in the problem. The book does not ask for a minimum and its own route takes 8 pourings ((8,0,0)->(5,0,3)->(5,3,0)->(2,3,3)->(2,5,1)->(7,0,1)->(7,1,0)->(4,1,3)->(4,4,0), verified legal and matching the text and diagram on pp.522-525), exactly as the item's notes and traditionalMethodTa say; BFS confirms that starting by filling the 3-padi jar cannot do better than 8, while starting with the 5-padi jar gives 7, so the hint is also correct. Source page (printed 522 / pdf 539) is correct."
+ },
+ {
+  "id": "fort-four-gates-horses-1",
+  "titleTa": "நான்கு வாசல் குதிரைகள்",
+  "titleEn": "Horses at the Four Gates",
+  "categoryTa": "தனித்த கணக்குகள்",
+  "categoryEn": "Standalone puzzles",
+  "source": {
+   "printedPage": 492,
+   "pdfPage": 509
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு கோட்டைக்குக் கிழக்கு, தெற்கு, மேற்கு, வடக்கு என நான்கு வாசல்கள் இருந்தன; ஒவ்வொரு வாசலிலும் சில குதிரை வீரர்கள் காவல் நின்றனர். பகைவன் முதலில் கிழக்கு வாசலைத் தாக்கினான். அப்போது மற்ற மூன்று வாசல்கள் ஒவ்வொன்றிலிருந்தும், கிழக்கு வாசலில் அந்த நேரத்தில் இருந்த குதிரைகளின் எண்ணிக்கைக்குச் சமமான குதிரைகள் உதவிக்கு வந்து அங்கேயே தங்கின. அங்கே தோற்ற பகைவன் அடுத்துத் தெற்கு வாசலைத் தாக்கினான்; அதே விதிப்படி மற்ற மூன்று வாசல்கள் ஒவ்வொன்றிலிருந்தும், தெற்கு வாசலில் அப்போது இருந்த எண்ணிக்கைக்குச் சமமான குதிரைகள் வந்து தங்கின. பின்னர் மேற்கு வாசலிலும், கடைசியாக வடக்கு வாசலிலும் அதே போல் நடந்தது. முடிவில் நான்கு வாசல்களிலும் சம எண்ணிக்கையில் குதிரைகள் இருந்தன. இவ்வாறு நிகழக்கூடிய மிகச் சிறிய எண்ணிக்கைகளைக் கொண்டால், தொடக்கத்தில் ஒவ்வொரு வாசலிலும் எத்தனை குதிரைகள் இருந்தன? மொத்தம் எத்தனை?",
+  "problemEn": "A fort has four gates — east, south, west and north — each guarded by some horsemen. An enemy attacks the east gate first; each of the other three gates sends as many horses as the east gate has at that moment, and they stay there. Beaten, the enemy attacks the south gate, and by the same rule each other gate sends as many horses as the south gate then has. The same happens at the west gate and finally the north gate. In the end all four gates have equal numbers of horses. Using the smallest numbers for which this works, how many horses were at each gate at the start, and how many in all?",
+  "answerFields": [
+   {
+    "key": "east",
+    "labelTa": "கிழக்கு வாசல் (தொடக்கம்)",
+    "unitTa": "குதிரைகள்",
+    "value": 125
+   },
+   {
+    "key": "south",
+    "labelTa": "தெற்கு வாசல் (தொடக்கம்)",
+    "unitTa": "குதிரைகள்",
+    "value": 225
+   },
+   {
+    "key": "west",
+    "labelTa": "மேற்கு வாசல் (தொடக்கம்)",
+    "unitTa": "குதிரைகள்",
+    "value": 305
+   },
+   {
+    "key": "north",
+    "labelTa": "வடக்கு வாசல் (தொடக்கம்)",
+    "unitTa": "குதிரைகள்",
+    "value": 369
+   },
+   {
+    "key": "total",
+    "labelTa": "மொத்தக் குதிரைகள்",
+    "unitTa": "குதிரைகள்",
+    "value": 1024
+   }
+  ],
+  "solutionStepsTa": [
+   "குதிரைகள் வாசல்களுக்கிடையே இடம் மாறுகின்றன, புதிதாக வருவதில்லை; எனவே மொத்தம் மாறாது. முடிவில் ஒவ்வொரு வாசலிலும் x என்க.",
+   "தாக்கப்பட்ட வாசலில் y இருந்தால், மூன்று வாசல்களிலிருந்து தலா y வந்து அது 4y ஆகிறது; மற்ற ஒவ்வொன்றும் y இழக்கிறது. ஆகவே பின்னோக்கிச் செல்லும்போது: தாக்கப்பட்ட வாசலை 4-ஆல் வகுக்க வேண்டும்; அந்த ஈவை மற்ற மூன்றுக்கும் கூட்ட வேண்டும்.",
+   "வடக்குத் தாக்குதலுக்கு முன்: வடக்கு x/4; மற்றவை x + x/4 = 5x/4.",
+   "மேற்குக்கு முன்: மேற்கு 5x/16; கிழக்கு, தெற்கு 5x/4 + 5x/16 = 25x/16; வடக்கு x/4 + 5x/16 = 9x/16.",
+   "தெற்குக்கு முன்: தெற்கு 25x/64; கிழக்கு 125x/64; மேற்கு 45x/64; வடக்கு 61x/64.",
+   "கிழக்குக்கு முன் (தொடக்கம்): கிழக்கு 125x/256; தெற்கு 225x/256; மேற்கு 305x/256; வடக்கு 369x/256.",
+   "எல்லாம் முழு எண்ணாக x, 256-இன் மடங்காக இருக்க வேண்டும்; மிகச் சிறியது x = 256.",
+   "எனவே தொடக்கத்தில்: கிழக்கு 125, தெற்கு 225, மேற்கு 305, வடக்கு 369; மொத்தம் 1024.",
+   "முன்னோக்கிச் சரிபார்ப்பு: கிழக்குத் தாக்குதல் பின் (500, 100, 180, 244) → தெற்கு பின் (400, 400, 80, 144) → மேற்கு பின் (320, 320, 320, 64) → வடக்கு பின் (256, 256, 256, 256). ✔"
+  ],
+  "traditionalMethodTa": null,
+  "hintTa": "கடைசி நிலையிலிருந்து பின்னோக்கிச் செல்லுங்கள்: தாக்கப்பட்ட வாசலின் எண்ணிக்கை ஒவ்வொரு முறையும் 4 மடங்கு ஆனது.",
+  "difficulty": 3,
+  "verified": true,
+  "notes": "Book answer 125 / 225 / 305 / 369 (total 1024, finally 256 at each gate) matches. Any multiple also works, so the puzzle asks for the smallest. The editor's modern restatement skips the west-gate battle, but the manuscript and both workings include all four attacks in the order east, south, west, north. Manuscript 250.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read printed pp.492-494 (pdf 509-511). Puzzle 104 'குதிரைகள் கணக்கு', footnote 111 = manuscript 250. Manuscript working: east 125 -> 500; south 225-125=100 -> 400; west 305-225=80 -> 320; north 369-305=64 -> 256; total 1024. Stored answers equal both the book and my blind solve. Each step process is invertible, so all solutions are multiples of (125,225,305,369); problemTa states the 'smallest' tie-break, so the answer is unique. All fractions in steps 3-6 and the forward check in step 9 re-verified. Item-notes claim verified: the editor's modern restatement (ஆ) on p.493 does skip the west-gate attack (east, south, north), while the manuscript text and both workings use all four in order east, south, west, north. No verse in the book for this puzzle. Only language polish suggested (corrected Tamil given); problemEn already matches."
+ },
+ {
+  "id": "price-of-a-pearl-1",
+  "titleTa": "முத்தின் விலை",
+  "titleEn": "What Is the Pearl Worth?",
+  "categoryTa": "கூட்டு விலை காணல் கணக்குகள்",
+  "categoryEn": "Finding a price from combined sums",
+  "source": {
+   "printedPage": 481,
+   "pdfPage": 498
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு வணிகர் தம் நான்கு மகன்களுக்கும் வெவ்வேறு அளவு பணம் கொடுத்திருந்தார். ஒரு முத்தின் விலையை ஒவ்வொருவரிடமும் தனித்தனியாகக் கேட்டார்.\n• மூத்தவன்: 'என் மூன்று தம்பிகளின் பணம் முழுவதும், என் பணத்தில் பாதியும் சேர்ந்தால் முத்தின் விலை.'\n• இரண்டாமவன்: 'மற்ற மூவரின் பணமும், என் பணத்தில் 1/3 பங்கும்.'\n• மூன்றாமவன்: 'மற்ற மூவரின் பணமும், என் பணத்தில் 1/4 பங்கும்.'\n• நான்காமவன்: 'மற்ற மூவரின் பணமும், என் பணத்தில் 1/5 பங்கும்.'\nநால்வர் சொன்னதும் ஒரே விலையைத்தான் குறித்தது. எல்லாம் முழு எண்களாக வரும் மிகச் சிறிய தீர்வில், ஒவ்வொருவரிடமும் இருந்த பணம் எவ்வளவு? முத்தின் விலை எவ்வளவு?",
+  "problemEn": "A merchant had given different sums of money to his four sons. Asked separately for the price of a pearl, they answered:\n• Eldest: 'all of my three brothers' money plus half of mine.'\n• Second: 'all of the other three's money plus one-third of mine.'\n• Third: 'all of the other three's money plus one-quarter of mine.'\n• Fourth: 'all of the other three's money plus one-fifth of mine.'\nAll four statements give the same price. In the smallest whole-number solution, how much money did each son have, and what is the pearl's price?",
+  "answerFields": [
+   {
+    "key": "son1",
+    "labelTa": "மூத்த மகனின் பணம்",
+    "unitTa": "பணம்",
+    "value": 24
+   },
+   {
+    "key": "son2",
+    "labelTa": "இரண்டாம் மகனின் பணம்",
+    "unitTa": "பணம்",
+    "value": 18
+   },
+   {
+    "key": "son3",
+    "labelTa": "மூன்றாம் மகனின் பணம்",
+    "unitTa": "பணம்",
+    "value": 16
+   },
+   {
+    "key": "son4",
+    "labelTa": "நான்காம் மகனின் பணம்",
+    "unitTa": "பணம்",
+    "value": 15
+   },
+   {
+    "key": "price",
+    "labelTa": "முத்தின் விலை",
+    "unitTa": "பணம்",
+    "value": 61
+   }
+  ],
+  "solutionStepsTa": [
+   "மகன்களின் பணம் A, B, C, D என்க; மொத்தம் T = A + B + C + D; விலை P.",
+   "மூத்தவன் சொல்வது: P = T − A + A/2 = T − A/2. எனவே A/2 = T − P.",
+   "அதுபோலவே: 2B/3 = T − P, 3C/4 = T − P, 4D/5 = T − P.",
+   "ஆகவே A/2 = 2B/3 = 3C/4 = 4D/5. இந்தப் பொது மதிப்பை k என்க.",
+   "A = 2k, B = 3k/2, C = 4k/3, D = 5k/4. எல்லாம் முழு எண்ணாக k, 2, 3, 4 ஆல் வகுபட வேண்டும் → மிகச் சிறிய k = 12.",
+   "A = 24, B = 18, C = 16, D = 15. மொத்தம் T = 73.",
+   "விலை P = T − k = 73 − 12 = 61 பணம்.",
+   "சரிபார்ப்பு: 12 + 18 + 16 + 15 = 61; 24 + 6 + 16 + 15 = 61; 24 + 18 + 4 + 15 = 61; 24 + 18 + 16 + 3 = 61. ✔"
+  ],
+  "traditionalMethodTa": null,
+  "hintTa": "ஒவ்வொருவரும் தன் பணத்தில் 'விட்டுவிட்ட' பகுதி (மொத்தம் − விலை) எல்லோருக்கும் சமம் என்பதைக் கவனியுங்கள்.",
+  "difficulty": 3,
+  "verified": true,
+  "notes": "Book answer 24, 18, 16, 15 and price 61 matches. Every multiple (48, 36, 32, 30 → 122, …) also fits, so 'smallest whole-number solution' is stated explicitly. Companion puzzle 100 (price of an elephant, four ministers) follows the same pattern. Manuscript 250.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 497-500 (printed 480-483). Puzzle 99 starts on printed 481 (manuscript 250, footnote 107). Book: a chetti gives money to his 4 sons; eldest says the three younger brothers' money plus half his own; second: the others' plus 1/3 of his; third: 1/4; fourth: 1/5; answer 24, 18, 16, 15, pearl price 61. problemTa states the same fractions and relations. The book states no minimality condition; the 'smallest whole-number solution' tie-break is added in problemTa and declared in notes, and my search confirms every solution is a multiple of (24,18,16,15), so the stored answer is unique under that tie-break. All steps and the four check sums (each 61) are correct; step 5's wording ('எல்லாம் முழு எண்ணாக k, 2, 3, 4 ஆல் வகுபட வேண்டும்') is a little terse - clearer would be 'எல்லாம் முழு எண்ணாக வர, k ஆனது 2, 3, 4 ஆகிய மூன்றாலும் வகுபட வேண்டும்' - but the arithmetic is right. The book gives only the answer for the manuscript text (the algebra is the editor's), so traditionalMethodTa = null is appropriate. No verse."
+ },
+ {
+  "id": "dog-chases-boar-1",
+  "titleTa": "பன்றியைத் துரத்தும் நாய் — நூறு காதம்",
+  "titleEn": "The Dog Chasing the Boar (100 kaatham a day)",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 577,
+   "pdfPage": 594
+  },
+  "verse": "கானகம் பன்றி 100 (நூறு) காதமே ஓடக் கண்டு\nஆனதோர் அசுவான் காதம் அன்றைக்கன் றதிக மோட\nபோனதைத் துடந்து பத்தி பொருந்தியே பிடிக்கும் நாளைத்\nதானமாம் அதனைக் கண்டு சனியென சாற்று வாரே.",
+  "verseConfidence": "medium",
+  "problemTa": "காட்டில் ஒரு பன்றி நாள்தோறும் 100 காதம் ஓடுகிறது. அதே இடத்திலிருந்து, அதே நாளில் ஒரு நாய் அதைத் துரத்தத் தொடங்குகிறது: முதல் நாள் 1 காதம், இரண்டாம் நாள் 2 காதம், மூன்றாம் நாள் 3 காதம் — இப்படி ஒவ்வொரு நாளும் முந்தைய நாளைவிட ஒரு காதம் அதிகம் ஓடுகிறது. எத்தனையாவது நாள் முடிவில் நாய் பன்றியைப் பிடிக்கும்?",
+  "problemEn": "In a forest a boar runs 100 kaatham every day. A dog starts chasing it from the same place on the same day: 1 kaatham on the first day, 2 on the second, 3 on the third, and so on — one kaatham more each day. At the end of which day does the dog catch the boar?",
+  "answerFields": [
+   {
+    "key": "days",
+    "labelTa": "பிடிக்க ஆகும் நாட்கள்",
+    "unitTa": "நாட்கள்",
+    "value": 199
+   }
+  ],
+  "solutionStepsTa": [
+   "n நாள் முடிவில் பன்றி ஓடியது: 100 × n காதம்.",
+   "n நாள் முடிவில் நாய் ஓடியது: 1 + 2 + … + n = n(n + 1)/2 காதம்.",
+   "பிடிக்க: n(n + 1)/2 = 100n. இருபுறமும் n ஆல் வகுக்க: (n + 1)/2 = 100 → n + 1 = 200 → n = 199.",
+   "சரிபார்ப்பு: 198-ஆம் நாள் முடிவில் நாய் 198 × 199/2 = 19,701; பன்றி 19,800 — இன்னும் பின்னால். 199-ஆம் நாள் முடிவில் இருவரும் 19,900 காதம். ✔",
+   "ஆகவே 199-ஆவது நாள் முடிவில் நாய் பன்றியைப் பிடிக்கும்; அப்போது இருவரும் 19,900 காதம் ஓடியிருப்பர்."
+  ],
+  "traditionalMethodTa": "சுவடியின் முறை: பன்றியின் நாள் ஓட்டத்தை இரட்டித்து (200) அதில் ஒன்றைக் கழித்தால் (199) பிடிக்கும் நாள்.",
+  "hintTa": "நாயின் மொத்த ஓட்டம் 1 + 2 + … + n. இதற்கான சூத்திரம் n(n + 1)/2.",
+  "difficulty": 3,
+  "verified": true,
+  "notes": "Book's day count 199 matches. Disagreement: the book also states the distance as 19,950 kaatham — it multiplies 100 by 199½ instead of 199; the correct distance is 100 × 199 = 19,900 (= 1 + 2 + … + 199), which I give in the solution steps rather than as a required answer. The editor's restatement also writes '199½' days at one point; the manuscript itself says 199. The verse is printed with the numeral 100 followed by '(நூறு)'; a footnote says the manuscript writes it as a numeral. Some words (e.g. 'அசுவான்') are obscure. Manuscript 1832.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read printed p.577 (PDF 594) from the image at high zoom. Verse 228: lines 2-4 match the print exactly (அசுவான், அன்றைக்கன் றதிக மோட, துடந்து பத்தி, சனியென சாற்று வாரே). Line 1 does not: the print reads 'கானகம் பன்றி 100 (நூறு) காதமே ஓடக் கண்டு', with the numeral followed by the editor's bracketed reading and a footnote saying the manuscript has the numeral, while the stored verse has just 'நூறு'. The item's notes declare this normalisation and the meaning is unchanged, but it is not the printed text, so I flag it under the exact-match rule; the printed form is supplied. Book: the boar runs 100 kaatham a day, the dog runs more each day; double 100 = 200, less 1 = 199 days. Stored answer 199 = the manuscript's answer = my result. The notes' misprint claims are verified on the page and by arithmetic: the manuscript working multiplies 100 by 199 1/2 (100x100, 100x90, 100x9, 100x1/2) to get a distance of 19,950, whereas 1+2+...+199 = 100 x 199 = 19,900; and the editor's restatement ends 'the day the dog catches the boar: 199 1/2', against the manuscript's 199. The app's steps correctly give 19,900 and do not ask for the distance. The start conditions (same place, same day, 1 kaatham on day 1) follow the editor's bracketed gloss and are needed for a definite answer. Steps check: 198x199/2 = 19,701; 100x198 = 19,800; 199x200/2 = 19,900. traditionalMethodTa matches the commentary. Difficulty 3 is reasonable (series sum plus an equation)."
+ },
+ {
+  "id": "chameleon-palm-tree-1",
+  "titleTa": "பனைமரம் ஏறும் ஓந்தி",
+  "titleEn": "The Chameleon Climbing the Palm",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 579,
+   "pdfPage": 596
+  },
+  "verse": "முப்பது ரெண்டுமுழ முள்ளமுடப் பனையைத்\nதப்பாமல் ஓந்தி தவழ்ந்தேறி — செப்பமுடன்\nசாணேறி நால்விரல் கீழிறங்கு மென்பரே\nஎண்ணாமல் ஓந்தி நகர்ந்து.",
+  "verseConfidence": "high",
+  "problemTa": "32 முழம் உயரமுள்ள ஒரு பனைமரத்தில் ஓர் ஓந்தி (ஓணான்) ஏறுகிறது. ஒவ்வொரு நாளும் அது ஒரு சாண் அளவு மேலே ஏறி, பிறகு நான்கு விரல் அளவு கீழே சறுக்கி இறங்குகிறது. எத்தனையாவது நாளில் அது மரத்தின் உச்சியை அடையும்? (1 முழம் = 2 சாண்; 1 சாண் = 12 விரல்)",
+  "problemEn": "A chameleon climbs a palm tree 32 muzham (cubits) tall. Each day it climbs up one saan (span) and then slips back four viral (finger-widths). On which day does it reach the top? (1 muzham = 2 saan; 1 saan = 12 viral)",
+  "answerFields": [
+   {
+    "key": "days",
+    "labelTa": "உச்சியை அடைய ஆகும் நாட்கள்",
+    "unitTa": "நாட்கள்",
+    "value": 96
+   }
+  ],
+  "solutionStepsTa": [
+   "மரத்தின் உயரம் விரலில்: 32 × 2 = 64 சாண்; 64 × 12 = 768 விரல்.",
+   "ஒரு நாளில் ஏற்றம் 12 விரல், இறக்கம் 4 விரல் → நிகர முன்னேற்றம் 8 விரல்.",
+   "கவனம்: உச்சியைத் தொட்ட நாளில் அது மீண்டும் இறங்கத் தேவையில்லை. (d − 1) நாள் முடிவில் அது 8(d − 1) விரல் உயரத்தில்; d-ஆம் நாளில் ஏறியதும் 8(d − 1) + 12 விரல்.",
+   "8(d − 1) + 12 ≥ 768 → 8(d − 1) ≥ 756 → d − 1 ≥ 94.5 → d − 1 = 95 → d = 96.",
+   "சரிபார்ப்பு: 95-ஆம் நாளில் அதிகபட்சம் 8 × 94 + 12 = 764 விரல் (உச்சிக்குக் கீழே); 96-ஆம் நாளில் 8 × 95 + 12 = 772 ≥ 768. ✔",
+   "விடை: 96-ஆவது நாள். (நூல் 768 ÷ 8 = 96 என நேரடியாக வகுக்கிறது; இந்தக் கணக்கில் இரண்டு முறையும் ஒரே விடை.)"
+  ],
+  "traditionalMethodTa": "பாடலுடன் வரும் விதி: பனையின் முழ அளவை இரட்டித்து (சாண்), பன்னிரண்டால் பெருக்கி (விரல்), 'இருநாலு' = 8 ஆல் வகுக்க வேண்டும்: 32 × 2 × 12 ÷ 8 = 96 நாள்.",
+  "hintTa": "எல்லா அளவுகளையும் விரலாக மாற்றுங்கள்; கடைசி நாளில் ஓந்தி சறுக்காது என்பதை மறக்காதீர்கள்.",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer 96 matches. The book simply divides the height by the net daily gain (768 ÷ 8), ignoring that there is no slip on the final day; the careful count happens to give the same 96 here. The rule line is printed 'இருநாளுக் கீய்ந்து', read as 'இருநாலுக்கு' (2 × 4 = 8). Manuscript 736(a).",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Checked printed p.579 (pdf 596) at zoom 3. Verse 230 matches the print character for character (the print's dash is a short hyphen; the stored em-dash is the venba convention). Book working: 32 muzham x 2 = 64 saan, x 12 = 768 viral, divided by 8 = 96; 'ஆதலால் 96 நாளையில் ஏறுமென்று சொல்வது'; footnote 25 = manuscript 736(a). The verse itself never says 'per day'; that comes from the book's answer and the editor's restatement ('எத்தனை நாட்களில்'), so the statement is faithful. Every step verified (756/8 = 94.5; 8x94+12 = 764; 8x95+12 = 772). The notes' claim that the rule line is printed 'இருநாளுக் கீய்ந்து' is correct; traditionalMethodTa puts the emended form 'இருநாலு' in quotation marks as if printed - harmless, but strictly the print reads 'இருநாளுக்'. Only slips: 'ஒரு ஓந்தி' grammar and the answer unit."
+ },
+ {
+  "id": "queens-flowers-1",
+  "titleTa": "மூன்று தேவியரின் பூக்கள்",
+  "titleEn": "The Three Queens' Flowers",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 587,
+   "pdfPage": 604
+  },
+  "verse": "தென்னவ னனைய கோமான் தேவிமார் மூன்று பெண்கள்\nபொன்னகர் காவில் ஏகி பூவது பறிக்கச் சென்றார்\nஅன்னவர் தனித்தனி யாக அதிகமு மூன்று பூவாய்த்\nதன்னிலே பறித்து மீண்டு சரிவரப் பங்கு வைத்தார்\n\nவைத்ததோ ரொருத்தி பங்கில் மகாதேவர் தமக்குப் பாதி\nசிற்றிடை வள்ளி பங்கர் செந்திலார்க் கைந்தி லொன்று\nநற்றமிழ் கணப திக்கு நாலிலே யொன்று போக\nமற்றதோர் பூவுங் கொண்டு மனையது தன்னில் வந்தாள்\n\nவந்தபின் தந்தை யர்க்கு வாகுடன் பாதி யீந்தாள்\nசுந்தர வடிவி நல்லாள் தோழியர்க் கைந்தி லொன்று\nவிந்தைசேர் கணவ னுக்கு விரும்பியே பத்தி லொன்று\nதந்திர மாக யீய்ந்து தான்சில பூவை வைத்தாள்.\n\nவைத்ததோர் பூவு தன்னில் வளம்பெறநா லைந்து பூவை\nஉத்தம தான மீய்ந்தாள் ஒளிபெற ஒன்பது பூவைப்\nபெற்றதோர் பிள்ளைக் கீந்தாள் பேதையு மொருபூ வைத்தாள்\nமுத்தமிழ் கணக்க ரெல்லாம் மோசமில் லாமல் செய்வீர்",
+  "verseConfidence": "medium",
+  "problemTa": "ஓர் அரசனின் மூன்று தேவியர் சோலைக்குச் சென்று பூப் பறித்தனர். இரண்டாமவள் முதலாமவளைவிட 3 பூ அதிகமாகவும், மூன்றாமவள் இரண்டாமவளைவிட 3 பூ அதிகமாகவும் பறித்தனர். பிறகு எல்லாப் பூக்களையும் ஒன்றாகச் சேர்த்து மூவரும் சமமாகப் பங்கிட்டுக்கொண்டனர்.\nஒரு தேவி தன் பங்கில் பாதியைச் சிவபெருமானுக்கும், 1/5 பங்கை முருகனுக்கும், 1/4 பங்கை விநாயகருக்கும் சாத்தினாள் (இவை எல்லாம் அவள் பங்கின் பின்னங்கள்). மீதியை வீட்டுக்குக் கொண்டு வந்து, அந்த மீதியில் பாதியைத் தந்தைக்கும், 1/5 பங்கைத் தோழிக்கும், 1/10 பங்கைக் கணவருக்கும் கொடுத்தாள். அதன் பின் மீந்ததில் 20 பூக்களைத் தானமாகவும், 9 பூக்களைத் தன் பிள்ளைக்கும் கொடுத்தாள்; ஒரே ஒரு பூவைத் தனக்கு வைத்துக்கொண்டாள்.\nஒவ்வொரு தேவியும் பறித்த பூக்கள் எத்தனை?",
+  "problemEn": "Three queens of a king went to a garden to pick flowers. The second picked 3 more than the first, and the third 3 more than the second. They pooled all the flowers and shared them equally.\nOne queen offered half of her share to Shiva, one-fifth to Murugan and one-quarter to Ganesha (all fractions of her share). She took the rest home and gave half of that remainder to her father, one-fifth to her friend and one-tenth to her husband. Of what was left she gave 20 flowers in charity and 9 to her child, keeping a single flower for herself.\nHow many flowers did each queen pick?",
+  "answerFields": [
+   {
+    "key": "queen1",
+    "labelTa": "முதல் தேவி பறித்தவை",
+    "unitTa": "பூக்கள்",
+    "value": 2997
+   },
+   {
+    "key": "queen2",
+    "labelTa": "இரண்டாம் தேவி பறித்தவை",
+    "unitTa": "பூக்கள்",
+    "value": 3000
+   },
+   {
+    "key": "queen3",
+    "labelTa": "மூன்றாம் தேவி பறித்தவை",
+    "unitTa": "பூக்கள்",
+    "value": 3003
+   }
+  ],
+  "solutionStepsTa": [
+   "ஒரு தேவியின் பங்கு S என்க.",
+   "தெய்வங்களுக்கு: 1/2 + 1/5 + 1/4 = 10/20 + 4/20 + 5/20 = 19/20. மீதி S/20.",
+   "வீட்டில் கொடுத்தது (மீதியின் பின்னங்கள்): 1/2 + 1/5 + 1/10 = 5/10 + 2/10 + 1/10 = 8/10. மீதி (S/20) × 2/10 = S/100.",
+   "கடைசி மீதி = 20 + 9 + 1 = 30 பூக்கள். எனவே S/100 = 30 → S = 3000.",
+   "மொத்தப் பூக்கள் = 3 × 3000 = 9000.",
+   "பறித்தவை x, x + 3, x + 6: 3x + 9 = 9000 → x = 2997. எனவே 2997, 3000, 3003.",
+   "சரிபார்ப்பு: 1500 + 600 + 750 = 2850, மீதி 150; 75 + 30 + 15 = 120, மீதி 30; 20 + 9 + 1 = 30. ✔"
+  ],
+  "traditionalMethodTa": null,
+  "hintTa": "கடைசியில் மீந்த 30 பூக்கள் ஒரு தேவியின் பங்கில் எத்தனையாவது பகுதி என்று பின்னோக்கிக் கண்டுபிடியுங்கள்.",
+  "difficulty": 3,
+  "verified": true,
+  "notes": "Book's accepted answer 2997 / 3000 / 3003 (from manuscript 930) matches. Manuscript 250 gives 297 / 300 / 303, which the editor shows to be wrong (with a 300 share the last remainder would be 3, not 30). The editor's text has a stray '2097' typo. 'நாலைந்து பூ' = 4 × 5 = 20 flowers. The editor emended one word in verse 239 ('னியே' → 'யாக'); other footnoted variants include 'சிறிது பேர்கள்', 'ஏறி', 'கூட்டி', 'ஆறில்' (for பத்தில்) and 'தந்தையாய்க் கொடுத்து நீக்கி'.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Checked printed pp.587-590 (pdf 604-607) at zoom 3.2. Verses 239-242 match the print character for character. One layout point: the print has 'பத்தி⁵லொன்று' with a footnote numeral between the two parts; the stored 'பத்தி லொன்று' (parallel to 'கைந்தி லொன்று' in the same stanzas) is a fair rendering. Footnote 3 confirms the editor's emendation 'னியே' -> 'யாக' and the variants listed in the notes (சிறிது பேர்கள், ஏறி, கூட்டி, ஆறில், தந்தையாய்க் கொடுத்து நீக்கி). Book: manuscript 250 gives 297/300/303, which the editor rejects on p.588 and p.590 ('300 என்பது தவறான விடை'); manuscript 930 (footnote 33) gives 2997/3000/3003, total 9000, share 3000, and the editor's check runs 1500+600+750 = 2850, 150 left, 75+30+15 = 120, 30 left, 20+9+1. The stored answer is the book's accepted one. The '2097' misprint on p.588 is real (printed '2C97'). 'நாலைந்து பூ' = 4 x 5 = 20 is confirmed by the editor's '4 x 5 = 20'. traditionalMethodTa is null, correctly: footnote 33 says neither manuscript has a commentary. The second-is-3-more, third-is-3-more reading follows the editor's restatement. All steps verified."
+ },
+ {
+  "id": "temple-flowers-1",
+  "titleTa": "இரண்டு விநாயகர் கோயில் பூக்கள்",
+  "titleEn": "Multiplying Flowers at Two Ganesha Temples",
+  "categoryTa": "கணக்குப் பாடல்கள்",
+  "categoryEn": "Puzzles in verse",
+  "source": {
+   "printedPage": 591,
+   "pdfPage": 608
+  },
+  "verse": "",
+  "verseConfidence": "medium",
+  "problemTa": "ஓர் ஊரில் இரண்டு விநாயகர் கோயில்கள் உள்ளன. ஒருவன் சில பூக்களுடன் முதல் கோயிலுக்குச் சென்றான். அங்கே பூக்களை வைத்ததும் ஒவ்வொரு பூவும் 10 பூக்களாகப் பெருகியது! அவற்றில் சிலவற்றை விநாயகருக்குச் சாத்திவிட்டு, மீதியை இரண்டாம் கோயிலுக்கு எடுத்துச் சென்றான். அங்கே ஒவ்வொரு பூவும் 1000 பூக்களாகப் பெருகியது. முதல் கோயிலில் சாத்திய அதே எண்ணிக்கையிலான பூக்களை இங்கும் சாத்தினான்; கையில் ஒரு பூவும் மீதி இல்லை. அவன் கொண்டு வந்த பூக்கள் குறைந்தது எத்தனை? அப்படியானால் ஒவ்வொரு கோயிலிலும் எத்தனை பூக்கள் சாத்தினான்?",
+  "problemEn": "A village has two Ganesha temples. A man takes some flowers to the first temple, where every flower turns into 10 flowers! He offers some of them there and carries the rest to the second temple, where every flower turns into 1000. He offers the same number of flowers as at the first temple and has none left. What is the smallest number of flowers he could have brought, and in that case how many did he offer at each temple?",
+  "answerFields": [
+   {
+    "key": "brought",
+    "labelTa": "கொண்டு வந்த பூக்கள் (குறைந்தபட்சம்)",
+    "unitTa": "பூக்கள்",
+    "value": 1001
+   },
+   {
+    "key": "offered",
+    "labelTa": "ஒவ்வொரு கோயிலிலும் சாத்தியவை",
+    "unitTa": "பூக்கள்",
+    "value": 10000
+   }
+  ],
+  "solutionStepsTa": [
+   "கொண்டு வந்தது x, ஒவ்வொரு கோயிலிலும் சாத்தியது k என்க.",
+   "முதல் கோயிலுக்குப் பின் மீதி: 10x − k.",
+   "இரண்டாம் கோயிலில் அது 1000 மடங்காகி, k சாத்தியதும் ஒன்றும் மீதியில்லை: 1000 × (10x − k) = k.",
+   "எனவே 10x − k = k/1000. இது முழு எண்ணாக k = 1000m என்க; அப்போது 10x = 1000m + m = 1001m → x = 1001m/10.",
+   "x முழு எண்ணாக m, 10-இன் மடங்காக வேண்டும்; மிகச் சிறியது m = 10 → x = 1001, k = 10000.",
+   "சரிபார்ப்பு: 1001 × 10 = 10,010; 10,000 சாத்த மீதி 10; 10 × 1000 = 10,000; 10,000 சாத்த மீதி 0. ✔"
+  ],
+  "traditionalMethodTa": "பாடல் தரும் விதி (பொருள் சற்று மறைவானது; இது ஒரு சாத்தியமான விளக்கம் மட்டுமே): இரண்டாம் கோயிலின் பெருக்கத்துடன் (1000) ஒன்றைக் கூட்டினால் கொண்டு வந்த பூக்கள் (1001); முதல் பெருக்கத்தையும் கடைசிப் பெருக்கத்தையும் பெருக்கினால் (10 × 1000) ஒவ்வொரு கோயிலிலும் சாத்திய பூக்கள் (10000).",
+  "hintTa": "இரண்டாம் கோயிலுக்குக் கொண்டு சென்ற பூக்கள், சாத்திய பூக்களின் 1/1000 பங்கு என்பதைக் கவனியுங்கள்.",
+  "difficulty": 3,
+  "verified": true,
+  "notes": "Book answer (1001 flowers brought, 10,000 offered at each temple) matches; it is the smallest whole-number solution (general solution 1001t and 10,000t). The verse is printed clearly but its wording seems corrupt; my reading of its rule (m₂ + 1 flowers brought, m₁ × m₂ offered — which works for any multipliers m₁, m₂) is tentative. Manuscript 295.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Checked printed pp.591-592 (pdf 608-609) at zoom 3.4 and 6. Verse matches the print; line 2 is one metrical line with a turnover ('...பெருக்கி / பின்னையொன்றுந்'), as stored. Two letters in line 2 are smudged in the scan ('பின்ன[கை] முந்து[கை]'); the visible shapes fit the stored reading கை. The print numbers this verse '243 அ)', repeating the number of the previous puzzle's verse - not stored, no effect. Book statement: '1—10 ஆச்சுது', '1—1000 ஆச்சுது', offered the same as before, came out exactly; working: 1001 -> 10010, offer 10000, 10 left -> 10000, offer, nothing left (manuscript 295). Stored answers agree. The added 'குறைந்தது' is declared in the notes and is necessary (I confirmed the general solution 1001t / 10000t). Steps verified (10x = 1001m, gcd(1001,10) = 1, m = 10). traditionalMethodTa: the verse is NOT a வெண்பா (four lines of five feet each ending in -ஏ, a கட்டளைக் கலித்துறை shape; no தனிச்சொல், no three-foot last line), so 'வெண்பா தரும் விதி' is a wrong label; 'இது என் விளக்கம்' is first person, odd in an app. The interpretation itself (m2 + 1 brought, m1 x m2 offered) is plausible and I verified it always yields a valid solution, though not always the smallest; it remains a tentative reading of a corrupt verse and is labelled so. Difficulty: this is an indeterminate equation needing a divisibility argument for the least whole solution - harder than the 2-rated chameleon and pearl items and at least as hard as the 3-rated queens item; suggest 3.",
+  "verseAnswer": "முன்னக மெத்தனை யேதினு மென்றேன் முட்டியதைப்\nபின்னகை முந்துகை தன்னில் பெருக்கி பின்னையொன்றுந்\nதன்னுடன் கூட்ட முதன்மல ராயிடும் சாற்றலரோ\nமுன்னகங் கொண்டு கடையள வாக முதற்பெருக்கே",
+  "verseNoteTa": "அச்சில் இரண்டாம் அடியில் 'பின்னகை', 'முந்துகை' என்ற சொற்களின் 'கை' எழுத்துகள் மை படிந்து தெளிவாக இல்லை; எழுத்து வடிவத்தை வைத்து 'கை' என்று படிக்கப்பட்டுள்ளது. பாடலின் சொற்கள் சிதைந்திருக்கலாம் என்பதால் அதன் பொருள் உறுதியாகத் தெரியவில்லை."
+ },
+ {
+  "id": "horse-trader-four-kings-1",
+  "titleTa": "குதிரை வியாபாரியும் நான்கு மன்னர்களும்",
+  "titleEn": "The Horse Trader and the Four Kings",
+  "categoryTa": "பிரித்துக் கொடுத்தல் கணக்குகள்",
+  "categoryEn": "Sharing-out puzzles",
+  "source": {
+   "printedPage": 450,
+   "pdfPage": 467
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு வியாபாரி சில குதிரைகளுடன் ஒரு மன்னனைக் காணச் சென்றான். அரண்மனைக்குள் நுழையும்போது வாயிற்காவலனுக்கு 1 குதிரை கொடுத்தான்; மன்னனிடம், அப்போது தன்னிடம் இருந்த குதிரைகளில் பாதியைக் கொடுத்தான்; திரும்பி வரும்போது காவலனுக்கு மீண்டும் 1 குதிரை கொடுத்தான். இதே போல இன்னும் மூன்று மன்னர்களைச் சந்தித்தான் (மொத்தம் நான்கு மன்னர்கள்). கடைசியில் ஒரே ஒரு குதிரையுடன் தன் நாடு திரும்பினான். தொடக்கத்தில் அவனிடம் இருந்த குதிரைகள் எத்தனை?",
+  "problemEn": "A trader set out with some horses to visit a king. Entering the palace he gave 1 horse to the gatekeeper; he gave the king half of the horses he then had; on the way out he gave the gatekeeper 1 more horse. He did the same at the palaces of three more kings (four kings in all) and went home with just one horse. How many horses did he start with?",
+  "answerFields": [
+   {
+    "key": "horses",
+    "labelTa": "தொடக்கத்தில் இருந்த குதிரைகள்",
+    "unitTa": "குதிரைகள்",
+    "value": 61
+   }
+  ],
+  "solutionStepsTa": [
+   "ஒவ்வோர் அரண்மனையிலும்: 1 கழி → பாதி கொடு → 1 கழி.",
+   "பின்னோக்கிச் செல்ல எல்லாவற்றையும் தலைகீழாகச் செய்க: 1 கூட்டு → இரட்டி → 1 கூட்டு. அதாவது வெளியே வந்த எண் r என்றால், உள்ளே வருமுன் 2(r + 1) + 1 = 2r + 3.",
+   "நான்காம் மன்னனுக்குப் பின் 1 → முன்பு 2 × 1 + 3 = 5.",
+   "மூன்றாம் மன்னனுக்கு முன்: 2 × 5 + 3 = 13.",
+   "இரண்டாம் மன்னனுக்கு முன்: 2 × 13 + 3 = 29.",
+   "முதல் மன்னனுக்கு முன்: 2 × 29 + 3 = 61.",
+   "சரிபார்ப்பு: 61 → 60 → 30 → 29; 29 → 28 → 14 → 13; 13 → 12 → 6 → 5; 5 → 4 → 2 → 1. ✔"
+  ],
+  "traditionalMethodTa": null,
+  "hintTa": "கடைசியில் இருந்த 1 குதிரையிலிருந்து பின்னோக்கிச் செல்லுங்கள்.",
+  "difficulty": 2,
+  "verified": true,
+  "notes": "Book answer 61 matches; the solution is unique. Manuscript 2238.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Book #91 குதிரை கொண்டு வந்தக் கணக்கு, printed p.450 (PDF 467), footnote 96 = MS 2238: 'குதிரை 61', repeated by the editor. No verse stored. The manuscript: one horse to the gate guard, 'செம்பாதி' (exactly half) of the horses to the king, one more horse to the same guard on the way out; 'இதே போல இன்னும் மூணு ராசாக்களை' (so four kings); leaves with one horse - problemTa states exactly this. The editor's paraphrase says 'கொண்டு வந்த குதிரைகளில் பாதி', which is loose; 61 only works with half of what he then holds (61->60->30->29), which is how problemTa words it. Answer unique (search to 199999). Steps 2r+3: 5, 13, 29, 61 and the forward check are right; hint fine; problemEn matches; no traditional method in the book."
+ },
+ {
+  "id": "buffalo-milk-square-1",
+  "titleTa": "பதினாறு எருமைகளின் பால்",
+  "titleEn": "Sixteen Buffaloes for Four Queens",
+  "categoryTa": "சக்கரக் கணக்குகள்",
+  "categoryEn": "Chakra (magic-square) sharing puzzles",
+  "source": {
+   "printedPage": 459,
+   "pdfPage": 476
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஓர் அரசன் தன் நான்கு தேவியருக்கும் பாலுக்காக 16 எருமைகளைக் கொடுத்தான். முதல் எருமை நாளுக்கு 1 நாழி பால் கறக்கும், இரண்டாவது 2 நாழி, மூன்றாவது 3 நாழி … பதினாறாவது 16 நாழி. ஒவ்வொரு தேவிக்கும் எருமைகளின் எண்ணிக்கையும் கிடைக்கும் பாலும் சமமாக இருக்குமாறு பங்கிட வேண்டும். ஒவ்வொருத்திக்கும் எத்தனை எருமைகள்? ஒவ்வொருத்திக்கும் நாளுக்கு எத்தனை நாழி பால்? (ஒரு பங்கீட்டு முறையையும் கண்டுபிடியுங்கள்.)",
+  "problemEn": "A king gave his four queens 16 buffaloes for milk. The first gives 1 naazhi of milk a day, the second 2, the third 3, … the sixteenth 16. They must be shared so that every queen gets the same number of buffaloes and the same amount of milk. How many buffaloes and how much milk per day does each queen get? (Also find one way to share them.)",
+  "answerFields": [
+   {
+    "key": "buffaloes",
+    "labelTa": "ஒவ்வொருத்திக்கும் எருமைகள்",
+    "unitTa": "எருமைகள்",
+    "value": 4
+   },
+   {
+    "key": "milk",
+    "labelTa": "ஒவ்வொருத்திக்கும் பால்",
+    "unitTa": "நாழி",
+    "value": 34
+   }
+  ],
+  "solutionStepsTa": [
+   "எருமைகள்: 16 ÷ 4 = 4 ஒவ்வொருத்திக்கும்.",
+   "மொத்தப் பால்: 1 + 2 + … + 16 = 16 × 17 ÷ 2 = 136 நாழி.",
+   "ஒவ்வொருத்திக்கும்: 136 ÷ 4 = 34 நாழி.",
+   "ஒரு பங்கீடு: (16, 15, 1, 2), (14, 13, 3, 4), (12, 11, 5, 6), (10, 9, 7, 8) — ஒவ்வொன்றின் கூட்டுத்தொகையும் 34.",
+   "குறிப்பு: 1 முதல் 16 வரை எண்களைக் கொண்ட 4 × 4 மாயச் சதுரத்தின் ஒவ்வொரு வரிசைக் கூட்டுத்தொகையும் இதே 34 தான்."
+  ],
+  "traditionalMethodTa": "சுவடியின் பங்கீடு: மீதியுள்ள எண்களில் பெரிய இரண்டையும் சிறிய இரண்டையும் சேர்த்து ஒரு பங்கு — (16, 15 + 1, 2), பின் (14, 13 + 3, 4), (12, 11 + 5, 6), (10, 9 + 7, 8).",
+  "hintTa": "மொத்தப் பாலைக் கண்டுபிடித்து நால்வருக்கும் சமமாக வகுங்கள்.",
+  "difficulty": 1,
+  "verified": true,
+  "notes": "Book answer (4 buffaloes and 34 naazhi each; total 136) matches, with the same grouping as the manuscript. Many other groupings also work; the numeric answers are unique. The manuscript uses naazhi; the editor's restatement uses padi. Manuscript 87.",
+  "review": {
+   "by": "second checker: solved independently and compared with the page image",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Read pdf 475-477 (printed 458-460). Puzzle 93 starts on printed 459. Book (manuscript 87, footnote 100): a king with 4 devis gives 16 buffaloes yielding 1..16 naazhi; shares (16,15,1,2), (14,13,3,4), (12,11,5,6), (10,9,7,8); 'தேவியர் 4 பேருக்கு பால் நாழி 34. எருமை 16-க்கு பால் நாழி 136'. Editor's restatement uses padi and 16x17/2 = 136, 136/4 = 34. Stored answers, all steps (each group sums to 34), the 4x4 magic-constant remark, hint and traditional grouping all check out. No verse. The only thing beyond the book is the phrase 'per day', which does not affect anything. Language is fine ('ஒவ்வொருத்திக்கும்' is slightly colloquial but correct)."
+ }
+]
