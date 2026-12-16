@@ -568,3 +568,34 @@ html:not(.no-motion) .anim:not(.play) .pa-rect { opacity: 0; }
 html:not(.no-motion) .anim:not(.play) .tb-row { opacity: 0; }
 .anim.play .tb-row { animation: kd-fade .25s ease var(--d, 0ms) both; }
 .anim.play .tb-bar { transform-box: fill-box; transform-origin: left; animation: kd-grow-x .5s var(--ease) var(--d, 0ms) both; }
+
+/* practice: explanation after answering, score ring, recent answers */
+.pr-art { margin-top: 14px; padding: 14px; border-radius: var(--radius-m); background: var(--surface-2); display: grid; gap: 10px; justify-items: start; }
+.pr-why { margin: 0; font-weight: 600; }
+.pr-cap { margin: 0; font-size: .88rem; color: var(--muted); }
+.pr-dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin: 0 4px 0 2px; vertical-align: -1px; }
+.pr-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 6px; }
+.pr-chip { display: inline-flex; flex-direction: column; align-items: center; padding: 6px 12px; border-radius: 12px; background: var(--surface); box-shadow: 0 1px 2px rgba(0,0,0,.07); line-height: 1.25; }
+.pr-chip b { font-size: 1.15rem; font-weight: 650; }
+.pr-chip b.glyph { font-family: var(--font-sym); font-size: 1.35rem; }
+.pr-chip small { font-size: .78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.pr-chip.total { background: var(--accent-fill); }
+.pr-chip.total b, .pr-chip.total small { color: #fff; }
+.pr-plus { color: var(--muted); font-weight: 600; }
+.pr-boards { display: flex; flex-wrap: wrap; gap: 10px; }
+.pr-boards .fg-bg { fill: var(--surface); }
+.pr-boards .fg-line { stroke: var(--surface-2); }
+.score { align-items: center; }
+.pr-ring { width: 44px; height: 44px; flex: none; }
+.pr-ring circle { fill: none; stroke-width: 6; }
+.pr-ring .bg { stroke: var(--surface-2); }
+.pr-ring .fg { stroke: #34c759; stroke-linecap: round; transform: rotate(-90deg); transform-origin: 50% 50%; transition: stroke-dashoffset .6s var(--ease); }
+.pr-ring text { font-size: 13px; font-weight: 700; fill: var(--ink); }
+.pr-recent { display: inline-flex; gap: 3px; flex-wrap: wrap; }
+.pr-recent i { width: 9px; height: 9px; border-radius: 50%; }
+.pr-recent i.ok { background: #34c759; }
+.pr-recent i.no { background: #ff3b30; }
+html:not(.no-motion) .pr-recent i.new { animation: kd-pop .4s var(--ease) both; }
+html:not(.no-motion) .anim:not(.play) :is(.pr-chip, .pr-plus) { opacity: 0; }
+.anim.play :is(.pr-chip, .pr-plus) { animation: kd-in .4s var(--ease) var(--d, 0ms) both; }
+.anim.play .pr-chip.total { animation-name: kd-pop; }
