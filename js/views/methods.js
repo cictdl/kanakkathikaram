@@ -153,18 +153,30 @@
           </div>
           <div class="out" id="mOut"></div>
         </div>
+        <div class="card" id="mArtCard" hidden><h3>படமாக</h3><p class="muted" style="margin-top:0">மேலே எண்களை மாற்றினால் படமும் மாறும்.</p><div id="mArt"></div></div>
 
         ${(m.stepsTa && m.stepsTa.length) ? `<div class="card"><h3>செய்முறை (எடுத்துக்காட்டு)</h3><ol class="steps">${m.stepsTa.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></div>` : ''}
         ${m.modernNoteTa ? `<div class="card"><h3>இன்றைய கணிதப் பார்வை</h3><p>${esc(m.modernNoteTa)}</p></div>` : ''}`;
 
       const out = $('#mOut');
+      const artCard = $('#mArtCard'), art = $('#mArt');
+      let drawn = false, artTimer = 0;
+      /** Picture of the rule for the current numbers: animated the first time, redrawn quietly while typing. */
+      function draw(vals, obj) {
+        clearTimeout(artTimer);
+        artTimer = setTimeout(() => {
+          const html = window.MethodArt ? MethodArt.render(m, vals, obj, !drawn) : '';
+          artCard.hidden = !html;
+          if (html) { art.innerHTML = html; drawn = true; }
+        }, drawn ? 250 : 0);
+      }
       function update() {
         const vals = {};
         for (const el of $$('input[data-key]', main)) {
           const v = el.value.trim();
           let n;
           try { n = v === '' ? NaN : window.Tamil.toNumber(window.Tamil.parseFraction(v)); } catch { n = NaN; }
-          if (!isFinite(n)) { out.innerHTML = `<p class="error">"${esc(el.previousElementSibling.textContent)}" — எண்ணை உள்ளிடுக.</p>`; return; }
+          if (!isFinite(n)) { out.innerHTML = `<p class="error">"${esc(el.previousElementSibling.textContent)}" — எண்ணை உள்ளிடுக.</p>`; artCard.hidden = true; return; }
           vals[el.dataset.key] = n;
         }
         if (!fn) { out.innerHTML = '<p class="error">இந்த முறைக்கான சூத்திரம் இல்லை.</p>'; return; }
@@ -188,6 +200,7 @@
           } catch { /* ignore */ }
         }
         out.innerHTML = html;
+        draw(vals, obj);
       }
       $$('input[data-key]', main).forEach((el) => el.addEventListener('input', update));
       update();

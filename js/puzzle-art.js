@@ -362,12 +362,34 @@
     },
   };
 
+  /** rects: rectangles drawn to one common scale (e.g. a field and the equal-area rectangle the rule turns it into) */
+  R.rects = function (g) {
+    const W = 600, Hmax = 190, gap = 28, n = g.items.length;
+    const sw = sum(g.items.map((x) => x.w)), mh = Math.max(...g.items.map((x) => x.h));
+    const k = Math.min((W - gap * (n - 1)) / sw, Hmax / mh), H = Math.max(40, mh * k);
+    let x0 = 0;
+    const body = g.items.map((it, i) => {
+      const w = Math.max(4, it.w * k), h = Math.max(4, it.h * k);
+      const s = `<g class="pa-rect ${C(it.c ?? i)}" style="--d:${i * 380}ms"><rect x="${x0.toFixed(1)}" y="${(H - h + 2).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="3"><title>${esc(it.label)}: ${fmt(it.w)} × ${fmt(it.h)}</title></rect></g>`;
+      x0 += w + gap;
+      return s;
+    }).join('');
+    return `<svg class="pa-rects" viewBox="0 0 ${W} ${(H + 4).toFixed(0)}" role="img" aria-label="${esc(g.title)}">${body}</svg>
+      <div class="pa-legend">${g.items.map((it, i) => `<span><i class="dot ${C(it.c ?? i)}"></i>${esc(it.label)}: <b>${fmt(it.w)} × ${fmt(it.h)} = ${fmt(it.w * it.h)}</b></span>`).join('')}</div>${cap(g.caption)}`;
+  };
+  const rects = (title, items, o = {}) => ({ type: 'rects', title, items, caption: o.caption || '' });
+
+  const figure = (g, animate) => `<figure class="pa-fig${animate ? ' anim' : ''}"><figcaption><span>${esc(g.title)}</span>${animate ? '<button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button>' : ''}</figcaption>${R[g.type](g)}</figure>`;
+  /** Render any list of graphics; animate=false for live re-renders (e.g. while typing in a calculator). */
+  function renderList(list, animate = true) {
+    const ok = (list || []).filter(Boolean);
+    return ok.length ? `<div class="pa">${ok.map((g) => figure(g, animate)).join('')}</div>` : '';
+  }
   const cache = {};
   function build(id) { if (!(id in cache)) cache[id] = P[id] ? P[id]() : null; return cache[id]; }
   function render(id) {
     const b = build(id);
-    if (!b) return '';
-    return `<div class="pa">${b.g.map((g) => `<figure class="pa-fig anim"><figcaption><span>${esc(g.title)}</span><button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button></figcaption>${R[g.type](g)}</figure>`).join('')}</div>`;
+    return b ? renderList(b.g) : '';
   }
-  return { build, render, ids: Object.keys(P) };
+  return { build, render, renderList, ids: Object.keys(P), fmt, kit: { St, M, S, A, D, flow, series, parts, bars, grid, rem, rects, range, sum } };
 });
