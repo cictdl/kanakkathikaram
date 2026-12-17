@@ -82,6 +82,7 @@
       </p>
       ${en(it.titleEn)}
       ${q}
+      ${HistoryArt.forItem(it.id)}
       <p>${esc(it.summaryTa || '')}</p>
       ${en(it.summaryEn)}
       ${sourceLine(it)}
@@ -152,6 +153,10 @@
         ${stats.length ? `<div class="stat-row anim">${stats.map(([c, l, t], i) => `<a class="stat" style="--d:${i * 120}ms" href="#/history/${t}"><b data-count="${c}">${c}</b><span>${esc(l)}</span></a>`).join('')}</div>` : ''}
         <p class="note">"நூலுக்கு வெளியே" என்று குறிக்கப்பட்டவை 1998 பதிப்பில் இல்லாதவை; அவற்றுக்கு வெளியிடப்பட்ட ஆதாரங்கள் தரப்பட்டுள்ளன. மற்றவை அனைத்தும் அப்பதிப்பின் பக்க எண்ணுடன் உள்ளன.</p>
       </div>
+      <div class="card"><h2>எண் எழுதிய வரலாறு</h2>
+        <p>கல்லில் கீறிய கோடு முதல் கணினிக் குறி வரை — ஒரே எண்ணை எழுதும் முறை எப்படி மாறியது என்பதைக் காட்டும் ஆறு சான்றுகள்.</p>
+        ${en('From strokes cut in rock to computer characters: six pieces of evidence for how numbers were written.')}
+        ${HistoryArt.story()}</div>
       ${(m.overviewTa || []).length ? `<div class="card"><h2>சுவடிகளின் நிலை</h2>${m.overviewTa.map((p) => `<p>${esc(p)}</p>`).join('')}${(m.overviewEn || []).map((p) => en(p)).join('')}</div>` : ''}
       ${line.length > 1 ? `<div class="card"><h2>காலவரிசை</h2>
         ${centuryChart(line)}
@@ -198,7 +203,7 @@
     if (!list.length && !(m.manuscriptTypes || []).length) return '<p class="muted">இப்பகுதிக்கான தரவு இன்னும் சேர்க்கப்படவில்லை.</p>';
     return `
       ${(m.manuscriptTypes || []).length ? `<div class="card"><h2>கணக்குச் சுவடிகளின் வகைகள்</h2>
-        ${m.manuscriptTypes.map((t) => `<h3>${esc(t.nameTa)}${pg(t.source)}</h3><p>${esc(t.descriptionTa || '')}</p>
+        ${m.manuscriptTypes.map((t, i) => `<h3>${esc(t.nameTa)}${pg(t.source)}</h3>${HistoryArt.msType(i)}<p>${esc(t.descriptionTa || '')}</p>
           ${(t.examplesTa || []).length ? `<p class="muted">எடுத்துக்காட்டு: ${esc(t.examplesTa.join(', '))}</p>` : ''}`).join('')}</div>` : ''}
       ${(m.collections || []).length ? `<div class="card"><h2>சுவடிகள் உள்ள நூலகங்கள்</h2>
         ${libraryBars(m.collections)}
@@ -233,6 +238,7 @@
         ${a.source && a.source.printedPage ? `<p class="note">ஆதாரம்: கணக்கதிகாரம் (1998 பதிப்பு), பக். ${esc(a.source.printedPage)}</p>` : ''}</div>` : ''}
       ${eds.length ? `<div class="card"><h2>அச்சுப் பதிப்புகள்</h2>
         ${hasOutside ? '<p>1998 பதிப்பு தான் அறிந்த மிகப் பழைய அச்சுப் பதிப்பாக 1862-ஐக் குறிப்பிடுகிறது. ஆனால் அதற்கு முந்தைய அச்சுப் படிகள் நூலகங்களில் உள்ளன; அவை கீழே "நூலுக்கு வெளியே" என்ற குறியுடன் சேர்க்கப்பட்டுள்ளன.</p>' : ''}
+        ${HistoryArt.editionLine(eds.map((e) => e.year))}
         <ol class="timeline anim">${eds.map((e, i) => `<li style="--d:${Math.min(i * 140, 2000)}ms"><span class="when">${e.year ? esc(e.year) : 'ஆண்டு குறிக்கப்படவில்லை'}</span>
           <span><b>${esc(e.titleTa || 'கணக்கதிகாரம்')}</b>${e.external ? ' <span class="badge ext">நூலுக்கு வெளியே</span>' : ''}${[e.editorTa, e.publisherTa, e.placeTa].filter(Boolean).length ? ' — ' + esc([e.editorTa, e.publisherTa, e.placeTa].filter(Boolean).join(', ')) : ''}
           ${e.noteTa ? `<br><small class="muted">${esc(e.noteTa)}</small>` : ''}${e.source && e.source.printedPage ? `<small class="muted"> · பக். ${esc(e.source.printedPage)}</small>` : ''}${e.external && e.itemId ? ` <small><a href="#/history/editions/${encodeURIComponent(e.itemId)}">ஆதாரம் ›</a></small>` : ''}</span></li>`).join('')}</ol></div>` : ''}
