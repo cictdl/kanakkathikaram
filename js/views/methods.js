@@ -44,13 +44,13 @@
     const byKey = Object.fromEntries((m.inputs || []).map((i) => [i.key, App.esc(shortLabel(i.labelTa))]));
     const s = 'class="ol" pathLength="1" fill="none" stroke="currentColor" stroke-width="2.5"';
     const dash = 'class="dl" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"';
-    const t = (x, y, pos, a = 'middle') => (byKey[keys[pos]] ? `<text class="lb" style="--d:${1100 + pos * 160}ms" x="${x}" y="${y}" text-anchor="${a}" font-size="13" fill="currentColor">${byKey[keys[pos]]}</text>` : '');
+    const t = (x, y, pos, a = 'middle') => (byKey[keys[pos]] ? `<text class="lb" data-pos="${pos}" style="--d:${1100 + pos * 160}ms" x="${x}" y="${y}" text-anchor="${a}" font-size="13" fill="currentColor"><tspan class="ln" data-name="${byKey[keys[pos]]}">${byKey[keys[pos]]}</tspan><tspan class="lv"></tspan></text>` : '');
     const wrap = (body, h = 175) => `<svg viewBox="-20 0 360 ${h}" width="340" height="${h}" role="img" aria-label="நில வடிவம்" style="color:var(--accent)">${body}</svg>`;
     switch (kind) {
       case 'square':
         return wrap(`<rect x="100" y="30" width="120" height="120" ${s}/>${t(160, 22, 0)}`);
       case 'rectangle':
-        return wrap(`<rect x="60" y="35" width="200" height="110" ${s}/>${t(160, 27, 0)}${t(268, 95, 1, 'start')}`);
+        return wrap(`<polygon points="60,35 260,35 260,145 60,145" ${s}/>${t(160, 27, 0)}${t(268, 95, 1, 'start')}`);
       case 'quadrilateral':
         return wrap(`<polygon points="70,40 250,28 280,140 40,150" ${s}/>${t(160, 24, 0)}${t(272, 85, 1, 'start')}${t(160, 168, 2)}${t(50, 95, 3, 'end')}`);
       case 'trapezium':
@@ -74,6 +74,72 @@
       default:
         return '';
     }
+  }
+
+  /**
+   * Where each figure's corners, guide lines and labels go for the given numbers, fitted into the drawing
+   * box (240 × 120 around 160, 85). Returns null when the numbers don't make a drawable shape; then the
+   * figure keeps its last shape. pts/lines/labels are flat lists so one shape can be tweened into the next.
+   */
+  function geom(kind, keys, v) {
+    const val = (pos) => Number(v[keys[pos]]);
+    const fit = (w, h) => { if (!(w > 0 && h > 0)) return null; const k = Math.min(240 / w, 120 / h); return [Math.max(36, w * k), Math.max(30, h * k)]; };
+    const mid = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2];
+    switch (kind) {
+      case 'rectangle': {
+        const f = fit(val(0), val(1)); if (!f) return null;
+        const [W, H] = f, x0 = 160 - W / 2, y0 = 85 - H / 2;
+        return { pts: [[x0, y0], [x0 + W, y0], [x0 + W, y0 + H], [x0, y0 + H]], lines: [], labels: [[160, y0 - 8], [x0 + W + 8, 90]] };
+      }
+      case 'rhombus': {
+        const f = fit(val(0), val(1)); if (!f) return null;
+        const [W, H] = f, x0 = 160 - W / 2, x1 = 160 + W / 2, y0 = 85 - H / 2, y1 = 85 + H / 2;
+        return { pts: [[160, y0], [x1, 85], [160, y1], [x0, 85]], lines: [[x0, 85, x1, 85], [160, y0, 160, y1]], labels: [[160 + W / 4, 79], [166, 85 + H / 4 + 5]] };
+      }
+      case 'triangle': {
+        const c = val(0), b = val(1), a = val(2);
+        const x = (c * c + a * a - b * b) / (2 * c), h2 = a * a - x * x;
+        if (!(c > 0) || !(h2 > 0)) return null;
+        const h = Math.sqrt(h2), xmin = Math.min(0, x), xmax = Math.max(c, x);
+        const f = fit(xmax - xmin, h); if (!f) return null;
+        const kx = f[0] / (xmax - xmin), ky = f[1] / h, ox = 160 - f[0] / 2 - xmin * kx, yb = 85 + f[1] / 2;
+        const P = [ox + x * kx, yb - h * ky], B = [ox + c * kx, yb], A = [ox, yb];
+        const mr = mid(P, B), ml = mid(P, A);
+        return { pts: [P, B, A], lines: [], labels: [[(A[0] + B[0]) / 2, yb + 18], [mr[0] + 8, mr[1]], [ml[0] - 8, ml[1]]] };
+      }
+      case 'trapezium': {
+        const a = val(0), c = val(1), side = (val(2) + val(3)) / 2, dx = (a - c) / 2, h2 = side * side - dx * dx;
+        if (!(a > 0 && c > 0) || !(h2 > 0)) return null;
+        const h = Math.sqrt(h2), w = Math.max(a, c), f = fit(w, h); if (!f) return null;
+        const k = f[0] / w, ky = f[1] / h, yt = 85 - f[1] / 2, yb = 85 + f[1] / 2;
+        const TL = [160 - c * k / 2, yt], TR = [160 + c * k / 2, yt], BR = [160 + a * k / 2, yb], BL = [160 - a * k / 2, yb];
+        const mr = mid(TR, BR), ml = mid(TL, BL);
+        return { pts: [TL, TR, BR, BL], lines: [], labels: [[160, yb + 20], [160, yt - 8], [mr[0] + 8, mr[1]], [ml[0] - 8, ml[1]]] };
+      }
+      case 'arrow': {
+        const f = fit(val(1), val(0)); if (!f) return null;
+        const [W, H] = f, x0 = 160 - W / 2, x1 = 160 + W / 2;
+        return { pts: [[x0, 85 - H / 2], [x0, 85 + H / 2], [x1, 85]], lines: [[x0, 85, x1, 85]], labels: [[x0 - 8, 90], [(x0 + x1) / 2, 79]] };
+      }
+      case 'segment': {
+        const f = fit(val(0), val(1)); if (!f) return null;
+        const [W, H] = f, x0 = 160 - W / 2, x1 = 160 + W / 2, yb = 85 + H / 2;
+        return { pts: [[x0, yb], [160, yb - 2 * H], [x1, yb]], lines: [[160, yb, 160, yb - H]], labels: [[160, yb + 20], [166, yb - H / 2 + 5]] };
+      }
+      default: return null;
+    }
+  }
+  const flat = (g) => [...g.pts.flat(), ...g.lines.flat(), ...g.labels.flat()];
+  /** Put a (possibly in-between) geometry onto the figure. */
+  function applyGeom(svg, kind, g, arr) {
+    let i = 0;
+    const take = (n) => arr.slice(i, (i += n));
+    const pts = g.pts.map(() => take(2)), lines = g.lines.map(() => take(4)), labels = g.labels.map(() => take(2));
+    const shape = svg.querySelector('.ol');
+    if (kind === 'segment') shape.setAttribute('d', `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)} Q${pts[1][0].toFixed(1)} ${pts[1][1].toFixed(1)} ${pts[2][0].toFixed(1)} ${pts[2][1].toFixed(1)} Z`);
+    else shape.setAttribute('points', pts.map((p) => p.map((n) => n.toFixed(1)).join(',')).join(' '));
+    svg.querySelectorAll('.dl').forEach((l, j) => { const q = lines[j]; if (q) { l.setAttribute('x1', q[0].toFixed(1)); l.setAttribute('y1', q[1].toFixed(1)); l.setAttribute('x2', q[2].toFixed(1)); l.setAttribute('y2', q[3].toFixed(1)); } });
+    svg.querySelectorAll('.lb').forEach((tx) => { const q = labels[+tx.dataset.pos]; if (q) { tx.setAttribute('x', q[0].toFixed(1)); tx.setAttribute('y', q[1].toFixed(1)); } });
   }
 
   /** Compile a data-file formula (trusted, reviewed content shipped with the app). */
@@ -139,14 +205,14 @@
           ${m.review ? '<span class="badge ok" title="இரண்டாம் சரிபார்ப்பாளர் சூத்திரத்தை நூலின் எடுத்துக்காட்டுகளில் மீண்டும் கணக்கிட்டு, பக்கப் படத்துடன் ஒப்பிட்டார்">இருமுறை சரிபார்த்தது ✓</span>' : ''}
         </div>
 
-        ${m.verse ? `<div class="card"><h3>செய்யுள்</h3><div class="verse">${esc(m.verse)}</div>
+        ${m.verse ? `<div class="card"><h3>செய்யுள்</h3><div class="verse vrs anim">${String(m.verse).split('\n').map((l, i) => `<span class="vl" style="--d:${i * 130}ms">${esc(l)}</span>`).join('')}</div>
           ${m.verseConfidence && m.verseConfidence !== 'high' ? '<p class="verse-meta">சுவடி / அச்சுப் படியிலிருந்து எடுத்தது; சில சொற்கள் உறுதியற்றவை.</p>' : ''}
           ${m.meaningTa ? `<p>${esc(m.meaningTa)}</p>` : ''}${en(m.meaningEn)}</div>`
           : (m.meaningTa ? `<div class="card"><p>${esc(m.meaningTa)}</p>${en(m.meaningEn)}</div>` : '')}
 
         <div class="card">
           <h2>கணக்கிடுக</h2>
-          ${figure(m) ? `<div class="svg-wrap mfig anim">${figure(m)}<button type="button" class="pa-replay mfig-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button></div>` : ''}
+          ${figure(m) ? `<div class="svg-wrap mfig anim">${figure(m)}<button type="button" class="pa-replay mfig-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button></div><p class="mfig-key" id="figKey" hidden></p>` : ''}
           <div class="row">${inputs.map((i) => `
             <div class="field"><label for="in-${esc(i.key)}">${esc(i.labelTa)}${i.unitTa ? ` (${esc(i.unitTa)})` : ''}</label>
             <input id="in-${esc(i.key)}" data-key="${esc(i.key)}" inputmode="decimal" autocomplete="off" value="${esc(ex[i.key] ?? i.default ?? '')}"></div>`).join('')}
@@ -159,6 +225,45 @@
         ${m.modernNoteTa ? `<div class="card"><h3>இன்றைய கணிதப் பார்வை</h3><p>${esc(m.modernNoteTa)}</p></div>` : ''}`;
 
       const out = $('#mOut');
+      const figSvg = main.querySelector('.mfig svg'), spec = FIGURES[m.id];
+      let shown = null, tween = 0;
+      /** A side label too long for the drawing becomes ①, ② … beside its value, with the name in a key below. */
+      function fitLabels(g) {
+        const key = [];
+        figSvg.querySelectorAll('.lb').forEach((tx) => {
+          const pos = +tx.dataset.pos, ln = tx.querySelector('.ln');
+          ln.textContent = ln.dataset.name;
+          const w = tx.getBBox().width, x = g && g.labels[pos] ? g.labels[pos][0] : +tx.getAttribute('x'), a = tx.getAttribute('text-anchor');
+          const left = a === 'start' ? x : a === 'end' ? x - w : x - w / 2;
+          if (left < -20 || left + w > 340) { ln.textContent = '①②③④'[pos]; key.push(`${'①②③④'[pos]} ${ln.dataset.name}`); }
+        });
+        const el = $('#figKey');
+        el.hidden = !key.length;
+        el.textContent = key.join('   ');
+      }
+      /** The figure follows the numbers: corners glide to the new proportions, and each side shows its value. */
+      function morph(vals) {
+        if (!figSvg || !spec) return;
+        const [kind, keys] = spec;
+        figSvg.querySelectorAll('.lb').forEach((tx) => {
+          const v = vals[keys[+tx.dataset.pos]], lv = tx.querySelector('.lv'), txt = isFinite(v) ? ' ' + App.fmt(v, 4) : '';
+          if (lv.textContent !== txt) { if (lv.textContent) { tx.classList.remove('bump'); void tx.getBBox(); tx.classList.add('bump'); } lv.textContent = txt; }
+        });
+        const g = geom(kind, keys, vals);
+        fitLabels(g);
+        if (!g) return;
+        const to = flat(g);
+        cancelAnimationFrame(tween);
+        if (!shown || shown.length !== to.length || document.documentElement.classList.contains('no-motion')) { applyGeom(figSvg, kind, g, to); shown = to; return; }
+        const from = shown.slice(), t0 = performance.now();
+        const step = (t) => {
+          const k = Math.min(1, (t - t0) / 450), e = 1 - Math.pow(1 - k, 3);
+          shown = from.map((a, i) => a + (to[i] - a) * e);
+          applyGeom(figSvg, kind, g, shown);
+          if (k < 1) tween = requestAnimationFrame(step);
+        };
+        tween = requestAnimationFrame(step);
+      }
       const artCard = $('#mArtCard'), art = $('#mArt');
       let drawn = false, artTimer = 0, firstOut = true, prevVals = {};
       /** Picture of the rule for the current numbers: animated the first time, redrawn quietly while typing. */
@@ -179,6 +284,7 @@
           if (!isFinite(n)) { out.innerHTML = `<p class="error">"${esc(el.previousElementSibling.textContent)}" — எண்ணை உள்ளிடுக.</p>`; artCard.hidden = true; return; }
           vals[el.dataset.key] = n;
         }
+        morph(vals);
         if (!fn) { out.innerHTML = '<p class="error">இந்த முறைக்கான சூத்திரம் இல்லை.</p>'; return; }
         let r;
         try { r = fn(...inputs.map((i) => vals[i.key])); } catch (e) { out.innerHTML = `<p class="error">${esc(e.message)}</p>`; return; }
