@@ -43,6 +43,9 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   (௨௲ + ௨௰ + ௫ = ௨௲௨௰௫) while a counter runs up to the total, then drops the same number into today's
   place-value columns, lighting up any zero (the old system needs none: the sign itself says the place).
   The book's examples, the numeral-sign table and the large-number tables slide in row by row.
+  "கோடி — எவ்வளவு பெரியது?" builds a crore from base-ten blocks (cube → rod → flat → block of 1000, then
+  the same with the 1000-block as the unit, and one more ×10), with what a crore is in the book's paddy
+  measure (≈ 694 நாழி, p. 140) and in counting time (≈ 115 days at one a second).
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
