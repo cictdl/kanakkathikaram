@@ -72,6 +72,10 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   (literature, inscriptions, practice, books and printings), growing one century after another; the
   timeline slides in; evidence cards rise in with their quoted verses unrolling; the manuscripts tab
   has bars per library (maths manuscripts, with the copies of கணக்கதிகாரம் among them) and animated rows.
+- **Home** — a palm leaf unfurls at the top, its binding holes pop and the cords draw, then two lines are
+  "written" across it (௧ … ௲, and ஒன்று · பத்து · நூறு · ஆயிரம்); the title and lead follow. The
+  puzzle-of-the-day card rises in with a bar growing to the share of puzzles solved, and the section
+  tiles pop in one by one with their icons spinning in.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
