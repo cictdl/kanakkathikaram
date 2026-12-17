@@ -191,5 +191,20 @@
     }
   }
 
-  window.App = { view, start, esc, en, $, $$, store, fmt, withTraditional, stars, taName, pages, verseBlock, per, listSearch, data: window.KD_DATA || {}, hasSymbolFont: true };
+  /** A burst of confetti over el; removed when done. */
+  function confetti(el) {
+    if (document.documentElement.classList.contains('no-motion')) return;
+    const COLS = ['#007aff', '#34c759', '#ff9500', '#ff2d55', '#5856d6', '#30b0c7', '#ffcc00'];
+    const box = document.createElement('div');
+    box.className = 'confetti';
+    box.setAttribute('aria-hidden', 'true');
+    box.innerHTML = Array.from({ length: 28 }, (_, i) => {
+      const a = (i / 28) * Math.PI * 2 + Math.random() * .4, r = 70 + Math.random() * 90;
+      return `<i style="--x:${(Math.cos(a) * r).toFixed(0)}px;--y:${(Math.sin(a) * r - 40).toFixed(0)}px;--r:${Math.round(Math.random() * 720 - 360)}deg;--d:${Math.round(Math.random() * 120)}ms;background:${COLS[i % COLS.length]}"></i>`;
+    }).join('');
+    el.appendChild(box);
+    setTimeout(() => box.remove(), 1700);
+  }
+
+  window.App = { view, start, esc, en, $, $$, store, fmt, withTraditional, stars, taName, pages, verseBlock, per, listSearch, confetti, data: window.KD_DATA || {}, hasSymbolFont: true };
 })();

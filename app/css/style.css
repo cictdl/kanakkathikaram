@@ -731,3 +731,17 @@ html:not(.no-motion) .shake { animation: kd-shake .45s ease; }
 .confetti i { position: absolute; width: 8px; height: 12px; border-radius: 2px; animation: kd-burst 1.4s cubic-bezier(.15,.7,.3,1) var(--d, 0ms) both; }
 @keyframes kd-burst { 0% { opacity: 1; transform: translate(0, 0) rotate(0); } 70% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--x), calc(var(--y) + 60px)) rotate(var(--r)); } }
 .pz-prog .bg { stroke: color-mix(in srgb, #34c759 22%, var(--surface)); }
+
+/* practice: each question arrives, the right answer pops, numbers bump, streak banner */
+html:not(.no-motion) .pr-enter .q-text { animation: kd-pop .45s var(--ease) both; }
+html:not(.no-motion) .pr-enter > .muted { animation: kd-fade .3s ease both; }
+html:not(.no-motion) .pr-enter .opt { animation: kd-in .4s var(--ease) var(--d, 0ms) both; }
+html:not(.no-motion) .opt.pr-yes { animation: kd-pop .45s var(--ease) both; }
+.opt.right::after { content: ' ✓'; color: var(--ok); font-weight: 700; }
+html:not(.no-motion) .pr-bump { display: inline-block; animation: kd-bump .5s var(--ease); }
+html:not(.no-motion) .pr-flame { display: inline-block; animation: kd-flame 1.2s ease-in-out infinite alternate; }
+@keyframes kd-flame { from { transform: scale(.9) rotate(-6deg); } to { transform: scale(1.12) rotate(6deg); } }
+.pr-card { position: relative; }
+.pr-toast { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); padding: 7px 16px; border-radius: 999px; background: var(--ink); color: var(--surface); font-weight: 600; font-size: .9rem; white-space: nowrap; box-shadow: 0 6px 18px rgba(0,0,0,.18); z-index: 2; }
+html:not(.no-motion) .pr-toast { animation: kd-toast 2.2s var(--ease) both; }
+@keyframes kd-toast { 0% { opacity: 0; transform: translate(-50%, 10px) scale(.9); } 12%, 80% { opacity: 1; transform: translate(-50%, 0); } 100% { opacity: 0; transform: translate(-50%, -8px); } }

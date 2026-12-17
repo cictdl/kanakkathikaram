@@ -39,6 +39,10 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   parts (௮௲ + ௩௱ + ௰ + ௮ = 8,318), number words split the same way, fractions as cells on the 320-cell
   board (two colours for a sum), and unit questions as a step-down chain. The score shows a ring of the
   share answered right and dots for the last 12 answers.
+- **Practice motion** — each question pops in with its options arriving one by one; the right answer
+  pops with a ✓ and a wrong pick shakes; the score ring sweeps to its new share and changed numbers bump;
+  a 🔥 shows from a streak of 3, and every 5 right in a row brings a banner with confetti (shared
+  `App.confetti`, also used by the puzzles).
 - **Numbers** — under the converter, "பழைய எண் எப்படி உருவாகிறது" builds the old numeral group by group
   (௨௲ + ௨௰ + ௫ = ௨௲௨௰௫) while a counter runs up to the total, then drops the same number into today's
   place-value columns, lighting up any zero (the old system needs none: the sign itself says the place).
