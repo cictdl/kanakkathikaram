@@ -849,3 +849,26 @@ html:not(.no-motion) #tOut tr.now { animation: kd-say .45s var(--ease); }
 #tOut tr.said td { color: var(--muted); }
 .tb-row.now .tb-i, .tb-row.now .tb-v { font-weight: 800; fill: var(--accent); }
 .tb-row.now .tb-bar rect.a, .tb-row.now .tb-bar rect.b { fill: #ff9500; }
+
+/* numbers: the reading rule acted out, sign chips pop in */
+.nr-rule { margin: 14px 0 0; padding: 14px; border-radius: 16px; background: var(--surface-2); }
+.nr-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 8px; }
+.nr-g { display: grid; justify-items: center; gap: 4px; padding: 6px 10px 5px; border-radius: 12px; }
+.nr-gl { display: flex; gap: 2px; }
+.nr-gl b { font-size: 1.9rem; font-weight: 600; line-height: 1.15; }
+.nr-gl .nr-sign { color: var(--accent); }
+.nr-g small { font-size: .78rem; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+.nr-plus { font-size: 1.2rem; color: var(--muted); font-weight: 600; }
+.nr-total { font-size: 1.5rem; font-weight: 700; padding: 6px 12px; border-radius: 12px; background: color-mix(in srgb, #34c759 18%, var(--surface)); box-shadow: inset 0 0 0 1.5px #34c759; font-variant-numeric: tabular-nums; }
+.nr-rule figcaption { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: .84rem; color: var(--muted); }
+html:not(.no-motion) .nr-rule.anim:not(.play) :is(.nr-gl b, .nr-g small, .nr-plus, .nr-total) { opacity: 0; }
+.nr-rule.anim.play .nr-gl b { animation: kd-write-in .35s var(--ease) var(--d, 0ms) both; }
+@keyframes kd-write-in { from { opacity: 0; transform: translateY(-6px); clip-path: inset(0 100% 0 0); } to { opacity: 1; transform: none; clip-path: inset(0 0 0 0); } }
+.nr-rule.anim.play .nr-g { animation: kd-box .5s var(--ease) var(--d, 0ms) both; }
+@keyframes kd-box { from { background: transparent; box-shadow: none; } to { background: var(--surface); box-shadow: 0 1px 3px rgba(0,0,0,.1); } }
+html:not(.no-motion) .nr-rule:not(.anim) .nr-g, html.no-motion .nr-g { background: var(--surface); box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+.nr-rule.anim.play .nr-g small { animation: kd-in .4s var(--ease) var(--d, 0ms) both; }
+.nr-rule.anim.play .nr-plus { animation: kd-fade .3s ease var(--d, 0ms) both; }
+.nr-rule.anim.play .nr-total { animation: kd-pop .55s var(--ease) var(--d, 0ms) both; }
+html:not(.no-motion) .chips-in.anim:not(.play) .chip { opacity: 0; }
+.chips-in.anim.play .chip { animation: kd-pop .4s var(--ease) var(--d, 0ms) both; }
