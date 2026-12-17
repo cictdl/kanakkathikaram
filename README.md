@@ -87,6 +87,11 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   each digit–sign pair is boxed and read (2 × 1000, 2 × 100, 2 × 10, 5), and the total 2,225 pops in
   (↻ replays); the converter's answers rise in and flash when a new number changes them; the measure
   sign chips pop in.
+- **Fractions motion (more)** — under the intro, a zoom picture: one whole drawn as 320 cells, its first
+  cell (a முந்திரி) pulses and opens out into another 320 (கீழ் முந்திரி = 1/1,02,400), ↻ replays it;
+  the converter's answers rise in and flash when they change; "பின்னம் சேர்த்துப் பார்" has a bar on
+  a scale of wholes that grows a coloured piece for each fraction tapped; the lower-fraction steps
+  reveal when a system is opened, and the popular-list rows slide in.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's

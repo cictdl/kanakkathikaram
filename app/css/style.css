@@ -872,3 +872,33 @@ html:not(.no-motion) .nr-rule:not(.anim) .nr-g, html.no-motion .nr-g { backgroun
 .nr-rule.anim.play .nr-total { animation: kd-pop .55s var(--ease) var(--d, 0ms) both; }
 html:not(.no-motion) .chips-in.anim:not(.play) .chip { opacity: 0; }
 .chips-in.anim.play .chip { animation: kd-pop .4s var(--ease) var(--d, 0ms) both; }
+
+/* fractions: zoom from one to munthiri to kīḻ munthiri; builder fill bar */
+.fz { margin: 14px 0 0; position: relative; }
+.fz svg { width: 100%; height: auto; display: block; overflow: visible; }
+.fz { max-width: 520px; }
+.fz figcaption { display: flex; align-items: center; gap: 8px; margin-top: 6px; font-size: .84rem; color: var(--muted); }
+.fz-bar rect { fill: var(--surface-2); stroke: var(--line); }
+.fz-bar.a rect { fill: color-mix(in srgb, #007aff 16%, var(--surface)); stroke: #007aff; }
+.fz-bar.b rect { fill: color-mix(in srgb, #ff9500 16%, var(--surface)); stroke: #ff9500; }
+.fz-bar line { stroke: currentColor; opacity: .18; }
+.fz-cell.a { fill: #ff9500; } .fz-cell.b { fill: #34c759; }
+.fz-fun { fill: color-mix(in srgb, #ff9500 14%, transparent); }
+.fz-t { font-size: 13px; font-weight: 600; fill: var(--ink); }
+.fz-t.s { font-size: 12px; font-weight: 500; fill: var(--muted); }
+html:not(.no-motion) .fz.anim:not(.play) :is(.fz-bar, .fz-cell, .fz-fun, .fz-t) { opacity: 0; }
+.fz.anim.play .fz-bar { transform-box: fill-box; transform-origin: left; animation: kd-wipe .8s var(--ease) var(--d, 0ms) both; }
+.fz.anim.play .fz-cell { transform-box: fill-box; transform-origin: center; animation: kd-pulse 1s var(--ease) var(--d, 0ms) both; }
+@keyframes kd-pulse { 0% { opacity: 0; transform: scale(.2); } 45% { opacity: 1; transform: scale(2.2); } 100% { opacity: 1; transform: none; } }
+.fz.anim.play .fz-fun { transform-box: fill-box; transform-origin: top left; animation: kd-grow-y .7s var(--ease) var(--d, 0ms) both; }
+.fz.anim.play .fz-t { animation: kd-fade .4s ease var(--d, 0ms) both; }
+.fb { margin: 12px 0 4px; }
+.fb:empty { display: none; }
+.fb-track { position: relative; display: flex; height: 22px; border-radius: 6px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+.fb-seg { display: block; height: 100%; box-shadow: inset -1px 0 0 rgba(255,255,255,.7); }
+html:not(.no-motion) .fb-seg.new { transform-origin: left; animation: kd-grow-x .5s var(--ease) both; }
+.fb-mark { position: absolute; top: -2px; bottom: -2px; width: 2px; margin-left: -1px; background: var(--ink); opacity: .55; }
+.fb-scale { position: relative; height: 16px; font-size: .72rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.fb-scale span { position: absolute; top: 2px; transform: translateX(-50%); }
+.fb-scale span:first-child { left: 0; transform: none; }
+.fb-scale span:last-child { transform: translateX(-100%); }
