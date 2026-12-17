@@ -60,6 +60,17 @@ App.view('numbers', {
      * the grid lines show how many of the previous piece it holds. Below: what a crore means in the book's
      * own measures (paddy grains, p. 140) and in counting time.
      */
+    /** ௨௲௨௱௨௰௫ acted out: the glyphs are written one by one, then each digit–sign pair is boxed and read. */
+    function rule() {
+      const groups = [['௨', '௲', '2 × 1000'], ['௨', '௱', '2 × 100'], ['௨', '௰', '2 × 10'], ['௫', '', '5']];
+      let k = 0;
+      const W = 170, G = 1300, S = 380;
+      const body = groups.map(([dg, sg, lbl], i) => `${i ? `<span class="nr-plus" style="--d:${G + i * S - 150}ms">+</span>` : ''}<span class="nr-g" style="--d:${G + i * S}ms">
+        <span class="nr-gl"><b class="glyph" style="--d:${k++ * W}ms">${dg}</b>${sg ? `<b class="glyph nr-sign" style="--d:${k++ * W}ms">${sg}</b>` : ''}</span><small>${lbl}</small></span>`).join('');
+      return `<figure class="nr-rule anim" aria-label="௨௲௨௱௨௰௫ = 2 × 1000 + 2 × 100 + 2 × 10 + 5 = 2225">
+        <div class="nr-row">${body}<span class="nr-plus" style="--d:${G + groups.length * S - 150}ms">=</span><span class="nr-total" style="--d:${G + groups.length * S}ms">2,225</span></div>
+        <figcaption><button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button> குறிக்கு முன் வரும் இலக்கம் பெருக்குகிறது; குழுக்கள் கூட்டப்படுகின்றன.</figcaption></figure>`;
+    }
     function koti() {
       // isometric box W×H×D (x, y up, z) with grid lines every g units on the three visible faces
       const box = (W, H, D, g, tint) => {
@@ -119,6 +130,7 @@ App.view('numbers', {
         ஒன்பது இலக்கங்களும் ௰ (பத்து), ௱ (நூறு), ௲ (ஆயிரம்) என்ற மூன்று குறிகளும் உண்டு; சுழியம் இல்லை.
         ஒரு குறிக்கு முன் வரும் எண் அதைப் பெருக்கும், பின் வரும் எண் கூட்டப்படும்: ௨௲௨௱௨௰௫ = 2225.</p>
         ${en('Old manuscripts wrote numbers as they are spoken, with no place value and no zero: a digit before ௰ (10), ௱ (100) or ௲ (1000) multiplies it, a digit after it is added.')}
+        ${rule()}
       </div>
 
       <div class="card">
@@ -148,7 +160,7 @@ App.view('numbers', {
           ${signs.map((g, i) => `<tr style="--d:${(digits.length + i) * 70}ms"><td class="glyph">${esc(g.glyph)}</td><td class="num">—</td><td>${esc(g.nameTa)}</td><td class="muted">${esc(dnote(g))}${dnote(g) ? '' : `<span class="en">${esc(g.note || g.meaning || '')}</span>`}</td></tr>`).join('')}</tbody>
         </table></div>
         ${measureSigns.length ? `<h3 style="margin-top:14px">அளவைக் குறிகள்</h3>${uta.measureSignsTa ? `<p class="muted">${esc(uta.measureSignsTa)}</p>` : ''}
-          <div class="chips">${measureSigns.map((m) => `<span class="chip"><span class="sym">${esc(m.glyph)}</span> ${esc(m.unitTa)}</span>`).join('')}</div>` : ''}
+          <div class="chips anim chips-in">${measureSigns.map((m, i) => `<span class="chip" style="--d:${i * 60}ms"><span class="sym">${esc(m.glyph)}</span> ${esc(m.unitTa)}</span>`).join('')}</div>` : ''}
       </div>
 
       ${koti()}
@@ -213,6 +225,7 @@ App.view('numbers', {
       clearTimeout(artTimer);
       artTimer = setTimeout(() => { art.innerHTML = n > 0n ? build(n) : ''; runCounter(); }, 350);
     }
+    let firstOut = true, prevOut = [];
     function update() {
       const raw = input.value.trim();
       if (!raw) { out.innerHTML = ''; art.innerHTML = ''; return; }
@@ -226,11 +239,19 @@ App.view('numbers', {
       }
       if (n > BigInt(Number.MAX_SAFE_INTEGER)) { out.innerHTML = '<p class="error">எண் மிகப் பெரியது.</p>'; art.innerHTML = ''; return; }
       const num = Number(n);
+      out.classList.toggle('anim', firstOut);
+      out.classList.toggle('out-in', firstOut);
       out.innerHTML = `
         <div class="out-item"><span class="label">இன்றைய எண்</span><span class="value">${num.toLocaleString('en-IN')}</span></div>
         <div class="out-item"><span class="label">பழைய முறை (௰ ௱ ௲ குறிகளுடன்)</span><span class="value big">${esc(T.toTraditional(n))}</span></div>
         <div class="out-item"><span class="label">தமிழ் இலக்கம் — இன்றைய இடமதிப்பு முறை</span><span class="value big">${T.toTamilDigits(n.toString())}</span></div>
         <div class="out-item"><span class="label">எழுத்தில்</span><span class="value">${esc(T.toWords(num, { oldLakh: oldLakh.checked }))}</span></div>`;
+      if (!firstOut) {
+        out.querySelectorAll('.out-item').forEach((it, i) => { if (prevOut[i] !== undefined && prevOut[i] !== it.querySelector('.value').textContent) it.classList.add('bump'); });
+      }
+      out.querySelectorAll('.out-item').forEach((it, i) => { it.style.setProperty('--d', i * 140 + 'ms'); });
+      prevOut = [...out.querySelectorAll('.out-item .value')].map((v) => v.textContent);
+      firstOut = false;
       draw(n);
     }
     art.addEventListener('click', (e) => { if (e.target.closest('[data-replay]')) runCounter(); });

@@ -83,6 +83,10 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   rows that land on a whole number are green as in the picture, the chosen preset chip stays lit, and
   "▶ ஓதிப் பார்" recites the table: one line at a time lights up in both the table and the picture,
   the way a திண்ணைப் பள்ளி class chanted it.
+- **Numbers motion (more)** — the intro acts out the reading rule: ௨௲௨௱௨௰௫ is written glyph by glyph,
+  each digit–sign pair is boxed and read (2 × 1000, 2 × 100, 2 × 10, 5), and the total 2,225 pops in
+  (↻ replays); the converter's answers rise in and flash when a new number changes them; the measure
+  sign chips pop in.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
