@@ -78,6 +78,7 @@
           <h3>கணக்கு</h3>
           <p>${esc(p.problemTa)}</p>
           ${en(p.problemEn)}
+          ${window.PuzzleScene ? PuzzleScene.render(p.id) : ''}
           <form id="ansForm" autocomplete="off">
             <div class="row">${fields.map((f) => `
               <div class="field"><label for="a-${esc(f.key)}">${esc(f.labelTa)}${f.unitTa ? ` (${esc(f.unitTa)})` : ''}</label>
