@@ -36,6 +36,20 @@ App.view('fractions', {
      * "பின்னங்கள் எப்படிப் பிறக்கின்றன": two ladders of cuts. Each row is drawn to the same scale (a full-width
      * bar is one whole); the coloured piece shrinks out of the piece above it, so the cut (÷2, ÷5) is seen.
      */
+    /** One whole as 320 cells; the first cell is pulled out and opened up into 320 again. */
+    function zoom() {
+      const W = 320, c = 4, bar = (y, cls, d) => `<g class="fz-bar ${cls}" style="--d:${d}ms"><rect x="0" y="${y}" width="${W}" height="22" rx="4"/>${Array.from({ length: 15 }, (_, i) => `<line x1="${(i + 1) * 20}" x2="${(i + 1) * 20}" y1="${y}" y2="${y + 22}"/>`).join('')}</g>`;
+      return `<figure class="fz anim"><svg viewBox="-3 0 ${W + 6} 156" role="img" aria-label="ஒன்று = 320 முந்திரி; ஒரு முந்திரி = 320 கீழ் முந்திரி">
+        <text class="fz-t" x="0" y="13">ஒன்று = 320 முந்திரி</text>
+        ${bar(20, 'a', 0)}
+        <rect class="fz-cell a" x="0" y="17" width="${c}" height="28" rx="1" style="--d:900ms"/>
+        <polygon class="fz-fun" points="0,46 ${c},46 ${W},84 0,84" style="--d:1300ms"/>
+        <text class="fz-t" x="0" y="99" style="--d:1500ms">ஒரு முந்திரி = 320 கீழ் முந்திரி</text>
+        ${bar(106, 'b', 1700)}
+        <rect class="fz-cell b" x="0" y="103" width="${c}" height="28" rx="1" style="--d:2600ms"/>
+        <text class="fz-t s" x="0" y="150" style="--d:2900ms">கீழ் முந்திரி = 1/1,02,400 (ஒன்றில்)</text>
+      </svg><figcaption><button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button> ஒரு கட்டத்தைப் பிரித்துப் பெரிதாக்கினால் மீண்டும் 320 கட்டம்.</figcaption></figure>`;
+    }
     function splitLadders() {
       const byName = (n) => T.UPPER_FRACTIONS.find((f) => f.name === n);
       const ladders = [
@@ -89,6 +103,7 @@ App.view('fractions', {
         <p>ஒன்றை 320 பங்காக்கினால் ஒரு பங்கு <b>முந்திரி</b>. முந்திரியை மீண்டும் 320 பங்காக்கினால் <b>கீழ் முந்திரி</b>.
         முந்திரிக்கு மேற்பட்டவை <b>மேல்வாய்</b> இலக்கம், கீழ்ப்பட்டவை <b>கீழ்வாய்</b> இலக்கம்.</p>
         ${en('One unit divided into 320 parts gives a munthiri (1/320). Fractions above it are "upper" (mēlvāy), those below are "lower" (kīḻvāy).')}
+        ${zoom()}
         ${App.hasSymbolFont ? '' : '<p class="note">உங்கள் கருவியில் தமிழ்ப் பின்னக் குறியீடுகளுக்கான எழுத்துரு (Noto Sans Tamil Supplement) இல்லை; குறியீடுகள் கட்டங்களாகத் தெரியலாம்.</p>'}
       </div>
 
@@ -115,6 +130,7 @@ App.view('fractions', {
         <h2>பின்னம் சேர்த்துப் பார்</h2>
         <p class="muted">பெயர்களைத் தொட்டுக் கூட்டுக; மொத்தம் கீழே தெரியும்.</p>
         <div class="chips" id="builder">${T.UPPER_FRACTIONS.map((f) => `<button class="chip" type="button" data-name="${esc(f.name)}"><span class="sym">${f.symbol}</span> ${esc(f.name)}</button>`).join('')}</div>
+        <div id="bBar" class="fb"></div>
         <div class="out" id="bOut"></div>
         <div class="btn-row"><button class="btn ghost small" type="button" id="bClear">அழி</button></div>
       </div>
@@ -149,12 +165,12 @@ App.view('fractions', {
         செயலியின் பின்ன மாற்றி, நூலின் எடுத்துக்காட்டைப் பின்பற்றி "கீழ் அரை, கீழ் மா …" என்ற முறையையே பயன்படுத்துகிறது.</p>
         ${en('Below the munthiri the book gives three mutually inconsistent systems; the converter above uses the "kīḻ" (lower) ladder, as in the book\'s own example.')}
         ${systems.map((s, i) => `<details ${i === 0 ? 'open' : ''}><summary>${esc(App.taName(s.nameTa))}</summary>
-          <ol class="steps" style="margin-top:8px">${s.units.slice(1).map((x, j) => `<li>${esc(fmtPer(x.perPrevious))} ${esc(App.taName(s.units[j].nameTa))} = 1 ${esc(App.taName(x.nameTa))}</li>`).join('')}</ol>
+          <div class="steps-card anim"><ol class="steps" style="margin-top:8px">${s.units.slice(1).map((x, j) => `<li style="--d:${j * 160}ms">${esc(fmtPer(x.perPrevious))} ${esc(App.taName(s.units[j].nameTa))} = 1 ${esc(App.taName(x.nameTa))}</li>`).join('')}</ol></div>
           ${[].concat(s.verses || s.verse || []).map(App.verseBlock).join('')}
           <p class="note">${esc(App.pages(s.sourcePages))}</p>
         </details>`).join('')}
         ${popular.length ? `<details><summary>இன்று பரவலாகச் சொல்லப்படும் பட்டியல் (நூலில் இல்லை)</summary>
-          <div class="table-wrap"><table><tbody>${popular.map((f) => `<tr><td>${esc(App.taName(f.nameTa))}</td><td class="num">1/${esc(BigInt(Math.round(f.denominator)).toLocaleString('en-IN'))}</td></tr>`).join('')}</tbody></table></div>
+          <div class="table-wrap"><table class="anim rows-in"><tbody>${popular.map((f, i) => `<tr style="--d:${Math.min(i * 60, 1200)}ms"><td>${esc(App.taName(f.nameTa))}</td><td class="num">1/${esc(BigInt(Math.round(f.denominator)).toLocaleString('en-IN'))}</td></tr>`).join('')}</tbody></table></div>
           <p class="note">அணு, நுண்மணல், தேர்த்துகள், வெள்ளம் போன்ற சொற்களை இந்த நூல் நீட்டல் அளவைகளுக்கோ பேரெண்களுக்கோ பயன்படுத்துகிறது; பின்னங்களுக்கு அல்ல.</p>
         </details>` : ''}
       </div>` : ''}
@@ -174,12 +190,22 @@ App.view('fractions', {
         ${picture(res)}
         ${res.exact ? '' : `<p class="note">கீழ் முந்திரியிலும் (1/102400) சிறிய மீதம் ${T.toNumber(res.remainder).toExponential(2)} விடப்பட்டது.</p>`}`;
     }
+    let firstOut = true, prevOut = [];
     function update() {
       if (!input.value.trim()) { out.innerHTML = ''; return; }
       try {
         const r = T.parseFraction(input.value);
         if (r.n < 0n) throw new Error('எதிர்மறை எண் வேண்டாம்');
+        out.classList.toggle('anim', firstOut);
+        out.classList.toggle('out-in', firstOut);
         show(r, out);
+        const items = [...out.querySelectorAll(':scope > .out-item')];
+        items.forEach((it, i) => {
+          it.style.setProperty('--d', i * 140 + 'ms');
+          if (!firstOut && prevOut[i] !== undefined && prevOut[i] !== it.querySelector('.value').textContent) it.classList.add('bump');
+        });
+        prevOut = items.map((it) => it.querySelector('.value').textContent);
+        firstOut = false;
       } catch (e) { out.innerHTML = `<p class="error">${esc(e.message)}</p>`; }
     }
     input.addEventListener('input', update);
@@ -189,7 +215,16 @@ App.view('fractions', {
     // builder
     const picked = [];
     const bOut = $('#bOut');
+    /** Stacked bar to the same scale as the ladders: each picked fraction is a coloured piece; marks at every whole. */
+    function fillBar() {
+      const vals = picked.map((name) => T.toNumber(T.UPPER_FRACTIONS.find((f) => f.name === name).value));
+      const sum = vals.reduce((a, b) => a + b, 0), len = Math.max(1, Math.ceil(sum - 1e-9));
+      const marks = Array.from({ length: len - 1 }, (_, i) => `<i class="fb-mark" style="left:${((i + 1) / len * 100).toFixed(3)}%"></i>`).join('');
+      $('#bBar').innerHTML = `<div class="fb-track">${vals.map((v, i) => `<span class="fb-seg${i === vals.length - 1 ? ' new' : ''}" style="width:${(v / len * 100).toFixed(3)}%;background:${TINTS[i % TINTS.length]}" title="${esc(picked[i])}"></span>`).join('')}${marks}</div>
+        <div class="fb-scale"><span>0</span>${Array.from({ length: len }, (_, i) => `<span style="left:${((i + 1) / len * 100).toFixed(3)}%">${i + 1}</span>`).join('')}</div>`;
+    }
     function renderBuilder() {
+      fillBar();
       if (!picked.length) { bOut.innerHTML = '<p class="muted">ஒன்றும் தேர்ந்தெடுக்கவில்லை.</p>'; return; }
       const sum = picked.reduce((acc, name) => T.add(acc, T.UPPER_FRACTIONS.find((f) => f.name === name).value), T.frac(0));
       bOut.innerHTML = `<div class="out-item"><span class="label">தேர்ந்தவை</span><span class="value">${esc(picked.join(' + '))}</span></div>`;
