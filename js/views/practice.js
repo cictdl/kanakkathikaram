@@ -128,39 +128,58 @@ App.view('practice', {
         ${en('Quick quizzes on numerals, fractions and units.')}
       </div>
       <div class="chips filter" id="kinds">${Object.keys(kinds).map((k) => `<button class="chip ${enabled.includes(k) ? 'on' : ''}" type="button" data-k="${k}">${labels[k]}</button>`).join('')}</div>
-      <div class="card">
+      <div class="card pr-card">
         <div class="score" id="score"></div>
         <div id="qBox"></div>
       </div>`;
 
+    let shown = { pct: 0, right: 0, total: 0, streak: 0, best: stats.best };
+    /** Score line: the ring sweeps from the old share to the new one; numbers that changed bump. */
     function renderScore() {
       const pct = stats.total ? stats.right / stats.total : 0, C = 2 * Math.PI * 22;
-      $('#score').innerHTML = `<svg class="pr-ring" viewBox="0 0 56 56" role="img" aria-label="சரி ${Math.round(pct * 100)}%"><circle cx="28" cy="28" r="22" class="bg"/><circle cx="28" cy="28" r="22" class="fg" style="stroke-dasharray:${C.toFixed(1)};stroke-dashoffset:${(C * (1 - pct)).toFixed(1)}"/><text x="28" y="32" text-anchor="middle">${stats.total ? Math.round(pct * 100) + '%' : '–'}</text></svg>
-        <span>சரி: <b>${stats.right}</b> / ${stats.total}</span><span>தொடர்: <b>${stats.streak}</b></span><span>சிறந்த தொடர்: <b>${stats.best}</b></span>
+      const bump = (k) => (shown[k] !== stats[k] ? ' class="pr-bump"' : '');
+      $('#score').innerHTML = `<svg class="pr-ring" viewBox="0 0 56 56" role="img" aria-label="சரி ${Math.round(pct * 100)}%"><circle cx="28" cy="28" r="22" class="bg"/><circle cx="28" cy="28" r="22" class="fg" style="stroke-dasharray:${C.toFixed(1)};stroke-dashoffset:${(C * (1 - shown.pct)).toFixed(1)}"/><text x="28" y="32" text-anchor="middle">${stats.total ? Math.round(pct * 100) + '%' : '–'}</text></svg>
+        <span>சரி: <b${bump('right')}>${stats.right}</b> / ${stats.total}</span><span>தொடர்: <b${bump('streak')}>${stats.streak}</b>${stats.streak >= 3 ? ' <span class="pr-flame" aria-hidden="true">🔥</span>' : ''}</span><span>சிறந்த தொடர்: <b${bump('best')}>${stats.best}</b></span>
         <span class="pr-recent" aria-label="கடைசி விடைகள்">${stats.recent.map((ok, i) => `<i class="${ok ? 'ok' : 'no'}${i === stats.recent.length - 1 ? ' new' : ''}"></i>`).join('')}</span>`;
+      const fg = $('#score .fg');
+      requestAnimationFrame(() => requestAnimationFrame(() => { fg.style.strokeDashoffset = (C * (1 - pct)).toFixed(1); }));
+      shown = { pct, right: stats.right, total: stats.total, streak: stats.streak, best: stats.best };
     }
     function ask() {
       const k = pick(enabled);
       const q = kinds[k]();
       const box = $('#qBox');
+      box.classList.remove('pr-enter'); void box.offsetWidth; box.classList.add('pr-enter');
       box.innerHTML = `<p class="muted" style="margin:0">${labels[k]} · ${q.prompt}</p>
         <p class="q-text">${q.q}</p>
-        <div class="options">${q.opts.map((o) => `<button class="opt ${q.glyph ? 'glyph' : ''}" type="button" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>
+        <div class="options">${q.opts.map((o, i) => `<button style="--d:${120 + i * 70}ms" class="opt ${q.glyph ? 'glyph' : ''}" type="button" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>
         <div id="qArt" class="pr-art" hidden></div>
         <div class="btn-row"><button class="btn" type="button" id="nextQ" hidden>அடுத்தது ›</button></div>`;
       $$('.opt', box).forEach((b) => b.addEventListener('click', () => {
         const ok = b.dataset.v === q.answer;
         stats.total++;
         if (ok) { stats.right++; stats.streak++; if (stats.streak > stats.best) { stats.best = stats.streak; store.set('bestStreak', stats.best); } } else stats.streak = 0;
-        $$('.opt', box).forEach((x) => { x.disabled = true; if (x.dataset.v === q.answer) x.classList.add('right'); });
-        if (!ok) b.classList.add('wrong');
+        box.classList.remove('pr-enter');
+        $$('.opt', box).forEach((x) => { x.disabled = true; if (x.dataset.v === q.answer) x.classList.add('right', 'pr-yes'); });
+        if (!ok) b.classList.add('wrong', 'shake');
         stats.recent = [...stats.recent, ok].slice(-12);
         const pic = q.pic ? q.pic() : '';
         if (pic) { const pa = $('#qArt'); pa.innerHTML = `<p class="pr-why">ஏன் இந்த விடை?</p>${pic}`; pa.hidden = false; }
         renderScore();
+        if (ok && stats.streak % 5 === 0) milestone(stats.streak);
         const nb = $('#nextQ'); nb.hidden = false; nb.focus();
       }));
       $('#nextQ').addEventListener('click', ask);
+    }
+    /** Every 5 right in a row: confetti over the score and a short banner. */
+    function milestone(n) {
+      const sc = $('#score');
+      const t = document.createElement('div');
+      t.className = 'pr-toast';
+      t.textContent = `🔥 ${n} தொடர்ச்சியாகச் சரி!`;
+      sc.parentElement.appendChild(t);
+      App.confetti(t);
+      setTimeout(() => t.remove(), 2200);
     }
     $$('#kinds .chip').forEach((c) => c.addEventListener('click', () => {
       const k = c.dataset.k;

@@ -10,21 +10,6 @@
     const C = 2 * Math.PI * 22, pct = total ? done / total : 0;
     return `<span class="pz-prog anim"><svg class="pr-ring" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="22" class="bg"/><circle cx="28" cy="28" r="22" class="fg pz-fg" style="stroke-dasharray:${C.toFixed(1)};stroke-dashoffset:${(C * (1 - pct)).toFixed(1)};--len:${C.toFixed(1)}"/><text x="28" y="32" text-anchor="middle">${Math.round(pct * 100)}%</text></svg><span><b>${done} / ${total}</b> தீர்த்தவை</span></span>`;
   }
-  /** A burst of confetti over el; removed when done. */
-  function confetti(el) {
-    if (document.documentElement.classList.contains('no-motion')) return;
-    const COLS = ['#007aff', '#34c759', '#ff9500', '#ff2d55', '#5856d6', '#30b0c7', '#ffcc00'];
-    const box = document.createElement('div');
-    box.className = 'confetti';
-    box.setAttribute('aria-hidden', 'true');
-    box.innerHTML = Array.from({ length: 28 }, (_, i) => {
-      const a = (i / 28) * Math.PI * 2 + Math.random() * .4, r = 70 + Math.random() * 90;
-      return `<i style="--x:${(Math.cos(a) * r).toFixed(0)}px;--y:${(Math.sin(a) * r - 40).toFixed(0)}px;--r:${Math.round(Math.random() * 720 - 360)}deg;--d:${Math.round(Math.random() * 120)}ms;background:${COLS[i % COLS.length]}"></i>`;
-    }).join('');
-    el.appendChild(box);
-    setTimeout(() => box.remove(), 1700);
-  }
-
   App.view('puzzles', {
     title: 'புதிர்க் கணக்குகள்',
     render(main, params) {
@@ -138,7 +123,7 @@
         }
         const fb = $('#fb');
         if (anyEmpty) { fb.innerHTML = '<div class="feedback bad">எல்லாக் கட்டங்களிலும் விடையை உள்ளிடுக.</div>'; return; }
-        if (allOk) { markSolved(p.id); fb.innerHTML = '<div class="feedback ok pz-pop">சரியான விடை! 🎉</div>'; confetti(fb.firstElementChild); }
+        if (allOk) { markSolved(p.id); fb.innerHTML = '<div class="feedback ok pz-pop">சரியான விடை! 🎉</div>'; App.confetti(fb.firstElementChild); }
         else fb.innerHTML = '<div class="feedback bad pz-in">இன்னும் சரியில்லை — மீண்டும் முயலுங்கள், அல்லது குறிப்பைப் பாருங்கள்.</div>';
       });
     },
