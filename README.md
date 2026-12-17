@@ -97,6 +97,11 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   levels), grain on a measuring vessel (one நாழி fills past its உரி, உழக்கு and ஆழாக்கு marks), length on
   a ruler (one முழம் = 2 சாண் = 24 விரல்), time on a day dial (60 நாழிகை ticks, 8 சாமம், 2 பொழுது) and
   land as a field (one வேலி = 20 மா plots, one மா opened into 100 குழி).
+- **Live land figures** — each side of a land figure shows its current value, and the rectangle, rhombus,
+  triangle, trapezium, arrow and bow fields glide to the proportions of the numbers typed (`geom()` in
+  methods.js; numbers that cannot form the shape leave it as it was, and very long thin shapes are drawn
+  a little fatter so they stay visible). Other figures keep a fixed outline because the book's inputs do
+  not fix their shape. A label too long for the drawing becomes ①, ② with a key below. Verses unroll.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
