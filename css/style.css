@@ -638,3 +638,28 @@ html:not(.no-motion) .anim:not(.play) :is(.kb-tile, .kb-fact) { opacity: 0; }
 .anim.play .kb-fact { animation: kd-in .5s var(--ease) var(--d, 0ms) both; }
 .anim.play .kb-tile.koti { animation-duration: .8s; }
 @media (max-width: 480px) { .kb-row { grid-template-columns: repeat(2, 1fr); } .kb-box { width: 100%; max-width: 120px; height: auto; } }
+
+/* fractions: how the fractions are born (splitting ladders), gallery and chip motion */
+.fs-wrap { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); margin-top: 10px; }
+.fs-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+.fs-row { display: grid; grid-template-columns: minmax(6.5em, 8.5em) 1fr 2.4em; gap: 8px; align-items: center; }
+.fs-lbl { display: grid; line-height: 1.2; }
+.fs-lbl b { font-size: .88rem; font-weight: 600; }
+.fs-lbl small { font-size: .74rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.fs-track { position: relative; height: 14px; border-radius: 4px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+.fs-piece { position: absolute; left: 0; top: 0; bottom: 0; width: max(2px, var(--w)); border-radius: 4px 0 0 4px; }
+.fs-cut { font-size: .78rem; font-weight: 700; color: var(--accent); text-align: right; font-variant-numeric: tabular-nums; }
+html:not(.no-motion) .anim:not(.play) :is(.fs-row, .fg-item) { opacity: 0; }
+.anim.play .fs-row { animation: kd-fade .3s ease var(--d, 0ms) both; }
+.anim.play .fs-piece { transform-origin: left; animation: kd-shrink .7s var(--ease) calc(var(--d, 0ms) + 120ms) both; }
+@keyframes kd-shrink { from { transform: scaleX(var(--from, 1)); } to { transform: none; } }
+.anim.play .fs-cut { animation: kd-pop .4s var(--ease) calc(var(--d, 0ms) + 500ms) both; }
+html:not(.no-motion) .anim:not(.play) .fs-cut { opacity: 0; }
+.fg-gallery.anim.play .fg-item { animation: kd-pop .45s var(--ease) var(--d, 0ms) both; }
+.fr-chips { margin: 4px 0 2px; }
+.fr-chips .pr-chip b { font-size: .95rem; }
+@media (max-width: 520px) {
+  .fs-row { grid-template-columns: 1fr auto; gap: 3px 8px; }
+  .fs-lbl { display: flex; align-items: baseline; gap: 8px; }
+  .fs-track { grid-column: 1 / -1; grid-row: 2; height: 12px; }
+}

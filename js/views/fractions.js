@@ -32,6 +32,41 @@ App.view('fractions', {
         <path d="M0 ${H / 4}H${W}M0 ${H / 2}H${W}M0 ${3 * H / 4}H${W}" class="fg-quarter"/>
         <rect x="0" y="0" width="${W}" height="${H}" rx="3" class="fg-frame"/></svg>`;
     }
+    /**
+     * "பின்னங்கள் எப்படிப் பிறக்கின்றன": two ladders of cuts. Each row is drawn to the same scale (a full-width
+     * bar is one whole); the coloured piece shrinks out of the piece above it, so the cut (÷2, ÷5) is seen.
+     */
+    function splitLadders() {
+      const byName = (n) => T.UPPER_FRACTIONS.find((f) => f.name === n);
+      const ladders = [
+        ['இரண்டாகப் பிளத்தல்', '#007aff', ['அரை', 'கால்', 'அரைக்கால்', 'வீசம்', 'அரை வீசம்', 'கால் வீசம்']],
+        ['ஐந்தாகப் பிரித்து, பின் பிளத்தல்', '#ff9500', ['நான்கு மா', 'இருமா', 'மா', 'அரைமா', 'காணி', 'அரைக்காணி', 'முந்திரி']],
+      ];
+      return ladders.map(([title, color, names], li) => {
+        let prev = 1;
+        const rows = [`<li class="fs-row" style="--d:0ms"><span class="fs-lbl"><b>முழு</b><small>1</small></span><span class="fs-track"><i class="fs-piece" style="--w:100%;--from:1;background:${color}"></i></span><span class="fs-cut"></span></li>`];
+        names.forEach((n, i) => {
+          const f = byName(n), v = T.toNumber(f.value), cut = Math.round(prev / v);
+          rows.push(`<li class="fs-row" style="--d:${(i + 1) * 380}ms"><span class="fs-lbl"><b><span class="sym">${f.symbol}</span> ${esc(n)}</b><small>${f.value.n}/${f.value.d}</small></span>
+            <span class="fs-track"><i class="fs-piece" style="--w:${(v * 100).toFixed(4)}%;--from:${cut};background:${color}"></i></span><span class="fs-cut">÷${cut}</span></li>`);
+          prev = v;
+        });
+        return `<figure class="pa-fig anim fs-fig"><figcaption><span>${esc(title)}</span><button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button></figcaption><ol class="fs-list">${rows.join('')}</ol></figure>`;
+      }).join('');
+    }
+    /** the answer built up as chips: part + part + … = total (cells of 320 under each) */
+    function chipsOf(res, r) {
+      const parts = res.parts.filter((p) => !p.lower);
+      if (!parts.length && !(Number(res.whole) > 0)) return '';
+      const items = [];
+      if (Number(res.whole) > 0) items.push({ top: `${res.whole} முழு`, sub: `${Number(res.whole) * 320} கட்டம்` });
+      parts.forEach((p) => items.push({ top: `${p.symbol} ${p.name}`, sub: `${cellsOf(p.name)} கட்டம்`, sym: true }));
+      if (res.parts.some((p) => p.lower)) items.push({ top: 'கீழ் …', sub: '< 1 கட்டம்' });
+      if (items.length < 2) return '';
+      const st = 300;
+      return `<div class="pr-chips anim fr-chips">${items.map((it, i) => `${i ? `<span class="pr-plus" style="--d:${i * st - 150}ms">+</span>` : ''}<span class="pr-chip" style="--d:${i * st}ms"><b>${esc(it.top)}</b><small>${esc(it.sub)}</small></span>`).join('')}
+        <span class="pr-plus" style="--d:${items.length * st - 150}ms">=</span><span class="pr-chip total" style="--d:${items.length * st}ms"><b>${esc(T.fracToString(r))}</b><small>${esc(T.fractionWords(res, { approx: false }))}</small></span></div>`;
+    }
     /** Grid + legend for a traditional decomposition (upper parts; lower parts zoom into one cell). */
     function picture(res) {
       const up = res.parts.filter((p) => !p.lower), low = res.parts.filter((p) => p.lower);
@@ -68,6 +103,15 @@ App.view('fractions', {
       </div>
 
       <div class="card">
+        <h2>பின்னங்கள் எப்படிப் பிறக்கின்றன</h2>
+        <p>பழைய பின்னங்கள் எல்லாம் ஒரு முழுமையை <b>இரண்டாகப் பிளப்பதிலிருந்தும்</b>, <b>ஐந்தாகப் பிரிப்பதிலிருந்தும்</b> வருகின்றன.
+        ஒவ்வொரு வரியும் ஒரே அளவுகோலில் — முழு நீளக் கம்பி ஒரு முழு; வண்ணத் துண்டு மேலே உள்ள துண்டிலிருந்து வெட்டப்படுகிறது.</p>
+        ${en('All the old fractions come from halving a whole, or from cutting it into five and then halving. Every row is to the same scale: a full bar is one whole.')}
+        <div class="fs-wrap">${splitLadders()}</div>
+        <p class="pr-cap">முந்திரி (1/320) ஒரு முழுமையில் 320-இல் ஒரு பங்கு — கம்பியில் ஒரு மெல்லிய கோடாகத் தெரிகிறது.</p>
+      </div>
+
+      <div class="card">
         <h2>பின்னம் சேர்த்துப் பார்</h2>
         <p class="muted">பெயர்களைத் தொட்டுக் கூட்டுக; மொத்தம் கீழே தெரியும்.</p>
         <div class="chips" id="builder">${T.UPPER_FRACTIONS.map((f) => `<button class="chip" type="button" data-name="${esc(f.name)}"><span class="sym">${f.symbol}</span> ${esc(f.name)}</button>`).join('')}</div>
@@ -77,9 +121,9 @@ App.view('fractions', {
 
       <div class="card">
         <h2>மேல்வாய்ப் பின்னங்கள்</h2>
-        <div class="table-wrap"><table>
+        <div class="table-wrap"><table class="anim rows-in">
           <thead><tr><th>குறி</th><th>பெயர்</th><th class="num">பின்னம்</th><th class="num">தசமம்</th><th class="num">முந்திரி</th></tr></thead>
-          <tbody>${T.UPPER_FRACTIONS.map((f) => `<tr>
+          <tbody>${T.UPPER_FRACTIONS.map((f, i) => `<tr style="--d:${i * 60}ms">
             <td class="sym">${f.symbol}</td><td>${esc(f.name)}<span class="en"> — ${esc(f.en)}</span></td>
             <td class="num">${f.value.n}/${f.value.d}</td><td class="num">${(T.toNumber(f.value)).toString()}</td>
             <td class="num">${T.toNumber(T.mul(f.value, T.frac(320)))}</td></tr>`).join('')}</tbody>
@@ -91,9 +135,9 @@ App.view('fractions', {
         <p>ஒன்றை 320 சிறு கட்டங்களாகப் பிரித்தால் ஒவ்வொரு கட்டமும் ஒரு <b>முந்திரி</b>. ஒவ்வொரு பின்னமும் எத்தனை கட்டங்களை நிரப்புகிறது என்று பாருங்கள்;
         கட்டங்கள் மேலிருந்து வரிசை வரிசையாக நிரம்புகின்றன; குறுக்கே உள்ள மூன்று தடித்த கோடுகள் கால், அரை, முக்கால் எல்லைகள் (ஒவ்வொரு 4 வரிசையும் = 80 கட்டம் = கால்).</p>
         ${en('One whole = 320 cells; each cell is a munthiri (1/320). Cells fill row by row from the top; the three thicker horizontal lines mark quarter, half and three-quarters (every 4 rows = 80 cells).')}
-        <div class="fg-gallery">${T.UPPER_FRACTIONS.map((f, i) => {
+        <div class="fg-gallery anim">${T.UPPER_FRACTIONS.map((f, i) => {
           const c = cellsOf(f.name);
-          return `<figure class="fg-item">${grid([{ cells: c, color: TINTS[i % TINTS.length] }], { cell: 7, label: f.name })}
+          return `<figure class="fg-item" style="--d:${i * 90}ms">${grid([{ cells: c, color: TINTS[i % TINTS.length] }], { cell: 7, label: f.name })}
             <figcaption><span class="sym">${f.symbol}</span> <b>${esc(f.name)}</b><small>${f.value.n}/${f.value.d} · ${c} கட்டம்</small></figcaption></figure>`;
         }).join('')}</div>
       </div>
@@ -126,6 +170,7 @@ App.view('fractions', {
         <div class="out-item"><span class="label">குறியீடு</span><span class="value big sym">${esc(T.fractionSymbols(res))}</span></div>
         <div class="out-item"><span class="label">மதிப்பு</span><span class="value">${esc(T.fracToString(r))} = ${T.toNumber(r).toFixed(6).replace(/0+$/, '').replace(/\.$/, '')}</span></div>
         <div class="out-item"><span class="label">பின்னப் பகுதி — முந்திரிகளில்</span><span class="value">${T.toNumber(k320).toFixed(3).replace(/\.?0+$/, '')} / 320</span></div>
+        ${chipsOf(res, r)}
         ${picture(res)}
         ${res.exact ? '' : `<p class="note">கீழ் முந்திரியிலும் (1/102400) சிறிய மீதம் ${T.toNumber(res.remainder).toExponential(2)} விடப்பட்டது.</p>`}`;
     }
