@@ -67,6 +67,11 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   splits the amount into whole units as chips (1000 உரி = 5 கலம் + 2 குறுணி + 4 நாழி). Grains per நாழி,
   the weight of a நாழி of each substance, and the four yugas are drawn as growing bars, with the yugas
   then stacked into one சதுர்யுகம்.
+- **History** — the overview tiles pop in with their numbers counting up (any `data-count` inside an
+  `.anim` block does this); a column chart shows the dated evidence per century, stacked by kind
+  (literature, inscriptions, practice, books and printings), growing one century after another; the
+  timeline slides in; evidence cards rise in with their quoted verses unrolling; the manuscripts tab
+  has bars per library (maths manuscripts, with the copies of கணக்கதிகாரம் among them) and animated rows.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's

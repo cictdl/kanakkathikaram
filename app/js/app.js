@@ -139,6 +139,18 @@
    * Elements added later (converters re-render) are picked up by a MutationObserver. A [data-replay]
    * button inside replays it. With "reduce motion" on, nothing animates and everything shows at once.
    */
+  /** Numbers marked data-count="N" inside a playing block run up from 0 to N. */
+  function countUp(el) {
+    el.querySelectorAll('[data-count]').forEach((n) => {
+      const to = Number(n.dataset.count), t0 = performance.now(), dur = Math.min(1400, 500 + to * 15);
+      const step = (t) => {
+        const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+        n.textContent = Math.round(to * e).toLocaleString('en-IN');
+        if (k < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    });
+  }
   function startMotion(root) {
     const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduce || !('IntersectionObserver' in window)) { document.documentElement.classList.add('no-motion'); return; }
@@ -146,7 +158,7 @@
       for (const e of entries) {
         // 15% in view, or (for blocks taller than the screen) a third of the screen covered
         const vh = (e.rootBounds && e.rootBounds.height) || innerHeight;
-        if (e.isIntersecting && (e.intersectionRatio >= 0.15 || e.intersectionRect.height >= vh / 3)) { e.target.classList.add('play'); io.unobserve(e.target); }
+        if (e.isIntersecting && (e.intersectionRatio >= 0.15 || e.intersectionRect.height >= vh / 3)) { e.target.classList.add('play'); countUp(e.target); io.unobserve(e.target); }
       }
     }, { threshold: Array.from({ length: 16 }, (_, i) => i / 100) });
     const scan = (n) => {
@@ -161,7 +173,7 @@
       if (!b) return;
       const el = b.closest('.anim');
       if (!el) return;
-      el.classList.remove('play'); void el.offsetWidth; el.classList.add('play');
+      el.classList.remove('play'); void el.offsetWidth; el.classList.add('play'); countUp(el);
     });
   }
 
