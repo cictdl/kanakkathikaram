@@ -681,3 +681,27 @@ html:not(.no-motion) .nf.anim:not(.play) :is(.nf-cells i, figcaption) { opacity:
 .anim.play.yg-stack span { transform-origin: left; animation: kd-grow-x .5s var(--ease) var(--d, 0ms) both; }
 html:not(.no-motion) .yg-stack.anim:not(.play) span { transform: scaleX(0); }
 .yg-cap { margin: 6px 0 12px; font-size: .9rem; }
+
+/* methods: land figure draws itself, answers rise in, steps reveal, book rule vs today's formula */
+.mfig { position: relative; }
+.mfig-replay { position: absolute; top: 4px; right: 4px; }
+.mfig .ol { stroke-dasharray: 1; stroke-linejoin: round; }
+html:not(.no-motion) .mfig.anim:not(.play) .ol { stroke-dashoffset: 1; }
+html:not(.no-motion) .mfig.anim:not(.play) :is(.dl, .lb) { opacity: 0; }
+.mfig.anim.play .ol { animation: kd-draw 1.2s ease-in-out both; }
+.mfig.anim.play .dl { animation: kd-fade .5s ease 900ms both; }
+.mfig.anim.play .lb { animation: kd-fade .4s ease var(--d, 0ms) both; }
+html:not(.no-motion) .out-in.anim:not(.play) .out-item { opacity: 0; }
+.out-in.anim.play .out-item { animation: kd-in .45s var(--ease) var(--d, 0ms) both; }
+html:not(.no-motion) .out-item.bump .value { animation: kd-bump .5s var(--ease); }
+@keyframes kd-bump { 0% { color: var(--accent); transform: scale(1.04); } 100% { color: inherit; transform: none; } }
+.out-item .value { display: inline-block; transform-origin: left center; }
+.mc-bars { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; }
+.mc-bars li { display: grid; grid-template-columns: minmax(6.5em, 9em) 1fr auto; gap: 8px; align-items: center; font-size: .84rem; }
+.mc-bars b { font-variant-numeric: tabular-nums; font-weight: 600; }
+.mc-bars .mg-track { height: 10px; background: var(--surface); }
+.steps-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+html:not(.no-motion) .steps-card.anim:not(.play) .steps li { opacity: 0; }
+.steps-card.anim.play .steps li { animation: kd-in .45s var(--ease) var(--d, 0ms) both; }
+html:not(.no-motion) .list-in.anim:not(.play) .list-item { opacity: 0; }
+.list-in.anim.play .list-item { animation: kd-in .4s var(--ease) var(--d, 0ms) both; }
