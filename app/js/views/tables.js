@@ -20,6 +20,7 @@ App.view('tables', {
           <div class="field"><label for="tv">பெருக்கும் மதிப்பு</label><input id="tv" value="1/4" autocomplete="off"></div>
           <div class="field"><label for="tn">வரை</label><input id="tn" type="number" min="1" max="100" value="16"></div>
         </div>
+        <div class="btn-row tb-say-row"><button class="btn ghost" type="button" id="say">▶ ஓதிப் பார்</button><span class="muted tb-say-note">திண்ணைப் பள்ளியில் சொல்வது போல, வரி வரியாக.</span></div>
         <div class="table-wrap" id="tOut" style="margin-top:14px"></div>
       </div>
       <div class="card"><h3>படமாக</h3>
@@ -35,7 +36,7 @@ App.view('tables', {
       const f = `${r}/${p.d}`;
       return (w ? w.toLocaleString('en-IN') + ' ' : '') + (VULGAR[f] || f);
     };
-    let drawn = false, artTimer = 0;
+    let drawn = false, artTimer = 0, fresh = true, sayTimer = 0;
     /**
      * The table as bars: row i is i blocks of the multiplier laid end to end, on a ruler of whole numbers,
      * so you can see where the blocks add up to a whole (e.g. 4 quarters, 8 eighths, 20 maa).
@@ -78,17 +79,49 @@ App.view('tables', {
       for (let i = 1; i <= N; i++) {
         const p = T.mul(m, T.frac(i));
         const res = T.toTraditionalFraction(p);
-        rows.push(`<tr><td class="num">${T.toTamilDigits(i)}</td><td class="num">${i}</td><td>×</td><td>${esc(head)}</td><td>=</td>
+        const whole = m.n % m.d !== 0n && p.n % p.d === 0n;
+        rows.push(`<tr class="${whole ? 'tb-whole' : ''}" style="--d:${Math.min((i - 1) * 50, 1500)}ms"><td class="num">${T.toTamilDigits(i)}</td><td class="num">${i}</td><td>×</td><td>${esc(head)}</td><td>=</td>
           <td><b>${esc(T.fractionWords(res))}</b></td><td class="sym">${esc(T.fractionSymbols(res))}</td><td class="num muted">${esc(T.fracToString(p))}</td></tr>`);
       }
-      out.innerHTML = `<table><tbody>${rows.join('')}</tbody></table>`;
+      stopSay();
+      out.innerHTML = `<table class="${fresh ? 'anim rows-in' : ''}"><tbody>${rows.join('')}</tbody></table>`;
+      fresh = false;
       clearTimeout(artTimer);
       artTimer = setTimeout(() => { art.innerHTML = picture(m, N); drawn = true; }, drawn ? 200 : 0);
     }
+    /** Recite: light up one line at a time in the table and the picture together. */
+    function stopSay() {
+      clearInterval(sayTimer); sayTimer = 0;
+      $('#say').textContent = '▶ ஓதிப் பார்';
+      $$('.now, .said', main).forEach((x) => x.classList.remove('now', 'said'));
+    }
+    function say() {
+      if (sayTimer) { stopSay(); return; }
+      const trs = $$('#tOut tbody tr'), gs = $$('#tArt .tb-row');
+      if (!trs.length) return;
+      let i = 0;
+      $('#say').textContent = '■ நிறுத்து';
+      const step = () => {
+        if (i > 0) { trs[i - 1].classList.replace('now', 'said'); if (gs[i - 1]) gs[i - 1].classList.replace('now', 'said'); }
+        if (i >= trs.length) { clearInterval(sayTimer); sayTimer = 0; $('#say').textContent = '▶ மீண்டும் ஓது'; return; }
+        trs[i].classList.add('now'); if (gs[i]) gs[i].classList.add('now');
+        trs[i].scrollIntoView({ block: 'nearest', behavior: document.documentElement.classList.contains('no-motion') ? 'auto' : 'smooth' });
+        i++;
+      };
+      $$('.said', main).forEach((x) => x.classList.remove('said'));
+      step();
+      sayTimer = setInterval(step, 900);
+    }
+    $('#say').addEventListener('click', say);
     tv.addEventListener('input', update);
     tn.addEventListener('input', update);
     // a preset chip is a fresh table: animate it again
-    $$('#pre .chip').forEach((c) => c.addEventListener('click', () => { tv.value = c.dataset.v; drawn = false; update(); }));
+    $$('#pre .chip').forEach((c) => c.addEventListener('click', () => {
+      tv.value = c.dataset.v; drawn = false; fresh = true;
+      $$('#pre .chip').forEach((x) => x.classList.toggle('on', x === c));
+      update();
+    }));
+    { const c = $$('#pre .chip').find((x) => x.dataset.v === tv.value); if (c) c.classList.add('on'); }
     update();
   },
 });

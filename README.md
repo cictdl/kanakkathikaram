@@ -79,6 +79,10 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
 - **About** — the book's four parts are palm leaves that fan in one by one (each opens its part of the
   app); the app's contents are tiles whose numbers count up; and a five-step flow shows how a verse
   travels from the 1998 printed edition, through scans, OCR and checking, into the app.
+- **Tables motion** — the table rows slide in when a table is chosen (quietly updated while typing),
+  rows that land on a whole number are green as in the picture, the chosen preset chip stays lit, and
+  "▶ ஓதிப் பார்" recites the table: one line at a time lights up in both the table and the picture,
+  the way a திண்ணைப் பள்ளி class chanted it.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
