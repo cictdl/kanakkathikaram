@@ -779,3 +779,29 @@ html:not(.no-motion) .cc.anim:not(.play) :is(.cc-bar, .cc-cols b) { opacity: 0; 
 .lb-wrap.anim.play :is(.lb-all, .lb-kk) { transform-origin: left; animation: kd-grow-x .8s var(--ease) var(--d, 0ms) both; }
 html:not(.no-motion) .lb-wrap.anim:not(.play) :is(.lb-all, .lb-kk) { transform: scaleX(0); }
 @media (max-width: 480px) { .lb-bars li { grid-template-columns: 1fr auto; } .lb-track { grid-column: 1 / -1; grid-row: 2; } }
+
+/* home: palm leaf unfurls and is written, daily puzzle rises, tiles pop in */
+.leaf { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 0 6px; overflow: visible; }
+.leaf .lf-ln { font-family: var(--font-sym); font-size: 27px; font-weight: 600; fill: #5a3a14; text-anchor: middle; }
+.leaf .lf-ln + .lf-ln { font-family: var(--font-verse); font-size: 23px; font-weight: 500; }
+.leaf .lf-cord { stroke-dasharray: 1; }
+html:not(.no-motion) .hero.anim:not(.play) :is(.lf-body, .lf-hole, .lf-ln, h1, .lead) { opacity: 0; }
+html:not(.no-motion) .hero.anim:not(.play) .lf-cord { stroke-dashoffset: 1; }
+.hero.anim.play .lf-body { transform-box: fill-box; transform-origin: center; animation: kd-unfurl .9s var(--ease) both; }
+.hero.anim.play .lf-hole { transform-box: fill-box; transform-origin: center; animation: kd-pop .4s var(--ease) calc(700ms + var(--d, 0ms)) both; }
+.hero.anim.play .lf-cord { animation: kd-draw .8s ease-out 950ms both; }
+.hero.anim.play .lf-ln { animation: kd-write 1.4s steps(24, end) calc(1300ms + var(--d, 0ms)) both; }
+.hero.anim.play h1 { animation: kd-in .6s var(--ease) 250ms both; }
+.hero.anim.play .lead { animation: kd-fade .8s ease 500ms both; }
+@keyframes kd-unfurl { from { opacity: 0; transform: scaleX(.15) scaleY(.6); } 60% { opacity: 1; } to { opacity: 1; transform: none; } }
+@keyframes kd-write { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+.dl-prog { display: block; height: 6px; margin-top: 14px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+.dl-prog i { display: block; height: 100%; width: max(4px, var(--w)); background: #34c759; border-radius: 999px; transform-origin: left; }
+html:not(.no-motion) .daily.anim:not(.play) { opacity: 0; }
+.daily.anim.play { animation: kd-in .55s var(--ease) both; }
+.daily.anim.play .dl-prog i { animation: kd-grow-x 1s var(--ease) 400ms both; }
+html:not(.no-motion) .tiles.anim:not(.play) .tile { opacity: 0; }
+.tiles.anim.play .tile { animation: kd-in .45s var(--ease) var(--d, 0ms) both; }
+.tiles.anim.play .ico { animation: kd-spin-pop .6s var(--ease) calc(var(--d, 0ms) + 120ms) backwards; }
+.tile:hover .ico { transform: rotate(-8deg) scale(1.08); transition: transform .25s var(--ease); }
+@keyframes kd-spin-pop { from { opacity: 0; transform: scale(.3) rotate(-90deg); } 70% { opacity: 1; transform: scale(1.12) rotate(8deg); } to { transform: none; } }
