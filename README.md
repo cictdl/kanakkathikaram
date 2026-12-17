@@ -92,6 +92,11 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   the converter's answers rise in and flash when they change; "பின்னம் சேர்த்துப் பார்" has a bar on
   a scale of wholes that grows a coloured piece for each fraction tapped; the lower-fraction steps
   reveal when a system is opened, and the popular-list rows slide in.
+- **Measures, everyday pictures** — each unit system gets a picture of how it is used, computed from the
+  chain data: weights on a balance (pick a link; the smaller units drop into one pan until the beam
+  levels), grain on a measuring vessel (one நாழி fills past its உரி, உழக்கு and ஆழாக்கு marks), length on
+  a ruler (one முழம் = 2 சாண் = 24 விரல்), time on a day dial (60 நாழிகை ticks, 8 சாமம், 2 பொழுது) and
+  land as a field (one வேலி = 20 மா plots, one மா opened into 100 குழி).
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's

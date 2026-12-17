@@ -36,7 +36,7 @@ App.view('measures', {
         </div>
         <div id="mMix"></div>
         <div class="table-wrap" id="mOut" style="margin-top:12px"></div>`;
-      box.innerHTML = html + modernNote(sel) + '</div>' + measureGraphic(units, fac) + nestCard(units) + chainCard(sel) + extras(sel);
+      box.innerHTML = html + modernNote(sel) + '</div>' + measureGraphic(units, fac) + special(sel.systemId, units) + nestCard(units) + chainCard(sel) + extras(sel);
       const mv = $('#mv'), mf = $('#mf'), out = $('#mOut'), mix = $('#mMix');
       let first = true, mixTimer = 0;
       const pick = (k) => {
@@ -45,6 +45,12 @@ App.view('measures', {
       };
       box.querySelector('#nestPick').addEventListener('click', (e) => { const c = e.target.closest('.chip'); if (c) pick(+c.dataset.k); });
       pick(0);
+      const bp = box.querySelector('#balPick');
+      if (bp) {
+        const pickBal = (k) => { bp.querySelectorAll('.chip').forEach((c) => c.classList.toggle('on', +c.dataset.k === k)); $('#bal').innerHTML = balance(units, k); };
+        bp.addEventListener('click', (e) => { const c = e.target.closest('.chip'); if (c) pickBal(+c.dataset.k); });
+        pickBal(+bp.querySelector('.chip').dataset.k);
+      }
       const update = () => {
         let v;
         try { v = T.parseFraction(mv.value); if (v.n < 0n) throw new Error('எதிர்மறை வேண்டாம்'); } catch (e) { out.innerHTML = `<p class="error">${esc(e.message)}</p>`; mix.innerHTML = ''; return; }
@@ -133,6 +139,105 @@ App.view('measures', {
       </div>`;
     }
 
+/* ---------------------------------------------------------------- everyday pictures, one per system */
+    function special(id, units) {
+      const nm = (u) => esc(taName(u.nameTa));
+      const ix = (name) => units.findIndex((u) => taName(u.nameTa) === name);
+      const prod = (a, b) => { let k = 1; for (let i = a + 1; i <= b; i++) k *= Number(units[i].perPrevious); return k; };
+      const card = (h, sub, body) => `<div class="card"><h2>${h}</h2><p class="muted" style="margin-top:0">${sub}</p>${body}</div>`;
+      const replay = '<button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button>';
+      if (id === 'weight_gold' || id === 'weight_commercial') {
+        const links = units.slice(1).map((u, k) => [k, Number(u.perPrevious)]).filter(([, n]) => n >= 2 && n <= 20);
+        if (!links.length) return '';
+        return card('தராசில் பார்', 'ஒரு பக்கம் பெரிய அலகு ஒன்று; மறு பக்கம் சிறிய அலகுகள் ஒவ்வொன்றாக விழ, தராசு சமநிலைக்கு வருகிறது.',
+          `<div class="chips" id="balPick">${links.map(([k, n]) => `<button type="button" class="chip" data-k="${k}">1 ${nm(units[k + 1])} = ${n} ${nm(units[k])}</button>`).join('')}</div><div id="bal"></div>`);
+      }
+      if (id === 'capacity') {
+        const top = ix('நாழி');
+        if (top < 3) return '';
+        // graduations: each smaller measure down to செவிடு, as a fraction of one நாழி
+        const marks = [];
+        for (let i = top - 1; i >= 1 && marks.length < 4; i--) marks.push([units[i], prod(i, top)]);
+        const H = 200, y0 = 20, lv = (f) => y0 + H - H * f;
+        const lines = [];
+        marks.forEach(([u, per], m) => {
+          for (let j = 1; j < per && per <= 8; j++) {
+            if (marks.some(([, p2], m2) => m2 < m && (j / per) * p2 === Math.round((j / per) * p2))) continue;
+            lines.push(`<line class="vs-mk m${m}" x1="60" x2="${60 + 14 + (marks.length - m) * 6}" y1="${lv(j / per)}" y2="${lv(j / per)}" style="--d:${Math.round(300 + 2200 * j / per)}ms"/>`);
+          }
+        });
+        const labels = marks.filter(([, per]) => per <= 8).map(([u, per], m) => `<text class="vs-lb" x="190" y="${lv(1 / per) + 4}" style="--d:${Math.round(300 + 2200 / per)}ms">1 ${nm(u)}</text><line class="vs-ld" x1="${60 + 14 + (marks.length - m) * 6 + 4}" x2="186" y1="${lv(1 / per)}" y2="${lv(1 / per)}" style="--d:${Math.round(300 + 2200 / per)}ms"/>`).join('');
+        const eq = [`1 ${nm(units[top])}`, ...marks.map(([u, per]) => `${per} ${nm(u)}`)].join(' = ');
+        return card('அளவைப் படியில் பார்', 'ஒரு நாழிப் படியை நிரப்பும்போது, சிறிய அளவுகளின் கோடுகளை நீர்மட்டம் ஒவ்வொன்றாகத் தாண்டுகிறது.',
+          `<figure class="vs anim"><svg viewBox="0 0 330 250" role="img" aria-label="${eq}">
+            <defs><clipPath id="vsClip"><path d="M60 20 L60 210 Q60 222 72 222 L168 222 Q180 222 180 210 L180 20 Z"/></clipPath></defs>
+            <g clip-path="url(#vsClip)"><rect class="vs-water" x="60" y="20" width="120" height="202"/></g>
+            <path class="vs-pot" d="M52 16 L60 20 L60 210 Q60 222 72 222 L168 222 Q180 222 180 210 L180 20 L188 16"/>
+            ${lines.join('')}${labels}
+            <text class="vs-lb top" x="190" y="${y0 + 4}" style="--d:2500ms">1 ${nm(units[top])} (நிறைந்தது)</text>
+          </svg><figcaption>${replay} <b>${eq}</b></figcaption></figure>`);
+      }
+      if (id === 'length') {
+        const a = ix('விரல்'), b = ix('சாண்'), c = ix('முழம்');
+        if (a < 0 || b < 0 || c < 0) return '';
+        const nv = prod(a, c), ns = prod(b, c), W = 300, x0 = 12, k = W / nv;
+        const ticks = Array.from({ length: nv + 1 }, (_, i) => `<line class="rl-t${i % (nv / ns) === 0 ? ' big' : ''}" x1="${x0 + i * k}" x2="${x0 + i * k}" y1="40" y2="${i % (nv / ns) === 0 ? 66 : 54}" style="--d:${i * 50}ms"/>`).join('');
+        const braces = Array.from({ length: ns }, (_, i) => { const xa = x0 + i * (W / ns) + 2, xb = x0 + (i + 1) * (W / ns) - 2, xm = (xa + xb) / 2; return `<g class="rl-br" style="--d:${nv * 50 + 200 + i * 350}ms"><path d="M${xa} 74 Q${xa} 82 ${xa + 8} 82 L${xm - 6} 82 Q${xm} 82 ${xm} 90 Q${xm} 82 ${xm + 6} 82 L${xb - 8} 82 Q${xb} 82 ${xb} 74"/><text x="${xm}" y="106">1 ${nm(units[b])} = ${nv / ns} ${nm(units[a])}</text></g>`; }).join('');
+        return card('அளவுகோலில் பார்', `ஒரு ${nm(units[c])} நீளக் கோலில் ${nv} ${nm(units[a])} குறிகள்; ${ns} ${nm(units[b])} சேர்ந்தால் ஒரு ${nm(units[c])}.`,
+          `<figure class="rl anim"><svg viewBox="0 0 324 116" role="img" aria-label="1 ${nm(units[c])} = ${ns} ${nm(units[b])} = ${nv} ${nm(units[a])}">
+            <rect class="rl-bar" x="${x0}" y="22" width="${W}" height="18" rx="3"/><text class="rl-cap" x="${x0 + W / 2}" y="16">1 ${nm(units[c])}</text>${ticks}${braces}
+          </svg><figcaption>${replay} <b>1 ${nm(units[c])} = ${ns} ${nm(units[b])} = ${nv} ${nm(units[a])}</b></figcaption></figure>`);
+      }
+      if (id === 'time') {
+        const a = ix('நாழிகை'), b = ix('சாமம்'), c = ix('பொழுது'), d = ix('நாள்');
+        if ([a, b, c, d].some((x) => x < 0)) return '';
+        const nN = prod(a, d), nS = prod(b, d), nP = prod(c, d);
+        if (nN !== Math.round(nN) || nN > 120) return '';
+        const R = 92, cx = 120, cy = 120, P = (r, t) => [cx + r * Math.sin(t * 2 * Math.PI), cy - r * Math.cos(t * 2 * Math.PI)];
+        const ticks = Array.from({ length: nN }, (_, i) => { const [x1, y1] = P(R, i / nN), [x2, y2] = P(R - (i % 5 === 0 ? 10 : 5), i / nN); return `<line class="dl-t" x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" style="--d:${i * 30}ms"/>`; }).join('');
+        const TS = ['#007aff', '#5ac8fa'];
+        const arc = (r0, r1, t0, t1) => { const [a1, b1] = P(r1, t0), [a2, b2] = P(r1, t1), [a3, b3] = P(r0, t1), [a4, b4] = P(r0, t0); const lg = t1 - t0 > .5 ? 1 : 0; return `M${a1.toFixed(1)} ${b1.toFixed(1)} A${r1} ${r1} 0 ${lg} 1 ${a2.toFixed(1)} ${b2.toFixed(1)} L${a3.toFixed(1)} ${b3.toFixed(1)} A${r0} ${r0} 0 ${lg} 0 ${a4.toFixed(1)} ${b4.toFixed(1)} Z`; };
+        const sams = Array.from({ length: nS }, (_, i) => { const [tx, ty] = P(66, (i + .5) / nS); return `<g class="dl-s" style="--d:${nN * 30 + 150 + i * 160}ms"><path d="${arc(56, 78, i / nS, (i + 1) / nS)}" fill="${TS[i % 2]}"/><text x="${tx.toFixed(1)}" y="${(ty + 4).toFixed(1)}">${i + 1}</text></g>`; }).join('');
+        const pozh = Array.from({ length: nP }, (_, i) => `<path class="dl-p" d="${arc(36, 52, i / nP, (i + 1) / nP)}" fill="${['#ff9500', '#af52de'][i % 2]}" style="--d:${nN * 30 + 150 + nS * 160 + 200 + i * 300}ms"/>`).join('');
+        const t1 = nN * 30 + 150 + nS * 160 + 200 + nP * 300;
+        return card('ஒரு நாள் — சுழல் கடிகாரமாக', `ஒரு ${nm(units[d])} முழுவதும் ஒரு சுற்று: வெளி வட்டத்தில் ${nN} ${nm(units[a])}, நடுவில் ${nS} ${nm(units[b])}, உள்ளே ${nP} ${nm(units[c])}.`,
+          `<figure class="dl anim"><svg viewBox="0 0 240 240" role="img" aria-label="1 நாள் = ${nP} பொழுது = ${nS} சாமம் = ${nN} நாழிகை">
+            <circle class="dl-face" cx="${cx}" cy="${cy}" r="${R + 6}"/>${ticks}${sams}${pozh}
+            <text class="dl-c" x="${cx}" y="${cy + 5}" style="--d:${t1}ms">1 ${nm(units[d])}</text>
+          </svg><figcaption>${replay} <span><b>1 ${nm(units[d])} = ${nP} ${nm(units[c])} = ${nS} ${nm(units[b])} = ${nN} ${nm(units[a])}</b><br><span class="dl-key"><i style="background:#007aff"></i>${nm(units[b])} <i style="background:#ff9500"></i><i style="background:#af52de"></i>${nm(units[c])} <i class="tk"></i>${nm(units[a])}</span></span></figcaption></figure>`);
+      }
+      if (id === 'land') {
+        const a = ix('குழி'), b = ix('மா'), c = ix('வேலி');
+        if (a < 0 || b < 0 || c < 0) return '';
+        const nm2 = prod(b, c), nk = prod(a, b);
+        if (nm2 > 40 || nk > 144) return '';
+        const cols = nm2 % 5 === 0 ? 5 : 4, side = Math.round(Math.sqrt(nk));
+        const plots = Array.from({ length: nm2 }, (_, i) => `<i class="${i === 0 ? 'one' : ''}" style="--d:${i * 70}ms"></i>`).join('');
+        const kuzhi = Array.from({ length: nk }, (_, i) => `<i style="--d:${nm2 * 70 + 500 + i * 12}ms"></i>`).join('');
+        return card('வயலில் பார்', `ஒரு ${nm(units[c])} நிலம் ${nm2} ${nm(units[b])} பாத்திகள்; அவற்றுள் ஒரு ${nm(units[b])} மீண்டும் ${nk} ${nm(units[a])}.`,
+          `<figure class="fl anim"><div class="fl-row">
+            <div><div class="fl-field" style="--c:${cols}">${plots}</div><small>1 ${nm(units[c])} = ${nm2} ${nm(units[b])}</small></div>
+            <span class="fl-arrow" style="--d:${nm2 * 70 + 300}ms">→</span>
+            <div><div class="fl-kz" style="--c:${side * side === nk ? side : 10}">${kuzhi}</div><small>1 ${nm(units[b])} = ${nk} ${nm(units[a])}</small></div>
+          </div><figcaption>${replay} <b>1 ${nm(units[c])} = ${nm2} ${nm(units[b])} = ${nm2 * nk} ${nm(units[a])}</b></figcaption></figure>`);
+      }
+      return '';
+    }
+    /** Balance: one of the bigger unit on the left; the smaller ones drop on the right until the beam levels. */
+    function balance(units, k) {
+      const big = units[k + 1], small = units[k], n = Number(big.perPrevious);
+      const step = Math.min(260, 2400 / n), tEnd = Math.round(n * step + 250);
+      const per = n <= 10 ? 5 : 7, s = n <= 10 ? 16 : 12;
+      const blocks = Array.from({ length: n }, (_, i) => { const r = Math.floor(i / per), c = i % per, w = Math.min(n - r * per, per); return `<rect class="bl-sm" x="${260 - (w * (s + 2)) / 2 + c * (s + 2)}" y="${146 - (r + 1) * (s + 2)}" width="${s}" height="${s}" rx="2" style="--d:${Math.round(i * step)}ms"/>`; }).join('');
+      return `<figure class="bl anim" style="--t:${tEnd}ms"><svg viewBox="0 0 340 214" role="img" aria-label="1 ${esc(taName(big.nameTa))} = ${n} ${esc(taName(small.nameTa))}">
+        <path class="bl-post" d="M170 46 V196 M130 198 H210"/><circle class="bl-pin" cx="170" cy="44" r="5"/>
+        <g class="bl-beam"><path d="M80 46 H260"/></g>
+        <g class="bl-left"><path class="bl-str" d="M80 46 L58 146 M80 46 L102 146"/><path class="bl-pan" d="M46 146 H114 Q110 160 80 160 Q50 160 46 146 Z"/>
+          <rect class="bl-big" x="58" y="104" width="44" height="42" rx="4"/><text class="bl-tx" x="80" y="130">1</text><text class="bl-nm" x="80" y="178">${esc(taName(big.nameTa))}</text></g>
+        <g class="bl-right"><path class="bl-str" d="M260 46 L238 146 M260 46 L282 146"/><path class="bl-pan" d="M226 146 H294 Q290 160 260 160 Q230 160 226 146 Z"/>
+          ${blocks}<text class="bl-nm" x="260" y="178">${n} ${esc(taName(small.nameTa))}</text></g>
+      </svg><figcaption><button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button> <b>1 ${esc(taName(big.nameTa))} = ${n} ${esc(taName(small.nameTa))}</b></figcaption></figure>`;
+    }
     /** Card: pick a link of the chain and watch the bigger unit fill up with the smaller ones. */
     function nestCard(units) {
       return `<div class="card"><h2>ஒன்றுக்குள் எத்தனை?</h2>
