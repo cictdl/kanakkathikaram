@@ -113,6 +113,13 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   question: "படம் → பின்னம்" (shaded cells of 320) and "கட்டைகள் → எண்" (base-ten blocks). After a wrong
   pick, two bars compare it with the right answer. `app/tests/practice-art.test.js` counts every block
   and cell drawn and checks that no question picture contains its answer.
+- **History evidence pictures** (`app/js/history-art.js`) — 110 of the 139 evidence cards show what the source
+  says: the two ways of feeding the elephant, the holed bowl that sinks in one nāḻikai, poles and cord at noon,
+  signs read left to right, tables as rectangles cut into parts, years and values on one scale. Cards whose
+  content is not a quantity or a thing that can be drawn stay as text. The overview opens with six steps in how
+  numbers were written, each linking to its evidence; letter shapes are in today's type and the caption says so.
+  `app/tests/history-art.test.js` checks that every number shown is in that item's own text (or is declared as
+  following from it), that parts add up and bars are to scale, and that scale labels never collide.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
