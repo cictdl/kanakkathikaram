@@ -46,6 +46,11 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   "கோடி — எவ்வளவு பெரியது?" builds a crore from base-ten blocks (cube → rod → flat → block of 1000, then
   the same with the 1000-block as the unit, and one more ×10), with what a crore is in the book's paddy
   measure (≈ 694 நாழி, p. 140) and in counting time (≈ 115 days at one a second).
+- **Fractions** — "பின்னங்கள் எப்படிப் பிறக்கின்றன" shows the two ladders of cuts the old fractions come
+  from — halving (அரை → கால் → அரைக்கால் → வீசம் → அரை வீசம் → கால் வீசம்) and fifths then halving
+  (நான்கு மா → இருமா → மா → அரைமா → காணி → அரைக்காணி → முந்திரி) — each piece shrinking out of the one above,
+  all to one scale. The converter builds its answer as chips (கால் + மா = 3/10) before the grid fills;
+  the table rows and the 18-fraction gallery animate in.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
