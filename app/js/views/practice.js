@@ -5,7 +5,11 @@ App.view('practice', {
     const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
     const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
     const shuffle = (arr) => arr.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
-    const F = T.UPPER_FRACTIONS;
+    const F = T.UPPER_FRACTIONS, PA = window.PracticeArt;
+    // what an option stands for, for the comparison after a wrong pick: { v: number, t: how to write it }
+    const fracMean = (x, t) => ({ v: T.toNumber(x), t });
+    const named = (name) => { const f = F.find((x) => x.name === name); return fracMean(f.value, `${name} = ${f.value.n}/${f.value.d}`); };
+    const whole = (n) => ({ v: n, t: `${n.toLocaleString('en-IN')} = ${T.toTraditional(n)}` });
 
     /** Build 4 unique options around a correct one using a distractor generator. */
     function options(correct, make) {
@@ -75,31 +79,42 @@ App.view('practice', {
     const kinds = {
       readNumeral() {
         const n = rnd(11, 9999);
-        return { q: `<span class="glyph">${T.toTraditional(n)}</span>`, prompt: 'இந்தப் பழைய முறை எண் எது?', answer: String(n), opts: options(String(n), () => String(nearby(n)())), pic: () => numeralPic(n) };
+        return { q: PA.glyphs(T.toTraditional(n)), mean: (o) => whole(Number(o)), prompt: 'இந்தப் பழைய முறை எண் எது?', answer: String(n), opts: options(String(n), () => String(nearby(n)())), pic: () => numeralPic(n) };
       },
       writeNumeral() {
         const n = rnd(11, 9999);
         const c = T.toTraditional(n);
-        return { q: n.toLocaleString('en-IN'), prompt: 'பழைய முறையில் எப்படி எழுதுவது?', answer: c, opts: options(c, () => T.toTraditional(nearby(n)())), glyph: true, pic: () => numeralPic(n) };
+        return { q: n.toLocaleString('en-IN'), qpic: PA.places(n), mean: (o) => whole(Number(T.parseTraditional(o))), prompt: 'பழைய முறையில் எப்படி எழுதுவது?', answer: c, opts: options(c, () => T.toTraditional(nearby(n)())), glyph: true, pic: () => numeralPic(n) };
       },
       words() {
         const n = pick([rnd(11, 99), rnd(100, 999), rnd(1000, 99999)]);
-        return { q: esc(T.toWords(n)), prompt: 'இந்தச் சொல் குறிக்கும் எண் எது?', answer: String(n), opts: options(String(n), () => String(nearby(n)())), pic: () => wordsPic(n) };
+        return { q: PA.words(T.toWords(n)), mean: (o) => ({ v: Number(o), t: `${Number(o).toLocaleString('en-IN')} = ${T.toWords(Number(o))}` }), prompt: 'இந்தச் சொல் குறிக்கும் எண் எது?', answer: String(n), opts: options(String(n), () => String(nearby(n)())), pic: () => wordsPic(n) };
       },
       nameToValue() {
         const f = pick(F);
         const a = `${f.value.n}/${f.value.d}`;
-        return { q: esc(f.name), prompt: 'இந்தப் பின்னத்தின் மதிப்பு என்ன?', answer: a, opts: options(a, () => { const g = pick(F); return `${g.value.n}/${g.value.d}`; }), pic: () => fracPic(f) };
+        return { q: esc(f.name), qpic: PA.ask(f.name), mean: (o) => named(F.find((x) => `${x.value.n}/${x.value.d}` === o).name), prompt: 'இந்தப் பின்னத்தின் மதிப்பு என்ன?', answer: a, opts: options(a, () => { const g = pick(F); return `${g.value.n}/${g.value.d}`; }), pic: () => fracPic(f) };
       },
       valueToName() {
         const f = pick(F);
-        return { q: `${f.value.n}/${f.value.d}`, prompt: 'இதன் தமிழ்ப் பெயர் என்ன?', answer: f.name, opts: options(f.name, () => pick(F).name), pic: () => fracPic(f) };
+        return { q: `${f.value.n}/${f.value.d}`, qpic: PA.part(Number(f.value.n), Number(f.value.d)), mean: named, prompt: 'இதன் தமிழ்ப் பெயர் என்ன?', answer: f.name, opts: options(f.name, () => pick(F).name), pic: () => fracPic(f) };
       },
       addFractions() {
         const a = pick(F), b = pick(F.filter((x) => x !== a));
-        const sumWords = (x) => T.fractionWords(T.toTraditionalFraction(x), { approx: false });
+        const seen = new Map();
+        const sumWords = (x) => { const w = T.fractionWords(T.toTraditionalFraction(x), { approx: false }); seen.set(w, fracMean(x, `${w} = ${T.fracToString(x)}`)); return w; };
         const ans = sumWords(T.add(a.value, b.value));
-        return { q: `${esc(a.name)} + ${esc(b.name)}`, prompt: 'கூட்டினால் வருவது?', answer: ans, opts: options(ans, () => sumWords(T.add(pick(F).value, pick(F).value))), pic: () => addPic(a, b) };
+        return { q: `${esc(a.name)} + ${esc(b.name)}`, qpic: PA.join({ name: a.name, v: T.toNumber(a.value) }, { name: b.name, v: T.toNumber(b.value) }), mean: (o) => seen.get(o), prompt: 'கூட்டினால் வருவது?', answer: ans, opts: options(ans, () => sumWords(T.add(pick(F).value, pick(F).value))), pic: () => addPic(a, b) };
+      },
+      // picture questions: the picture is the question
+      seeFraction() {
+        const f = pick(F), c = cellsOf(f.value);
+        return { q: '', qpic: `<div class="pq pq-grid">${PA.grid(c)}<small>ஒரு வரிசை = 20 கட்டம்; மொத்தம் 320</small></div>`, prompt: 'நிறைந்த பகுதி எந்தப் பின்னம்?', answer: f.name, opts: options(f.name, () => pick(F).name), mean: named,
+          pic: () => `${PA.part(Number(f.value.n), Number(f.value.d))}<p class="pr-cap">${c} கட்டம் ÷ 320 = ${f.value.n}/${f.value.d} = ${esc(f.name)}</p>` };
+      },
+      seeBlocks() {
+        const n = pick([rnd(11, 99), rnd(101, 999), rnd(1001, 2999)]), c = T.toTraditional(n);
+        return { q: '', qpic: PA.blocks(n), prompt: 'இந்தக் கட்டைகளின் எண்ணைப் பழைய முறையில் எழுதினால்?', answer: c, opts: options(c, () => T.toTraditional(nearby(n)())), glyph: true, mean: (o) => whole(Number(T.parseTraditional(o))), pic: () => numeralPic(n) };
       },
     };
     const systems = ((App.data.units && App.data.units.measures) || []).filter((s) => s.units && s.units.length > 2 && s.units.every((u, i) => i === 0 || Number.isFinite(Number(u.perPrevious))));
@@ -110,14 +125,19 @@ App.view('practice', {
         let k = 1;
         for (let x = j + 1; x <= i; x++) k *= Number(s.units[x].perPrevious);
         const name = (x) => esc(App.taName(x.nameTa));
-        const ans = App.per(k);
-        const wrong = () => App.per(Math.max(2, Math.round(k) + pick([-1, 1]) * pick([1, 2, 4, k > 10 ? Math.round(k / 2) : 3])));
-        return { q: `1 ${name(s.units[i])} = ? ${name(s.units[j])}`, prompt: esc(App.taName(s.nameTa)), answer: ans, opts: options(ans, wrong), pic: () => unitPic(s, i, j) };
+        const seen = new Map(), per = (x) => { const s1 = App.per(x); seen.set(s1, { v: x, t: `${s1} ${App.taName(s.units[j].nameTa)}` }); return s1; };
+        const ans = per(k);
+        const wrong = () => per(Math.max(2, Math.round(k) + pick([-1, 1]) * pick([1, 2, 4, k > 10 ? Math.round(k / 2) : 3])));
+        return { q: `1 ${name(s.units[i])} = ? ${name(s.units[j])}`, qpic: PA.nest(App.taName(s.units[i].nameTa), App.taName(s.units[j].nameTa)), mean: (o) => seen.get(o), prompt: esc(App.taName(s.nameTa)), answer: ans, opts: options(ans, wrong), pic: () => unitPic(s, i, j) };
       };
     }
-    const labels = { readNumeral: 'எண் படித்தல்', writeNumeral: 'எண் எழுதுதல்', words: 'எண் சொற்கள்', nameToValue: 'பின்னப் பெயர் → மதிப்பு', valueToName: 'மதிப்பு → பெயர்', addFractions: 'பின்னக் கூட்டல்', units: 'அளவை மாற்றம்' };
+    const labels = { readNumeral: 'எண் படித்தல்', writeNumeral: 'எண் எழுதுதல்', words: 'எண் சொற்கள்', nameToValue: 'பின்னப் பெயர் → மதிப்பு', valueToName: 'மதிப்பு → பெயர்', addFractions: 'பின்னக் கூட்டல்', units: 'அளவை மாற்றம்', seeFraction: 'படம் → பின்னம்', seeBlocks: 'கட்டைகள் → எண்' };
 
     let enabled = store.get('practiceKinds', Object.keys(kinds)).filter((k) => kinds[k]);
+    // quiz types added since the choice was saved start switched on
+    const known = store.get('practiceKnown', ['readNumeral', 'writeNumeral', 'words', 'nameToValue', 'valueToName', 'addFractions', 'units']);
+    enabled = enabled.concat(Object.keys(kinds).filter((k) => !known.includes(k) && !enabled.includes(k)));
+    store.set('practiceKnown', Object.keys(kinds));
     if (!enabled.length) enabled = Object.keys(kinds);
     const stats = { right: 0, total: 0, streak: 0, best: store.get('bestStreak', 0), recent: [] };
 
@@ -151,7 +171,7 @@ App.view('practice', {
       const box = $('#qBox');
       box.classList.remove('pr-enter'); void box.offsetWidth; box.classList.add('pr-enter');
       box.innerHTML = `<p class="muted" style="margin:0">${labels[k]} · ${q.prompt}</p>
-        <p class="q-text">${q.q}</p>
+        ${q.q ? `<p class="q-text">${q.q}</p>` : ''}${q.qpic ? `<div class="pr-qpic">${q.qpic}</div>` : ''}
         <div class="options">${q.opts.map((o, i) => `<button style="--d:${120 + i * 70}ms" class="opt ${q.glyph ? 'glyph' : ''}" type="button" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>
         <div id="qArt" class="pr-art" hidden></div>
         <div class="btn-row"><button class="btn" type="button" id="nextQ" hidden>அடுத்தது ›</button></div>`;
@@ -164,7 +184,12 @@ App.view('practice', {
         if (!ok) b.classList.add('wrong', 'shake');
         stats.recent = [...stats.recent, ok].slice(-12);
         const pic = q.pic ? q.pic() : '';
-        if (pic) { const pa = $('#qArt'); pa.innerHTML = `<p class="pr-why">ஏன் இந்த விடை?</p>${pic}`; pa.hidden = false; }
+        let vs = '';
+        if (!ok && q.mean) {
+          const you = q.mean(b.dataset.v), right = q.mean(q.answer);
+          if (you && right) vs = PA.versus(you, right, Number.isInteger(you.v) && Number.isInteger(right.v) ? Math.abs(you.v - right.v).toLocaleString('en-IN') : '');
+        }
+        if (pic || vs) { const pa = $('#qArt'); pa.innerHTML = `${vs}${pic ? `<p class="pr-why">ஏன் இந்த விடை?</p>${pic}` : ''}`; pa.hidden = false; }
         renderScore();
         if (ok && stats.streak % 5 === 0) milestone(stats.streak);
         const nb = $('#nextQ'); nb.hidden = false; nb.focus();

@@ -107,6 +107,12 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   whole, the dog chasing the boar, sons at market, remainders, jars, a balance and so on. The specs are
   data; `app/tests/puzzle-scene.test.js` runs journeys, shares and remainders against the stored answer,
   checks that every number shown is in the question, and fails if a scene gives an answer away.
+- **Practice question pictures** (`app/js/practice-art.js`) — the question is pictured too, without its answer:
+  numerals are written glyph by glyph, numbers drop into their places, a fraction is cut out of a whole,
+  two fractions slide together, a unit box waits to be filled. Two quiz types use the picture as the
+  question: "படம் → பின்னம்" (shaded cells of 320) and "கட்டைகள் → எண்" (base-ten blocks). After a wrong
+  pick, two bars compare it with the right answer. `app/tests/practice-art.test.js` counts every block
+  and cell drawn and checks that no question picture contains its answer.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
