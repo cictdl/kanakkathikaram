@@ -53,6 +53,63 @@ App.view('numbers', {
         <p class="note">ஒப்பீட்டு அளவுகள் அறிவியலில் பரவலாகச் சொல்லப்படும் தோராய மதிப்பீடுகள். அனந்தம் (10<sup>210</sup>) பேரண்டத்தின் எல்லா அணுக்களையும் விட 10<sup>130</sup> மடங்கு பெரியது.</p>
       </div>`;
     }
+    /**
+     * "கோடி — எவ்வளவு பெரியது?": base-ten blocks built up ×10 at a time — a cube, a rod of 10, a flat of 100,
+     * a block of 1000; then the same three steps again with the 1000-block as the new unit (பத்தாயிரம்,
+     * இலட்சம், பத்து இலட்சம்), and one more rod of ten to reach the கோடி. Every tile is drawn at the same size;
+     * the grid lines show how many of the previous piece it holds. Below: what a crore means in the book's
+     * own measures (paddy grains, p. 140) and in counting time.
+     */
+    function koti() {
+      // isometric box W×H×D (x, y up, z) with grid lines every g units on the three visible faces
+      const box = (W, H, D, g, tint) => {
+        const c = Math.cos(Math.PI / 6), sn = 0.5;
+        const P = (x, y, z) => [(x - z) * c, (x + z) * sn - y];
+        const pts = [[0, H, 0], [W, H, 0], [W, H, D], [0, H, D], [W, 0, 0], [W, 0, D], [0, 0, D]].map((p) => P(...p));
+        const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+        const minX = Math.min(...xs), minY = Math.min(...ys), w = Math.max(...xs) - minX, h = Math.max(...ys) - minY;
+        const TW = 120, TH = 96, k = Math.min(TW / w, TH / h);
+        const Q = (x, y, z) => { const [a, b] = P(x, y, z); return `${((a - minX) * k + (TW - w * k) / 2 + 4).toFixed(1)},${((b - minY) * k + (TH - h * k) / 2 + 4).toFixed(1)}`; };
+        const poly = (cls, ps) => `<polygon class="${cls}" points="${ps.map((p) => Q(...p)).join(' ')}"/>`;
+        let lines = '';
+        const L = (a, b) => { lines += `M${Q(...a)}L${Q(...b)}`; };
+        for (let x = g; x < W - 1e-9; x += g) { L([x, H, 0], [x, H, D]); L([x, 0, D], [x, H, D]); }
+        for (let z = g; z < D - 1e-9; z += g) { L([0, H, z], [W, H, z]); L([W, 0, z], [W, H, z]); }
+        for (let y = g; y < H - 1e-9; y += g) { L([W, y, 0], [W, y, D]); L([0, y, D], [W, y, D]); }
+        return `<svg viewBox="0 0 128 104" class="kb-box kb-${tint}" aria-hidden="true">
+          ${poly('top', [[0, H, 0], [W, H, 0], [W, H, D], [0, H, D]])}${poly('right', [[W, 0, 0], [W, H, 0], [W, H, D], [W, 0, D]])}${poly('front', [[0, 0, D], [W, 0, D], [W, H, D], [0, H, D]])}
+          <path class="grid" d="${lines}"/></svg>`;
+      };
+      const stages = [
+        ['ஒன்று', '1', [1, 1, 1, 1], 'a'],
+        ['பத்து', '10', [10, 1, 1, 1], 'a'],
+        ['நூறு', '100', [10, 1, 10, 1], 'a'],
+        ['ஆயிரம்', '1,000', [10, 10, 10, 1], 'a'],
+        ['பத்தாயிரம்', '10,000', [100, 10, 10, 10], 'b'],
+        ['இலட்சம்', '1,00,000', [100, 10, 100, 10], 'b'],
+        ['பத்து இலட்சம்', '10,00,000', [100, 100, 100, 10], 'b'],
+        ['கோடி', '1,00,00,000', [1000, 100, 100, 100], 'c'],
+      ];
+      const step = 420;
+      const tiles = stages.map(([ta, n, [W, H, D, g], tint], i) => `
+        <figure class="kb-tile${i === stages.length - 1 ? ' koti' : ''}" style="--d:${i * step}ms">${i ? '<span class="kb-x">×10</span>' : ''}${box(W, H, D, g, tint)}<figcaption><b>${ta}</b><small>${n}</small></figcaption></figure>`).join('');
+      // the book: 1 நாழி = 14,400 paddy grains, 1 கலம் = 96 நாழி = 13,82,400 grains (p. 140)
+      const KOTI = 10000000, naazhi = KOTI / 14400, kalam = KOTI / 1382400;
+      const sec = KOTI, days = Math.floor(sec / 86400), hrs = Math.floor((sec % 86400) / 3600);
+      return `<div class="card kb-card">
+        <h2>கோடி — எவ்வளவு பெரியது?</h2>
+        <p>ஒன்றிலிருந்து தொடங்கி ஒவ்வொரு படியிலும் பத்து மடங்கு: ஒரு கட்டி → பத்துக் கட்டிகளின் கம்பி → நூறு கட்டிகளின் தட்டு → ஆயிரம் கட்டிகளின் கனசதுரம்.
+        பிறகு அந்த ஆயிரக் கனசதுரத்தையே ஒரு கட்டியாகக் கொண்டு அதே மூன்று படிகள்; இன்னொரு ×10 — கோடி.</p>
+        ${App.en('From one cube, ten times at every step: rod, flat, block of 1000; then the same three steps with the 1000-block as the unit, and one more ×10 makes a crore (10⁷, ten million).')}
+        <div class="kb-row anim">${tiles}</div>
+        <p class="pr-cap">எல்லாப் படங்களும் ஒரே அளவில் வரையப்பட்டவை; உண்மையில் ஒவ்வொன்றும் முந்தையதைவிடப் பத்து மடங்கு பெரியது. கோடுகள் முந்தைய துண்டுகளைக் காட்டுகின்றன.</p>
+        <div class="kb-facts anim">
+          <div class="kb-fact" style="--d:0ms"><b>${naazhi.toLocaleString('en-IN', { maximumFractionDigits: 0 })} நாழி</b><span>ஒரு கோடி நெல் மணிகள் ≈ ${naazhi.toLocaleString('en-IN', { maximumFractionDigits: 0 })} நாழி ≈ ${kalam.toLocaleString('en-IN', { maximumFractionDigits: 1 })} கலம் நெல் — நூலின் கணக்குப்படி ஒரு நாழியில் 14,400 நெல் (பக். 140).</span></div>
+          <div class="kb-fact" style="--d:220ms"><b>${days} நாள் ${hrs} மணி</b><span>வினாடிக்கு ஒன்றாக, நிறுத்தாமல் இரவு பகலாக எண்ணினால் ஒரு கோடியை எட்ட ஆகும் நேரம் — ஏறத்தாழ நான்கு மாதம்.</span></div>
+          <div class="kb-fact" style="--d:440ms"><b>1,00,00,000</b><span>ஒன்றுக்குப் பின் ஏழு சுழியங்கள் = 10<sup>7</sup> = ten million. பேரெண் ஏணியின் ஒவ்வொரு கட்டமும் இந்த ஒரு கோடி.</span></div>
+        </div>
+      </div>`;
+    }
     const pow = (v) => esc(String(v)).replace(/10\^(\d+)/g, '10<sup>$1</sup>');
 
     main.innerHTML = `
@@ -94,6 +151,7 @@ App.view('numbers', {
           <div class="chips">${measureSigns.map((m) => `<span class="chip"><span class="sym">${esc(m.glyph)}</span> ${esc(m.unitTa)}</span>`).join('')}</div>` : ''}
       </div>
 
+      ${koti()}
       ${ladder(big[0])}
       ${big.length ? `
       <div class="card">
