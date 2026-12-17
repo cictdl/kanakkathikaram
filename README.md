@@ -102,6 +102,11 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   methods.js; numbers that cannot form the shape leave it as it was, and very long thin shapes are drawn
   a little fatter so they stay visible). Other figures keep a fixed outline because the book's inputs do
   not fix their shape. A label too long for the drawing becomes ①, ② with a key below. Verses unroll.
+- **Puzzle question scenes** (`app/js/puzzle-scene.js`) — under each question, "கணக்கு — படமாக" acts out the
+  story and leaves "?" where the answer goes: a traveller passing gates and shrines, shares cut from a
+  whole, the dog chasing the boar, sons at market, remainders, jars, a balance and so on. The specs are
+  data; `app/tests/puzzle-scene.test.js` runs journeys, shares and remainders against the stored answer,
+  checks that every number shown is in the question, and fails if a scene gives an answer away.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
