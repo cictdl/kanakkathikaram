@@ -68,10 +68,10 @@
     // (quote.tamilText); the Tamil is shown first and the published transliteration under it.
     const qt = it.quote || {};
     const basis = qt.tamilBasis === 'converted' ? ' — வெளியிடப்பட்ட ரோமன் ஒலிபெயர்ப்பிலிருந்து தமிழ் எழுத்துக்கு மாற்றியது' : '';
-    const q = qt.text ? `<div class="verse">${esc(qt.tamilText || qt.text)}</div>
+    const q = qt.text ? `<div class="verse vrs anim">${String(qt.tamilText || qt.text).split('\n').map((l, i) => `<span class="vl" style="--d:${i * 130}ms">${esc(l)}</span>`).join('')}</div>
       ${qt.tamilText ? `<p class="translit" lang="ta-Latn">${esc(qt.text)}</p>` : ''}
       <p class="verse-meta">${esc([qt.workTa, qt.ref].filter(Boolean).join(' · '))}${basis}${qt.noteTa ? ` — ${esc(qt.noteTa)}` : ''}</p>` : '';
-    return `<article class="card ev" id="ev-${esc(it.id)}">
+    return `<article class="card ev anim" id="ev-${esc(it.id)}">
       <h3>${esc(it.titleTa)}</h3>
       <p class="badges">
         <span class="badge">${esc(KIND_TA[it.kind] || it.kind || '')}</span>
@@ -149,14 +149,45 @@
         அதற்கு முந்தைய காலத்துக் கணித அறிவை அறிய உதவுபவை <b>இலக்கியங்களில் வரும் குறிப்புகளும்</b>, நிலம், பொன், நெல் ஆகியவற்றை
         நுட்பமான பின்னங்களில் பதிவுசெய்த <b>கல்வெட்டுகளும் செப்பேடுகளும்</b> ஆகும்.</p>
         ${en('Maths texts survive on palm leaves, which rarely last more than a few centuries. For earlier periods the evidence is in literary references and in inscriptions and copper plates that record land, gold and grain in fine fractions.')}
-        ${stats.length ? `<div class="stat-row">${stats.map(([c, l, t]) => `<a class="stat" href="#/history/${t}"><b>${c}</b><span>${esc(l)}</span></a>`).join('')}</div>` : ''}
+        ${stats.length ? `<div class="stat-row anim">${stats.map(([c, l, t], i) => `<a class="stat" style="--d:${i * 120}ms" href="#/history/${t}"><b data-count="${c}">${c}</b><span>${esc(l)}</span></a>`).join('')}</div>` : ''}
         <p class="note">"நூலுக்கு வெளியே" என்று குறிக்கப்பட்டவை 1998 பதிப்பில் இல்லாதவை; அவற்றுக்கு வெளியிடப்பட்ட ஆதாரங்கள் தரப்பட்டுள்ளன. மற்றவை அனைத்தும் அப்பதிப்பின் பக்க எண்ணுடன் உள்ளன.</p>
       </div>
       ${(m.overviewTa || []).length ? `<div class="card"><h2>சுவடிகளின் நிலை</h2>${m.overviewTa.map((p) => `<p>${esc(p)}</p>`).join('')}${(m.overviewEn || []).map((p) => en(p)).join('')}</div>` : ''}
       ${line.length > 1 ? `<div class="card"><h2>காலவரிசை</h2>
-        <ol class="timeline">${byCentury(line).map(([c, entries]) => `<li><span class="when">${esc(century(c))} <small>(${entries.length})</small></span>
+        ${centuryChart(line)}
+        <ol class="timeline anim">${byCentury(line).map(([c, entries], i) => `<li style="--d:${Math.min(i * 110, 2000)}ms"><span class="when">${esc(century(c))} <small>(${entries.length})</small></span>
           <ul class="tl-items">${entries.map((t) => `<li>${t.year ? `<b>${esc(t.year)}</b> — ` : ''}<a href="#/history/${t.tab}${t.id ? '/' + encodeURIComponent(t.id) : ''}">${esc(t.label)}</a> <span class="badge">${esc(t.kind)}</span></li>`).join('')}</ul></li>`).join('')}</ol>
         <p class="note">காலம் குறிக்க முடிந்த சான்றுகள் மட்டும் இங்கு வரும். பழைய இலக்கியங்களின் காலம் ஆய்வாளர்களின் தோராயக் கணிப்பே; அதில் கருத்து வேறுபாடுகள் உண்டு. கல்வெட்டுகள், செப்பேடுகள், அச்சு நூல்கள் ஆகியவற்றின் காலம் உறுதியானது.</p></div>` : ''}`;
+  }
+
+  /** Columns, one per century, stacked by kind of evidence; they grow up one after another. */
+  function centuryChart(line) {
+    const { esc } = App;
+    const KINDS = [['literature', 'இலக்கியம்', '#007aff'], ['inscriptions', 'கல்வெட்டு', '#ff9500'], ['practice', 'நடைமுறை', '#34c759'], ['editions', 'நூல், அச்சு', '#af52de']];
+    const groups = new Map(byCentury(line));
+    const cs = [...groups.keys()];
+    const lo = Math.min(...cs), hi = Math.max(...cs);
+    const max = Math.max(...[...groups.values()].map((g) => g.length));
+    const cols = [];
+    for (let c = lo, k = 0; c <= hi; c++, k++) {
+      if (c === 0) continue;
+      const g = groups.get(c) || [];
+      const segs = KINDS.map(([t, , col]) => [g.filter((x) => x.tab === t).length, col]).filter(([n]) => n);
+      cols.push(`<li title="${esc(century(c))}: ${g.length}"><span class="cc-bar" style="--h:${(g.length / max * 100).toFixed(1)}%;--d:${k * 70}ms">${segs.map(([n, col]) => `<i style="flex:${n};background:${col}"></i>`).join('')}</span>${g.length ? `<b>${g.length}</b>` : ''}<small>${c < 0 ? 'மு' + -c : c}</small></li>`);
+    }
+    return `<figure class="cc anim"><ol class="cc-cols" style="--n:${cols.length}">${cols.join('')}</ol>
+      <figcaption><span class="muted">நூற்றாண்டு வாரியாகச் சான்றுகள் (கி.பி.)</span> ${KINDS.map(([, l, col]) => `<span class="cc-key"><i style="background:${col}"></i>${esc(l)}</span>`).join('')}</figcaption></figure>`;
+  }
+  /** Bars per library: maths manuscripts held, with the copies of கணக்கதிகாரம் among them. */
+  function libraryBars(cols) {
+    const { esc } = App;
+    const rows = cols.filter((c) => c.count > 0).sort((a, b) => b.count - a.count);
+    if (rows.length < 2) return '';
+    const max = rows[0].count;
+    return `<div class="lb-wrap anim"><ol class="lb-bars">${rows.map((c, i) => `<li><span class="lb-name">${esc(c.libraryTa)}</span>
+        <span class="lb-track"><span class="lb-all" style="--w:${(c.count / max * 100).toFixed(1)}%;--d:${i * 90}ms"><span class="lb-kk" style="--w:${((c.kanakkathikaramCount || 0) / c.count * 100).toFixed(1)}%;--d:${i * 90 + 500}ms"></span></span></span>
+        <span class="lb-val">${c.count}${c.kanakkathikaramCount != null ? ` · <b>${c.kanakkathikaramCount}</b>` : ''}</span></li>`).join('')}</ol>
+      <p class="cc-cap"><span class="cc-key"><i style="background:#c7c7cc"></i>கணக்குச் சுவடிகள்</span><span class="cc-key"><i style="background:#ff9500"></i>அவற்றில் கணக்கதிகாரம்</span></p></div>`;
   }
 
   function manuscriptsTab() {
@@ -170,18 +201,19 @@
         ${m.manuscriptTypes.map((t) => `<h3>${esc(t.nameTa)}${pg(t.source)}</h3><p>${esc(t.descriptionTa || '')}</p>
           ${(t.examplesTa || []).length ? `<p class="muted">எடுத்துக்காட்டு: ${esc(t.examplesTa.join(', '))}</p>` : ''}`).join('')}</div>` : ''}
       ${(m.collections || []).length ? `<div class="card"><h2>சுவடிகள் உள்ள நூலகங்கள்</h2>
+        ${libraryBars(m.collections)}
         <div class="table-wrap"><table><thead><tr><th>நூலகம்</th><th>இடம்</th><th class="num">கணக்குச் சுவடிகள்</th><th class="num">கணக்கதிகாரம்</th></tr></thead>
         <tbody>${m.collections.map((c) => `<tr><td>${esc(c.libraryTa)}<span class="en"> — ${esc(c.libraryEn || '')}</span>${c.notesTa ? `<br><small class="muted">${esc(c.notesTa)}</small>` : ''}</td>
           <td>${esc(c.placeTa || '')}</td><td class="num">${c.count == null ? '—' : esc(c.count)}</td><td class="num">${c.kanakkathikaramCount == null ? '—' : esc(c.kanakkathikaramCount)}</td></tr>`).join('')}</tbody></table></div></div>` : ''}
       ${(m.lostWorks || []).length ? `<div class="card"><h2>நூலில் பெயர் மட்டும் குறிப்பிடப்படும் நூல்கள்</h2>
         <p class="muted">இவற்றில் பலவற்றை "மறைந்துபோன நூல்கள்" என்று பதிப்பாசிரியர் குறிப்பிடுகிறார்; சிலவற்றைப் பற்றி, வேறு நூல் அவற்றைச் சுட்டுகிறது என்பதை மட்டுமே நூல் சொல்கிறது.</p>
-        <div class="table-wrap"><table><tbody>${m.lostWorks.map((w) => `<tr><td><b>${esc(w.titleTa)}</b></td><td>${esc(w.mentionedInTa || '')}${w.noteTa ? ' — ' + esc(w.noteTa) : ''}${pg(w.source)}</td></tr>`).join('')}</tbody></table></div></div>` : ''}
+        <div class="table-wrap"><table class="anim rows-in"><tbody>${m.lostWorks.map((w, i) => `<tr style="--d:${Math.min(i * 60, 1200)}ms"><td><b>${esc(w.titleTa)}</b></td><td>${esc(w.mentionedInTa || '')}${w.noteTa ? ' — ' + esc(w.noteTa) : ''}${pg(w.source)}</td></tr>`).join('')}</tbody></table></div></div>` : ''}
       ${(m.relatedWorks || []).length ? `<div class="card"><h2>கிடைக்கும் பிற தமிழ்க் கணக்கு நூல்கள்</h2>
         ${m.relatedWorks.map((w) => `<h3>${esc(w.titleTa)}${w.authorTa ? ` <small class="muted">— ${esc(w.authorTa)}</small>` : ''}${w.dateTa ? ` <span class="badge">${esc(w.dateTa)}</span>` : ''}</h3><p>${esc(w.noteTa || '')}${pg(w.source)}</p>`).join('')}</div>` : ''}
       ${list.length ? `<div class="card"><h2>சுவடிப் பட்டியல் (${list.length})</h2>
         <div class="field"><input type="search" id="msSearch" placeholder="தேடுக … (நூல் பெயர், நூலகம், எண்)" aria-label="சுவடிகளில் தேடுக" autocomplete="off"></div>
-        <div class="table-wrap"><table id="msTable"><thead><tr><th>சுவடி</th><th>நூலகம்</th><th>எண்</th></tr></thead>
-        <tbody>${list.map((x) => `<tr><td>${x.isKanakkathikaram ? '<span class="badge ok">கணக்கதிகாரம்</span> ' : ''}${esc(x.titleTa)}${x.noteTa ? `<br><small class="muted">${esc(x.noteTa)}</small>` : ''}</td>
+        <div class="table-wrap"><table id="msTable" class="anim rows-in"><thead><tr><th>சுவடி</th><th>நூலகம்</th><th>எண்</th></tr></thead>
+        <tbody>${list.map((x, i) => `<tr style="--d:${Math.min(i * 40, 1200)}ms"><td>${x.isKanakkathikaram ? '<span class="badge ok">கணக்கதிகாரம்</span> ' : ''}${esc(x.titleTa)}${x.noteTa ? `<br><small class="muted">${esc(x.noteTa)}</small>` : ''}</td>
           <td>${esc(x.libraryTa || '')}</td><td>${esc(x.number || '')}</td></tr>`).join('')}</tbody></table></div>
         <p class="muted" id="msNone" hidden>பொருந்தும் சுவடி இல்லை.</p></div>` : ''}`;
   }
@@ -201,7 +233,7 @@
         ${a.source && a.source.printedPage ? `<p class="note">ஆதாரம்: கணக்கதிகாரம் (1998 பதிப்பு), பக். ${esc(a.source.printedPage)}</p>` : ''}</div>` : ''}
       ${eds.length ? `<div class="card"><h2>அச்சுப் பதிப்புகள்</h2>
         ${hasOutside ? '<p>1998 பதிப்பு தான் அறிந்த மிகப் பழைய அச்சுப் பதிப்பாக 1862-ஐக் குறிப்பிடுகிறது. ஆனால் அதற்கு முந்தைய அச்சுப் படிகள் நூலகங்களில் உள்ளன; அவை கீழே "நூலுக்கு வெளியே" என்ற குறியுடன் சேர்க்கப்பட்டுள்ளன.</p>' : ''}
-        <ol class="timeline">${eds.map((e) => `<li><span class="when">${e.year ? esc(e.year) : 'ஆண்டு குறிக்கப்படவில்லை'}</span>
+        <ol class="timeline anim">${eds.map((e, i) => `<li style="--d:${Math.min(i * 140, 2000)}ms"><span class="when">${e.year ? esc(e.year) : 'ஆண்டு குறிக்கப்படவில்லை'}</span>
           <span><b>${esc(e.titleTa || 'கணக்கதிகாரம்')}</b>${e.external ? ' <span class="badge ext">நூலுக்கு வெளியே</span>' : ''}${[e.editorTa, e.publisherTa, e.placeTa].filter(Boolean).length ? ' — ' + esc([e.editorTa, e.publisherTa, e.placeTa].filter(Boolean).join(', ')) : ''}
           ${e.noteTa ? `<br><small class="muted">${esc(e.noteTa)}</small>` : ''}${e.source && e.source.printedPage ? `<small class="muted"> · பக். ${esc(e.source.printedPage)}</small>` : ''}${e.external && e.itemId ? ` <small><a href="#/history/editions/${encodeURIComponent(e.itemId)}">ஆதாரம் ›</a></small>` : ''}</span></li>`).join('')}</ol></div>` : ''}
       ${ext.length ? `<h2>பிற கணக்கு நூல்கள் — வெளி ஆதாரங்களிலிருந்து</h2>${ext.map(card).join('')}` : ''}
