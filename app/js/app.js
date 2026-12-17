@@ -143,8 +143,12 @@
     const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduce || !('IntersectionObserver' in window)) { document.documentElement.classList.add('no-motion'); return; }
     const io = new IntersectionObserver((entries) => {
-      for (const e of entries) if (e.isIntersecting) { e.target.classList.add('play'); io.unobserve(e.target); }
-    }, { threshold: 0.15 });
+      for (const e of entries) {
+        // 15% in view, or (for blocks taller than the screen) a third of the screen covered
+        const vh = (e.rootBounds && e.rootBounds.height) || innerHeight;
+        if (e.isIntersecting && (e.intersectionRatio >= 0.15 || e.intersectionRect.height >= vh / 3)) { e.target.classList.add('play'); io.unobserve(e.target); }
+      }
+    }, { threshold: Array.from({ length: 16 }, (_, i) => i / 100) });
     const scan = (n) => {
       if (n.nodeType !== 1) return;
       if (n.classList.contains('anim')) io.observe(n);

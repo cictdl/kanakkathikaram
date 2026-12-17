@@ -51,6 +51,10 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   (நான்கு மா → இருமா → மா → அரைமா → காணி → அரைக்காணி → முந்திரி) — each piece shrinking out of the one above,
   all to one scale. The converter builds its answer as chips (கால் + மா = 3/10) before the grid fills;
   the table rows and the 18-fraction gallery animate in.
+- **Method pages** — the land figure draws its outline, then its guide lines and labels (↻ replays it);
+  answers rise in and flash when a new number changes them; where the book's rule has a modern exact
+  formula, two bars compare them to one scale; the worked steps reveal one by one (↻ replays); the
+  methods list slides in.
 - **Measures** — "ஒன்றுக்குள் எத்தனை?" lets you tap any link of a chain and watch one bigger unit fill up
   with the smaller ones (360 நெல் = 1 செவிடு; 7½ நாழிகை = 1 சாமம், drawn with a half cell). The converter
   splits the amount into whole units as chips (1000 உரி = 5 கலம் + 2 குறுணி + 4 நாழி). Grains per நாழி,

@@ -42,9 +42,9 @@
     if (!spec) return '';
     const [kind, keys] = spec;
     const byKey = Object.fromEntries((m.inputs || []).map((i) => [i.key, App.esc(shortLabel(i.labelTa))]));
-    const s = 'fill="none" stroke="currentColor" stroke-width="2.5"';
-    const dash = 'stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"';
-    const t = (x, y, pos, a = 'middle') => (byKey[keys[pos]] ? `<text x="${x}" y="${y}" text-anchor="${a}" font-size="13" fill="currentColor">${byKey[keys[pos]]}</text>` : '');
+    const s = 'class="ol" pathLength="1" fill="none" stroke="currentColor" stroke-width="2.5"';
+    const dash = 'class="dl" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"';
+    const t = (x, y, pos, a = 'middle') => (byKey[keys[pos]] ? `<text class="lb" style="--d:${1100 + pos * 160}ms" x="${x}" y="${y}" text-anchor="${a}" font-size="13" fill="currentColor">${byKey[keys[pos]]}</text>` : '');
     const wrap = (body, h = 175) => `<svg viewBox="-20 0 360 ${h}" width="340" height="${h}" role="img" aria-label="நில வடிவம்" style="color:var(--accent)">${body}</svg>`;
     switch (kind) {
       case 'square':
@@ -103,8 +103,8 @@
           ${sections.map((s) => `<a class="chip ${s === active ? 'on' : ''}" href="#/methods/${encodeURIComponent(s)}">${esc(sectionNames[s] || s)} (${list.filter((m) => (m.section || 'பொது') === s).length})</a>`).join('')}
         </div>
         <div class="field"><input type="search" id="listSearch" placeholder="தேடுக … (எ.கா. பொன், வட்டம், நெல்)" aria-label="கணக்கு முறைகளில் தேடுக" autocomplete="off"></div>
-        <div class="list">${shown.map((m) => `
-          <a class="list-item" href="#/method/${encodeURIComponent(m.id)}">
+        <div class="list anim list-in">${shown.map((m, i) => `
+          <a class="list-item" style="--d:${Math.min(i * 35, 900)}ms" href="#/method/${encodeURIComponent(m.id)}">
             <span><span class="t">${esc(m.titleTa)}</span><br><span class="s">${esc(m.section || '')}${m.source && m.source.printedPage ? ' · பக். ' + esc(m.source.printedPage) : ''}</span><span class="en">${esc(m.titleEn || '')}</span></span>
             <span aria-hidden="true">›</span>
           </a>`).join('')}</div><p class="muted" id="noMatch" hidden>பொருந்தும் கணக்கு முறை இல்லை.</p>` : '<p class="muted">கணக்கு முறைகள் இன்னும் சேர்க்கப்படவில்லை.</p>'}`;
@@ -146,7 +146,7 @@
 
         <div class="card">
           <h2>கணக்கிடுக</h2>
-          ${figure(m) ? `<div class="svg-wrap">${figure(m)}</div>` : ''}
+          ${figure(m) ? `<div class="svg-wrap mfig anim">${figure(m)}<button type="button" class="pa-replay mfig-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button></div>` : ''}
           <div class="row">${inputs.map((i) => `
             <div class="field"><label for="in-${esc(i.key)}">${esc(i.labelTa)}${i.unitTa ? ` (${esc(i.unitTa)})` : ''}</label>
             <input id="in-${esc(i.key)}" data-key="${esc(i.key)}" inputmode="decimal" autocomplete="off" value="${esc(ex[i.key] ?? i.default ?? '')}"></div>`).join('')}
@@ -155,12 +155,12 @@
         </div>
         <div class="card" id="mArtCard" hidden><h3>படமாக</h3><p class="muted" style="margin-top:0">மேலே எண்களை மாற்றினால் படமும் மாறும்.</p><div id="mArt"></div></div>
 
-        ${(m.stepsTa && m.stepsTa.length) ? `<div class="card"><h3>செய்முறை (எடுத்துக்காட்டு)</h3><ol class="steps">${m.stepsTa.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></div>` : ''}
+        ${(m.stepsTa && m.stepsTa.length) ? `<div class="card anim steps-card"><h3 class="steps-head">செய்முறை (எடுத்துக்காட்டு)<button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button></h3><ol class="steps">${m.stepsTa.map((s, i) => `<li style="--d:${i * 320}ms">${esc(s)}</li>`).join('')}</ol></div>` : ''}
         ${m.modernNoteTa ? `<div class="card"><h3>இன்றைய கணிதப் பார்வை</h3><p>${esc(m.modernNoteTa)}</p></div>` : ''}`;
 
       const out = $('#mOut');
       const artCard = $('#mArtCard'), art = $('#mArt');
-      let drawn = false, artTimer = 0;
+      let drawn = false, artTimer = 0, firstOut = true, prevVals = {};
       /** Picture of the rule for the current numbers: animated the first time, redrawn quietly while typing. */
       function draw(vals, obj) {
         clearTimeout(artTimer);
@@ -190,17 +190,28 @@
           out.innerHTML = '<p class="error">இந்த உள்ளீடுகளுக்கு விடை இல்லை — சுழியம் அல்லாத மதிப்புகளை உள்ளிடுக.</p>';
           return;
         }
-        let html = outputs.map((o) => `<div class="out-item"><span class="label">${esc(o.labelTa)}${o.unitTa ? ` (${esc(o.unitTa)})` : ''}</span><span class="value">${App.withTraditional(obj[o.key])}</span></div>`).join('');
+        let html = outputs.map((o, k) => `<div class="out-item${!firstOut && prevVals[o.key] !== String(obj[o.key]) ? ' bump' : ''}" style="--d:${k * 160}ms"><span class="label">${esc(o.labelTa)}${o.unitTa ? ` (${esc(o.unitTa)})` : ''}</span><span class="value">${App.withTraditional(obj[o.key])}</span></div>`).join('');
         if (modernFn) {
           try {
             const mr = modernFn(...args);
             const tr = obj[outputs[0].key];
             const diff = mr ? ((tr - mr) / mr) * 100 : 0;
-            if (isFinite(mr) && isFinite(diff)) html +=`<div class="out-item"><span class="label">இன்றைய துல்லியச் சூத்திரப்படி</span><span class="value">${App.fmt(mr)} <small>(வேறுபாடு ${App.fmt(diff, 2)}%)</small></span></div>`;
+            if (isFinite(mr) && isFinite(diff)) html += `<div class="out-item" style="--d:${outputs.length * 160}ms"><span class="label">இன்றைய துல்லியச் சூத்திரப்படி</span><span class="value">${App.fmt(mr)} <small>(வேறுபாடு ${App.fmt(diff, 2)}%)</small></span>${compare(tr, mr)}</div>`;
           } catch { /* ignore */ }
         }
+        out.classList.toggle('anim', firstOut);
+        out.classList.toggle('out-in', firstOut);
         out.innerHTML = html;
+        firstOut = false;
+        prevVals = Object.fromEntries(outputs.map((o) => [o.key, String(obj[o.key])]));
         draw(vals, obj);
+      }
+      /** Two bars: the book's rule against today's exact formula, to one scale. */
+      function compare(tr, mr) {
+        if (!(tr > 0 && mr > 0)) return '';
+        const max = Math.max(tr, mr);
+        const row = (lbl, v, tint, d) => `<li><span>${lbl}</span><span class="mg-track"><span class="mg-bar" style="--w:${(v / max * 100).toFixed(2)}%;--tint:${tint};--d:${d}ms"></span></span><b>${App.fmt(v, 3)}</b></li>`;
+        return `<ol class="mc-bars">${row('நூல் விதி', tr, '#ff9500', 300)}${row('இன்றைய சூத்திரம்', mr, '#007aff', 500)}</ol>`;
       }
       $$('input[data-key]', main).forEach((el) => el.addEventListener('input', update));
       update();
