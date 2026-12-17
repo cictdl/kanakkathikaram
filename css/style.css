@@ -837,3 +837,15 @@ html:not(.no-motion) .ab-flow.anim:not(.play) li { opacity: 0; }
   .ab-flow .ab-ic { grid-row: span 2; }
   .ab-flow li + li::before { content: "⌄"; left: 50%; top: -14px; transform: translateX(-50%); line-height: 1; }
 }
+
+/* tables: rows slide in, whole-number rows green, recitation highlight */
+.tb-say-row { margin-top: 12px; align-items: center; }
+.tb-say-note { font-size: .84rem; }
+#tOut tr.tb-whole td { background: color-mix(in srgb, #34c759 12%, transparent); }
+#tOut tr.now td { background: color-mix(in srgb, var(--accent-fill) 18%, var(--surface)); }
+#tOut tr.now td b { color: var(--accent); }
+html:not(.no-motion) #tOut tr.now { animation: kd-say .45s var(--ease); }
+@keyframes kd-say { 0% { transform: scale(1); } 40% { transform: scale(1.025); } 100% { transform: none; } }
+#tOut tr.said td { color: var(--muted); }
+.tb-row.now .tb-i, .tb-row.now .tb-v { font-weight: 800; fill: var(--accent); }
+.tb-row.now .tb-bar rect.a, .tb-row.now .tb-bar rect.b { fill: #ff9500; }
