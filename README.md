@@ -51,6 +51,11 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   (நான்கு மா → இருமா → மா → அரைமா → காணி → அரைக்காணி → முந்திரி) — each piece shrinking out of the one above,
   all to one scale. The converter builds its answer as chips (கால் + மா = 3/10) before the grid fills;
   the table rows and the 18-fraction gallery animate in.
+- **Measures** — "ஒன்றுக்குள் எத்தனை?" lets you tap any link of a chain and watch one bigger unit fill up
+  with the smaller ones (360 நெல் = 1 செவிடு; 7½ நாழிகை = 1 சாமம், drawn with a half cell). The converter
+  splits the amount into whole units as chips (1000 உரி = 5 கலம் + 2 குறுணி + 4 நாழி). Grains per நாழி,
+  the weight of a நாழி of each substance, and the four yugas are drawn as growing bars, with the yugas
+  then stacked into one சதுர்யுகம்.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's

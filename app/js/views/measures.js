@@ -34,24 +34,35 @@ App.view('measures', {
           <div class="field"><label for="mv">அளவு</label><input id="mv" value="1" autocomplete="off"></div>
           <div class="field"><label for="mf">இந்த அலகில்</label><select id="mf">${units.map((x, i) => `<option value="${i}" ${i === units.length - 1 ? 'selected' : ''}>${esc(taName(x.nameTa))}</option>`).join('')}</select></div>
         </div>
+        <div id="mMix"></div>
         <div class="table-wrap" id="mOut" style="margin-top:12px"></div>`;
-      box.innerHTML = html + modernNote(sel) + '</div>' + measureGraphic(units, fac) + chainCard(sel) + extras(sel);
-      const mv = $('#mv'), mf = $('#mf'), out = $('#mOut');
+      box.innerHTML = html + modernNote(sel) + '</div>' + measureGraphic(units, fac) + nestCard(units) + chainCard(sel) + extras(sel);
+      const mv = $('#mv'), mf = $('#mf'), out = $('#mOut'), mix = $('#mMix');
+      let first = true, mixTimer = 0;
+      const pick = (k) => {
+        box.querySelectorAll('#nestPick .chip').forEach((c) => c.classList.toggle('on', +c.dataset.k === k));
+        $('#nest').innerHTML = nestFig(units, k);
+      };
+      box.querySelector('#nestPick').addEventListener('click', (e) => { const c = e.target.closest('.chip'); if (c) pick(+c.dataset.k); });
+      pick(0);
       const update = () => {
         let v;
-        try { v = T.parseFraction(mv.value); if (v.n < 0n) throw new Error('எதிர்மறை வேண்டாம்'); } catch (e) { out.innerHTML = `<p class="error">${esc(e.message)}</p>`; return; }
+        try { v = T.parseFraction(mv.value); if (v.n < 0n) throw new Error('எதிர்மறை வேண்டாம்'); } catch (e) { out.innerHTML = `<p class="error">${esc(e.message)}</p>`; mix.innerHTML = ''; return; }
         const from = +mf.value;
         const base = T.mul(v, fac[from]);
         const hasModern = units.some((x) => modern(x.nameTa));
-        out.innerHTML = `<table><thead><tr><th>அலகு</th><th class="num">எத்தனை</th>${hasModern ? '<th>இன்றைய அளவு (1 அலகு)</th>' : ''}</tr></thead><tbody>${
+        clearTimeout(mixTimer);
+        mixTimer = setTimeout(() => { mix.innerHTML = mixChips(units, fac, base, v, from); }, first ? 0 : 350);
+        out.innerHTML = `<table class="${first ? 'anim rows-in' : ''}"><thead><tr><th>அலகு</th><th class="num">எத்தனை</th>${hasModern ? '<th>இன்றைய அளவு (1 அலகு)</th>' : ''}</tr></thead><tbody>${
           units.map((x, i) => {
             const val = T.div(base, fac[i]);
             const num = T.toNumber(val);
             const trad = !Number.isInteger(num) && num < 1e9 ? ` <small>(${esc(T.fractionWords(T.toTraditionalFraction(val)))})</small>` : '';
             const shown = Number.isInteger(num) ? App.fmt(num) : (num < 1e-4 ? num.toExponential(3) : App.fmt(num, 6));
-            return `<tr ${i === from ? 'style="font-weight:700"' : ''}><td>${esc(taName(x.nameTa))} ${x.unicodeSign ? `<span class="sym">${esc(x.unicodeSign)}</span>` : ''}</td>
+            return `<tr style="--d:${i * 70}ms${i === from ? ';font-weight:700' : ''}"><td>${esc(taName(x.nameTa))} ${x.unicodeSign ? `<span class="sym">${esc(x.unicodeSign)}</span>` : ''}</td>
               <td class="num">${shown}${trad}</td>${hasModern ? `<td class="muted">${esc(modern(x.nameTa) || '')}</td>` : ''}</tr>`;
           }).join('')}</tbody></table>`;
+        first = false;
       };
       mv.addEventListener('input', update);
       mf.addEventListener('change', update);
@@ -64,7 +75,7 @@ App.view('measures', {
       html += `<ul class="steps">${sel.relations.map((r) => `<li>${esc(taName(r.stmt))}</li>`).join('')}</ul>`;
     }
     if (Array.isArray(sel.entries)) {
-      html += `<div class="table-wrap"><table><tbody>${sel.entries.map((e) => `<tr><td><b>${esc(taName(e.nameTa))}</b></td><td>${esc(e.commodity ? e.commodity + ' — ' + taName(e.amount) : taName(e.equals))}</td></tr>`).join('')}</tbody></table></div>`;
+      html += `<div class="table-wrap"><table class="anim rows-in"><tbody>${sel.entries.map((e, i) => `<tr style="--d:${Math.min(i * 60, 1500)}ms"><td><b>${esc(taName(e.nameTa))}</b></td><td>${esc(e.commodity ? e.commodity + ' — ' + taName(e.amount) : taName(e.equals))}</td></tr>`).join('')}</tbody></table></div>`;
     }
     box.innerHTML = html + `<p class="note">${esc(pages(sel.sourcePages))}</p>` + '</div>' +
       (ta.notesTa ? `<div class="card"><h3>குறிப்புகள்</h3>${list(ta.notesTa)}</div>` : [].concat(sel.notes || []).map((n) => en(n)).join(''));
@@ -122,6 +133,56 @@ App.view('measures', {
       </div>`;
     }
 
+    /** Card: pick a link of the chain and watch the bigger unit fill up with the smaller ones. */
+    function nestCard(units) {
+      return `<div class="card"><h2>ஒன்றுக்குள் எத்தனை?</h2>
+        <p class="muted">ஓர் இணைப்பைத் தொட்டால், பெரிய அலகு ஒன்று சிறிய அலகுகளால் நிரம்புவதைப் பார்க்கலாம்.</p>
+        ${App.en('Tap a link to watch one bigger unit fill up with the smaller units it holds.')}
+        <div class="chips" id="nestPick">${units.slice(1).map((u, k) => `<button type="button" class="chip" data-k="${k}">1 ${esc(taName(u.nameTa))} = ${esc(per(u.perPrevious))} ${esc(taName(units[k].nameTa))}</button>`).join('')}</div>
+        <div id="nest"></div></div>`;
+    }
+    function nestFig(units, k) {
+      const TINTS = ['#007aff', '#34c759', '#ff9500', '#5856d6', '#ff2d55', '#30b0c7', '#af52de', '#a2845e'];
+      const big = units[k + 1], small = units[k], n = Number(big.perPrevious);
+      const whole = Math.floor(n), part = n - whole;
+      const size = n <= 12 ? 34 : n <= 40 ? 24 : n <= 120 ? 15 : 9;
+      const step = Math.min(70, 1500 / n);
+      const cells = Array.from({ length: whole }, (_, i) => `<i style="--d:${Math.round(i * step)}ms"></i>`).join('') +
+        (part ? `<i class="part" style="--d:${Math.round(whole * step)}ms;--p:${(part * 100).toFixed(1)}%"></i>` : '');
+      const end = Math.round((whole + 1) * step) + 300;
+      return `<figure class="nf anim" style="--c:${size}px;--tb:${TINTS[(k + 1) % TINTS.length]};--ts:${TINTS[k % TINTS.length]}">
+        <div class="nf-box"><span class="nf-tag">1 ${esc(taName(big.nameTa))}</span><div class="nf-cells" role="img" aria-label="${esc(per(n))} ${esc(taName(small.nameTa))}">${cells}</div></div>
+        <figcaption style="--d:${end}ms"><span class="nf-key"></span> ஒவ்வொரு கட்டமும் 1 ${esc(taName(small.nameTa))} · <b>${esc(per(n))} ${esc(taName(small.nameTa))} = 1 ${esc(taName(big.nameTa))}</b></figcaption>
+      </figure>`;
+    }
+    /** The entered amount split into whole units, largest first (e.g. 2 கலம் + 1 தூணி + 3 குறுணி). */
+    function mixChips(units, fac, base, v, from) {
+      let rem = base;
+      const parts = [];
+      for (let i = units.length - 1; i >= 0; i--) {
+        const q = T.div(rem, fac[i]);
+        const c = i ? q.n / q.d : null;
+        if (i === 0) { if (rem.n !== 0n) parts.push({ i, txt: App.fmt(T.toNumber(q), 4) }); break; }
+        if (c > 0n) { parts.push({ i, txt: Number(c).toLocaleString('en-IN') }); rem = T.sub(rem, T.mul(T.frac(c), fac[i])); }
+      }
+      if (parts.length < 2) return '';
+      const st = 260;
+      return `<p class="muted" style="margin:12px 0 0">முழு அலகுகளாகப் பிரித்தால்:</p>
+        <div class="pr-chips anim fr-chips">${parts.map((p, j) => `${j ? `<span class="pr-plus" style="--d:${j * st - 130}ms">+</span>` : ''}<span class="pr-chip" style="--d:${j * st}ms"><b>${p.txt}</b><small>${esc(taName(units[p.i].nameTa))}</small></span>`).join('')}
+        <span class="pr-plus" style="--d:${parts.length * st - 130}ms">=</span><span class="pr-chip total" style="--d:${parts.length * st}ms"><b>${esc(T.fracToString(v))}</b><small>${esc(taName(units[from].nameTa))}</small></span></div>`;
+    }
+    /** Growing bars for a small table of numbers, to one (linear) scale. */
+    function barList(rows, unit, tint) {
+      const max = Math.max(...rows.map((r) => r[1]));
+      return `<ol class="mg-bars anim">${rows.map(([k, v, shown], i) => `<li><span class="mg-name">${esc(k)}</span>
+        <span class="mg-track"><span class="mg-bar" style="--d:${i * 110}ms;--w:${Math.max(1.5, v / max * 100).toFixed(2)}%;--tint:${Array.isArray(tint) ? tint[i % tint.length] : tint}"></span></span>
+        <span class="mg-val">${shown || App.fmt(v)} ${esc(unit)}</span></li>`).join('')}</ol>`;
+    }
+    function mixedNum(s) { // "11¼ (variant 6)" → 11.25
+      const m = String(s).match(/^(\d+(?:\.\d+)?)\s*([¼½¾])?/);
+      return m ? Number(m[1]) + ({ '¼': 0.25, '½': 0.5, '¾': 0.75 }[m[2]] || 0) : NaN;
+    }
+
     function chainCard(s) {
       const verses = [].concat(s.verses || []);
       return `<div class="card"><h3>அளவைச் சங்கிலி</h3>
@@ -136,15 +197,19 @@ App.view('measures', {
     function extras(s) {
       let x = '';
       if (Array.isArray(s.otherUnits) && s.otherUnits.length) {
-        x += `<div class="card"><h3>பிற அளவுகள்</h3><div class="table-wrap"><table><tbody>${s.otherUnits.map((o) => `<tr><td>${esc(taName(o.nameTa))} ${o.unicodeSign ? `<span class="sym">${esc(o.unicodeSign)}</span>` : ''}</td><td>= ${esc(taName(o.equals))}</td></tr>`).join('')}</tbody></table></div></div>`;
+        x += `<div class="card"><h3>பிற அளவுகள்</h3><div class="table-wrap"><table class="anim rows-in"><tbody>${s.otherUnits.map((o, i) => `<tr style="--d:${i * 70}ms"><td>${esc(taName(o.nameTa))} ${o.unicodeSign ? `<span class="sym">${esc(o.unicodeSign)}</span>` : ''}</td><td>= ${esc(taName(o.equals))}</td></tr>`).join('')}</tbody></table></div></div>`;
       }
       if (s.grainCountsPerNaazhi) {
         const g = Object.entries(s.grainCountsPerNaazhi).filter(([k, v]) => k !== 'pages' && typeof v === 'number');
-        x += `<div class="card"><h3>ஒரு நாழியில் எத்தனை மணிகள்</h3><div class="table-wrap"><table><tbody>${g.map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${App.fmt(v)}</td></tr>`).join('')}</tbody></table></div><p class="note">${esc(pages(s.grainCountsPerNaazhi.pages))}</p></div>`;
+        x += `<div class="card"><h3>ஒரு நாழியில் எத்தனை மணிகள்</h3>
+          <p class="muted">சிறிய விதை என்றால் ஒரு நாழியில் அதிக மணிகள் — கோட்டின் நீளம் மணிகளின் எண்ணிக்கை.</p>
+          ${barList(g.sort((a, b) => b[1] - a[1]), 'மணி', '#a2845e')}<p class="note">${esc(pages(s.grainCountsPerNaazhi.pages))}</p></div>`;
       }
       if (s.weightOfOneNaazhi && s.weightOfOneNaazhi.values) {
-        const w = Object.entries(s.weightOfOneNaazhi.values);
-        x += `<div class="card"><h3>ஒரு நாழிப் பொருளின் எடை (பலம்)</h3><div class="table-wrap"><table><tbody>${w.map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${esc(taName(String(v)))}</td></tr>`).join('')}</tbody></table></div><p class="note">${esc(pages(s.weightOfOneNaazhi.pages))}</p></div>`;
+        const w = Object.entries(s.weightOfOneNaazhi.values).map(([k, v]) => [k, mixedNum(v), esc(taName(String(v)))]).filter((r) => r[1] > 0);
+        x += `<div class="card"><h3>ஒரு நாழிப் பொருளின் எடை (பலம்)</h3>
+          <p class="muted">ஒரே நாழியில் அளந்தாலும் பொருளுக்குப் பொருள் எடை வேறுபடும்.</p>
+          ${barList(w, 'பலம்', '#5856d6')}<p class="note">${esc(pages(s.weightOfOneNaazhi.pages))}</p></div>`;
       }
       if (s.microChain && Array.isArray(s.microChain.units)) {
         const u = s.microChain.units;
@@ -158,7 +223,14 @@ App.view('measures', {
           </details>`).join('')}</div>`;
       }
       if (s.yugas && s.yugas.values) {
-        x += `<div class="card"><h3>யுகங்கள் (ஆண்டுகள்)</h3><div class="table-wrap"><table><tbody>${Object.entries(s.yugas.values).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${App.fmt(v)}</td></tr>`).join('')}
+        const yv = Object.entries(s.yugas.values), ysum = yv.reduce((a, [, v]) => a + v, 0);
+        const YT = ['#007aff', '#34c759', '#ff9500', '#ff2d55'];
+        x += `<div class="card"><h3>யுகங்கள் (ஆண்டுகள்)</h3>
+          <p class="muted">நான்கு யுகங்களும் 4 : 3 : 2 : 1 என்ற விகிதத்தில் உள்ளன; நான்கும் சேர்ந்தது ஒரு சதுர்யுகம்.</p>
+          ${barList(yv, 'ஆண்டு', YT)}
+          ${ysum === s.yugas.chaturyuga ? `<div class="yg-stack anim" role="img" aria-label="சதுர்யுகம் ${App.fmt(ysum)}">${yv.map(([k, v], i) => `<span style="--w:${(v / ysum * 100).toFixed(2)}%;--tint:${YT[i % 4]};--d:${600 + i * 450}ms" title="${esc(k)}"></span>`).join('')}</div>
+          <p class="yg-cap">ஒரு சதுர்யுகம் = <b>${App.fmt(ysum)}</b> ஆண்டுகள்</p>` : ''}
+          <div class="table-wrap"><table><tbody>${Object.entries(s.yugas.values).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${App.fmt(v)}</td></tr>`).join('')}
           ${s.yugas.chaturyuga ? `<tr><td><b>சதுர்யுகம்</b></td><td class="num"><b>${App.fmt(s.yugas.chaturyuga)}</b></td></tr>` : ''}</tbody></table></div><p class="note">${esc(pages(s.yugas.pages))}</p></div>`;
       }
       return x;
