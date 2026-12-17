@@ -805,3 +805,35 @@ html:not(.no-motion) .tiles.anim:not(.play) .tile { opacity: 0; }
 .tiles.anim.play .ico { animation: kd-spin-pop .6s var(--ease) calc(var(--d, 0ms) + 120ms) backwards; }
 .tile:hover .ico { transform: rotate(-8deg) scale(1.08); transition: transform .25s var(--ease); }
 @keyframes kd-spin-pop { from { opacity: 0; transform: scale(.3) rotate(-90deg); } 70% { opacity: 1; transform: scale(1.12) rotate(8deg); } to { transform: none; } }
+
+/* about: the book's four parts as palm leaves fanning out; book-to-app flow */
+.ab-leaves { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+.ab-leaves li { transform: rotate(var(--tilt)); }
+.ab-leaves a { position: relative; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: center; padding: 14px 18px 14px 16px; border-radius: 40px / 22px; text-decoration: none; color: #3b2a12; padding-left: 22px; padding-right: 22px;
+  background: linear-gradient(180deg, #f2dfb0, #e2c07c 60%, #d3ab62); box-shadow: inset 0 0 0 1px #b8904a, 0 2px 6px rgba(120, 80, 20, .18); transition: transform .25s var(--ease), box-shadow .25s var(--ease); }
+.ab-leaves a:hover { transform: translateX(4px) rotate(calc(var(--tilt) * -1)); box-shadow: inset 0 0 0 1px #b8904a, 0 8px 18px rgba(120, 80, 20, .25); }
+.ab-leaves a::before, .ab-leaves a::after { content: ""; position: absolute; top: 50%; width: 7px; height: 7px; margin-top: -3.5px; border-radius: 50%; background: #8a6a35; }
+.ab-leaves a::before { left: 7px; } .ab-leaves a::after { right: 7px; }
+.ab-no { grid-row: span 2; font-family: var(--font-sym); font-size: 1.6rem; font-weight: 700; color: #7a4b22; width: 1.4em; text-align: center; }
+.ab-tx { display: grid; gap: 2px; min-width: 0; }
+.ab-tx b { font-size: 1rem; }
+.ab-tx span { font-size: .86rem; color: #5a4220; }
+.ab-go { grid-column: 2; justify-self: end; font-size: .8rem; font-weight: 600; color: #7a4b22; }
+html:not(.no-motion) .ab-leaves.anim:not(.play) li { opacity: 0; }
+.ab-leaves.anim.play li { animation: kd-leaf .7s var(--ease) var(--d, 0ms) both; }
+@keyframes kd-leaf { from { opacity: 0; transform: translateX(-40px) rotate(-8deg) scaleX(.7); } to { opacity: 1; transform: rotate(var(--tilt)); } }
+.ab-flow { list-style: none; margin: 10px 0 14px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px; counter-reset: ab; }
+.ab-flow li { position: relative; display: grid; justify-items: center; text-align: center; gap: 3px; padding: 12px 8px; border-radius: 14px; background: var(--surface-2); }
+.ab-flow li + li::before { content: "›"; position: absolute; left: -9px; top: 50%; transform: translateY(-50%); font-size: 1.2rem; color: var(--muted); }
+.ab-ic { font-size: 1.6rem; line-height: 1.2; }
+.ab-flow b { font-size: .86rem; line-height: 1.3; }
+.ab-flow small { font-size: .74rem; color: var(--muted); }
+html:not(.no-motion) .ab-flow.anim:not(.play) li { opacity: 0; }
+.ab-flow.anim.play li { animation: kd-in .5s var(--ease) var(--d, 0ms) both; }
+.ab-flow.anim.play .ab-ic { animation: kd-pop .5s var(--ease) calc(var(--d, 0ms) + 150ms) both; }
+@media (max-width: 480px) {
+  .ab-flow { grid-template-columns: 1fr; gap: 14px; }
+  .ab-flow li { grid-template-columns: auto 1fr; justify-items: start; text-align: left; column-gap: 12px; }
+  .ab-flow .ab-ic { grid-row: span 2; }
+  .ab-flow li + li::before { content: "⌄"; left: 50%; top: -14px; transform: translateX(-50%); line-height: 1; }
+}

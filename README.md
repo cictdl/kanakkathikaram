@@ -76,6 +76,9 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   "written" across it (௧ … ௲, and ஒன்று · பத்து · நூறு · ஆயிரம்); the title and lead follow. The
   puzzle-of-the-day card rises in with a bar growing to the share of puzzles solved, and the section
   tiles pop in one by one with their icons spinning in.
+- **About** — the book's four parts are palm leaves that fan in one by one (each opens its part of the
+  app); the app's contents are tiles whose numbers count up; and a five-step flow shows how a verse
+  travels from the 1998 printed edition, through scans, OCR and checking, into the app.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
