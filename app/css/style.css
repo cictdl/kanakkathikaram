@@ -705,3 +705,29 @@ html:not(.no-motion) .steps-card.anim:not(.play) .steps li { opacity: 0; }
 .steps-card.anim.play .steps li { animation: kd-in .45s var(--ease) var(--d, 0ms) both; }
 html:not(.no-motion) .list-in.anim:not(.play) .list-item { opacity: 0; }
 .list-in.anim.play .list-item { animation: kd-in .4s var(--ease) var(--d, 0ms) both; }
+
+/* puzzles: verse unrolls, solved ring, answer chips, steps, hint, shake on a wrong answer, confetti on a right one */
+.vrs { white-space: normal; }
+.vrs .vl { display: block; min-height: 1em; }
+.vrs-gap { margin-top: 10px; }
+html:not(.no-motion) .vrs.anim:not(.play) .vl { opacity: 0; }
+.vrs.anim.play .vl { animation: kd-unroll .5s var(--ease) var(--d, 0ms) both; }
+@keyframes kd-unroll { from { opacity: 0; transform: translateX(-10px); clip-path: inset(0 100% 0 0); } to { opacity: 1; transform: none; clip-path: inset(0 0 0 0); } }
+.pz-prog { display: inline-flex; align-items: center; gap: 10px; margin-top: 6px; font-size: .92rem; }
+.pz-prog b { font-variant-numeric: tabular-nums; }
+.anim.play .pz-fg { animation: kd-ring 1.1s var(--ease) both; }
+@keyframes kd-ring { from { stroke-dashoffset: var(--len); } }
+.pz-ans { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+.pz-chip { padding: 5px 12px; border-radius: 999px; background: color-mix(in srgb, #34c759 16%, var(--surface)); box-shadow: inset 0 0 0 1.5px #34c759; font-size: .92rem; }
+html:not(.no-motion) .pz-ans.anim:not(.play) .pz-chip { opacity: 0; }
+.pz-ans.anim.play .pz-chip { animation: kd-pop .45s var(--ease) var(--d, 0ms) both; }
+.pz-steps { margin-top: 14px; }
+html:not(.no-motion) .pz-in { animation: kd-in .4s var(--ease) both; }
+html:not(.no-motion) .pz-pop { animation: kd-pop .5s var(--ease) both; }
+html:not(.no-motion) .shake { animation: kd-shake .45s ease; }
+@keyframes kd-shake { 0%, 100% { transform: none; } 20% { transform: translateX(-7px); } 40% { transform: translateX(6px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(2px); } }
+.feedback { position: relative; }
+.confetti { position: absolute; left: 50%; top: 50%; width: 0; height: 0; pointer-events: none; }
+.confetti i { position: absolute; width: 8px; height: 12px; border-radius: 2px; animation: kd-burst 1.4s cubic-bezier(.15,.7,.3,1) var(--d, 0ms) both; }
+@keyframes kd-burst { 0% { opacity: 1; transform: translate(0, 0) rotate(0); } 70% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--x), calc(var(--y) + 60px)) rotate(var(--r)); } }
+.pz-prog .bg { stroke: color-mix(in srgb, #34c759 22%, var(--surface)); }

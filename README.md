@@ -51,6 +51,9 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   (நான்கு மா → இருமா → மா → அரைமா → காணி → அரைக்காணி → முந்திரி) — each piece shrinking out of the one above,
   all to one scale. The converter builds its answer as chips (கால் + மா = 3/10) before the grid fills;
   the table rows and the 18-fraction gallery animate in.
+- **Puzzle pages** — verses unroll line by line; the list shows a ring filling to the share solved and
+  slides in; a right answer bursts into confetti, a wrong one shakes the box; the hint slides in; the
+  solution's answer pops in as chips and its steps reveal one by one (↻ replays).
 - **Method pages** — the land figure draws its outline, then its guide lines and labels (↻ replays it);
   answers rise in and flash when a new number changes them; where the book's rule has a modern exact
   formula, two bars compare them to one scale; the worked steps reveal one by one (↻ replays); the
