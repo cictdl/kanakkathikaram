@@ -136,6 +136,14 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   the five steps from printed book to app have small moving pictures instead of emoji.
   `app/tests/about-art.test.js` checks the verse and the lit words against the author record, the sixty
   against the data, and every mark on the page map against the page its item cites.
+- **Tables stage** (`app/js/table-art.js`) — one line of the table as a picture, above the table. For a
+  fraction table a whole is a square cut into as many cells as the denominator (320 for முந்திரி, as 20 × 16),
+  each line adds one more piece, and a square that fills up turns green: 4 × கால் fills one square, 5 × கால்
+  starts the next. For a whole-number table the line is that many rows of cells, ten rows to a block.
+  The recite button drives it (one new piece per line) and keeps the stage in view under the menu bar while
+  the table scrolls; touching any line of the table, the ‹ › buttons, or a "comes to a whole" chip shows that
+  line. `app/tests/table-art.test.js` counts the cells, pieces and full squares drawn against the arithmetic
+  of the line for every preset table.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
