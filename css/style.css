@@ -1551,3 +1551,19 @@ html:not(.no-motion) .hm-signs.anim:not(.play) > span { opacity: 0; } .hm-signs.
 .kd-ico { display: inline-block; width: 1.3em; height: 1.3em; vertical-align: -.28em; flex: none; }
 .ps .ic .kd-ico, .ha .ic .kd-ico { width: 1.35em; height: 1.35em; display: block; vertical-align: 0; }
 .pa-grid .kd-ico { width: .95em; height: .95em; vertical-align: -.14em; } .pa-grid span:has(.kd-ico) { white-space: nowrap; letter-spacing: -1px; }
+/* ---- quantity colours (palette.js): one colour per place value and per material, on every page ---- */
+:root { --q-1: #007aff; --q-10: #ff9500; --q-100: #34c759; --q-1000: #af52de; --q-crore: #c0492b; --q-zero: #d70015; }
+.qdot { display: inline-block; width: .62em; height: .62em; margin-right: .45em; border-radius: 50%; background: var(--qc); vertical-align: .04em; }
+/* the crore cubes: each step in the colour of its place */
+.kb-box .top { fill: color-mix(in srgb, var(--f) 45%, #fff); } .kb-box .right { fill: color-mix(in srgb, var(--f) 78%, #fff); } .kb-box .front { fill: var(--f); }
+/* the numeral builder: each group and each column carries its place colour; an empty place is red, as in the side-by-side picture */
+.pr-chip[style*="--pc"] { box-shadow: inset 0 -3px 0 var(--pc), 0 1px 2px rgba(0,0,0,.07); }
+.nb-col[style*="--pc"] { box-shadow: inset 0 3px 0 var(--pc), 0 1px 2px rgba(0,0,0,.07); }
+.nb-col.zero { background: color-mix(in srgb, var(--q-zero) 9%, var(--surface)); box-shadow: inset 0 0 0 1.5px var(--q-zero); } .nb-col.zero b { color: var(--q-zero); }
+.nb-zkey { background: var(--q-zero); }
+/* the date on the home page: a sign is written in the colour of its place */
+.hm-date .t.s b { color: var(--sc, var(--accent-ink)); }
+/* the ladder: every block is one crore */
+.lad-legend i { background: var(--q-crore); }
+.lad-row:nth-child(n) .lad-bar i { background: color-mix(in srgb, var(--q-crore) calc(55% + 45% * var(--k) / var(--max)), #f2b9a8); }
+.lad-n { color: #96331b; }

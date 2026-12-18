@@ -65,10 +65,10 @@
     const lines = range(9).map((i) => `M${((i + 1) * u).toFixed(1)} 0V${S}M0 ${((i + 1) * u).toFixed(1)}H${S}`).join('');
     const k = 2.4, P = (x, y, z) => `${(27 + (x - y) * 0.866 * k).toFixed(1)},${(26 + (x + y) * 0.5 * k - z * k).toFixed(1)}`;
     const shape = [
-      () => `<svg viewBox="0 0 54 54" width="54" height="54"><polygon fill="#ffd08a" points="${P(0, 0, 10)} ${P(10, 0, 10)} ${P(10, 10, 10)} ${P(0, 10, 10)}"/><polygon fill="#ff9500" points="${P(0, 10, 10)} ${P(10, 10, 10)} ${P(10, 10, 0)} ${P(0, 10, 0)}"/><polygon fill="#e07f00" points="${P(10, 0, 10)} ${P(10, 10, 10)} ${P(10, 10, 0)} ${P(10, 0, 0)}"/></svg>`,
+      () => `<svg viewBox="0 0 54 54" width="54" height="54"><polygon fill="#dcb6f2" points="${P(0, 0, 10)} ${P(10, 0, 10)} ${P(10, 10, 10)} ${P(0, 10, 10)}"/><polygon fill="#af52de" points="${P(0, 10, 10)} ${P(10, 10, 10)} ${P(10, 10, 0)} ${P(0, 10, 0)}"/><polygon fill="#8a35b5" points="${P(10, 0, 10)} ${P(10, 10, 10)} ${P(10, 10, 0)} ${P(10, 0, 0)}"/></svg>`,
       () => `<svg viewBox="0 0 ${S} ${S}" width="${S}" height="${S}"><rect width="${S}" height="${S}" rx="2" fill="#34c759"/><path d="${lines}" stroke="#fff" stroke-width=".6" opacity=".75"/></svg>`,
-      () => `<svg viewBox="0 0 7 ${S}" width="7" height="${S}"><rect width="7" height="${S}" rx="1.500" fill="#007aff"/><path d="${range(9).map((i) => `M0 ${((i + 1) * u).toFixed(1)}H7`).join('')}" stroke="#fff" stroke-width=".7"/></svg>`,
-      () => '<svg viewBox="0 0 8 8" width="8" height="8"><rect width="8" height="8" rx="1.500" fill="#ff2d55"/></svg>',
+      () => `<svg viewBox="0 0 7 ${S}" width="7" height="${S}"><rect width="7" height="${S}" rx="1.500" fill="#ff9500"/><path d="${range(9).map((i) => `M0 ${((i + 1) * u).toFixed(1)}H7`).join('')}" stroke="#fff" stroke-width=".7"/></svg>`,
+      () => '<svg viewBox="0 0 8 8" width="8" height="8"><rect width="8" height="8" rx="1.500" fill="#007aff"/></svg>',
     ];
     let i = 0;
     const group = (cnt, g) => (cnt ? `<span class="g g${g}">${range(cnt).map(() => `<span data-v="${[1000, 100, 10, 1][g]}" style="${d(i++ * 85)}">${shape[g]()}</span>`).join('')}</span>` : '');

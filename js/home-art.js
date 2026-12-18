@@ -19,6 +19,9 @@
 
   // ---- today's date in the old signs ------------------------------------------------------------------
   const UNITS = [[1000, '௲', 'ஆயிரம்'], [100, '௱', 'நூறு'], [10, '௰', 'பத்து']];
+  // each sign is written in the colour of its place (shared palette)
+  const PAL = typeof module !== 'undefined' && module.exports ? require('./palette.js') : (typeof self !== 'undefined' ? self : this).Palette;
+  const SIGN_INK = { '௲': PAL.INK[1000], '௱': PAL.INK[100], '௰': PAL.INK[10] };
   const DAYS = ['ஞாயிறு', 'திங்கள்', 'செவ்வாய்', 'புதன்', 'வியாழன்', 'வெள்ளி', 'சனி'];
   const MONTHS = ['ஜனவரி', 'பிப்ரவரி', 'மார்ச்', 'ஏப்ரல்', 'மே', 'ஜூன்', 'ஜூலை', 'ஆகஸ்ட்', 'செப்டம்பர்', 'அக்டோபர்', 'நவம்பர்', 'டிசம்பர்'];
 
@@ -40,7 +43,7 @@
     let at = 250;
     const row = (label, n) => {
       const s = signs(n);
-      const h = `<li data-v="${n}"><span class="lb a" style="${d(at)}">${label}</span><span class="sg">${s.map(([g, say], i) => `<span class="t wr${say.length > 1 ? ' s' : ''}" style="${d(at + 150 + i * 280)}"><b>${g}</b><small>${say}</small></span>`).join('')}</span><span class="eq p" style="${d(at + 250 + s.length * 280)}">= ${n}</span></li>`;
+      const h = `<li data-v="${n}"><span class="lb a" style="${d(at)}">${label}</span><span class="sg">${s.map(([g, say], i) => `<span class="t wr${say.length > 1 ? ' s' : ''}" style="${d(at + 150 + i * 280)}${SIGN_INK[g] ? `;--sc:${SIGN_INK[g]}` : ''}"><b>${g}</b><small>${say}</small></span>`).join('')}</span><span class="eq p" style="${d(at + 250 + s.length * 280)}">= ${n}</span></li>`;
       at += 450 + s.length * 280;
       return h;
     };

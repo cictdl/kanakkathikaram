@@ -16,7 +16,9 @@
   const d = (ms) => `--d:${Math.round(ms)}ms`;
   const NAMES = { 1: 'ஒன்று', 2: 'இரண்டு', 3: 'மூன்று', 4: 'நான்கு', 5: 'ஐந்து', 6: 'ஆறு', 7: 'ஏழு', 8: 'எட்டு', 9: 'ஒன்பது', 10: 'பத்து', 100: 'நூறு', 1000: 'ஆயிரம்' };
   const VALUES = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 100, 1000];
-  const BLUE = '#007aff', ORANGE = '#ff9500', GREEN = '#34c759', PURPLE = '#af52de';
+  // the colour of each place comes from the shared palette
+  const PAL = typeof module !== 'undefined' && module.exports ? require('./palette.js') : (typeof self !== 'undefined' ? self : this).Palette;
+  const BLUE = PAL.PLACE[1], ORANGE = PAL.PLACE[10], GREEN = PAL.PLACE[100], PURPLE = PAL.PLACE[1000];
   const svg = (n, body) => `<svg class="sg-pic" viewBox="0 0 72 72" data-n="${n}" role="img" aria-label="${n}">${body}</svg>`;
 
   /** n dots filling a 3 × 3 frame from the top left */
