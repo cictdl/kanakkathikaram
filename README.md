@@ -115,7 +115,7 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   question: "படம் → பின்னம்" (shaded cells of 320) and "கட்டைகள் → எண்" (base-ten blocks). After a wrong
   pick, two bars compare it with the right answer. `app/tests/practice-art.test.js` counts every block
   and cell drawn and checks that no question picture contains its answer.
-- **History evidence pictures** (`app/js/history-art.js`) — 114 of the 143 evidence cards show what the source
+- **History evidence pictures** (`app/js/history-art.js`) — 115 of the 144 evidence cards show what the source
   says: the two ways of feeding the elephant, the holed bowl that sinks in one nāḻikai, poles and cord at noon,
   signs read left to right, tables as rectangles cut into parts, years and values on one scale. Cards whose
   content is not a quantity or a thing that can be drawn stay as text. The overview opens with six steps in how
@@ -174,7 +174,7 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
 |---|---|---|
 | `app/data/history_evidence.json` | What the 1998 edition says (79 items) | Every item carries the book page; nothing from outside the book |
 | `app/data/history_manuscripts.json` | Manuscript types, collections, the manuscript list (69), lost works, editions, author | From the book's chapters and appendices; its own conflicting totals are recorded in `notes` |
-| `app/data/history_external.json` | Facts not in the book (64 items) and a `rejected` list of claims that could not be supported | Shown only if `verification` is `verified`/`partly` **and** a source link is given; the build and tests reject anything else. The app labels these "நூலுக்கு வெளியே". Old practice read from the 1868 printing of the work itself carries `edition: "1868"` and is labelled "1868 அச்சுப் பதிப்பு" |
+| `app/data/history_external.json` | Facts not in the book (65 items) and a `rejected` list of claims that could not be supported | Shown only if `verification` is `verified`/`partly` **and** a source link is given; the build and tests reject anything else. The app labels these "நூலுக்கு வெளியே". Old practice read from the 1868 printing of the work itself carries `edition: "1868"` and is labelled "1868 அச்சுப் பதிப்பு" |
 
 Where the book itself slips (e.g. a line of நன்னூல் credited to Tolkappiyar, or 1862 given as the earliest
 printing when printings of 1855–57 survive), the app shows the correct information with a note saying what
@@ -208,7 +208,9 @@ against the page image, outside items by re-opening each source. An item that pa
 `review: {by, severity|verdict}` (shown in the app as "இருமுறை சரிபார்த்தது ✓") and the checker's remarks in
 `reviewNotes` (kept in the data file, not shipped to the app). The scripts that applied those passes are
 `tools/apply-history-review.js` and `tools/apply-external-review.js`; `tools/add-early-editions.js` records
-the pre-1862 printings. What is taken from the 1868 printing was read a second time from its page images by an
+the pre-1862 printings; `tools/add-ifp-manuscript.js` records a palm-leaf manuscript that can be viewed online
+(Adyar Library no. 74385, in the French Institute of Pondicherry's Archive of Mathematical Practices): an outside item
+with `tab: "manuscripts"`, shown under the book's catalogue on the ஓலைச்சுவடிகள் tab. Its images are linked, not copied. What is taken from the 1868 printing was read a second time from its page images by an
 independent reader, and corrected where the two readings differed ([docs/edition-1868.md](docs/edition-1868.md), §7). Inscription passages published in Roman transliteration also carry the Tamil-script
 text (`quote.tamilText`, with `tamilBasis` = `printed-source` or `converted`).
 

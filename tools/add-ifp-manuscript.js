@@ -1,0 +1,35 @@
+// Adds a palm-leaf manuscript of கணக்கதிகாரம் that can be seen online: Adyar Library, Chennai, no. 74385,
+// digitised in the French Institute of Pondicherry's "Archive of Mathematical Practices" (item 21351).
+// The 1998 edition's manuscript catalogue has no Adyar Library entry, so this is an outside item with its
+// source links; it is shown on the ஓலைச்சுவடிகள் tab. Only the record is used: the images are not copied
+// (they are CC BY-NC-SA 4.0 and stay on the archive's site). Safe to re-run.
+const fs = require('fs');
+const path = require('path');
+const f = path.join(__dirname, '..', 'app', 'data', 'history_external.json');
+const ext = JSON.parse(fs.readFileSync(f, 'utf8'));
+const item = {
+  id: 'adyar-74385-kanakkatikaram-palm-leaf',
+  kind: 'manuscript',
+  tab: 'manuscripts',
+  titleTa: 'அடையாறு நூலக ஓலைச்சுவடி (எண் 74385) — இணையத்தில் பார்க்கக்கூடிய கணக்கதிகாரச் சுவடி',
+  titleEn: 'Adyar Library palm-leaf manuscript no. 74385: a Kanakkatikaram manuscript that can be viewed online',
+  periodTa: 'காலம் குறிக்கப்படவில்லை',
+  centuryCE: null,
+  summaryTa: 'சென்னை அடையாறு நூலகம் மற்றும் ஆராய்ச்சி மையத்தில் உள்ள கணக்கதிகார ஓலைச்சுவடி; நூலக எண் 74385. ஆவணப் பதிவின்படி இதில் 34 ஓலைகள் உள்ளன; பக்கத்துக்கு ஏறத்தாழ 8 வரிகள்; சுவடி நல்ல நிலையில் உள்ளது. புதுச்சேரி பிரெஞ்சு ஆய்வு நிறுவனத்தின் ‘கணித நடைமுறைகளின் ஆவணக் காப்பகம்’ (Archive of Mathematical Practices) இதை 44 படங்களாக வெளியிட்டுள்ளது: கட்டுப் பலகையில் நூலகச் சீட்டு, ‘கணக்கதிகாரம்’ என்று எழுதிய தலைப்பு ஓலை, பின்னர் எழுத்து ஓலைகள். சுவடி எழுதப்பட்ட காலமோ எழுதியவர் பெயரோ பதிவில் இல்லை. 1998 பதிப்பின் சுவடிப் பட்டியலில் அடையாறு நூலகச் சுவடி எதுவும் இடம்பெறவில்லை; ஆகவே இது அப்பட்டியலுக்குக் கூடுதலான ஒரு சான்று. இதே காப்பகத்தின் ‘Kanakkatikaram’ தொகுப்பில், சென்னை, தஞ்சாவூர், திருவனந்தபுரம், திருப்பதி நூலகங்களின் கணக்கதிகாரம், ஆஸ்தான கோலாகலம் முதலிய சுவடிகளும் படங்களாகக் கிடைக்கின்றன. படங்கள் காப்பகத்தின் தளத்திலேயே உள்ளன; இச்செயலி அவற்றை நகலெடுக்கவில்லை. சுவடியின் பாடம் இச்செயலியில் இன்னும் படிக்கப்படவில்லை.',
+  summaryEn: 'A palm-leaf manuscript of the Kanakkatikaram in the Adyar Library and Research Centre, Chennai, catalogue number 74385. The archive record gives 34 leaves with about 8 lines to a side, in good condition. The Archive of Mathematical Practices of the French Institute of Pondicherry has published it as 44 images: the cover board with the library label, a title leaf reading "கணக்கதிகாரம்", then the written leaves. The record gives no date or scribe. The manuscript catalogue in the 1998 edition has no Adyar Library entry, so this adds to that list. The same archive\'s "Kanakkatikaram" collection also has images of Kanakkatikaram, Asthana Kolakalam and related manuscripts from libraries in Chennai, Thanjavur, Thiruvananthapuram and Tirupati. The images stay on the archive\'s site and are not copied here. The text of the manuscript has not yet been read for this app.',
+  quote: null,
+  mathTopicTa: 'சுவடிகள்',
+  sources: [
+    { title: 'Kanakkathikaaram, KRS_ADL_CHN_74385 — Archive of Mathematical Practices, French Institute of Pondicherry (images, CC BY-NC-SA 4.0)', url: 'https://echoes.ifpindia.org/item/21351' },
+    { title: 'The same record as data (identifier, repository, description, 44 media)', url: 'https://echoes.ifpindia.org/api/items/21351' },
+    { title: '"Kanakkatikaram" collection of the same archive', url: 'https://echoes.ifpindia.org/api/items?item_set_id=42831' },
+    { title: 'Adyar Library and Research Centre, The Theosophical Society', url: 'https://www.ts-adyar.org/adyar-library-and-research-centre' },
+  ],
+  verification: 'verified',
+  notes: 'Record read on 2026-12-18. The IIIF manifest address supplied (…/iiif/item/21351/manifest.json) returned "page not found"; the same item is served at /item/21351 and /api/items/21351. Fields: identifier KRS_ADL_CHN_74385; type Palm Leaf Manuscript; original title கணக்கதிகாரம்; language Tamil; catalog number 74385; current repository Adyar Library & Research Center, Chennai; description "The manuscript appears to be in good shape. Has a total of 34 leaves with about 8 lines per side."; rights CC BY-NC-SA 4.0; 44 media (KRS_ADL_CHN_74385_0001 … _0044). Image 0001 shows the board with the label "ADYAR LIBRARY No. 74385"; image 0008 a title leaf and a written leaf. The leaves were looked at only to confirm what the item is; the text was not transcribed.',
+  addedBy: 'ifp-archive',
+};
+const i = ext.items.findIndex((x) => x.id === item.id);
+if (i < 0) ext.items.push(item); else ext.items[i] = { ...ext.items[i], ...item };
+fs.writeFileSync(f, JSON.stringify(ext, null, 1) + '\n');
+console.log('Adyar Library manuscript recorded.');
