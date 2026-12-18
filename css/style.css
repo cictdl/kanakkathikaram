@@ -1495,3 +1495,17 @@ html:not(.no-motion) .lc.anim.play .spin { animation: lc-spin 10s linear infinit
 .num-tabs { margin: 12px 0 14px; }
 .lad:not(.all) .lad-row { display: none; }
 .lad:not(.all) .lc-mark { margin: 10px 0; }
+/* ---- number signs drawn as quantities (sign-art.js) ---- */
+.sg-grid { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; }
+.sg-grid li { display: grid; justify-items: center; gap: 2px; padding: 10px 6px 8px; border-radius: 14px; background: var(--surface-2); text-align: center; }
+.sg-grid li > .glyph { font-size: 1.9rem; line-height: 1.2; font-weight: 600; }
+.sg-grid li.big > .glyph { color: var(--accent); }
+.sg-pic { width: 72px; height: 72px; display: block; }
+.sg-grid li > span { font-size: .86rem; font-weight: 600; } .sg-grid li > small { font-size: .78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sg-chain { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 14px 0 0; }
+.sg-chain span { padding: 6px 12px; border-radius: 999px; background: var(--fill); font-size: .92rem; } .sg-chain small { color: var(--muted); }
+.sg-cap { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin: 12px 0 0; font-size: .82rem; line-height: 1.55; color: var(--muted); }
+.sg svg .p { transform-box: fill-box; transform-origin: center; }
+html:not(.no-motion) .sg.anim:not(.play) :is(li, .p, .a) { opacity: 0; }
+.sg.anim.play li, .sg.anim.play .a { animation: kd-fade .4s ease var(--d, 0ms) both; }
+.sg.anim.play .p { animation: kd-pop .4s var(--ease) var(--d, 0ms) both; }
