@@ -35,8 +35,8 @@
   }
   /** series: one bar per item (days, shares, joints …) */
   const series = (title, vals, o = {}) => ({ type: 'series', title, vals, hi: o.hi || [], xLabel: o.xLabel || '', unit: o.unit || '', caption: o.caption || '', total: r9(sum(vals)) });
-  /** parts: stacked bars, one row each; parts in a row share colours by position */
-  const parts = (title, names, rows, o = {}) => ({ type: 'parts', title, names, rows: rows.map(([label, values]) => ({ label, values, total: r9(sum(values)) })), unit: o.unit || '', caption: o.caption || '' });
+  /** parts: stacked bars, one row each; parts in a row share colours by position. each: rows are in different units, so every row is drawn full width */
+  const parts = (title, names, rows, o = {}) => ({ type: 'parts', title, names, rows: rows.map(([label, values]) => ({ label, values, total: r9(sum(values)) })), unit: o.unit || '', caption: o.caption || '', each: !!o.each });
   const bars = (title, items, o = {}) => ({ type: 'bars', title, items, ref: o.ref || null, unit: o.unit || '', caption: o.caption || '' });
   /** lines: running totals over days, with the first day the predicate holds marked */
   function lines(title, o) {
@@ -298,6 +298,46 @@
       const p = parts('மூவர் பறித்தவை', ['முதல்', 'இரண்டாம்', 'மூன்றாம்'], [['9000 பூ', [2997, 3000, 3003]]], { unit: 'பூ' });
       return { g: [p, f], check: { queen1: 2997, queen2: 3000, queen3: 3003 }, ok: [['1', f.end === 1], ['9000', p.rows[0].total === 9 * 1000]] };
     },
+    // ---- from the 1868 printing ----
+    'forty-nine-pearls-seven-queens-1': () => {
+      // the seven shares printed with the problem (p. 37): write 1–49 seven to a row; each share is one slanting line of that square
+      const rows = [[1, 9, 17, 25, 33, 41, 49], [10, 18, 26, 34, 42, 43, 2], [19, 27, 35, 36, 44, 3, 11], [39, 47, 6, 14, 15, 23, 31], [30, 38, 46, 5, 13, 21, 22], [28, 29, 37, 45, 4, 12, 20], [48, 7, 8, 16, 24, 32, 40]];
+      const slant = (v) => (((v - 1) % 7 - Math.floor((v - 1) / 7)) % 7 + 7) % 7;
+      const g = grid('ஏழு தேவியர், நாற்பத்தொன்பது முத்து — நூல் தரும் பங்கீடு', rows.map((r, i) => r.map((t) => ({ t, g: i }))), { groups: queens.slice(0, 7).map((q) => `${q} — 175`), caption: '1 முதல் 49 வரை வரிசைக்கு ஏழாக எழுதினால், ஒவ்வொரு பங்கும் ஒரு சாய்வு வரிசை: ஒவ்வொரு முறையும் 8 கூடுகிறது.' });
+      // the second sharing, from the table later in the book (pp. 58–59): each row starts 7 lower than the last and climbs by 6, wrapping at 49
+      const rows2 = [[7, 13, 19, 25, 31, 37, 43], [49, 6, 12, 18, 24, 30, 36], [42, 48, 5, 11, 17, 23, 29], [35, 41, 47, 4, 10, 16, 22], [28, 34, 40, 46, 3, 9, 15], [21, 27, 33, 39, 45, 2, 8], [14, 20, 26, 32, 38, 44, 1]];
+      const g2 = grid('நூலின் பிற்பகுதியில் உள்ள இன்னொரு பங்கீடு', rows2.map((r, i) => r.map((t) => ({ t, g: i }))), { groups: queens.slice(0, 7).map((q) => `${q} — 175`), caption: 'ஒவ்வொரு வரிசையிலும் 6 வீதம் கூடுகிறது; 49-ஐத் தாண்டினால் 49 கழிகிறது. இரண்டு பங்கீட்டிலும் வரிசைகளின் கூட்டுத்தொகை மட்டுமே சமம்.' });
+      const whole = (rs) => rs.flat().sort((x, y) => x - y).join() === range(1, 49).join();
+      return { g: [g, g2], check: { total: sum(range(1, 49)), pearls: rows[0].length, value: sum(rows[0]) }, ok: [
+        ['175', rows.every((r) => sum(r) === 175) && rows2.every((r) => sum(r) === 175)], ['1–49', whole(rows) && whole(rows2)],
+        ['சாய்வு', rows.every((r) => r.every((v) => slant(v) === slant(r[0]))) && new Set(rows.map((r) => slant(r[0]))).size === 7],
+        ['+6', rows2.every((r, i) => r.every((v, j) => v === (((7 - 7 * i + 6 * j - 1) % 49) + 49) % 49 + 1))]] };
+    },
+    'servant-ten-rings-1': () => {
+      const w = [1, 2, 4, 8, 16, 32, 64, 128, 90, 15];
+      // the fewest rings that make each wage from 1 to 360
+      const best = Array(361).fill(Infinity); best[0] = 0;
+      for (const x of w) for (let s = 360; s >= x; s--) best[s] = Math.min(best[s], best[s - x] + 1);
+      const b = bars('பத்து மோதிரங்கள் (வராகனெடை)', w.map((v, i) => ({ label: `மோதிரம் ${i + 1}`, value: v })), { caption: 'முதல் எட்டும் இரட்டித்துச் செல்கின்றன — மொத்தம் 255; 90, 15 சேர 360. 1 முதல் 360 வரை எந்த நாளுக்கும் கூலி அமையும்.' });
+      return { g: [b], check: { eight: sum(w.slice(0, 8)), rest: sum(w.slice(8)), rings100: best[100] }, ok: [['360', sum(w) === 360], ['1–360', best.every((n) => n <= w.length)]] };
+    },
+    'paddy-buy-sell-profit-1': () => {
+      const am = flow('காலை: 10 மரக்கால் வாங்கி, 8 வீதம் விற்றது', 10, [S(8, 'விற்றதும் போட்ட 1 பணம் திரும்பியது'), D(8, '8 மரக்கால் = 1 பணம்')], { startCap: 'மரக்கால்', endCap: 'லாபம் (பணம்)' });
+      const pm = flow('மாலை: 8 மரக்கால் வாங்கி, 10 வீதம் விற்றது', 10, [S(8, 'கையில் இருந்தது'), D(10, '10 மரக்கால் = 1 பணம்')], { startCap: 'மரக்கால்', endCap: 'நட்டம் (பணம்)' });
+      const net = r9(am.end - pm.end);
+      const b = bars('லாபமும் நட்டமும்', [{ label: 'காலை லாபம்', value: am.end }, { label: 'மாலை நட்டம்', value: pm.end }, { label: 'நிகர லாபம்', value: net }], { unit: 'பணம்', caption: 'இரு வேளையிலும் வித்தியாசம் 2 மரக்கால்; ஆனால் அதன் விலை காலையில் ¼, மாலையில் 1/5.' });
+      return { g: [am, pm, b], check: { morning: am.end, evening: pm.end, net } };
+    },
+    'four-farmers-tax-share-1': () => {
+      const land = [6.75, 5.25, 4.5, 7.5], tax = land.map((x) => r9(x * 100 / sum(land)));
+      const p = parts('நிலத்துக்கு ஏற்ப இறை', ['முதலாமவன்', 'இரண்டாமவன்', 'மூன்றாமவன்', 'நான்காமவன்'], [['நிலம் (வேலி)', land], ['இறை (பொன்)', tax]], { each: true, caption: 'இரண்டு பட்டைகளிலும் பங்குகளின் விகிதம் ஒன்றே: 24 வேலிக்கு 100 பொன்.' });
+      return { g: [p], check: { first: tax[0], second: tax[1], third: tax[2], fourth: tax[3] }, ok: [['24', p.rows[0].total === 24], ['100', p.rows[1].total === 100]] };
+    },
+    'tax-collector-overcharge-1': () => {
+      const took = [2, 3, 4, 6].map((k) => 60 / k), fair = took.map((x) => r9(x * 60 / sum(took)));
+      const p = parts('வாங்கியதும் செலுத்த வேண்டியதும்', ['½ பங்கு', '⅓ பங்கு', '¼ பங்கு', '⅙ பங்கு'], [['வாங்கியது', took], ['சரியான பங்கு', fair]], { unit: 'பணம்' });
+      return { g: [p], check: { collected: p.rows[0].total, half: fair[0], third: fair[1], quarter: fair[2], sixth: fair[3] }, ok: [['60', p.rows[1].total === 60]] };
+    },
   };
 
   // ---- renderers (HTML/SVG; colours come from CSS: .pa-c0 … .pa-c7) -----------------------------
@@ -324,7 +364,7 @@
     parts(g) {
       const max = Math.max(...g.rows.map((r) => r.total));
       const rows = g.rows.map((r, ri) => `<li style="--d:${ri * 260}ms"><span class="pa-lbl">${esc(r.label)}</span>
-        <span class="pa-stack" style="width:${(100 * r.total / max).toFixed(2)}%">${r.values.map((v, i) => (v > 0 ? `<i class="${C(i)}" style="flex:${v}" title="${esc(g.names[i] || '')}: ${fmt(v)}"></i>` : '')).join('')}</span>
+        <span class="pa-stack" style="width:${(g.each ? 100 : 100 * r.total / max).toFixed(2)}%">${r.values.map((v, i) => (v > 0 ? `<i class="${C(i)}" style="flex:${v}" title="${esc(g.names[i] || '')}: ${fmt(v)}"></i>` : '')).join('')}</span>
         <span class="pa-vals">${r.values.map((v, i) => `<span><i class="dot ${C(i)}"></i>${fmt(v)}</span>`).join('')}<span class="tot">= ${fmt(r.total)}${u(g.unit)}</span></span></li>`).join('');
       return `<div class="pa-legend">${g.names.map((nm, i) => `<span><i class="dot ${C(i)}"></i>${esc(nm)}</span>`).join('')}</div><ul class="pa-parts">${rows}</ul>${cap(g.caption)}`;
     },

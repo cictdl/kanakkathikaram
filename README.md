@@ -2,7 +2,9 @@
 
 A Tamil-language learning app built from **கணக்கதிகாரம்** (Kanakkathikaram), the verse treatise on mathematics by
 காரி நாயனார் of கொறுக்கையூர், usually dated to the 15th century (the edition used here gives no date). Source edition:
-Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கதிகாரம்.pdf` in this folder.
+Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கதிகாரம்.pdf` in this folder. A second witness, the
+1868 printing of the same work (72 pages), settles some misprints and supplies a few more problems — see
+[docs/edition-1868.md](docs/edition-1868.md).
 
 ## What it does
 
@@ -20,12 +22,12 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
 
 ### Graphics and motion
 
-- **Puzzles** — `app/js/puzzle-art.js` draws a picture of the solution for all 78 puzzles: value flows
+- **Puzzles** — `app/js/puzzle-art.js` draws a picture of the solution for all 83 puzzles: value flows
   (flowers doubling at shrines, gatekeepers' halves), share bars, race and growth charts, coloured grids
   (pearls for queens, buffalo milk), remainder dots and the oil-jar pourings. Each picture is computed by
   working the puzzle forward from the stored answer, and `app/tests/puzzle-art.test.js` fails if a picture
   disagrees with its answer. Pictures sit inside "தீர்வைக் காட்டு", so they never give the answer away early.
-- **Methods** — `app/js/method-art.js` draws a live picture for all 45 calculators from the numbers in the
+- **Methods** — `app/js/method-art.js` draws a live picture for all 46 calculators from the numbers in the
   boxes: the rule as a chain of steps, shares as bars, and the "equal rectangle" the book's rules rely on —
   a field turned into length × width, or gold as fineness × weight (the pure gold, which melting or refining
   never changes). It animates the first time and redraws quietly while you type.
@@ -113,7 +115,7 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   question: "படம் → பின்னம்" (shaded cells of 320) and "கட்டைகள் → எண்" (base-ten blocks). After a wrong
   pick, two bars compare it with the right answer. `app/tests/practice-art.test.js` counts every block
   and cell drawn and checks that no question picture contains its answer.
-- **History evidence pictures** (`app/js/history-art.js`) — 110 of the 139 evidence cards show what the source
+- **History evidence pictures** (`app/js/history-art.js`) — 114 of the 143 evidence cards show what the source
   says: the two ways of feeding the elephant, the holed bowl that sinks in one nāḻikai, poles and cord at noon,
   signs read left to right, tables as rectangles cut into parts, years and values on one scale. Cards whose
   content is not a quantity or a thing that can be drawn stay as text. The overview opens with six steps in how
@@ -155,7 +157,7 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
 |---|---|---|
 | `app/data/history_evidence.json` | What the 1998 edition says (79 items) | Every item carries the book page; nothing from outside the book |
 | `app/data/history_manuscripts.json` | Manuscript types, collections, the manuscript list (69), lost works, editions, author | From the book's chapters and appendices; its own conflicting totals are recorded in `notes` |
-| `app/data/history_external.json` | Facts not in the book (60 items) and a `rejected` list of claims that could not be supported | Shown only if `verification` is `verified`/`partly` **and** a source link is given; the build and tests reject anything else. The app labels these "நூலுக்கு வெளியே" |
+| `app/data/history_external.json` | Facts not in the book (64 items) and a `rejected` list of claims that could not be supported | Shown only if `verification` is `verified`/`partly` **and** a source link is given; the build and tests reject anything else. The app labels these "நூலுக்கு வெளியே". Old practice read from the 1868 printing of the work itself carries `edition: "1868"` and is labelled "1868 அச்சுப் பதிப்பு" |
 
 Where the book itself slips (e.g. a line of நன்னூல் credited to Tolkappiyar, or 1862 given as the earliest
 printing when printings of 1855–57 survive), the app shows the correct information with a note saying what
@@ -172,6 +174,8 @@ before the learner has tried:
 | `verseAnswer` | The rest of the same passage: the manuscript's own working and answer — shown only inside "தீர்வைக் காட்டு". `verse` + `verseAnswer` is the passage exactly as printed |
 | `verseHasAnswer` | `true` when a passage cannot be cut without breaking it and names its own answer; the app keeps it folded behind a warning |
 | `verseNoteTa` | A short Tamil note wherever the print has a misprint that affects a number or the sense. Passages keep the printed reading; the note says what the arithmetic requires |
+| `source` | `{ printedPage, pdfPage }` for the 1998 edition, or `{ edition: "1868", page }` for something taken from the 1868 printing (shown as "1868 பதிப்பு பக். N") |
+| `edition1868` | `{ page, verse?, noteTa, noteEn }` — how the 1868 printing reads a passage the app has from 1998. Shown inside "தீர்வைக் காட்டு" for puzzles and under the verse for calculators; the 1998 text is not altered |
 | `answerFields` | What the learner types. Every value was reproduced by a second checker solving from `problemTa` alone, and tested for uniqueness |
 
 Calculator formulas (`methods.json`, `land.json`) are JavaScript expressions over the input keys. They may
@@ -187,7 +191,8 @@ against the page image, outside items by re-opening each source. An item that pa
 `review: {by, severity|verdict}` (shown in the app as "இருமுறை சரிபார்த்தது ✓") and the checker's remarks in
 `reviewNotes` (kept in the data file, not shipped to the app). The scripts that applied those passes are
 `tools/apply-history-review.js` and `tools/apply-external-review.js`; `tools/add-early-editions.js` records
-the pre-1862 printings. Inscription passages published in Roman transliteration also carry the Tamil-script
+the pre-1862 printings. What is taken from the 1868 printing was read a second time from its page images by an
+independent reader, and corrected where the two readings differed ([docs/edition-1868.md](docs/edition-1868.md), §7). Inscription passages published in Roman transliteration also carry the Tamil-script
 text (`quote.tamilText`, with `tamilBasis` = `printed-source` or `converted`).
 
 Plain HTML/CSS/JavaScript, no build step and no dependencies. It works offline once loaded (PWA) and can be
@@ -234,6 +239,8 @@ tools/build-data.js  bundles app/data/*.json into app/js/data.js, validates form
 tools/serve.py       dev server with no-cache headers (app on 8765; `python tools/serve.py 8766 review`)
 tools/make-icons.py  regenerates the PNG install icons in app/icons
 tools/make-review.py builds review/ — every verse next to its scanned page, for proofreading
+tools/add-1868-edition.js  records the 1868 printing: its readings beside the 1998 text, and what is taken from it
+docs/edition-1868.md analysis of the 1868 printing: identification, page index, what was taken and what was not
 review/              GENERATED, local only: contains scans of the copyrighted edition — never publish
 ```
 
@@ -271,6 +278,12 @@ Verses were cleaned from OCR of the scanned edition and are marked with `verseCo
 - **Numerals follow the book (p. 24):** a lakh is written ௱௲ and each sign multiplies the group before it,
   so 11,22,225 = ௰௧௱௲௨௰௨௲௨௱௨௰௫. Crores have no sign and are written as a word.
 - **Fractions follow the book's example (p. 41):** 24/25 = முக்கால் நான்கு மா அரைக்காணி முந்திரி கீழ் நான்கு மா.
+- **Second witness (1868):** the Prabhava-year printing from the Vidyavilasa press, read from the Tamil Digital
+  Library scan `TVA_BOK_0048257` (whose file name says 1928; the Roja Muthiah Research Library dates the same
+  printing 1868). PDF page = printed page. It supplies the full last line of the ten-forts verse, the correct
+  first word of the paddy-to-rice verse, a complete verse for the drum-shaped field, the number signs behind a
+  garbled word in a flowers puzzle, five puzzles, one rule and three pieces of old practice. Identification,
+  page index and the list of what was taken: [docs/edition-1868.md](docs/edition-1868.md). The scan is not in the repo.
 - **Book errors:** where the 1998 printing has an arithmetic slip or misprint (e.g. the pearl-necklace share
   printed 1052 for 1152, p. 594), the app uses the corrected value and the item's `notes` field records it.
 - **Conflicting systems:** the book has three incompatible lower-fraction (கீழ்வாய்) systems and three small-time

@@ -1,0 +1,292 @@
+[
+ {
+  "id": "forty-nine-pearls-seven-queens-1",
+  "titleTa": "நாற்பத்தொன்பது முத்தும் ஏழு தேவியரும்",
+  "titleEn": "Forty-nine Pearls for Seven Queens",
+  "categoryTa": "சக்கரக் கணக்குகள்",
+  "categoryEn": "Chakra (magic-square) sharing puzzles",
+  "source": {
+   "edition": "1868",
+   "page": 37
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு வணிகன் 49 முத்துகள் கோத்த ஒரு முத்துத் தாழ்வடத்தை அரசனிடம் கொண்டு வந்தான். விலை: முதல் முத்து 1 பணம், இரண்டாவது 2 பணம், மூன்றாவது 3 பணம் — இப்படி ஒவ்வொரு முத்துக்கும் 1 பணம் கூடி, 49-ஆவது முத்து 49 பணம். அரசனுக்கு 7 தேவியர்; ஒவ்வொருவருக்கும் முத்துகளின் எண்ணிக்கையும் விலையும் சமமாக வரும்படி பங்கிட வேண்டும். தாழ்வடத்தின் மொத்த விலை எவ்வளவு? ஒவ்வொரு தேவிக்கும் எத்தனை முத்துகள்? ஒவ்வொரு பங்கின் மதிப்பு எத்தனை பணம்?",
+  "problemEn": "A merchant brought the king a string of 49 pearls priced 1, 2, 3, … panam, each one a panam dearer than the last, up to 49 panam for the 49th. The king has 7 queens, who must each get the same number of pearls and the same value. What is the whole string worth? How many pearls does each queen get, and what is each share worth?",
+  "answerFields": [
+   {
+    "key": "total",
+    "labelTa": "தாழ்வடத்தின் மொத்த விலை",
+    "unitTa": "பணம்",
+    "value": 1225
+   },
+   {
+    "key": "pearls",
+    "labelTa": "ஒவ்வொரு தேவிக்கும் முத்துகள்",
+    "unitTa": "முத்துகள்",
+    "value": 7
+   },
+   {
+    "key": "value",
+    "labelTa": "ஒவ்வொரு பங்கின் மதிப்பு",
+    "unitTa": "பணம்",
+    "value": 175
+   }
+  ],
+  "solutionStepsTa": [
+   "மொத்த விலை = 1 + 2 + … + 49 = 49 × 50 ÷ 2 = 1225 பணம்.",
+   "ஒவ்வொரு தேவிக்கும்: 49 ÷ 7 = 7 முத்துகள்; 1225 ÷ 7 = 175 பணம்.",
+   "நூல் இந்தக் கணக்கோடு தரும் பங்கீடு: முதல் தேவிக்கு 1, 9, 17, 25, 33, 41, 49 — ஒவ்வொரு முறையும் 8 கூடுகிறது; கூட்டுத்தொகை 175.",
+   "மற்ற ஆறு பங்குகள்: 10, 18, 26, 34, 42, 43, 2; 19, 27, 35, 36, 44, 3, 11; 39, 47, 6, 14, 15, 23, 31; 30, 38, 46, 5, 13, 21, 22; 28, 29, 37, 45, 4, 12, 20; 48, 7, 8, 16, 24, 32, 40 — ஒவ்வொன்றும் 175.",
+   "இதன் அமைப்பு: 1 முதல் 49 வரை எண்களை வரிசைக்கு ஏழாக எழுதினால், ஒவ்வொரு பங்கும் அந்தச் சதுரத்தின் ஒரு சாய்வு வரிசை (மூலைவிட்டமும், அதற்கு இணையாக மடிந்து செல்லும் வரிசைகளும்).",
+   "நூலின் பிற்பகுதியில் இதே கணக்குக்கு இன்னொரு பங்கீடும் அட்டவணையாக உள்ளது: 7, 13, 19, 25, 31, 37, 43 என்று 6 வீதம் கூடிச் செல்லும் ஏழு வரிசைகள்; அவையும் ஒவ்வொன்றும் 175."
+  ],
+  "traditionalMethodTa": "மூல நூலின் 'படியடி' முறை: 49-இல் பாதி 24½; அதனுடன் அரை சேர்க்க 25; இதை 49-ஆல் பெருக்க 1225. பங்கு ஒன்றுக்கு 7 முத்து, 175 பணம். பிற்பகுதியில் உள்ள அட்டவணைகளைப் பற்றி, ‘இந்தச் சக்கரங்களுக்கு ஒரு பக்கம் கணக்கே’ என்று நூலே குறிப்பிட்டு, எந்தப் புறம் கூட்டினாலும் சரியாக வரும் ஐந்து, ஏழு, ஒன்பது வரிசைச் சக்கரங்களை அடுத்துத் தருகிறது.",
+  "hintTa": "முதலில் 1 முதல் 49 வரை கூட்டுங்கள்; பிறகு முத்துகளையும் விலையையும் 7-ஆல் வகுங்கள்.",
+  "difficulty": 2,
+  "notes": "1868 printing (Vidyavilasa press). p. 37: statement, working (24½ + ½ = 25; × 49 = 1225; ÷ 7 = 175) and seven shares, each closed with \"பணம் ௱௭௫\": 1 9 17 25 33 41 49 / 10 18 26 34 42 43 2 / 19 27 35 36 44 3 11 / 39 47 6 14 15 23 31 / 30 38 46 5 13 21 22 / 28 29 37 45 4 12 20 / 48 7 8 16 24 32 40. These are the broken diagonals of the numbers 1–49 written seven to a row. In the sixth share the print has a group that reads ௪௨ where 4 and 12 are required (the share must reach 175). In the seventh share the fourth number is heavily inked: it may read ௰௯ (19), where the share needs 16. pp. 58–59: a second sharing, as a list in words and as a 7 x 7 table: 7 13 19 25 31 37 43 / 49 6 12 18 24 30 36 / 42 48 5 11 17 23 29 / 35 41 47 4 10 16 22 / 28 34 40 46 3 9 15 / 21 27 33 39 45 2 8 / 14 20 26 32 38 44 1. Each printed form has slips that the other corrects: the word list has 31 for 36 (share 2) and 11 for 16 (share 4); the table has 33 for 23 (row 3). Rows sum to 175, columns do not, as the book says at the foot of p. 59 before giving squares of 5 and 7 (p. 60) and 9 (p. 61) that add up every way. The same printing has 25 pearls for 5 queens (65 each, pp. 56–57) and 81 pearls for 3 queens (27 pearls, 1107 each, pp. 61–62).",
+  "review": {
+   "by": "second reader: the 1868 page images read independently and compared with this entry",
+   "severity": "major",
+   "arbitrated": true
+  },
+  "reviewNotes": "Second reader found that p. 37 prints its own seven shares (not the pp. 58–59 table first entered here) and that each printed form of the pp. 58–59 sharing has slips. Entry rewritten from the scan: p. 37 shares as the main division, the table as the second. On a follow-up read six of the seven p. 37 shares agreed sign for sign; in the seventh the fourth number is heavily inked and may read ௰௯ (19) where the share needs 16 to reach 175. Statement, working, 1225 and 175 confirmed."
+ },
+ {
+  "id": "servant-ten-rings-1",
+  "titleTa": "சேவகனின் பத்து மோதிரங்கள்",
+  "titleEn": "Ten Rings to Pay a Servant for Any Number of Days",
+  "categoryTa": "தனித்த கணக்குகள்",
+  "categoryEn": "Standalone puzzles",
+  "source": {
+   "edition": "1868",
+   "page": 40
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஓர் அரசனிடம் ஒரு சேவகன் நாளொன்றுக்கு 1 வராகன் கூலிக்குச் சேவிக்கிறான்; ஆண்டுக்கு 360 நாள். அவன் ஆண்டின் நடுவே எந்த நாளில் விலகினாலும், சேவித்த நாட்களுக்குரிய கூலியை மோதிரங்களாகவே, எதையும் உடைக்காமல், சரியாகக் கொடுக்க வேண்டும். அதற்காக 360 வராகன் எடைப் பொன்னில் 10 மோதிரங்கள் செய்யப்பட்டன. முதல் 8 மோதிரங்களின் எடை 1, 2, 4, 8 … என்று இரட்டித்துச் செல்கிறது. (அ) அந்த 8 மோதிரங்களின் மொத்த எடை எவ்வளவு? (ஆ) மீதமுள்ள 2 மோதிரங்களின் மொத்த எடை எவ்வளவு? (இ) 100 நாள் சேவித்தவனுக்குக் குறைந்தது எத்தனை மோதிரங்கள் தர வேண்டும்?",
+  "problemEn": "A servant works for a king at 1 varaahan a day, 360 days to the year. Whenever he leaves, he must be paid exactly for the days served, in whole rings, with nothing cut. So 360 varaahan-weight of gold is made into 10 rings. The first 8 rings weigh 1, 2, 4, 8 … doubling each time. (a) What do those 8 rings weigh together? (b) What do the other 2 rings weigh together? (c) What is the smallest number of rings that pays a man who served 100 days?",
+  "answerFields": [
+   {
+    "key": "eight",
+    "labelTa": "இரட்டிக்கும் எட்டு மோதிரங்களின் மொத்த எடை",
+    "unitTa": "வராகனெடை",
+    "value": 255
+   },
+   {
+    "key": "rest",
+    "labelTa": "மீதி இரண்டு மோதிரங்களின் மொத்த எடை",
+    "unitTa": "வராகனெடை",
+    "value": 105
+   },
+   {
+    "key": "rings100",
+    "labelTa": "100 நாள் கூலிக்குக் குறைந்தது",
+    "unitTa": "மோதிரங்கள்",
+    "value": 3
+   }
+  ],
+  "solutionStepsTa": [
+   "இரட்டிக்கும் எட்டு மோதிரங்கள்: 1, 2, 4, 8, 16, 32, 64, 128. மொத்தம் = 255 வராகனெடை.",
+   "ஒவ்வொரு மோதிரமும் அதுவரை உள்ளவற்றின் கூட்டுத்தொகையைவிட ஒன்று அதிகம். ஆகவே இந்த எட்டைக் கொண்டு 1 முதல் 255 வரை எந்த எண்ணையும் அமைக்கலாம்.",
+   "மீதி: 360 − 255 = 105 வராகனெடை. நூல் இதை 90, 15 என்று இரண்டு மோதிரங்களாகத் தருகிறது.",
+   "256 முதல் 345 வரை: 90 எடை மோதிரத்தைக் கொடுத்து, மீதியை (166 முதல் 255 வரை) எட்டு மோதிரங்களால் அமைக்கலாம்.",
+   "346 முதல் 360 வரை: 90, 15 இரண்டையும் (105) கொடுத்து, மீதியை (241 முதல் 255 வரை) எட்டு மோதிரங்களால் அமைக்கலாம்.",
+   "100 நாள்: 64 + 32 + 4 = 100 — மூன்று மோதிரங்கள் (90 + 8 + 2 என்றும் தரலாம்). இரண்டு மோதிரங்களால் 100 வராது."
+  ],
+  "traditionalMethodTa": "மூல நூல் இதைக் கேள்வியாக வைக்காமல் மோதிரங்களின் எடைகளையே பட்டியலிடுகிறது: 1, 2, 4, 8, 16, 32, 64, 128, 90, 15 வராகனெடை — மொத்தம் 360. அதே பக்கத்தில் இதன் சிறிய வடிவமும் உள்ளது: மாதம் 30 வராகன் கட்டளைக்கு 1, 2, 4, 8, 15 என்று ஐந்து மோதிரங்கள்.",
+  "hintTa": "1, 2, 4, 8 … என்று இரட்டித்தால், ஒவ்வொரு புதிய மோதிரமும் அதுவரை உள்ளவற்றின் கூட்டுத்தொகையைவிட ஒன்று அதிகம்.",
+  "difficulty": 2,
+  "notes": "1868 printing p. 40, the servant's-pay problem: ten rings of 1, 2, 4, 8, 16, 32, 64, 128, 90 and 15 varaahan-weight (given in words), total 360, so that any number of days can be paid in rings. Followed on the same page by 'தேவதாசியின்கட்டளைகணக்கு' (as printed): five rings of 1, 2, 4, 8, 15 for a month of 30. The book states the weights outright; the three questions here are ours and all three answers follow from the printed weights (the split of 105 into 90 and 15 is the book's; other splits would also work, so the question asks only for their total).",
+  "review": {
+   "by": "second reader: the 1868 page images read independently and compared with this entry",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Weights (in words) and both totals confirmed on p. 40. Only the spelling of a heading quoted in the notes was corrected."
+ },
+ {
+  "id": "paddy-buy-sell-profit-1",
+  "titleTa": "நெல் வாங்கி விற்றதில் லாபமா நட்டமா?",
+  "titleEn": "Buying and Selling Paddy: Profit or Loss?",
+  "categoryTa": "சந்தைக் கணக்குகள்",
+  "categoryEn": "Market puzzles",
+  "source": {
+   "edition": "1868",
+   "page": 36
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஒரு வணிகன் காலையில் 1 பணத்துக்கு 10 மரக்கால் வீதம் நெல் வாங்கி, 1 பணத்துக்கு 8 மரக்கால் வீதம் விற்றான். மாலையில் 1 பணத்துக்கு 8 மரக்கால் வீதம் வாங்கி, 1 பணத்துக்கு 10 மரக்கால் வீதம் விற்றான். ஒவ்வொரு வேளையிலும் 1 பணத்துக்கு வாங்கிய நெல்லை முழுவதும் விற்றான் என்று கொண்டால்: (அ) காலை வியாபாரத்தில் லாபம் எத்தனை பணம்? (ஆ) மாலை வியாபாரத்தில் நட்டம் எத்தனை பணம்? (இ) இரண்டும் சேர்த்து நிகர லாபம் எத்தனை பணம்? (பின்னமாக எழுதலாம்: 1/4 போல.)",
+  "problemEn": "In the morning a trader bought paddy at 10 marakkal for 1 panam and sold it at 8 marakkal for 1 panam. In the evening he bought at 8 marakkal for 1 panam and sold at 10 marakkal for 1 panam. Taking one panam's worth bought and sold each time: (a) what was the morning's profit, (b) the evening's loss, and (c) the net profit, in panam? (Fractions such as 1/4 are accepted.)",
+  "answerFields": [
+   {
+    "key": "morning",
+    "labelTa": "காலை லாபம்",
+    "unitTa": "பணம்",
+    "value": 0.25,
+    "valueText": "¼"
+   },
+   {
+    "key": "evening",
+    "labelTa": "மாலை நட்டம்",
+    "unitTa": "பணம்",
+    "value": 0.2,
+    "valueText": "1/5"
+   },
+   {
+    "key": "net",
+    "labelTa": "நிகர லாபம்",
+    "unitTa": "பணம்",
+    "value": 0.05,
+    "valueText": "1/20 (ஒரு மா)"
+   }
+  ],
+  "solutionStepsTa": [
+   "காலை: 1 பணத்துக்கு 10 மரக்கால் வாங்கினான். 8 மரக்காலை விற்றதும் போட்ட 1 பணம் திரும்ப வந்துவிடுகிறது; 2 மரக்கால் மீதி.",
+   "அந்த 2 மரக்காலின் விலை (8 மரக்கால் = 1 பணம்): 2 ÷ 8 = ¼ பணம். காலை லாபம் ¼ பணம்.",
+   "மாலை: 1 பணத்துக்கு 8 மரக்கால் வாங்கினான். விற்கும் விலையில் 1 பணத்துக்கு 10 மரக்கால் தர வேண்டும்; அவனிடம் 2 மரக்கால் குறைவு.",
+   "அந்த 2 மரக்காலின் விலை (10 மரக்கால் = 1 பணம்): 2 ÷ 10 = 1/5 பணம். மாலை நட்டம் 1/5 பணம்.",
+   "நிகரம்: ¼ − 1/5 = 5/20 − 4/20 = 1/20 பணம் லாபம் — பழைய கணக்கில் 'ஒரு மா' பணம்."
+  ],
+  "traditionalMethodTa": "மூல நூலும் இதே வழியில் செல்கிறது: 10 மரக்கால் கொண்டு 8 மரக்கால் விற்றால் மீந்த 2 மரக்கால் நெல்லுக்குப் பணம் கால்; 8 மரக்கால் கொண்டு 10 மரக்கால் விற்றால் 2 மரக்கால் நட்டம், அதன் விலை ஐந்தில் ஒரு பணம். முன் லாபமான காலில் அதைக் கழிக்க, 'ஒரு மாப்பணம் லாபம்' என்று முடிக்கிறது. நூல் இரண்டாம் வியாபாரத்தை மட்டும் அந்திப் பொழுது என்று குறிக்கிறது; முதலாவதைக் 'காலை' என்றது இங்கு வசதிக்காக.",
+  "hintTa": "இரு வேளையிலும் வித்தியாசம் 2 மரக்கால்தான்; ஆனால் அந்த 2 மரக்காலின் விலை காலையிலும் மாலையிலும் ஒன்றல்ல.",
+  "difficulty": 2,
+  "notes": "1868 printing p. 36, heading 'நெல்விற்கிறையக்கணக்கு' (as printed). Printed working: bought at 10 and sold at 8 leaves a remainder worth 'பணங்கால்' (a quarter panam); bought at 8 and sold at 10 is a loss worth a fraction of a panam; 'ஒருமாப்பணம் லாபம்'. The remainder (2 marakkal) and the loss (one fifth) are each printed as a single old sign; they are identified here from the arithmetic (10 − 8, and ¼ − x = 1/20), not from the shape of the sign. Only the second deal carries a time word (evening); 'morning' for the first is ours.",
+  "review": {
+   "by": "second reader: the 1868 page images read independently and compared with this entry",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Numbers and the closing \"ஒருமாப்பணம் லாபம்\" confirmed on p. 36. Notes corrected: heading as printed; the remainder and the loss are single signs identified from the arithmetic; only the second deal has a time word (அந்தியம்பொழுதே)."
+ },
+ {
+  "id": "four-farmers-tax-share-1",
+  "titleTa": "நான்கு குடிகளின் இறை",
+  "titleEn": "Four Farmers Share a Tax of 100 Pon",
+  "categoryTa": "பங்கிடுதல் கணக்குகள்",
+  "categoryEn": "Division and remainder puzzles",
+  "source": {
+   "edition": "1868",
+   "page": 26
+  },
+  "verse": "ஊரொன்றினாலுகுடியுழுநிலமுநாலாறு\nவேலியிறைநூறுகூறியதாற்பான்மொழியாய்\nஊருடனேமுக்காலுமஞ்சேகானாலரையும்\nஎழரையுமாகவிரும்பு.",
+  "verseConfidence": "medium",
+  "verseNoteTa": "1868 அச்சில் சொற்கள் பிரிக்கப்படாமல் தொடர்ந்து அச்சிடப்பட்டுள்ளன; அப்படியே தரப்பட்டுள்ளது. மூன்றாம் அடியின் முதற்சொல் அச்சில் ‘ஊருடனே’ என்று உள்ளது; உரை தரும் பங்குகளின்படி (6¾) அது ‘ஆறுடனே’ என்றிருக்க வேண்டும். நான்காம் அடியின் ‘எழரை’ என்பது ‘ஏழரை’ (7½): இப்பதிப்பு சொல்லின் முதலில் வரும் ஏகாரத்தை எகரமாகவே அச்சிடுகிறது.",
+  "problemTa": "ஓர் ஊரில் நான்கு குடிகள் (உழவர்கள்) சேர்ந்து 24 வேலி நிலம் உழுகிறார்கள். அவர்களின் பங்கு: முதலாமவனுக்கு 6¾ வேலி, இரண்டாமவனுக்கு 5¼ வேலி, மூன்றாமவனுக்கு 4½ வேலி, நான்காமவனுக்கு 7½ வேலி. ஊர் முழுவதற்கும் இறை (வரி) 100 பொன். நிலத்தின் அளவுக்கு ஏற்ப ஒவ்வொருவரும் எத்தனை பொன் இறுக்க (செலுத்த) வேண்டும்? (பின்னமாக எழுதலாம்: 28 1/8 போல.)",
+  "problemEn": "Four farmers in a village till 24 veli of land between them: 6¾, 5¼, 4½ and 7½ veli. The tax on the whole village is 100 pon. How much must each pay, in proportion to his land? (Fractions such as 28 1/8 are accepted.)",
+  "answerFields": [
+   {
+    "key": "first",
+    "labelTa": "6¾ வேலி உடையவன்",
+    "unitTa": "பொன்",
+    "value": 28.125,
+    "valueText": "28⅛"
+   },
+   {
+    "key": "second",
+    "labelTa": "5¼ வேலி உடையவன்",
+    "unitTa": "பொன்",
+    "value": 21.875,
+    "valueText": "21⅞"
+   },
+   {
+    "key": "third",
+    "labelTa": "4½ வேலி உடையவன்",
+    "unitTa": "பொன்",
+    "value": 18.75,
+    "valueText": "18¾"
+   },
+   {
+    "key": "fourth",
+    "labelTa": "7½ வேலி உடையவன்",
+    "unitTa": "பொன்",
+    "value": 31.25,
+    "valueText": "31¼"
+   }
+  ],
+  "solutionStepsTa": [
+   "பங்குகளின் கூட்டுத்தொகை: 6¾ + 5¼ + 4½ + 7½ = 24 வேலி — ஊர் நிலம் முழுவதும்.",
+   "ஒருவனுடைய இறை = அவன் நிலம் × 100 ÷ 24.",
+   "முதலாமவன்: 6¾ × 100 = 675; 675 ÷ 24 = 28⅛ பொன்.",
+   "இரண்டாமவன்: 5¼ × 100 = 525; 525 ÷ 24 = 21⅞ பொன்.",
+   "மூன்றாமவன்: 4½ × 100 = 450; 450 ÷ 24 = 18¾ பொன்.",
+   "நான்காமவன்: 7½ × 100 = 750; 750 ÷ 24 = 31¼ பொன்.",
+   "சரிபார்ப்பு: 28⅛ + 21⅞ + 18¾ + 31¼ = 100 பொன்."
+  ],
+  "traditionalMethodTa": "மூல நூலின் முறை: ஒருவனுடைய பங்கை இறையால் (100) பெருக்கி, மொத்த நிலத்தால் (24 வேலி) வகுப்பது. 6¾ பங்குக்கு 675 ÷ 24 = 28⅛ என்று நால்வருக்கும் தனித்தனியே, பழைய பின்னக் குறிகளில், செய்து காட்டுகிறது.",
+  "hintTa": "நான்கு பங்குகளையும் கூட்டினால் எவ்வளவு? அப்படியானால் ஒரு வேலிக்கு எவ்வளவு இறை?",
+  "difficulty": 2,
+  "notes": "1868 printing p. 26 (verse and gloss), with the four workings: 6 3/4 -> 28 1/8, 5 1/4 -> 21 7/8, 4 1/2 -> 18 3/4, 7 1/2 -> 31 1/4 pon. The shares and results are in old fraction signs; each is fixed by its printed working (100 × the share: 675, 525, 450, 750). Verse given as printed, words run together; line 3 begins with the same glyph as line 1 ('ஊ'), where the shares require 'ஆறுடனே'; line 4 has short 'எ' for 'ஏ', as this printing does throughout at the start of a word.",
+  "review": {
+   "by": "second reader: the 1868 page images read independently and compared with this entry",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "All eight fractions confirmed from the printed workings on p. 26. One letter corrected in the verse (line 4 has short எ, as printed)."
+ },
+ {
+  "id": "tax-collector-overcharge-1",
+  "titleTa": "குத்தகைப் பணத்தில் அதிகம் வாங்கியவன்",
+  "titleEn": "The Collector Who Took Too Much",
+  "categoryTa": "பங்கிடுதல் கணக்குகள்",
+  "categoryEn": "Division and remainder puzzles",
+  "source": {
+   "edition": "1868",
+   "page": 64
+  },
+  "verse": null,
+  "verseConfidence": null,
+  "problemTa": "ஓர் ஊரின் குத்தகைப் பணம் 60. அதைச் செலுத்த வேண்டிய குடிகள் நால்வர்: பாதிப் பங்குக்காரன், 3-இல் ஒரு பங்குக்காரன், 4-இல் ஒரு பங்குக்காரன், 6-இல் ஒரு பங்குக்காரன். வசூலிப்பவன் ஒவ்வொருவரிடமும் 60-இல் அவரவர் பங்கை — 30, 20, 15, 10 பணம் என்று — வாங்கி வந்தான். (அ) அவன் மொத்தம் வாங்கியது எத்தனை பணம்? (ஆ) மொத்தம் 60 மட்டுமே வரும்படி அதே விகிதத்தில் பிரித்தால் ஒவ்வொருவரும் செலுத்த வேண்டியது எவ்வளவு?",
+  "problemEn": "A village owes a lease payment of 60 panam, shared by four holders: of a half share, a one-third share, a quarter share and a sixth share. The collector took from each his fraction of 60 — 30, 20, 15 and 10 panam. (a) How much did he collect in all? (b) Shared in the same proportions so that the total is only 60, how much should each have paid?",
+  "answerFields": [
+   {
+    "key": "collected",
+    "labelTa": "வாங்கிய மொத்தம்",
+    "unitTa": "பணம்",
+    "value": 75
+   },
+   {
+    "key": "half",
+    "labelTa": "பாதிப் பங்குக்காரன்",
+    "unitTa": "பணம்",
+    "value": 24
+   },
+   {
+    "key": "third",
+    "labelTa": "3-இல் ஒரு பங்குக்காரன்",
+    "unitTa": "பணம்",
+    "value": 16
+   },
+   {
+    "key": "quarter",
+    "labelTa": "4-இல் ஒரு பங்குக்காரன்",
+    "unitTa": "பணம்",
+    "value": 12
+   },
+   {
+    "key": "sixth",
+    "labelTa": "6-இல் ஒரு பங்குக்காரன்",
+    "unitTa": "பணம்",
+    "value": 8
+   }
+  ],
+  "solutionStepsTa": [
+   "வாங்கியது: 30 + 20 + 15 + 10 = 75 பணம் — குத்தகைப் பணம் 60-ஐ விட 15 அதிகம்.",
+   "காரணம்: ½ + ⅓ + ¼ + ⅙ = 1¼. பங்குகளின் கூட்டுத்தொகை ஒன்றைவிட அதிகம்; ஆகவே அவை பின்னங்கள் அல்ல, விகிதங்கள்.",
+   "சரியான பிரிவு: ஒவ்வொருவர் தொகையையும் 60 ÷ 75 = ⅘ ஆல் பெருக்க வேண்டும்.",
+   "30 × ⅘ = 24; 20 × ⅘ = 16; 15 × ⅘ = 12; 10 × ⅘ = 8.",
+   "சரிபார்ப்பு: 24 + 16 + 12 + 8 = 60 பணம்."
+  ],
+  "traditionalMethodTa": "மூல நூலின் முறை: குத்தகைப் பணத்தை (60) வாங்கிய மொத்தத்தால் (75) வகுக்க முக்காலே ஒரு மா (¾ + 1/20 = ⅘); ஒவ்வொருவரின் தொகையையும் அதனால் பெருக்க 24, 16, 12, 8. நாள்தோறும் இப்படி அதிகம் வாங்கிக்கொண்டிருந்தவனை ஒரு பங்குக்காரன் கண்டுபிடித்துக் கணக்குப் பார்க்கச் சொன்னான் என்று நூல் கதையாகச் சொல்கிறது. அதே இடத்தில் 9 பணக் குத்தகைக்கு ⅙, ¼, ⅓ பங்குக்காரர்கள் 2, 3, 4 பணம் தர வேண்டும் என்ற கணக்கும் உள்ளது.",
+  "hintTa": "நான்கு பங்குகளையும் கூட்டினால் ஒன்று வருகிறதா?",
+  "difficulty": 2,
+  "notes": "1868 printing pp. 64–65, under the single heading 'ஊர்பங்குக்காரர்கணக்கு' (as printed). First a lease of 9 with shares 1/6, 1/4, 1/3 -> 2, 3, 4; then, beginning at the foot of p. 64, a lease of 60 with holders of 1/2, 1/3, 1/4, 1/6; collected 30, 20, 15, 10 = 75; quotient three quarters and one maa (= 4/5); corrected to 24, 16, 12, 8. The print calls the collector 'தட்டான்'.",
+  "review": {
+   "by": "second reader: the 1868 page images read independently and compared with this entry",
+   "severity": "minor",
+   "arbitrated": false
+  },
+  "reviewNotes": "Lease, shares, 30/20/15/10 = 75 and 24/16/12/8 confirmed on pp. 64–65; the problem begins at the foot of p. 64. The quotient is printed as the signs for three quarters and one maa (= 4/5); wording and the heading in the notes corrected."
+ }
+]

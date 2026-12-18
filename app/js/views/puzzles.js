@@ -36,7 +36,7 @@
         <div class="list anim list-in">${shown.map((p, i) => `
           <a class="list-item" style="--d:${Math.min(i * 35, 900)}ms" href="#/puzzle/${encodeURIComponent(p.id)}">
             <span><span class="t">${isSolved(p.id) ? '✓ ' : ''}${esc(p.titleTa)}</span><br>
-              <span class="s">${esc(p.categoryTa || '')}${p.source && p.source.printedPage ? ' · பக். ' + esc(p.source.printedPage) : ''}</span><span class="en">${esc(p.titleEn || '')}</span></span>
+              <span class="s">${esc(p.categoryTa || '')}${App.srcLabel(p.source, true) ? ' · ' + esc(App.srcLabel(p.source, true)) : ''}</span><span class="en">${esc(p.titleEn || '')}</span></span>
             <span class="diff" title="கடினம்">${stars(p.difficulty)}</span>
           </a>`).join('')}</div><p class="muted" id="noMatch" hidden>பொருந்தும் புதிர் இல்லை.</p>` : '<p class="muted">புதிர்கள் இன்னும் சேர்க்கப்படவில்லை.</p>'}`;
       App.listSearch(main, shown.map((p) => [p.titleTa, p.titleEn, p.categoryTa, p.problemTa].join(' ')));
@@ -61,18 +61,19 @@
           ${en(p.titleEn)}
           <span class="badge">${esc(p.categoryTa || '')}</span>
           <span class="badge">கடினம் <span class="diff">${stars(p.difficulty)}</span></span>
-          ${p.source && p.source.printedPage ? `<span class="badge">நூல் பக். ${esc(p.source.printedPage)}</span>` : ''}
-          ${p.review ? '<span class="badge ok" title="இரண்டாம் சரிபார்ப்பாளர் தனியாகத் தீர்த்து, நூலின் பக்கப் படத்துடன் ஒப்பிட்டார்">இருமுறை சரிபார்த்தது ✓</span>' : ''}
+          ${App.srcLabel(p.source) ? `<span class="badge${p.source.edition ? ' ext' : ''}">${esc(App.srcLabel(p.source))}</span>` : ''}
+          ${p.review ? `<span class="badge ok" title="${p.source && p.source.edition ? 'இரண்டாம் வாசகர் 1868 அச்சின் பக்கப் படங்களைத் தனியாகப் படித்து, பாடத்தையும் எண்களையும் ஒப்பிட்டார்' : 'இரண்டாம் சரிபார்ப்பாளர் தனியாகத் தீர்த்து, நூலின் பக்கப் படத்துடன் ஒப்பிட்டார்'}">இருமுறை சரிபார்த்தது ✓</span>` : ''}
         </div>
 
-        ${p.verse ? `<div class="card"><h3>சுவடியில் உள்ளபடி</h3>
+        ${p.verse ? `<div class="card"><h3>${p.source && p.source.edition === '1868' ? '1868 அச்சுப் பதிப்பில் உள்ளபடி' : 'சுவடியில் உள்ளபடி'}</h3>
           ${p.verseHasAnswer
             ? `<details><summary>செய்யுளைக் காட்டு — இதிலேயே விடையும் உள்ளது</summary>${verseLines(p.verse, 'vrs-gap')}</details>
                <p class="muted" style="margin:8px 0 0">முதலில் கீழே உள்ள கணக்கைத் தீர்க்க முயலுங்கள்.</p>`
             : `${verseLines(p.verse)}`}
           ${p.verseAnswer ? '<p class="verse-meta">சுவடி தரும் விடையும் செய்முறையும் "தீர்வைக் காட்டு" பகுதியில் உள்ளன.</p>' : ''}
           ${p.verseNoteTa ? '<p class="verse-meta">இப்பகுதியில் அச்சுப் பிழை உள்ளது (விளக்கம் தீர்வுப் பகுதியில்); கீழே "கணக்கு" பகுதியில் தரப்பட்ட எண்களைப் பின்பற்றுங்கள்.</p>' : ''}
-          ${p.verseConfidence && p.verseConfidence !== 'high' ? '<p class="verse-meta">அச்சுப் படியிலிருந்து எடுத்தது; சில சொற்கள் உறுதியற்றவை.</p>' : ''}</div>` : ''}
+          ${p.verseConfidence && p.verseConfidence !== 'high' ? '<p class="verse-meta">அச்சுப் படியிலிருந்து எடுத்தது; சில சொற்கள் உறுதியற்றவை.</p>' : ''}
+          ${p.edition1868 ? '<p class="verse-meta">இப்பகுதியை 1868 அச்சுப் பதிப்பு எப்படித் தருகிறது என்பது தீர்வுப் பகுதியில் உள்ளது.</p>' : ''}</div>` : ''}
 
         <div class="card">
           <h3>கணக்கு</h3>
@@ -101,6 +102,7 @@
             ${p.traditionalMethodTa ? `<h3 style="margin-top:12px">நூல் சொல்லும் வழி</h3><p>${esc(p.traditionalMethodTa)}</p>` : ''}
             ${p.verseAnswer ? `<h3 style="margin-top:12px">சுவடி தரும் விடையும் செய்முறையும்</h3>${verseLines(p.verseAnswer)}` : ''}
             ${p.verseNoteTa ? `<p class="note"><b>அச்சுப் பிழை பற்றிய குறிப்பு:</b> ${esc(p.verseNoteTa)}</p>` : ''}
+            ${App.reading1868(p.edition1868)}
           </details>
         </div>
         ${next && next !== p ? `<a class="btn ghost" href="#/puzzle/${encodeURIComponent(next.id)}" style="text-decoration:none;display:inline-flex;align-items:center">அடுத்த புதிர் ›</a>` : ''}`;

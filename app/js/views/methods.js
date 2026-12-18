@@ -171,7 +171,7 @@
         <div class="field"><input type="search" id="listSearch" placeholder="தேடுக … (எ.கா. பொன், வட்டம், நெல்)" aria-label="கணக்கு முறைகளில் தேடுக" autocomplete="off"></div>
         <div class="list anim list-in">${shown.map((m, i) => `
           <a class="list-item" style="--d:${Math.min(i * 35, 900)}ms" href="#/method/${encodeURIComponent(m.id)}">
-            <span><span class="t">${esc(m.titleTa)}</span><br><span class="s">${esc(m.section || '')}${m.source && m.source.printedPage ? ' · பக். ' + esc(m.source.printedPage) : ''}</span><span class="en">${esc(m.titleEn || '')}</span></span>
+            <span><span class="t">${esc(m.titleTa)}</span><br><span class="s">${esc(m.section || '')}${App.srcLabel(m.source, true) ? ' · ' + esc(App.srcLabel(m.source, true)) : ''}</span><span class="en">${esc(m.titleEn || '')}</span></span>
             <span aria-hidden="true">›</span>
           </a>`).join('')}</div><p class="muted" id="noMatch" hidden>பொருந்தும் கணக்கு முறை இல்லை.</p>` : '<p class="muted">கணக்கு முறைகள் இன்னும் சேர்க்கப்படவில்லை.</p>'}`;
       App.listSearch(main, shown.map((m) => [m.titleTa, m.titleEn, m.section, m.meaningTa].join(' ')));
@@ -201,14 +201,14 @@
         <div class="page-head">
           <h1>${esc(m.titleTa)}</h1>
           ${en(m.titleEn, 'p')}
-          ${m.source && m.source.printedPage ? `<span class="badge">${esc(m.section || '')} · நூல் பக். ${esc(m.source.printedPage)}</span>` : ''}
+          ${App.srcLabel(m.source) ? `<span class="badge${m.source.edition ? ' ext' : ''}">${esc(m.section || '')} · ${esc(App.srcLabel(m.source))}</span>` : ''}
           ${m.review ? '<span class="badge ok" title="இரண்டாம் சரிபார்ப்பாளர் சூத்திரத்தை நூலின் எடுத்துக்காட்டுகளில் மீண்டும் கணக்கிட்டு, பக்கப் படத்துடன் ஒப்பிட்டார்">இருமுறை சரிபார்த்தது ✓</span>' : ''}
         </div>
 
         ${m.verse ? `<div class="card"><h3>செய்யுள்</h3><div class="verse vrs anim">${String(m.verse).split('\n').map((l, i) => `<span class="vl" style="--d:${i * 130}ms">${esc(l)}</span>`).join('')}</div>
           ${m.verseConfidence && m.verseConfidence !== 'high' ? '<p class="verse-meta">சுவடி / அச்சுப் படியிலிருந்து எடுத்தது; சில சொற்கள் உறுதியற்றவை.</p>' : ''}
-          ${m.meaningTa ? `<p>${esc(m.meaningTa)}</p>` : ''}${en(m.meaningEn)}</div>`
-          : (m.meaningTa ? `<div class="card"><p>${esc(m.meaningTa)}</p>${en(m.meaningEn)}</div>` : '')}
+          ${m.meaningTa ? `<p>${esc(m.meaningTa)}</p>` : ''}${en(m.meaningEn)}${App.reading1868(m.edition1868)}</div>`
+          : (m.meaningTa ? `<div class="card"><p>${esc(m.meaningTa)}</p>${en(m.meaningEn)}${App.reading1868(m.edition1868)}</div>` : '')}
 
         <div class="card">
           <h2>கணக்கிடுக</h2>

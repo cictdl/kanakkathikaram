@@ -83,12 +83,14 @@
   function pageMap(D) {
     const lanes = pageLanes(D);
     if (!lanes.length) return '';
+    // items taken from the 1868 printing have no page in the 1998 book, so they are not on this map
+    const other = [...(D.methods || []), ...((D.land && D.land.methods) || []), ...(D.puzzles || [])].filter((x) => x.source && x.source.edition).length;
     const max = Math.ceil(Math.max(...lanes.flatMap((l) => l.pages)) / 100) * 100;
     const x = (p) => ((p - 1) / (max - 1) * 100).toFixed(2);
     return `<figure class="ab-map anim" data-max="${max}"><div class="ab-lanes"><span class="head" style="--sweep:${SWEEP}ms"></span>
       ${lanes.map((l, i) => `<a class="ln" href="#/${l.route}" style="--c:${l.col}"><span class="lb a" style="${d(i * 90)}"><b>${esc(l.label)}</b><small><span class="n">${l.count}</span> · பக். ${l.pages[0]}${l.pages.length > 1 ? `–${l.pages[l.pages.length - 1]}` : ''}</small></span><span class="trk">${l.pages.map((p) => `<i data-p="${p}" data-n="${l.at[p]}" style="left:${x(p)}%;--w:${Math.min(1, 0.45 + 0.2 * l.at[p]).toFixed(2)};${d(300 + (p / max) * SWEEP)}"></i>`).join('')}</span></a>`).join('')}</div>
       <div class="ab-ax" aria-hidden="true">${range(max / 100 + 1).map((i) => `<small style="left:${x(i ? i * 100 : 1)}%">${i ? i * 100 : 1}</small>`).join('')}</div>
-      <figcaption><span>ஒவ்வொரு கோடும், செயலியில் உள்ள ஒன்றுக்கு நூலில் குறிக்கப்பட்ட பக்கம் (1998 பதிப்பின் பக்க எண்). வரியைத் தொட்டால் அந்தப் பகுதி திறக்கும்.</span>${REPLAY}</figcaption></figure>`;
+      <figcaption><span>ஒவ்வொரு கோடும், செயலியில் உள்ள ஒன்றுக்கு நூலில் குறிக்கப்பட்ட பக்கம் (1998 பதிப்பின் பக்க எண்). வரியைத் தொட்டால் அந்தப் பகுதி திறக்கும்.${other ? ` 1868 அச்சுப் பதிப்பிலிருந்து சேர்த்த ${other} இதில் வராது.` : ''}</span>${REPLAY}</figcaption></figure>`;
   }
 
   // ---- from the printed book to the app: one moving picture per step ---------------------------------------

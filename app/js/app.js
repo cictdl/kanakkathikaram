@@ -57,6 +57,19 @@
     return arr.length ? 'நூல் பக். ' + arr.join(', ') : '';
   }
 
+  /** Where an item is taken from: a page of the 1998 edition, or a page of the 1868 printing (the second witness). */
+  function srcLabel(s, short) {
+    if (!s) return '';
+    if (s.edition === '1868') return '1868 பதிப்பு' + (s.page ? ' பக். ' + s.page : '');
+    return s.printedPage ? (short ? '' : 'நூல் ') + 'பக். ' + s.printedPage : '';
+  }
+  /** The 1868 printing's reading of something the app has from the 1998 edition: {page, verse?, noteTa, noteEn}. */
+  function reading1868(v) {
+    if (!v) return '';
+    return `<div class="ed2"><h4><span class="badge ext">1868 அச்சுப் பதிப்பு</span><span>பக். ${esc(v.page)}</span></h4>
+      ${v.verse ? `<div class="verse">${String(v.verse).split('\n').map((l) => `<span class="vl">${esc(l)}</span>`).join('')}</div>` : ''}${v.noteTa ? `<p>${esc(v.noteTa)}</p>` : ''}${en(v.noteEn)}</div>`;
+  }
+
   /** A verse block from {text, confidence, verse, ms} or a plain string. */
   function verseBlock(v) {
     if (!v) return '';
@@ -218,5 +231,5 @@
     setTimeout(() => box.remove(), 1700);
   }
 
-  window.App = { view, start, esc, en, $, $$, store, fmt, withTraditional, stars, taName, pages, verseBlock, per, listSearch, confetti, data: window.KD_DATA || {}, hasSymbolFont: true };
+  window.App = { view, start, esc, en, $, $$, store, fmt, withTraditional, stars, taName, pages, srcLabel, reading1868, verseBlock, per, listSearch, confetti, data: window.KD_DATA || {}, hasSymbolFont: true };
 })();

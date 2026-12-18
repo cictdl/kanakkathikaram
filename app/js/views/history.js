@@ -55,7 +55,7 @@
       ? `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title || s.url)}</a>` : esc(s.title || ''))).filter(Boolean);
     // the first three sources inline; the rest behind a fold so long reference lists don't swamp the card
     const first = links.slice(0, 3), rest = links.slice(3);
-    return `<div class="note sources"><b>ஆதாரங்கள் (நூலுக்கு வெளியே):</b>
+    return `<div class="note sources"><b>${it.edition === '1868' ? 'ஆதாரம் (கணக்கதிகாரம், 1868 அச்சுப் பதிப்பு):' : 'ஆதாரங்கள் (நூலுக்கு வெளியே):'}</b>
       <ol>${first.map((l) => `<li>${l}</li>`).join('')}</ol>
       ${rest.length ? `<details><summary>மேலும் ${rest.length} ஆதாரங்கள்</summary><ol start="4">${rest.map((l) => `<li>${l}</li>`).join('')}</ol></details>` : ''}
       ${it.verification === 'partly' ? '<p>சில விவரங்கள் மட்டும் உறுதிசெய்யப்பட்டவை.</p>' : ''}</div>`;
@@ -77,7 +77,7 @@
         <span class="badge">${esc(KIND_TA[it.kind] || it.kind || '')}</span>
         ${it.mathTopicTa ? `<span class="badge">${esc(it.mathTopicTa)}</span>` : ''}
         ${when ? `<span class="badge">${esc(when)}</span>` : ''}
-        ${it.external ? '<span class="badge ext">நூலுக்கு வெளியே</span>' : ''}
+        ${it.external ? `<span class="badge ext">${it.edition === '1868' ? '1868 அச்சுப் பதிப்பு' : 'நூலுக்கு வெளியே'}</span>` : ''}
         ${it.review ? `<span class="badge ok" title="${it.external ? 'இரண்டாம் சரிபார்ப்பாளர் ஆதாரங்களை மீண்டும் திறந்து பார்த்தார்' : 'இரண்டாம் வாசகர் நூலின் பக்கப் படத்துடன் ஒப்பிட்டார்'}">இருமுறை சரிபார்த்தது ✓</span>` : ''}
       </p>
       ${en(it.titleEn)}
@@ -151,7 +151,7 @@
         நுட்பமான பின்னங்களில் பதிவுசெய்த <b>கல்வெட்டுகளும் செப்பேடுகளும்</b> ஆகும்.</p>
         ${en('Maths texts survive on palm leaves, which rarely last more than a few centuries. For earlier periods the evidence is in literary references and in inscriptions and copper plates that record land, gold and grain in fine fractions.')}
         ${stats.length ? `<div class="stat-row anim">${stats.map(([c, l, t], i) => `<a class="stat" style="--d:${i * 120}ms" href="#/history/${t}"><b data-count="${c}">${c}</b><span>${esc(l)}</span></a>`).join('')}</div>` : ''}
-        <p class="note">"நூலுக்கு வெளியே" என்று குறிக்கப்பட்டவை 1998 பதிப்பில் இல்லாதவை; அவற்றுக்கு வெளியிடப்பட்ட ஆதாரங்கள் தரப்பட்டுள்ளன. மற்றவை அனைத்தும் அப்பதிப்பின் பக்க எண்ணுடன் உள்ளன.</p>
+        <p class="note">"நூலுக்கு வெளியே" என்று குறிக்கப்பட்டவை 1998 பதிப்பில் இல்லாதவை; அவற்றுக்கு வெளியிடப்பட்ட ஆதாரங்கள் தரப்பட்டுள்ளன. "1868 அச்சுப் பதிப்பு" என்று குறிக்கப்பட்டவை இதே நூலின் அந்தப் பழைய அச்சிலிருந்து, அதன் பக்க எண்ணுடன், எடுத்தவை. மற்றவை அனைத்தும் 1998 பதிப்பின் பக்க எண்ணுடன் உள்ளன.</p>
       </div>
       <div class="card"><h2>எண் எழுதிய வரலாறு</h2>
         <p>கல்லில் கீறிய கோடு முதல் கணினிக் குறி வரை — ஒரே எண்ணை எழுதும் முறை எப்படி மாறியது என்பதைக் காட்டும் ஆறு சான்றுகள்.</p>
@@ -233,6 +233,11 @@
     return `
       ${a ? `<div class="card"><h2>ஆசிரியர்: ${esc(a.nameTa || '')}</h2>
         ${[a.selfReferenceVerse, a.selfReferenceVerse2].filter((v) => v && v.text).map((v) => `<div class="verse">${esc(v.text)}</div><p class="verse-meta">${esc(v.ref || '')}</p>`).join('')}
+        ${a.selfReferenceVerse1868 ? `<details class="ed2-fold"><summary>1868 அச்சுப் பதிப்பில் இதே பாடல்</summary>
+          <div class="ed2"><div class="verse">${esc(a.selfReferenceVerse1868.text)}</div><p class="verse-meta">${esc(a.selfReferenceVerse1868.ref || '')}</p>
+          <p>${esc(a.selfReferenceVerse1868.noteTa || '')}</p>
+          <div class="table-wrap"><table class="ed2-diff"><thead><tr><th>1998 பதிப்பு</th><th>1868 அச்சுப் பதிப்பு</th></tr></thead>
+          <tbody>${(a.selfReferenceVerse1868.differs || []).map(([x, y]) => `<tr><td>${esc(x)}</td><td>${esc(y)}</td></tr>`).join('')}</tbody></table></div></div></details>` : ''}
         ${(a.factsTa || []).length ? `<ul class="steps">${a.factsTa.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
         ${(a.datingTa || []).length ? `<h3 style="margin-top:12px">காலம்</h3><ul class="steps">${a.datingTa.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
         ${a.source && a.source.printedPage ? `<p class="note">ஆதாரம்: கணக்கதிகாரம் (1998 பதிப்பு), பக். ${esc(a.source.printedPage)}</p>` : ''}</div>` : ''}
@@ -240,10 +245,10 @@
         ${hasOutside ? '<p>1998 பதிப்பு தான் அறிந்த மிகப் பழைய அச்சுப் பதிப்பாக 1862-ஐக் குறிப்பிடுகிறது. ஆனால் அதற்கு முந்தைய அச்சுப் படிகள் நூலகங்களில் உள்ளன; அவை கீழே "நூலுக்கு வெளியே" என்ற குறியுடன் சேர்க்கப்பட்டுள்ளன.</p>' : ''}
         ${HistoryArt.editionLine(eds.map((e) => e.year))}
         <ol class="timeline anim">${eds.map((e, i) => `<li style="--d:${Math.min(i * 140, 2000)}ms"><span class="when">${e.year ? esc(e.year) : 'ஆண்டு குறிக்கப்படவில்லை'}</span>
-          <span><b>${esc(e.titleTa || 'கணக்கதிகாரம்')}</b>${e.external ? ' <span class="badge ext">நூலுக்கு வெளியே</span>' : ''}${[e.editorTa, e.publisherTa, e.placeTa].filter(Boolean).length ? ' — ' + esc([e.editorTa, e.publisherTa, e.placeTa].filter(Boolean).join(', ')) : ''}
+          <span><b>${esc(e.titleTa || 'கணக்கதிகாரம்')}</b>${e.external ? ' <span class="badge ext">நூலுக்கு வெளியே</span>' : ''}${e.usedTa ? ` <span class="badge ok">${esc(e.usedTa)}</span>` : ''}${[e.editorTa, e.publisherTa, e.placeTa].filter(Boolean).length ? ' — ' + esc([e.editorTa, e.publisherTa, e.placeTa].filter(Boolean).join(', ')) : ''}
           ${e.noteTa ? `<br><small class="muted">${esc(e.noteTa)}</small>` : ''}${e.source && e.source.printedPage ? `<small class="muted"> · பக். ${esc(e.source.printedPage)}</small>` : ''}${e.external && e.itemId ? ` <small><a href="#/history/editions/${encodeURIComponent(e.itemId)}">ஆதாரம் ›</a></small>` : ''}</span></li>`).join('')}</ol></div>` : ''}
-      ${ext.length ? `<h2>பிற கணக்கு நூல்கள் — வெளி ஆதாரங்களிலிருந்து</h2>${ext.map(card).join('')}` : ''}
-      ${en('Author, dating and printed editions as recorded in the 1998 edition; items marked "outside the book" cite other published sources.')}`;
+      ${ext.length ? `<h2>பதிப்புகளும் பிற கணக்கு நூல்களும் — வெளி ஆதாரங்களிலிருந்து</h2>${ext.map(card).join('')}` : ''}
+      ${en('Author, dating and printed editions as recorded in the 1998 edition; items marked "outside the book" cite other published sources. The 1868 printing is the one this app reads as a second witness.')}`;
   }
 
   App.view('history', {
