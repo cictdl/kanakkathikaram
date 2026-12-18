@@ -159,7 +159,7 @@ App.view('practice', {
       const pct = stats.total ? stats.right / stats.total : 0, C = 2 * Math.PI * 22;
       const bump = (k) => (shown[k] !== stats[k] ? ' class="pr-bump"' : '');
       $('#score').innerHTML = `<svg class="pr-ring" viewBox="0 0 56 56" role="img" aria-label="சரி ${Math.round(pct * 100)}%"><circle cx="28" cy="28" r="22" class="bg"/><circle cx="28" cy="28" r="22" class="fg" style="stroke-dasharray:${C.toFixed(1)};stroke-dashoffset:${(C * (1 - shown.pct)).toFixed(1)}"/><text x="28" y="32" text-anchor="middle">${stats.total ? Math.round(pct * 100) + '%' : '–'}</text></svg>
-        <span>சரி: <b${bump('right')}>${stats.right}</b> / ${stats.total}</span><span>தொடர்: <b${bump('streak')}>${stats.streak}</b>${stats.streak >= 3 ? ' <span class="pr-flame" aria-hidden="true">🔥</span>' : ''}</span><span>சிறந்த தொடர்: <b${bump('best')}>${stats.best}</b></span>
+        <span>சரி: <b${bump('right')}>${stats.right}</b> / ${stats.total}</span><span>தொடர்: <b${bump('streak')}>${stats.streak}</b>${stats.streak >= 3 ? ' <span class="pr-flame" aria-hidden="true">' + (window.Icons ? Icons.svg('🔥') : '') + '</span>' : ''}</span><span>சிறந்த தொடர்: <b${bump('best')}>${stats.best}</b></span>
         <span class="pr-recent" aria-label="கடைசி விடைகள்">${stats.recent.map((ok, i) => `<i class="${ok ? 'ok' : 'no'}${i === stats.recent.length - 1 ? ' new' : ''}"></i>`).join('')}</span>`;
       const fg = $('#score .fg');
       requestAnimationFrame(() => requestAnimationFrame(() => { fg.style.strokeDashoffset = (C * (1 - pct)).toFixed(1); }));
@@ -201,7 +201,7 @@ App.view('practice', {
       const sc = $('#score');
       const t = document.createElement('div');
       t.className = 'pr-toast';
-      t.textContent = `🔥 ${n} தொடர்ச்சியாகச் சரி!`;
+      t.innerHTML = `${window.Icons ? Icons.svg('🔥') : ''} ${Number(n)} தொடர்ச்சியாகச் சரி!`;
       sc.parentElement.appendChild(t);
       App.confetti(t);
       setTimeout(() => t.remove(), 2200);
