@@ -146,7 +146,7 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   the table scrolls; touching any line of the table, the ‹ › buttons, or a "comes to a whole" chip shows that
   line. `app/tests/table-art.test.js` counts the cells, pieces and full squares drawn against the arithmetic
   of the line for every preset table.
-- **Big-number ladder comparisons** (`app/js/ladder-art.js`) — the five familiar magnitudes on the பேரெண் ஏணி are
+- **Big-number ladder comparisons** (`app/js/ladder-art.js`) — the familiar magnitudes on the பேரெண் ஏணி are
   pictures instead of dashed lines. At the top the whole ladder is one strip from 1 to 10²¹⁰ with a line for
   every name and the comparisons pinned at their powers of ten (pins that would touch step up a level; the
   stretch up to the atoms in the universe is tinted): all five fall within the first 15 names, and 19 of the
@@ -156,6 +156,13 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   in dots of the lower name (800 கோடி = 8 squares of a hundred; the stars from 10 to 1,000 சங்கம்); the googol
   also writes out its hundred zeros. `app/tests/ladder-art.test.js` checks the two names, the multiples,
   the dots drawn and every position.
+- **Ladder, upper half** — the names from பிரளயம் to அனந்தம் were re-read against the book (pp. 123–124): every
+  name and power agrees, and the two names the book prints a second time after உற்பலம் are shown as printed
+  with a note. Every row now groups its blocks in fives and tens and ends with their count, and says how it
+  comes from the row before ("= பிரளயம் × கோடி"). Four more comparisons sit above the googol, each with its
+  source: possible chess games ≈ 10¹²⁰ (Shannon, 1950), 100! ≈ 9.33 × 10¹⁵⁷ (computed exactly in the test),
+  legal positions on a Go board ≈ 2.08 × 10¹⁷⁰ (Tromp, 2016) and Planck volumes in the observable universe
+  ≈ 10¹⁸⁵ (an order of magnitude from the standard constants). The last four names have no comparison.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's

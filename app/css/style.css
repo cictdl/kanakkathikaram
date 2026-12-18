@@ -1483,3 +1483,11 @@ html:not(.no-motion) .lc.anim.play .tw { animation: lc-twinkle 2.2s ease-in-out 
 html:not(.no-motion) .lc.anim.play .spin { animation: lc-spin 10s linear infinite; }
 @keyframes lc-spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .lc .tw, .lc .spin { animation: none !important; } }
+/* the ladder rows: blocks in fives and tens with their count, and how each name comes from the one before */
+.lad-bar { align-items: center; } .lad-bar i.g5 { margin-left: 3px; } .lad-bar i.g10 { margin-left: 8px; }
+.lad-n { flex: none; margin-left: 8px; font-size: .8rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--accent); }
+.lad-val small.lad-eq { display: block; margin: 2px 0 0; color: var(--ink); font-size: .82rem; }
+.lad-sic { display: block; font-weight: 400; font-size: .72rem; line-height: 1.35; color: var(--accent-2-ink); }
+.lc-note { margin: 10px 0 0; font-size: .82rem; line-height: 1.55; color: var(--muted); }
+.lad-row { grid-template-columns: minmax(7.5em, 9.5em) minmax(0, 1fr); } .lad-bar { min-width: 0; } .lad-name, .lad-val { min-width: 0; }
+@media (max-width: 480px) { .lad-row { grid-template-columns: minmax(0, 1fr); } .lad-bar i { flex-basis: 6px; } }

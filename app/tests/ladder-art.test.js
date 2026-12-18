@@ -24,7 +24,15 @@ test('each comparison falls between the right two names and is the right multipl
     stars: ['சங்கம்', 'மகாசங்கம்', [10, 1000]],
     atoms: ['சமுத்திரம்', 'மகாசமுத்திரம்', [1000]],
     googol: ['மகாவெள்ளம்', 'பிரளயம்', [100]],
+    chess: ['சஞ்சலம்', 'மகாசஞ்சலம்', [10]],
+    line: ['மகாதண்பனை', 'கனவளை', [9330]],
+    go: ['மகாகனவளை', 'அற்புதம்', [208]],
+    planck: ['மகாஅற்புதம்', 'உற்பலம்', [1000]],
   };
+  // 100! worked out exactly: 9.33 × 10^157
+  let fact = 1n; for (let i = 2n; i <= 100n; i++) fact *= i;
+  assert.equal(String(fact).length, 158);
+  assert.equal(String(fact).slice(0, 3), '933');
   assert.deepEqual(L.MARKS.map((m) => m.id), Object.keys(want));
   for (const [id, [lo, hi, times]] of Object.entries(want)) {
     const m = mark(id), b = L.between(m, rows);
@@ -33,20 +41,24 @@ test('each comparison falls between the right two names and is the right multipl
     assert.deepEqual(b.times, times, id);
     assert.equal(b.steps, 7, `${id}: neighbouring names`);
     // the size itself, rebuilt from the lower name and the multiple
-    m.at.forEach(([a, e], k) => assert.ok(near(Math.log10(times[k]) + b.below.n, e + Math.log10(a), 1e-9), id));
+    m.at.forEach(([a, e], k) => assert.ok(near(Math.log10(times[k]) + b.below.n, e + Math.log10(a), 1e-3), id));
     assert.ok(b.from > 0 && b.to < 1 && b.from <= b.to, `${id}: inside the step`);
   }
   // the values printed with the pictures are the ones the positions are computed from
   assert.ok(mark('people').val.includes('800 கோடி') && mark('people').val.includes('8 × 10⁹'));
-  for (const [id, p] of [['sand', '10¹⁸'], ['stars', '10²² – 10²⁴'], ['atoms', '10⁸⁰'], ['googol', '10¹⁰⁰']]) assert.ok(mark(id).val.includes(p), id);
+  for (const [id, p] of [['sand', '10¹⁸'], ['stars', '10²² – 10²⁴'], ['atoms', '10⁸⁰'], ['googol', '10¹⁰⁰'], ['chess', '10¹²⁰'], ['line', '9.33 × 10¹⁵⁷'], ['go', '2.08 × 10¹⁷⁰'], ['planck', '10¹⁸⁵']]) assert.ok(mark(id).val.includes(p), id);
   assert.equal(L.between(mark('googol'), rows.slice(0, 5)), null, 'no rung above it');
   assert.equal(L.mark(mark('googol'), rows.slice(0, 5)), '');
 });
 
 test('the dots drawn are the multiple: single dots below a hundred, squares of a hundred above', () => {
-  for (const n of [10, 100, 800, 1000, 10000]) {
+  for (const n of [10, 100, 208, 800, 1000, 9330, 10000]) {
     const h = L.dots(n, '#000');
-    const drawn = (h.match(/data-dot="1"/g) || []).length + 100 * (h.match(/data-block="100"/g) || []).length;
+    const drawn = (h.match(/data-dot="1"/g) || []).length + 100 * (h.match(/data-block="100"/g) || []).length
+      + 10 * all(h, /data-rows="(\d+)"/g).reduce((a, b) => a + +b, 0) + all(h, /data-ones="(\d+)"/g).reduce((a, b) => a + +b, 0);
+    // a part square is as tall as its rows of ten and as wide as its single dots
+    for (const m of h.matchAll(/data-rows="(\d+)" x="[\d.]+" y="[\d.]+" width="([\d.]+)" height="([\d.]+)"/g)) assert.equal(+m[3] / (+m[2] / 10), +m[1]);
+    for (const m of h.matchAll(/data-ones="(\d+)" x="[\d.]+" y="[\d.]+" width="([\d.]+)" height="([\d.]+)"/g)) assert.equal(+m[2] / +m[3], +m[1]);
     assert.equal(drawn, n, `${n} dots`);
     assert.equal(Number(h.match(/data-n="(\d+)"/)[1]), n);
     // a square of a hundred really holds ten by ten dots: the pattern cell is a tenth of the square
@@ -112,9 +124,14 @@ test('the strip: a line for every name and every comparison pinned where its pow
   // the two numbers in the caption, worked out again here
   const bigger = rows.filter((r) => r.n > 80).length, reach = rows.findIndex((r) => r.n > 100) + 1;
   assert.equal(bigger, 19);
-  assert.equal(reach, 15);
-  assert.ok(h.includes(`முதல் <b>${reach}</b> பெயர்களுக்குள்`) && h.includes(`${rows.length} பெயர்களில் <b>${bigger}</b>`));
+  assert.equal(reach, 15, 'the googol and everything below it');
+  const beyond = rows.filter((r) => r.n > 185).length;
+  assert.equal(beyond, 4);
+  assert.ok(h.includes(`${rows.length} பெயர்களில் <b>${bigger}</b>`) && h.includes(`கடைசி <b>${beyond}</b> பெயர்களுக்கு`));
+  assert.equal(Number(h.match(/data-beyond="(\d+)"/)[1]), beyond);
   // the key names all five in order
-  assert.deepEqual(all(h, /<li class="a"[^>]*><b>(\d)<\/b>/g).map(Number), [1, 2, 3, 4, 5]);
+  assert.deepEqual(all(h, /<li class="a"[^>]*><b>(\d)<\/b>/g).map(Number), [1, 2, 3, 4, 5, 6, 7, 8, 9]);
+  // what is counted in nature stops at the atoms; the four above the googol are marked as reckoning only
+  for (const id of ['chess', 'line', 'go', 'planck']) assert.ok(mark(id).note && L.span(mark(id))[0] > 100, id);
   assert.equal(L.overview([]), '');
 });

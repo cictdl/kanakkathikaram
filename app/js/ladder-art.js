@@ -34,6 +34,15 @@
     { id: 'stars', at: [[1, 22], [1, 24]], ta: 'காணக்கூடிய பேரண்டத்தின் விண்மீன்கள்', short: 'விண்மீன்கள்', en: 'stars in the observable universe', val: '≈ 10²² – 10²⁴', col: '#5856d6' },
     { id: 'atoms', at: [[1, 80]], ta: 'காணக்கூடிய பேரண்டத்தின் அணுக்கள்', short: 'அணுக்கள்', en: 'atoms in the observable universe', val: '≈ 10⁸⁰', col: '#d6204b' },
     { id: 'googol', at: [[1, 100]], ta: 'கூகோல் (googol)', short: 'கூகோல்', en: 'googol', val: '= 10¹⁰⁰', col: '#8a35b5' },
+    // above the googol nothing in nature is counted; these are numbers that reckoning itself produces
+    { id: 'chess', at: [[1, 120]], ta: 'சதுரங்கத்தில் ஆடக்கூடிய ஆட்டங்கள்', short: 'சதுரங்க ஆட்டங்கள்', en: 'possible games of chess (Shannon\'s estimate, 1950)', val: '≈ 10¹²⁰', col: '#0b6f96',
+      note: 'கிளாட் ஷானன் 1950-இல் செய்த மதிப்பீடு: ஓர் ஆட்டத்தில் 40 ஜோடி நகர்வுகள், ஒவ்வொரு ஜோடிக்கும் சுமார் 1,000 வழிகள்.' },
+    { id: 'line', at: [[9.33, 157]], ta: '100 பேரை ஒரு வரிசையில் நிறுத்தும் வழிகள் (100!)', short: '100 பேரின் வரிசைகள்', en: 'ways to line up 100 people (100 factorial)', val: '≈ 9.33 × 10¹⁵⁷', col: '#1d7a36',
+      note: '100 × 99 × 98 × … × 2 × 1. முதல் இடத்துக்கு 100 பேர், அடுத்ததுக்கு 99 பேர் … என்று பெருக்கிய எண்.' },
+    { id: 'go', at: [[2.08, 170]], ta: 'கோ (Go) பலகையில் அமையக்கூடிய நிலைகள்', short: 'கோ பலகை நிலைகள்', en: 'legal positions on a 19 × 19 Go board', val: '≈ 2.08 × 10¹⁷⁰', col: '#75592f',
+      note: '19 × 19 பலகையில் விதிப்படி அமையக்கூடிய கல் அமைப்புகள்; 2016-இல் துல்லியமாகக் கணக்கிடப்பட்டது.' },
+    { id: 'planck', at: [[1, 185]], ta: 'காணக்கூடிய பேரண்டத்தில் அடங்கும் பிளாங்க் கன அளவுகள்', short: 'பிளாங்க் கன அளவுகள்', en: 'Planck volumes in the observable universe (order of magnitude)', val: '≈ 10¹⁸⁵ (தோராயம்)', col: '#4a48b8',
+      note: 'இயற்பியலில் பொருள் தரும் மிகச் சிறிய நீளம் (பிளாங்க் நீளம், ≈ 1.6 × 10⁻³⁵ மீ) பக்கமாகக் கொண்ட கனசதுரங்களால் பேரண்டத்தை நிரப்பினால்.' },
   ];
   /** the power of ten a size stands at: 8 × 10⁹ is 10^9.9 */
   const ex = ([a, b]) => b + Math.log10(a);
@@ -44,7 +53,7 @@
     const below = rows.slice().reverse().find((r) => r.n <= lo), above = rows.find((r) => r.n > hi);
     if (!below || !above) return null;
     const step = above.n - below.n;
-    return { below, above, times: m.at.map(([a, b]) => a * 10 ** (b - below.n)), from: (lo - below.n) / step, to: (hi - below.n) / step, steps: step };
+    return { below, above, times: m.at.map(([a, b]) => Math.round(a * 10 ** (b - below.n))), from: (lo - below.n) / step, to: (hi - below.n) / step, steps: step };
   }
 
   // ---- small moving pictures, one per comparison --------------------------------------------------------
@@ -58,6 +67,14 @@
     stars: () => EM(`<rect x="3" y="3" width="38" height="38" rx="10" fill="#1c1c3a"/>${[[12, 13, 1], [29, 10, 0.7], [22, 22, 1.25], [33, 27, 0.8], [11, 30, 0.75], [24, 34, 0.6]].map(([x, y, k], i) => `<path class="tw" d="M${x} ${f(y - 4.5 * k)}l${f(1.3 * k)} ${f(3.2 * k)} ${f(3.2 * k)} ${f(1.3 * k)} ${f(-3.2 * k)} ${f(1.3 * k)} ${f(-1.3 * k)} ${f(3.2 * k)} ${f(-1.3 * k)} ${f(-3.2 * k)} ${f(-3.2 * k)} ${f(-1.3 * k)} ${f(3.2 * k)} ${f(-1.3 * k)}Z" fill="#ffe58a" style="${d(i * 300)}"/>`).join('')}`),
     // an atom: three orbits turning round the nucleus
     atoms: (c) => EM(`<g class="spin">${[0, 60, 120].map((a) => `<ellipse cx="22" cy="22" rx="18" ry="6.500" fill="none" stroke="${c}" stroke-width="1.300" transform="rotate(${a} 22 22)"/>`).join('')}${[[40, 22], [13, 6.4], [13, 37.6]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.200" fill="${c}"/>`).join('')}</g><circle cx="22" cy="22" r="4" fill="#1d1d1f"/>`),
+    // a corner of a chessboard with a pawn
+    chess: (c) => EM(`<rect x="4" y="4" width="36" height="36" rx="4" fill="#fff" stroke="${c}" stroke-width="1.400"/>${range(16).filter((i) => (i + Math.floor(i / 4)) % 2).map((i) => `<rect x="${4 + (i % 4) * 9}" y="${4 + Math.floor(i / 4) * 9}" width="9" height="9" fill="${c}" opacity=".3"/>`).join('')}<g class="p" style="${d(300)}"><circle cx="22" cy="15" r="4.200" fill="#1d1d1f"/><path d="M16 34q1-9 6-13 5 4 6 13Z" fill="#1d1d1f"/></g>`),
+    // people standing in a line
+    line: (c) => EM(range(5).map((i) => `<g class="p" style="${d(150 + i * 170)}"><circle cx="${6 + i * 8}" cy="15" r="3" fill="${c}"/><path d="M${2.5 + i * 8} 34q0-12 3.500-12t3.500 12Z" fill="${c}"/></g>`).join('')),
+    // a Go board with stones
+    go: (c) => EM(`<rect x="4" y="4" width="36" height="36" rx="4" fill="#f1d9a7" stroke="${c}" stroke-width="1.200"/><path d="M10 6v32M18 6v32M26 6v32M34 6v32M6 10h32M6 18h32M6 26h32M6 34h32" stroke="${c}" stroke-width=".8"/>${[[10, 10, 1], [18, 18, 0], [26, 18, 1], [18, 26, 1], [34, 26, 0], [26, 34, 0]].map(([x, y, b], i) => `<circle class="p" cx="${x}" cy="${y}" r="3.400" fill="${b ? '#1d1d1f' : '#fff'}" stroke="#1d1d1f" stroke-width=".8" style="${d(200 + i * 170)}"/>`).join('')}`),
+    // space cut into the smallest cubes
+    planck: (c) => EM(`<path d="M8 14 22 7l14 7v16l-14 7-14-7Z" fill="${c}" opacity=".12" stroke="${c}" stroke-width="1.300" stroke-linejoin="round"/><path d="M8 14l14 7 14-7M22 21v16" fill="none" stroke="${c}" stroke-width="1.300"/><path d="M15 10.500l14 7M29 10.500l-14 7M15 17.500v16M29 17.500v16M8 22l14 7 14-7" fill="none" stroke="${c}" stroke-width=".7" opacity=".7"/><path class="tw" d="M22 21l-7-3.500v8l7 3.500Z" fill="${c}"/>`),
     // ten to the hundredth
     googol: (c) => EM(`<circle cx="22" cy="22" r="19" fill="${c}" opacity=".14"/><text x="15" y="30" font-size="16" font-weight="700" fill="${c}" text-anchor="middle">10</text><text x="31" y="19" font-size="9.500" font-weight="700" fill="${c}" text-anchor="middle">100</text>`),
   };
@@ -68,11 +85,12 @@
     if (n < 100) {
       return `<svg class="lc-dots" viewBox="0 0 ${n * 9 + 1} 10" style="width:${n * 9 + 1}px" data-n="${n}" role="img" aria-label="${n}">${range(n).map((i) => `<circle class="p" data-dot="1" cx="${i * 9 + 5}" cy="5" r="3.200" fill="${col}" style="${d(i * 60)}"/>`).join('')}</svg>`;
     }
-    const blocks = n / 100, many = blocks > 10, cols = many ? 10 : Math.min(blocks, 5), lines = Math.ceil(blocks / cols);
+    const blocks = Math.floor(n / 100), rest = n - blocks * 100, tens = Math.floor(rest / 10), ones = rest % 10, cells = blocks + (rest ? 1 : 0);
+    const many = cells > 10, cols = many ? 10 : Math.min(cells, 5), lines = Math.ceil(cells / cols);
     // a square of a hundred is s wide; the gap is a whole number of dot cells, so the dot pattern never cuts a dot
     const s = many ? 15 : 30, c = s / 10, gap = 2 * c, id = `lcp${++uid}`;
     const W = cols * s + (cols - 1) * gap, H = lines * s + (lines - 1) * gap;
-    return `<svg class="lc-dots" viewBox="0 0 ${W} ${H}" style="width:${W}px" data-n="${n}" role="img" aria-label="${num(n)}"><defs><pattern id="${id}" width="${c}" height="${c}" patternUnits="userSpaceOnUse"><circle cx="${c / 2}" cy="${c / 2}" r="${f(c * 0.36)}" fill="${col}"/></pattern></defs>${range(blocks).map((i) => `<rect class="p" data-block="100" x="${(i % cols) * (s + gap)}" y="${Math.floor(i / cols) * (s + gap)}" width="${s}" height="${s}" fill="url(#${id})" style="${d(many ? i * 18 : i * 140)}"/>`).join('')}</svg>`;
+    return `<svg class="lc-dots" viewBox="0 0 ${W} ${H}" style="width:${W}px" data-n="${n}" role="img" aria-label="${num(n)}"><defs><pattern id="${id}" width="${c}" height="${c}" patternUnits="userSpaceOnUse"><circle cx="${c / 2}" cy="${c / 2}" r="${f(c * 0.36)}" fill="${col}"/></pattern></defs>${range(blocks).map((i) => `<rect class="p" data-block="100" x="${(i % cols) * (s + gap)}" y="${Math.floor(i / cols) * (s + gap)}" width="${s}" height="${s}" fill="url(#${id})" style="${d(many ? i * 18 : i * 140)}"/>`).join('')}${rest ? ((x, y, t) => `${tens ? `<rect class="p" data-rows="${tens}" x="${x}" y="${y}" width="${s}" height="${tens * c}" fill="url(#${id})" style="${d(t)}"/>` : ''}${ones ? `<rect class="p" data-ones="${ones}" x="${x}" y="${y + tens * c}" width="${ones * c}" height="${c}" fill="url(#${id})" style="${d(t)}"/>` : ''}`)((blocks % cols) * (s + gap), Math.floor(blocks / cols) * (s + gap), many ? blocks * 18 : blocks * 140) : ''}</svg>`;
   }
 
   /** the step between two neighbouring names, ×10 at every line, with the comparison at its place */
@@ -94,6 +112,7 @@
     const zeros = m.id === 'googol' ? `<p class="lc-zeros" aria-label="1-க்குப் பின் 100 சுழியங்கள்"><b>1</b>${range(100).map((i) => `<i class="fd" style="${d(900 + i * 14)}">0</i>`).join('')}</p><p class="key">1-க்குப் பின் 100 சுழியங்கள்</p>` : '';
     return `<li class="lc lc-mark anim" data-mark="${m.id}" style="--c:${m.col}">
       <div class="lc-head">${EMBLEM[m.id](m.col)}<p><b>${esc(m.ta)}</b><span>${esc(m.val)}</span><span class="en">${esc(m.en)}</span></p>${REPLAY}</div>
+      ${m.note ? `<p class="lc-note">${esc(m.note)}</p>` : ''}
       ${step(b, m)}
       <div class="lc-count">${count}<p class="key"><i></i> ஒரு புள்ளி = 1 ${unit} (10<sup>${b.below.n}</sup>)${t[t.length - 1] >= 100 ? ' · ஒரு சதுரம் = 100 புள்ளிகள்' : ''}</p></div>${zeros}
     </li>`;
@@ -118,9 +137,9 @@
     const P = pins(rows), levels = 1 + Math.max(...P.map((p) => p.level));
     const atoms = MARKS.find((m) => m.id === 'atoms'), ae = ex(atoms.at[0]);
     const bigger = rows.filter((r) => r.n > ae).length;
-    const reach = rows.findIndex((r) => r.n > Math.max(...P.map((p) => p.b))) + 1;
+    const most = Math.max(...P.map((p) => p.b)), reach = rows.findIndex((r) => r.n > most) + 1, beyond = rows.filter((r) => r.n > most).length;
     const tenth = rows.map((r, k) => [r, k + 1]).filter(([, k]) => k % 10 === 0);
-    return `<figure class="lc lc-over anim" data-top="${top}" data-bigger="${bigger}" data-reach="${reach}">
+    return `<figure class="lc lc-over anim" data-top="${top}" data-bigger="${bigger}" data-reach="${reach}" data-beyond="${beyond}">
       <div class="lc-strip" style="--levels:${levels}">
         <div class="lc-rail"><span class="lc-known gx" style="width:${at(ae)}%"></span>
           ${rows.map((r, k) => `<i class="fd${(k + 1) % 10 ? '' : ' ten'}" data-n="${r.n}" style="left:${at(r.n)}%;${d(200 + k * 28)}"></i>`).join('')}
@@ -130,7 +149,7 @@
         <div class="lc-ax"><small style="left:0"><b>1</b></small>${tenth.map(([r, k]) => `<small style="left:${at(r.n)}%"><b>10<sup>${r.n}</sup></b>${k}-ஆவது</small>`).join('')}</div>
       </div>
       <ol class="lc-key">${MARKS.map((m, i) => `<li class="a" style="--c:${m.col};${d(1200 + i * 320)}"><b>${i + 1}</b><span>${esc(m.short)} <small>${esc(m.val)}</small></span></li>`).join('')}</ol>
-      <figcaption><span>ஏணி முழுவதும் ஒரே பட்டையில்: ஒவ்வொரு கோடும் ஒரு பெயர், முந்தையதன் கோடி மடங்கு (தடித்த கோடுகள்: 10, 20, 30-ஆவது பெயர்கள்). ஐந்து ஒப்பீடுகளும் முதல் <b>${reach}</b> பெயர்களுக்குள் அடங்குகின்றன; ${rows.length} பெயர்களில் <b>${bigger}</b> பேரண்டத்தின் அணுக்களின் எண்ணிக்கையை (நிறமிட்ட பகுதி) விடப் பெரியவை.</span>${REPLAY}</figcaption>
+      <figcaption><span>ஏணி முழுவதும் ஒரே பட்டையில்: ஒவ்வொரு கோடும் ஒரு பெயர், முந்தையதன் கோடி மடங்கு (தடித்த கோடுகள்: 10, 20, 30-ஆவது பெயர்கள்). ${rows.length} பெயர்களில் <b>${bigger}</b> பேரண்டத்தின் அணுக்களின் எண்ணிக்கையை (நிறமிட்ட பகுதி) விடப் பெரியவை; அதற்கு மேல் உள்ள ஒப்பீடுகள் இயற்கையில் எண்ணப்படுபவை அல்ல, கணக்கில் மட்டும் வரும் எண்கள். கடைசி <b>${beyond}</b> பெயர்களுக்கு இணையாக இங்கு ஒப்பீடு இல்லை.</span>${REPLAY}</figcaption>
     </figure>`;
   }
 
