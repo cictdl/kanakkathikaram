@@ -126,7 +126,7 @@
         }
         const fb = $('#fb');
         if (anyEmpty) { fb.innerHTML = '<div class="feedback bad">எல்லாக் கட்டங்களிலும் விடையை உள்ளிடுக.</div>'; return; }
-        if (allOk) { markSolved(p.id); fb.innerHTML = '<div class="feedback ok pz-pop">சரியான விடை! 🎉</div>'; App.confetti(fb.firstElementChild); }
+        if (allOk) { markSolved(p.id); fb.innerHTML = '<div class="feedback ok pz-pop">சரியான விடை! ' + (window.Icons ? Icons.svg('🎉') : '') + '</div>'; App.confetti(fb.firstElementChild); }
         else fb.innerHTML = '<div class="feedback bad pz-in">இன்னும் சரியில்லை — மீண்டும் முயலுங்கள், அல்லது குறிப்பைப் பாருங்கள்.</div>';
       });
     },

@@ -421,9 +421,12 @@
 
   const figure = (g, animate) => `<figure class="pa-fig${animate ? ' anim' : ''}"><figcaption><span>${esc(g.title)}</span>${animate ? '<button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button>' : ''}</figcaption>${R[g.type](g)}</figure>`;
   /** Render any list of graphics; animate=false for live re-renders (e.g. while typing in a calculator). */
+  // drawn icons in place of emoji (icons.js), so the pictures look the same on every device
+  const Icons = typeof module !== 'undefined' && module.exports ? require('./icons.js') : (typeof self !== 'undefined' ? self : this).Icons;
+  const drawn = (html) => (Icons ? Icons.swap(html) : html);
   function renderList(list, animate = true) {
     const ok = (list || []).filter(Boolean);
-    return ok.length ? `<div class="pa">${ok.map((g) => figure(g, animate)).join('')}</div>` : '';
+    return ok.length ? drawn(`<div class="pa">${ok.map((g) => figure(g, animate)).join('')}</div>`) : '';
   }
   const cache = {};
   function build(id) { if (!(id in cache)) cache[id] = P[id] ? P[id]() : null; return cache[id]; }

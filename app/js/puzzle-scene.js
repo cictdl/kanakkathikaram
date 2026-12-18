@@ -331,11 +331,14 @@
       <ul><li style="${d(1400)}">${ic('hand')} விளிம்பில் ஒருத்தியின் இரு கைகள்: <b>8 விரல்</b></li><li style="${d(1900)}">${ic('sari')} கிழித்த ஒரு சேலை: <b>16 முழம் × 6 சாண்</b></li><li style="${d(2400)}">ஆளுக்கு 1 சேலை; துணி மீதி இல்லை</li></ul></div>${foot(s.foot, 2800)}`;
   };
 
+  // drawn icons in place of emoji (icons.js), so the pictures look the same on every device
+  const Icons = typeof module !== 'undefined' && module.exports ? require('./icons.js') : (typeof self !== 'undefined' ? self : this).Icons;
+  const drawn = (html) => (Icons ? Icons.swap(html) : html);
   function render(id) {
     const s = S[id];
-    return s ? `<figure class="pa-fig ps anim"><figcaption><span>கணக்கு — படமாக</span><button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button></figcaption>${R[s.type](s)}</figure>` : '';
+    return !s ? '' : drawn(`<figure class="pa-fig ps anim"><figcaption><span>கணக்கு — படமாக</span><button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button></figcaption>${R[s.type](s)}</figure>`);
   }
   /** the same picture without its heading and replay button, so it can sit inside a link (the home page's puzzle of the day) */
-  const preview = (id) => (S[id] ? `<div class="pa-fig ps anim">${R[S[id].type](S[id])}</div>` : '');
+  const preview = (id) => (S[id] ? drawn(`<div class="pa-fig ps anim">${R[S[id].type](S[id])}</div>`) : '');
   return { render, preview, spec: (id) => S[id], ids: Object.keys(S) };
 });

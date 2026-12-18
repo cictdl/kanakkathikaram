@@ -179,6 +179,12 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   from inside the app — this year in old and modern writing, the signs for ten, a hundred and a thousand as
   quantities, or a ladder comparison. A different one opens on each visit (a visit count kept on the device)
   and three dots switch between them; today's date and the puzzle of the day follow.
+- **One picture style** (`app/js/icons.js`) — the pictures no longer use emoji, which every phone draws differently.
+  About a hundred drawn icons replace them: a 24 × 24 box, flat colour, one dark outline of one weight. The
+  eleven four-legged animals share one body and the people one figure, varied by a few features, so they
+  match in size and weight. Puzzle scenes, puzzle pictures and history pictures swap the emoji for the
+  drawing as they render (`Icons.swap`), so the picture specs still name things by emoji.
+  `app/tests/icons.test.js` checks that every emoji named has a drawing and that none is left in any output.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's

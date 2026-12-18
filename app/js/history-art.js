@@ -410,11 +410,14 @@
   const REPLAY = '<button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button>';
   const list = (id) => (ART[id] ? [].concat(ART[id]) : []);
   /** The picture for one evidence item, or '' when there is none. */
+  // drawn icons in place of emoji (icons.js), so the pictures look the same on every device
+  const Icons = typeof module !== 'undefined' && module.exports ? require('./icons.js') : (typeof self !== 'undefined' ? self : this).Icons;
+  const drawn = (html) => (Icons ? Icons.swap(html) : html);
   function forItem(id) {
     const specs = list(id);
     if (!specs.length) return '';
     const cap = specs.map((s) => s.cap).filter(Boolean).join(' ');
-    return `<figure class="ha anim">${specs.map((s) => `<div class="ha-in k-${s.kind}">${KIND[s.kind](s)}</div>`).join('')}<figcaption><span>${esc(cap)}</span>${REPLAY}</figcaption></figure>`;
+    return drawn(`<figure class="ha anim">${specs.map((s) => `<div class="ha-in k-${s.kind}">${KIND[s.kind](s)}</div>`).join('')}<figcaption><span>${esc(cap)}</span>${REPLAY}</figcaption></figure>`);
   }
 
   // ---- overview: how a number was written, age by age --------------------------------------------------
@@ -437,7 +440,7 @@
     SCENE.roll,
     () => svg(320, 84, `${range(4).map((k) => `<g class="dr" style="${d((3 - k) * 160)}">${leafBar(14 + k * 2, 50 - k * 12, 290, 22)}</g>`).join('')}<path d="M104 8v70M216 8v70" stroke="#d33f2c" stroke-width="3" class="fd" style="${d(800)}"/><g class="fd" style="${d(900)}">${tx(160, 29, 'கணக்கதிகாரம்', { z: 14, b: 1, c: INK })}</g>`, 'sc'),
   ][i];
-  const msType = (i) => (msKind(i) ? `<figure class="ha anim">${msKind(i)()}</figure>` : '');
+  const msType = (i) => (msKind(i) ? drawn(`<figure class="ha anim">${msKind(i)()}</figure>`) : '');
 
   /** Printed editions on one scale of years. */
   function editionLine(years) {
