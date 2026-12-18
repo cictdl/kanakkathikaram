@@ -68,6 +68,7 @@
     'gold-paddy-compound': (v, o) => [flow('கூட்டு விகிதம்', v.paddy1, [St(`× ${fmt(v.measure1)} ÷ ${fmt(v.measure2)}`, 'அளவு மாற்றம்', (x) => x * v.measure1 / v.measure2), St(`× ${fmt(v.maatru2)} ÷ ${fmt(v.maatru1)}`, 'மாற்று மாற்றம்', (x) => x * v.maatru2 / v.maatru1), St(`× ${fmt(v.gold2)} ÷ ${fmt(v.gold1)}`, 'எடை மாற்றம்', (x) => x * v.gold2 / v.gold1)], { startCap: 'முதல் நெல்', endCap: 'நெல்' })],
     // ---------- grain ----------
     'paddy-price': (v) => [flow('நெல்லுக்கு விலை', v.kalam, [M(12, 'மரக்கால்'), St(`÷ ${fmt(v.rateKalam * 12 + v.rateMarakkal)}`, 'ஒரு பணத்துக்கு மரக்கால்', (x) => x / (v.rateKalam * 12 + v.rateMarakkal))], { startCap: 'கலம்', endCap: 'பணம்' })],
+    'five-ears-yield': (v) => [flow('ஐந்து கதிரிலிருந்து ஒரு மா நிலத்தின் விளைச்சல்', v.grains, [D(5, 'ஒரு கதிருக்கு'), D(20, 'ஒரு மாவால் (1/20) பெருக்க'), M(3, 'மூன்றால் பெருக்க')], { startCap: 'ஐந்து கதிரின் நெல்மணிகள்', endCap: 'கலம் நெல்' })],
     'paddy-to-rice': (v, o) => [flow('குத்தினால் அரிசி', v.paddyKalam, [St(`× ${fmt(v.riceNaazhi)} ÷ ${fmt(v.paddyNaazhi)}`, 'அரிசி : நெல்', (x) => x * v.riceNaazhi / v.paddyNaazhi)], { startCap: 'நெல் (கலம்)', endCap: 'அரிசி (கலம்)' }), bars('நெல்லும் அரிசியும்', [{ label: 'நெல்', value: v.paddyKalam }, { label: 'அரிசி', value: o.riceKalam }], { unit: 'கலம்' })],
     'rice-to-paddy': (v, o) => [flow('வேண்டிய நெல்', v.riceKalam, [St(`× ${fmt(v.paddyNaazhi)} ÷ ${fmt(v.riceNaazhi)}`, 'நெல் : அரிசி', (x) => x * v.paddyNaazhi / v.riceNaazhi)], { startCap: 'அரிசி (கலம்)', endCap: 'நெல் (கலம்)' })],
     'remeasure': (v, o, m) => {

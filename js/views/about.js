@@ -24,6 +24,7 @@ App.view('about', {
     // how a verse travels from the printed book into the app
     const steps = [['📖', '1998 அச்சுப் பதிப்பு', 'சரசுவதி மகால் நூலகம்'], ['📷', 'வருடிய பக்கங்கள்', '716 பக்கம்'], ['🔤', 'எழுத்துணரி (OCR)', 'உரையாக மாற்றம்'], ['✍', 'சீர்செய்தல், சரிபார்த்தல்', 'பக்கப் படத்துடன் ஒப்பீடு'], ['📱', 'இந்தச் செயலி', 'புதிய விளக்கங்களுடன்']];
     const flow = `<ol class="ab-flow anim">${steps.map(([ic, t, s], i) => `<li style="--d:${i * 300}ms"><span class="ab-ic" aria-hidden="true">${(window.AboutArt && AboutArt.flowIcon(i)) || ic}</span><b>${esc(t)}</b><small>${esc(s)}</small></li>`).join('')}</ol>`;
+    const a1868 = h.manuscripts && h.manuscripts.author && h.manuscripts.author.selfReferenceVerse1868;
     const art = window.AboutArt, who = art ? art.author(h.manuscripts && h.manuscripts.author) : '', map = art ? art.pageMap(d) : '';
     main.innerHTML = `
       <div class="page-head"><h1>நூல் பற்றி</h1></div>
@@ -34,7 +35,7 @@ App.view('about', {
         <b>காரி நாயனார்</b> இதனை இயற்றினார். பொதுவாகக் கி.பி. 15ஆம் நூற்றாண்டைச் சேர்ந்ததாகக் கருதப்படுகிறது.</p>
         ${en('Kanakkathikaram explains mathematics, measurement, metallurgy and everyday accounting in verse. Its author, Kari Nayanar son of Puthan, was from Korukkaiyur in the Chola country; the work is usually dated to the 15th century CE.')}
         ${who ? `<h3>ஆசிரியர் தம்மைப் பற்றி</h3>
-        <p class="muted" style="margin-top:0">பாயிரத்தின் அகவலில் ஆசிரியர் தம் நாடு, ஊர், தந்தை, பெயர் ஆகியவற்றைத் தாமே சொல்கிறார்.</p>${who}` : ''}
+        <p class="muted" style="margin-top:0">பாயிரத்தின் அகவலில் ஆசிரியர் தம் நாடு, ஊர், தந்தை, பெயர் ஆகியவற்றைத் தாமே சொல்கிறார்.</p>${who}${a1868 ? '<p class="note">1868 அச்சுப் பதிப்பில் இதே அகவல் ஐந்து இடங்களில் வேறுபடுகிறது; நாடு, ஊர், தந்தை, பெயர் ஆகியவை அதிலும் அவையே. <a href="#/history/editions">இரண்டு பாடங்களையும் பார்க்க ›</a></p>' : ''}` : ''}
         <h3>நூலின் அமைப்பு</h3>
         <p class="muted" style="margin-top:0">நான்கு பகுதிகள் — ஒவ்வோர் ஓலையையும் தொட்டால் செயலியில் அதற்குரிய பகுதி திறக்கும்.</p>
         ${leaves}
@@ -46,6 +47,11 @@ App.view('about', {
         <p>செய்யுள்களும் கணக்குகளும் தஞ்சாவூர் சரசுவதி மகால் நூலகம் வெளியிட்ட <cite>கணக்கதிகாரம் (தொகுப்பு நூல்)</cite>
         (வெளியீட்டு எண் 388, 1998; பதிப்பாசிரியர் திருமதி சத்தியபாமா காமேஸ்வரன்) பதிப்பிலிருந்து எடுக்கப்பட்டவை.
         ஒவ்வொரு கணக்கிலும் நூலின் பக்க எண் குறிக்கப்பட்டுள்ளது. விளக்கங்கள் இந்தச் செயலிக்காகப் புதிதாக எழுதப்பட்டவை.</p>
+        <p><b>இரண்டாம் சான்று:</b> இதே நூலின் 1868 (பிரபவ ஆண்டு) அச்சுப் பதிப்பு — வித்தியாவிலாச அச்சகம், 72 பக்கங்கள். 1998 பதிப்பில் அச்சுப்பிழையோ
+        விடுபாடோ உள்ள சில பாடல்களைத் தெளிவுபடுத்தவும், செயலியில் இதுவரை இல்லாத சில கணக்குகளைச் சேர்க்கவும் இது பயன்பட்டது. அந்த இடங்கள்
+        <span class="badge ext">1868 பதிப்பு</span> என்று, அப்பதிப்பின் பக்க எண்ணுடன் குறிக்கப்பட்டுள்ளன.
+        <a href="#/history/editions/kanakkatikaram-1868-vidyavilasa-printing">இப்பதிப்பைப் பற்றி ›</a></p>
+        ${en('Second witness: the 1868 (Prabhava year) printing of the same work, 72 pages. It is used to clear up verses that are misprinted or incomplete in the 1998 edition and to add a few problems the app did not have; those places are marked "1868 printing" with that printing\'s page number.')}
         <h3>நூலிலிருந்து செயலிக்கு</h3>
         ${flow}
         <p class="note">செய்யுள்கள் வருடப்பட்ட (scanned) பக்கங்களின் எழுத்துணரியிலிருந்து (OCR) சீர்செய்யப்பட்டவை; சில சொற்கள் தவறாக இருக்கலாம்.

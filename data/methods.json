@@ -112,7 +112,13 @@
    "severity": "minor",
    "arbitrated": false
   },
-  "reviewNotes": "Verse 90 (நூல் எண் 1899, fn 86) is on p.161 as stated. Lines 1-3 match the print exactly. Line 4 is printed 'வேறெண்ண லேண்டாம் சுளை'; the app has 'வேண்டாம்'. The first reader disclosed this normalisation in notes, but the rule for this check is to keep the book's reading even when it is an evident misprint, so the corrected verse restores 'லேண்டாம்'; the meaning of the verse is unaffected. Footnote 1 gives the variant 'வருவதை' for 'அறுகாக'. The first reader's claim about verse 89 is confirmed: p.160 prints 'அத்தினால் மாறி அஞ்சினா லாய', where the sense needs 'ஆறினால்'. Formula, worked example (fn 85: ms 736a), steps and modern note (6/5 = 1.2 per spike; jackfruit as a multiple fruit) are correct. Optional only: the title could take the sandhi 'பலாச்சுளைக் கணக்கு'; the book's heading is 'பலாச்சுளை கணக்கு'. || CHECKS: Read printed pp.160-161 (pdf 177-178) with 3.4x to 6x crops. Book example, ms 736a (p.161): 100 spikes around the stalk -> x6 = 600 -> divided by 5 ('100—5—500, 20—5—100 ஆக 600. ஈவு 120') -> 120 segments; formula(100) = 120. The editor's restatement on the same page gives 120 again. Own inputs: 5 -> 6; 250 -> 300; 37 -> 44.4; 83 -> 99.6. The formula thorns*6/5 is the verse's 'ஆறிற் பெருக்கியே ஐந்தினுக் கீய்ந்திடவே' in that order."
+  "reviewNotes": "Verse 90 (நூல் எண் 1899, fn 86) is on p.161 as stated. Lines 1-3 match the print exactly. Line 4 is printed 'வேறெண்ண லேண்டாம் சுளை'; the app has 'வேண்டாம்'. The first reader disclosed this normalisation in notes, but the rule for this check is to keep the book's reading even when it is an evident misprint, so the corrected verse restores 'லேண்டாம்'; the meaning of the verse is unaffected. Footnote 1 gives the variant 'வருவதை' for 'அறுகாக'. The first reader's claim about verse 89 is confirmed: p.160 prints 'அத்தினால் மாறி அஞ்சினா லாய', where the sense needs 'ஆறினால்'. Formula, worked example (fn 85: ms 736a), steps and modern note (6/5 = 1.2 per spike; jackfruit as a multiple fruit) are correct. Optional only: the title could take the sandhi 'பலாச்சுளைக் கணக்கு'; the book's heading is 'பலாச்சுளை கணக்கு'. || CHECKS: Read printed pp.160-161 (pdf 177-178) with 3.4x to 6x crops. Book example, ms 736a (p.161): 100 spikes around the stalk -> x6 = 600 -> divided by 5 ('100—5—500, 20—5—100 ஆக 600. ஈவு 120') -> 120 segments; formula(100) = 120. The editor's restatement on the same page gives 120 again. Own inputs: 5 -> 6; 250 -> 300; 37 -> 44.4; 83 -> 99.6. The formula thorns*6/5 is the verse's 'ஆறிற் பெருக்கியே ஐந்தினுக் கீய்ந்திடவே' in that order.",
+  "edition1868": {
+   "page": 33,
+   "verse": "பலவின்சுளையறியவேண்டுதிரேலாங்கு\nசிறுமுள்ளுக்காம்பருக்கெண்ணி-யறுகாக\nஆறிற்பெருக்கியே யைந்தினுக்கீந்திடவே\nவேறெண்ணவேண்டாஞ்சுளை",
+   "noteTa": "1998 பதிப்பின் ‘லேண்டாம்’ அச்சுப்பிழை என்பதை இது உறுதிப்படுத்துகிறது: 1868 அச்சில் ‘வேறெண்ண வேண்டாஞ் சுளை’. முதலடியில் ‘வேண்டிதிரேல்’ என்பதற்கு ‘வேண்டுதிரேல்’ என்றும், மூன்றாமடியில் ‘ஈய்ந்திடவே’ என்பதற்கு ‘ஈந்திடவே’ என்றும் உள்ளது. உரையின் எடுத்துக்காட்டும் அதுவே: 100 முள் × 6 = 600; ÷ 5 = 120 சுளை (ப. 34).",
+   "noteEn": "This confirms that \"lēṇṭām\" in the 1998 edition is a misprint: the 1868 printing has \"vēṇṭāñ cuḷai\". It also reads vēṇṭutirēl in line 1 and īntiṭavē in line 3. The worked example in the gloss is the same: 100 spikes × 6 = 600; ÷ 5 = 120 segments (p. 34)."
+  }
  },
  {
   "id": "series-sum",
@@ -217,7 +223,13 @@
    "severity": "none",
    "arbitrated": false
   },
-  "reviewNotes": "Verse 70 checked glyph by glyph at high zoom. 'துகை' in line 1: the type is worn (the loop of த is reduced to specks, so it can look like நு), but the arm and under-tail match the 'து' of the footnote's 'துகைதனை / துஞ்சாமல்' and not the 'நு' on p.138, so 'துகை' is the right reading. Line 3 'பங்கனைத்': the letter is identical in shape to the 'னை' of 'தன்னை' in the lines above, so the stored reading stands, although the sense is 'பங்கு களைய' (remove the five-fold part), as the footnote variant 'பயன் களையத்' shows. Formula follows the verse step by step (100 x n, times 6, minus 5 x n) and matches all three printed examples. Two misprints in the book do not affect the app: '6இல் பெருக்க 48000' for 4800 in the table-8 example (p.143), and '10 x 6 = 60' for 100 x 6 = 600 (p.144). Optional, not an error: (1) meaningTa could say in one clause that the old table runs 1-10 and then 20, 30 ... 100, since a learner thinking of a modern 1-10 table will otherwise not see why the last row is 100 x n (at present this is only in the modern note); (2) the old gloss's remark that the rule 'does not suit' tables 10, 1 and 2 is not mentioned; mathematically 595 x n holds for every n and the book itself applies it to table 1 in verse 71, so leaving it out is harmless. || CHECKS: Pages read as images: pdf 160 (p.143) and pdf 161 (p.144). node on every book example: n=5 -> 2975 (book: 100x5 = 500, x6 = 3000, less 5x5 = 25 -> 2975); n=8 -> 4760 (book: 800, x6, less 8x5 = 40 -> 4760); n=1 -> 595 (verse 71, p.143-144: 100, x6 = 600, less 5 -> 595). Own inputs checked against a direct sum of the traditional table (1n..10n, then 20n, 30n..100n): n=3 -> 1785 = direct 1785; n=7 -> 4165 = 4165; n=10 -> 5950 = 5950; n=2 -> 1190 = 1190. Modern note: 1+..+10 = 55; 20+30+..+100 = 540; 55+540 = 595; 595n = 600n - 5n, correct. Verse 72 (fraction tables running to 1000): 6x1000x(1/320) - 5x(1/320) = 18.734375 = direct sum of 1..10, 20..100, 200..1000 times 1/320 = book's 18 1/2 1/5 1/40 1/160 1/320: the item's note about 6x1000xn - 5n is right."
+  "reviewNotes": "Verse 70 checked glyph by glyph at high zoom. 'துகை' in line 1: the type is worn (the loop of த is reduced to specks, so it can look like நு), but the arm and under-tail match the 'து' of the footnote's 'துகைதனை / துஞ்சாமல்' and not the 'நு' on p.138, so 'துகை' is the right reading. Line 3 'பங்கனைத்': the letter is identical in shape to the 'னை' of 'தன்னை' in the lines above, so the stored reading stands, although the sense is 'பங்கு களைய' (remove the five-fold part), as the footnote variant 'பயன் களையத்' shows. Formula follows the verse step by step (100 x n, times 6, minus 5 x n) and matches all three printed examples. Two misprints in the book do not affect the app: '6இல் பெருக்க 48000' for 4800 in the table-8 example (p.143), and '10 x 6 = 60' for 100 x 6 = 600 (p.144). Optional, not an error: (1) meaningTa could say in one clause that the old table runs 1-10 and then 20, 30 ... 100, since a learner thinking of a modern 1-10 table will otherwise not see why the last row is 100 x n (at present this is only in the modern note); (2) the old gloss's remark that the rule 'does not suit' tables 10, 1 and 2 is not mentioned; mathematically 595 x n holds for every n and the book itself applies it to table 1 in verse 71, so leaving it out is harmless. || CHECKS: Pages read as images: pdf 160 (p.143) and pdf 161 (p.144). node on every book example: n=5 -> 2975 (book: 100x5 = 500, x6 = 3000, less 5x5 = 25 -> 2975); n=8 -> 4760 (book: 800, x6, less 8x5 = 40 -> 4760); n=1 -> 595 (verse 71, p.143-144: 100, x6 = 600, less 5 -> 595). Own inputs checked against a direct sum of the traditional table (1n..10n, then 20n, 30n..100n): n=3 -> 1785 = direct 1785; n=7 -> 4165 = 4165; n=10 -> 5950 = 5950; n=2 -> 1190 = 1190. Modern note: 1+..+10 = 55; 20+30+..+100 = 540; 55+540 = 595; 595n = 600n - 5n, correct. Verse 72 (fraction tables running to 1000): 6x1000x(1/320) - 5x(1/320) = 18.734375 = direct sum of 1..10, 20..100, 200..1000 times 1/320 = book's 18 1/2 1/5 1/40 1/160 1/320: the item's note about 6x1000xn - 5n is right.",
+  "edition1868": {
+   "page": 17,
+   "verse": "ஓதியவாயிலொருவாய்த்தொகைதன்னை\nஆறினால்மாறியமர்ந்தபொருடன்னை\nஅஞ்சினாலாயபயன்களையத்தோன்றுமே\nதுஞ்சாஅலகுநிலை,",
+   "noteTa": "1998 பதிப்பின் பாடத்தில் உறுதியற்றிருந்த சொற்கள் இங்குத் தெளிவாக உள்ளன: ‘ஒருவாய்த் தொகை’, ‘அமர்ந்த பொருள்’, ‘அஞ்சினால் ஆய பயன் களையத் தோன்றுமே’, ‘துஞ்சா அலகுநிலை’. உரையும் அதே கணக்கைத் தருகிறது: 100 × 6 = 600; அதில் 5 தள்ள 595. அதை நினைவில் வைக்க ‘மல்லிகை யைந்து மலர்ந்தபூத் தொண்ணூறு கொள்ளுவா ரைவர் பறித்து’ என்ற அடிகள் தொடர்கின்றன.",
+   "noteEn": "The words that were uncertain in the 1998 text are clear here. The gloss gives the same working: 100 × 6 = 600, less 5 is 595, followed by the lines that hold the number in memory (five jasmines, ninety blossoms, five pickers)."
+  }
  },
  {
   "id": "think-of-a-number",
@@ -1563,7 +1575,13 @@
    "severity": "minor",
    "arbitrated": false
   },
-  "reviewNotes": "VERSE: the print's first word is clearly 'நொல்லோ' (checked at 7x), an evident misprint for 'நெல்லோ'; the JSON verse field carries the emended 'நெல்லோ' (the item's notes say so). Under the rule 'match the print exactly, keep misprints and say so in notes', the verse field should carry the print reading, given in correctedVerse; if the emended form is preferred for learners, show it as an explicit editorial correction, e.g. 'நொல்லோ [நெல்லோ]'. The rest of the verse matches; the '(அ)' after 'காண்' is the editor's variant marker (footnote: 'காணியுங் குறையாதவாறு') and is rightly left out. Formula, worked example (43 கலம் 9 மரக்கால், நூல் எண் 1899) and steps are correct, and all five book examples reproduce. The verse fixes the divisor at மாகாணி (1/16) because the sample is always 2 மரக்கால் = 16 நாழி; the calculator generalises this as an input (default 16), which meaningTa explains. First reader's remark on கணக்கு 7 confirmed: the editor glosses குறுணி as 2 மரக்கால், but the working divides by 8 (குறுணி = 8 நாழி, as in verse 56). கணக்கு 8 on p.283 on the contrary says 'குறுணி ஆவது 16'. Language: 'மூவர் விதி' replaced by the book's own 'முத்தொகை' (printed p.118); 'அரைவை விளைவு' is an invented term (usual spelling அரவை) and has been rephrased. || CHECKS: Rendered PDF 296-300 (printed 279-283), read verse 197 at 4-7x and every example in the அரிசி section. node on the JSON formula (sample in நாழி): கணக்கு 1 (100 கலம், 16 -> 7) -> 43.75 = 43 கலம் 9 மரக்கால் (book: 100x7=700; x மாகாணி = 43 3/4; 43 கலம் 9 மரக்கால்); verse 199 / கணக்கு 3 (100, 16 -> 6) -> 37.5 = 37 கலம் 6 மரக்கால் (book same); verse 200 / கணக்கு 4 (10 கலம், 5 -> 2) -> 4 (book 4 கலம்); கணக்கு 5 (100, 5 -> 2) -> 40 (book 40); கணக்கு 7 (100, குறுணி = 8 -> 3) -> 37.5 = 37 கலம் 6 மரக்கால் (book: 300/8 = 37 1/2). Own inputs: (50, 16 -> 8) -> 25 கலம் 0 மரக்கால்; (7, 3 -> 1) -> 2.3333 = 2 கலம் 4.000000000000002 மரக்கால் (floating-point noise; the app rounds to 4 decimals). kalam = floor and marakkal = fraction x 12 are consistent with riceKalam. 7/16 = 43.75%, so the note's 'about 44%' is right."
+  "reviewNotes": "VERSE: the print's first word is clearly 'நொல்லோ' (checked at 7x), an evident misprint for 'நெல்லோ'; the JSON verse field carries the emended 'நெல்லோ' (the item's notes say so). Under the rule 'match the print exactly, keep misprints and say so in notes', the verse field should carry the print reading, given in correctedVerse; if the emended form is preferred for learners, show it as an explicit editorial correction, e.g. 'நொல்லோ [நெல்லோ]'. The rest of the verse matches; the '(அ)' after 'காண்' is the editor's variant marker (footnote: 'காணியுங் குறையாதவாறு') and is rightly left out. Formula, worked example (43 கலம் 9 மரக்கால், நூல் எண் 1899) and steps are correct, and all five book examples reproduce. The verse fixes the divisor at மாகாணி (1/16) because the sample is always 2 மரக்கால் = 16 நாழி; the calculator generalises this as an input (default 16), which meaningTa explains. First reader's remark on கணக்கு 7 confirmed: the editor glosses குறுணி as 2 மரக்கால், but the working divides by 8 (குறுணி = 8 நாழி, as in verse 56). கணக்கு 8 on p.283 on the contrary says 'குறுணி ஆவது 16'. Language: 'மூவர் விதி' replaced by the book's own 'முத்தொகை' (printed p.118); 'அரைவை விளைவு' is an invented term (usual spelling அரவை) and has been rephrased. || CHECKS: Rendered PDF 296-300 (printed 279-283), read verse 197 at 4-7x and every example in the அரிசி section. node on the JSON formula (sample in நாழி): கணக்கு 1 (100 கலம், 16 -> 7) -> 43.75 = 43 கலம் 9 மரக்கால் (book: 100x7=700; x மாகாணி = 43 3/4; 43 கலம் 9 மரக்கால்); verse 199 / கணக்கு 3 (100, 16 -> 6) -> 37.5 = 37 கலம் 6 மரக்கால் (book same); verse 200 / கணக்கு 4 (10 கலம், 5 -> 2) -> 4 (book 4 கலம்); கணக்கு 5 (100, 5 -> 2) -> 40 (book 40); கணக்கு 7 (100, குறுணி = 8 -> 3) -> 37.5 = 37 கலம் 6 மரக்கால் (book: 300/8 = 37 1/2). Own inputs: (50, 16 -> 8) -> 25 கலம் 0 மரக்கால்; (7, 3 -> 1) -> 2.3333 = 2 கலம் 4.000000000000002 மரக்கால் (floating-point noise; the app rounds to 4 decimals). kalam = floor and marakkal = fraction x 12 are consistent with riceKalam. 7/16 = 43.75%, so the note's 'about 44%' is right.",
+  "edition1868": {
+   "page": 30,
+   "verse": "நெல்லோடரிசிநிறையுணரவேண்டுதிரேல்\nசொல்லாலேசொல்லதனைத்தான்மாறி—நல்லதொரு\nமாகாணியிற்கழிக்கவாணுதலாய்வந்ததுவே\nகாகாணிமோசமிலைகாண்,",
+   "noteTa": "1998 பதிப்பில் பாடலின் முதற்சொல் ‘நொல்லோ’ என்று அச்சாகியுள்ளது. 1868 அச்சில் அது ‘நெல்லோடரிசி’ (நெல்லோடு அரிசி) என்று சரியாக உள்ளது. இரண்டாமடியில் ‘சொல்தனை’ என்பதற்குச் ‘சொல்லதனை’ என்றும், நான்காமடியில் ‘மோசமில்லை’ என்பதற்கு ‘மோசமிலை’ என்றும் உள்ளது.",
+   "noteEn": "In the 1998 edition the verse begins with the misprint \"nollō\". The 1868 printing has \"nellōṭarici\" (paddy with rice). It also reads collataṉai in line 2 and mōcamilai in line 4."
+  }
  },
  {
   "id": "rice-to-paddy",
@@ -1985,5 +2003,58 @@
    "arbitrated": false
   },
   "reviewNotes": "Clean. Units are as printed (length and breadth in முழம், thickness in சாண், same on both sides); கணக்கு 2 uses முழம் for all three, which the ratio handles. The notes field's claims (கணக்கு 2 = 100 கோடி; verse 210 on p.303 is a different rule) are correct. Optional nit only: 'மூன்றின் பெருக்கத்தால்' could be 'மூன்றின் பெருக்குத்தொகையால்' for a modern reader. Printed p.300 carries no number (section opening); p.301 follows. || CHECKS: Read pdf 317 (printed 300) at zoom 1.8 and 3.4 and pdf 318-320 (pp.301-303). Verse 209 compared letter by letter: identical, including no full stop after 'மொழி'. node: formula(L 20, W 20, H 40, l 20, w 10, h 4) = 20; book: 20x20=400, x40=16000; 20x10=200, x4=800; 16000/800 = 20 முறி. (The print has two slips in the working: 'கனமாக 40 சாணுக்குப் பெருக்க 200-4-800' and '800 x 200 - 10000'; the intended 200x4=800 and 800x20=16000 are what the app shows.) கணக்கு 2 (p.301: 1000x1000x1000 முழம் into 1-முழம் cubes): formula 1,000,000,000 = 100 கோடி, as printed. Own inputs: (6,4,2 / 3,2,1) -> 8; (10,10,10 / 3,3,3) -> 37.04, while only 27 whole pieces can actually be cut, which is the caveat modernNoteTa already states."
+ },
+ {
+  "id": "five-ears-yield",
+  "titleTa": "ஐந்து கதிரால் விளைச்சல் மதிப்பீடு",
+  "titleEn": "Estimating a field's yield from five ears of paddy",
+  "section": "நெல்",
+  "source": {
+   "edition": "1868",
+   "page": 25
+  },
+  "verse": "ஐவகைக்கதிரினெல்லையைந்தினுக்கீந்துபின்னை\nசெவ்வையாய்மாவினாலேசேர்ந்ததோர்பொருளைத்தேர்ந்து\nகைதவமூன்றில்மாறிக்கழித்ததுகலத்திற்கண்டு\nசெய்நிலம்நெல்லதாகச்செப்பிடுந்திருந்தவென்றார்,",
+  "verseConfidence": "medium",
+  "meaningTa": "விளைந்து நிற்கும் வயலில் எவ்வளவு நெல் கிடைக்கும் என்பதை அறுவடைக்கு முன்பே மதிப்பிடும் வழி. வயலின் நான்கு மூலைகளிலிருந்து நான்கு கதிர்களையும் நடுவிலிருந்து ஒரு கதிரையும் கிள்ளி வந்து, ஐந்திலும் உள்ள நெல்மணிகளை எண்ண வேண்டும். அந்த எண்ணை ஐந்தால் வகுத்து (ஒரு கதிருக்குச் சராசரி), ஒரு மாவால் (1/20) பெருக்கி, பின் மூன்றால் பெருக்கினால், ஒரு மா நிலத்தில் (12 அடிக்கோலால் 100 குழி) விளையும் நெல் கலக் கணக்கில் கிடைக்கும். 1868 அச்சில் பாடலின் சொற்கள் பிரிக்கப்படாமல் உள்ளன; அப்படியே தரப்பட்டுள்ளது.",
+  "meaningEn": "A way to estimate a standing crop before the harvest. Pluck one ear from each of the four corners of the field and one from the middle, and count the grains on all five. Divide the count by five (the average ear), multiply by one maa (1/20) and then by three: the result is the paddy, in kalam, from one maa of land (100 kuzhi by the 12-foot rod). The verse is given as printed in 1868, with its words run together.",
+  "inputs": [
+   {
+    "key": "grains",
+    "labelTa": "ஐந்து கதிர்களிலும் உள்ள நெல்மணிகள்",
+    "labelEn": "Grains counted on the five ears",
+    "unitTa": "நெல்",
+    "default": 500
+   }
+  ],
+  "formula": "grains/5/20*3",
+  "outputs": [
+   {
+    "key": "result",
+    "labelTa": "ஒரு மா நிலத்தின் விளைச்சல்",
+    "unitTa": "கலம்"
+   }
+  ],
+  "workedExample": {
+   "inputs": {
+    "grains": 500
+   },
+   "result": 15,
+   "fromBook": true
+  },
+  "stepsTa": [
+   "நான்கு மூலைகளிலும் நடுவிலும் எடுத்த ஐந்து கதிர்களில் எண்ணிய நெல்: 500",
+   "ஐந்தால் வகுக்க: 500 ÷ 5 = 100 (ஒரு கதிருக்கு)",
+   "ஒரு மாவால் (1/20) பெருக்க: 100 × 1/20 = 5",
+   "மூன்றால் பெருக்க: 5 × 3 = 15",
+   "விடை: ஒரு மா நிலத்தில் 15 கலம் நெல்"
+  ],
+  "modernNoteTa": "மாதிரி எடுத்து மதிப்பிடும் முறை இது: மூலைகளிலும் நடுவிலும் எடுத்த ஐந்து கதிர்கள் வயல் முழுவதற்கும் சான்றாகின்றன. 1/20, 3 ஆகிய பெருக்கிகள் நூல் தரும் விதி; ஒரு மா நிலத்தில் எத்தனை கதிர் என்ற கணக்கை நூல் விளக்கவில்லை.",
+  "notes": "1868 printing: verse at the foot of p. 25, gloss p. 25 to the top of p. 26 (numbered 55). Gloss: 100 kuzhi by the 12-foot rod make one maa; grains on five ears (four corners and the middle) 500; a fifth is 100; times one maa (1/20) is 5; times 3 is 15 kalam.",
+  "review": {
+   "by": "second reader: verse and worked example compared with the 1868 page images",
+   "severity": "none",
+   "arbitrated": false
+  },
+  "reviewNotes": "Verse agrees letter for letter; gloss confirmed: 12-foot rod, 100 kuzhi to a maa, five ears, 500 grains, a fifth 100, by a maa 5, by three 15 kalam."
  }
 ]

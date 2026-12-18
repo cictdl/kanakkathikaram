@@ -319,7 +319,13 @@
    "severity": "minor",
    "arbitrated": false
   },
-  "reviewNotes": "Read printed pp.571-572 (PDF 588-589) from the image at high zoom. Verse 221: the only difference from the print is a comma. The print reads 'வழிஐந்திற்(1), சென்று', with a comma after footnote marker 1; the stored verse omits it. It is very likely a typesetting accident (it splits the sandhi ஐந்திற் சென்று), so this is a strict-fidelity point, not a change of meaning; apply or ignore as policy dictates. Everything else, including the final full stop, matches. Book prose: some elephants grazed in 3 fields, went by 5 paths, drank at 7 tanks, stood under 9 trees and split through 10 gates; working 3x5=15, x7=105, x9=945, x10=9450. Stored answer 9450 = book. The notes' claim is verified: the book only multiplies; the 'each group splits again' reading and the word 'least' are additions by the first reader (declared in notes), and under that reading 9450 is the unique minimum, whereas the plain divisibility reading would give 630. The editor's own restatement on p.572 ends 'the number of elephants that first set out = 9450', consistent with the nested reading. Footnote variants and manuscript number 7369 are as the notes say (the print's verse has no marker 3 although footnote 3 exists). Steps 10, 90, 630, 3150, 9450 all correct. The hint is acceptable, though 'one elephant through each gate' is true per last-level group, not for the whole herd."
+  "reviewNotes": "Read printed pp.571-572 (PDF 588-589) from the image at high zoom. Verse 221: the only difference from the print is a comma. The print reads 'வழிஐந்திற்(1), சென்று', with a comma after footnote marker 1; the stored verse omits it. It is very likely a typesetting accident (it splits the sandhi ஐந்திற் சென்று), so this is a strict-fidelity point, not a change of meaning; apply or ignore as policy dictates. Everything else, including the final full stop, matches. Book prose: some elephants grazed in 3 fields, went by 5 paths, drank at 7 tanks, stood under 9 trees and split through 10 gates; working 3x5=15, x7=105, x9=945, x10=9450. Stored answer 9450 = book. The notes' claim is verified: the book only multiplies; the 'each group splits again' reading and the word 'least' are additions by the first reader (declared in notes), and under that reading 9450 is the unique minimum, whereas the plain divisibility reading would give 630. The editor's own restatement on p.572 ends 'the number of elephants that first set out = 9450', consistent with the nested reading. Footnote variants and manuscript number 7369 are as the notes say (the print's verse has no marker 3 although footnote 3 exists). Steps 10, 90, 630, 3150, 9450 all correct. The hint is acceptable, though 'one elephant through each gate' is true per last-level group, not for the whole herd.",
+  "edition1868": {
+   "page": 32,
+   "verse": "புனமூன்றில்மேய்ந்துவழியைந்திற்சென்று\nஇனமானவேழ்குளநீருண்டு—கனமான\nகாவொன்பதிற்சென்றுகாடவர்கோன்பட்டணத்தில்\nபோவதுவாசற்பத்திற்புக்கு.",
+   "noteTa": "1998 பதிப்போடு ஒப்பிட மூன்று இடங்களில் பாடம் வேறுபடுகிறது: ‘எழுகுள’ என்பதற்கு ‘ஏழ்குள’; ‘கணமான’ என்பதற்கு ‘கனமான’; ‘போதுவா சல்பத்தில்’ என்பதற்குப் ‘போவது வாசற் பத்திற்’. கணக்கும் விடையும் (3 × 5 × 7 × 9 × 10 = 9450) இரண்டிலும் ஒன்றே. இதே பதிப்பின் 43-ஆம் பக்கத்தில், பத்து வாசல் இல்லாமல் 3 × 5 × 7 × 9 = 945 என்று முடியும் இன்னொரு வடிவமும் உள்ளது.",
+   "noteEn": "Three readings differ from the 1998 edition (ēḻkuḷa for eḻukuḷa, kaṉamāṉa for kaṇamāṉa, and the last line reads \"pōvatu vācaṟ pattiṟ pukku\"). The sum and the answer (3 × 5 × 7 × 9 × 10 = 9450) are the same. On p. 43 the same printing has another form without the ten gates, ending at 3 × 5 × 7 × 9 = 945."
+  }
  },
  {
   "id": "horses-ten-forts-1",
@@ -367,7 +373,13 @@
    "arbitrated": false
   },
   "reviewNotes": "Read pdf 576-578 (printed 559-561), puzzle 161 / verse 211. Verse compared with the print at high zoom: all four lines match the stored text. One glyph is badly under-inked: the தனிச்சொல் prints as 'அ?திநீர்' where the middle letter could be taken for 'க்'; 'அத்திநீர்' is the only reading that keeps the எதுகை (பத்து / வைத்த / அத்தி) and is kept - verseConfidence 'medium' is appropriate. Book prose: forts 1..10 with 1..10 gates, herd leaves at noon and splits into 2, 3 ... 10; answer 'ஏழாண்டு' = 7×360 = 2520, with 1260, 840, 630, 504, 420, 360, 315, 280, 252 - identical to the stored steps (all re-computed). The 'least' condition is supported by the editor's own remark on p.561 that 2520 is the அதமப் பொது மடங்கு of 1..10, so 'குறைந்தது' is not an undeclared addition; with it the answer is unique (my search shows 5040, 7560 ... otherwise). Internal notes typo (not learner-facing): footnote 4 variant is printed 'மிக்கஏ ழாண்டில் பரி', the item's notes have 'மிக்கஏ மாண்டில் பரி'. Other footnote variants and manuscript 736(a) confirmed. problemEn already agrees with the corrected Tamil.",
-  "verseAnswer": "ஏழாண் டிருந்து."
+  "verseAnswer": "ஏழாண் டிருந்து.",
+  "edition1868": {
+   "page": 42,
+   "verse": "பத்துமதிலுடையான்பார்வேந்தன்வாசலுக்கு\nவைத்தமதிலடைவேவாசலுக்கு- அத்தி\nநீருண்ணப்போம்போதும் வரும்போதுந்தான்சரியாய்\nஎண்ணுங்கோளே ழாண்டிருந்து.",
+   "noteTa": "1998 பதிப்பில் நான்காம் அடி ‘எண்ணுங்கோள்’ என்பதோடு நின்றுவிடுகிறது. 1868 அச்சில் அது ‘எண்ணுங்கோ ளேழாண் டிருந்து’ என்று முழுமையாக உள்ளது: ஏழு ஆண்டின் நாள்கள் (7 × 360 = 2520) என்பதே விடைக்கான குறிப்பு; உரை அடுத்த பக்கத்தில் (ப. 43) அப்படியே கணக்கிட்டு 2520 யானைகள் என்று முடிக்கிறது. இப்பதிப்பில் கணக்கு குதிரைகளைப் பற்றியதல்ல, யானைகளைப் பற்றியது (‘அத்தி’ = யானை); எண்கள் அதே.",
+   "noteEn": "In the 1998 edition the fourth line breaks off at \"eṇṇuṅkōḷ\". The 1868 printing has it whole, ending \"ēḻāṇṭiruntu\": the days of seven years (7 × 360 = 2520) are the clue to the answer, and the gloss on the next page (p. 43) works it out so: 2520 elephants. Here the puzzle is told of elephants (atti), not horses; the numbers are the same."
+  }
  },
  {
   "id": "coconuts-1",

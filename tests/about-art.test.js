@@ -81,8 +81,10 @@ test('page map: every mark is a page that an item in the app cites', () => {
     }
   }
   // the numbers on the page match the tiles above the map
-  assert.equal(lanes.find((l) => l.route === 'puzzles').count, puzzles.length);
-  assert.equal(lanes.find((l) => l.route === 'methods').count, D.methods.length + land.methods.length);
+  // … except for what is taken from the 1868 printing, which has no page in the 1998 book; the caption says so
+  const other = [...D.methods, ...land.methods, ...puzzles].filter((x) => x.source && x.source.edition).length;
+  assert.equal(lanes.find((l) => l.route === 'puzzles').count + lanes.find((l) => l.route === 'methods').count, puzzles.length + D.methods.length + land.methods.length - other);
+  assert.ok(other > 0 && html.includes(`1868 அச்சுப் பதிப்பிலிருந்து சேர்த்த ${other} இதில் வராது`));
   assert.equal(A.pageMap({}), '');
 });
 
