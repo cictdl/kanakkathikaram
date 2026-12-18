@@ -170,6 +170,10 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
 - **Signs as quantities** (`app/js/sign-art.js`) — on the குறிகள் step each of the twelve signs is drawn as what it
   is worth: ௧–௯ as dots in a frame of nine, ௰ a rod of ten cells, ௱ a square of ten rods, ௲ ten squares stacked,
   with the chain ௰ = 10 × ௧, ௱ = 10 × ௰, ௲ = 10 × ௱. The test counts the cells drawn against each sign's value.
+- **Old and modern writing side by side** (`app/js/write-art.js`) — on the எழுதும் முறை step one number (six examples,
+  or any from 1 to 9,999) is written in the old signs above and in modern digits below, with a line from each
+  old group to its place-value column. A column with no line is a zero, drawn in red: 2,005 is ௨௲௫ in three
+  signs but needs four digits, two of them zeros. The test checks every number to 9,999 against tamil.js.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
