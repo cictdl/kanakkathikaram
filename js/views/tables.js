@@ -21,13 +21,52 @@ App.view('tables', {
           <div class="field"><label for="tn">வரை</label><input id="tn" type="number" min="1" max="100" value="16"></div>
         </div>
         <div class="btn-row tb-say-row"><button class="btn ghost" type="button" id="say">▶ ஓதிப் பார்</button><span class="muted tb-say-note">திண்ணைப் பள்ளியில் சொல்வது போல, வரி வரியாக.</span></div>
-        <div class="table-wrap" id="tOut" style="margin-top:14px"></div>
+        <div class="ts" id="tStage" hidden>
+          <button class="ts-nav" type="button" id="tsPrev" aria-label="முந்தைய வரி">‹</button><div id="tsBody" aria-live="polite"></div><button class="ts-nav" type="button" id="tsNext" aria-label="அடுத்த வரி">›</button>
+          <div class="ts-wholes" id="tsWholes"></div>
+        </div>
+        <p class="muted ts-hint">அட்டவணையில் ஒரு வரியைத் தொட்டால் அதன் படம் மேலே வரும்.</p>
+        <div class="table-wrap" id="tOut" style="margin-top:6px"></div>
       </div>
       <div class="card"><h3>படமாக</h3>
         <p class="muted" style="margin-top:0">ஒவ்வொரு வரியும் பெருக்கும் மதிப்பின் துண்டுகளால் ஆன கம்பி; செங்குத்துக் கோடுகள் முழு எண்கள். <span class="tb-key"></span> முழு எண்ணில் முடியும் வரிகள்.</p>
         <div id="tArt"></div></div>`;
 
     const tv = $('#tv'), tn = $('#tn'), out = $('#tOut'), art = $('#tArt');
+    const stage = $('#tStage'), body = $('#tsBody'), TA = window.TableArt;
+    let cur = null, curN = 0, line = 1;
+    /** One line on the stage: pieces up to `from` are already there, the rest come in one by one. */
+    function show(i, from) {
+      if (!TA || !cur) { stage.hidden = true; return; }
+      line = Math.max(1, Math.min(curN, i));
+      const html = TA.render(cur, line, Math.min(from == null ? 0 : from, line), curN);
+      stage.hidden = !html;
+      body.innerHTML = html;
+      $$('#tOut tbody tr').forEach((tr, k) => tr.classList.toggle('sel', k === line - 1));
+      $('#tsPrev').disabled = line <= 1; $('#tsNext').disabled = line >= curN;
+      $$('#tsWholes .chip').forEach((c) => c.classList.toggle('on', Number(c.dataset.i) === line));
+    }
+    /** Keep the stage in view under the menu bar while the table scrolls beneath it, at one fixed height. */
+    function pin(on) {
+      const card = stage.closest('.card');
+      if (!on || stage.hidden) { card.classList.remove('pinned'); stage.style.minHeight = ''; stage.style.removeProperty('--ts-res'); return; }
+      if (card.classList.contains('pinned')) return;
+      const nav = document.querySelector('.navbar'), top = (nav ? nav.offsetHeight : 0) + 6, keep = body.innerHTML;
+      card.classList.add('pinned');
+      body.innerHTML = TA.render(cur, curN, curN, curN); // the last line has the most squares
+      const res = body.querySelector('.ts-eq .r');
+      let h = stage.offsetHeight, tall = 0;
+      if (res) { // …and the longest result may take more than one line
+        const one = res.offsetHeight;
+        for (let i = 1; i <= curN; i++) { res.innerHTML = TA.result(cur, i); tall = Math.max(tall, res.offsetHeight); }
+        h += tall - one;
+      }
+      body.innerHTML = keep;
+      stage.style.minHeight = h + 'px';
+      stage.style.setProperty('--ts-res', tall + 'px');
+      stage.style.setProperty('--ts-top', top + 'px');
+      out.style.setProperty('--ts-clear', (top + h + 10) + 'px');
+    }
     const VULGAR = { '1/2': '½', '1/4': '¼', '3/4': '¾', '1/8': '⅛', '3/8': '⅜', '5/8': '⅝', '7/8': '⅞', '1/5': '⅕', '2/5': '⅖', '3/5': '⅗', '4/5': '⅘', '1/3': '⅓', '2/3': '⅔' };
     /** "3 ¾" style mixed number from an exact rational */
     const mixed = (p) => {
@@ -72,7 +111,7 @@ App.view('tables', {
     }
     function update() {
       let m;
-      try { m = T.parseFraction(tv.value); if (m.n < 0n) throw new Error('எதிர்மறை வேண்டாம்'); } catch (e) { out.innerHTML = `<p class="error">${esc(e.message)}</p>`; return; }
+      try { m = T.parseFraction(tv.value); if (m.n < 0n) throw new Error('எதிர்மறை வேண்டாம்'); } catch (e) { out.innerHTML = `<p class="error">${esc(e.message)}</p>`; cur = null; pin(false); stage.hidden = true; return; }
       const N = Math.max(1, Math.min(100, parseInt(tn.value, 10) || 10));
       const head = T.fractionWords(T.toTraditionalFraction(m), { approx: false });
       const rows = [];
@@ -84,7 +123,13 @@ App.view('tables', {
           <td><b>${esc(T.fractionWords(res))}</b></td><td class="sym">${esc(T.fractionSymbols(res))}</td><td class="num muted">${esc(T.fracToString(p))}</td></tr>`);
       }
       stopSay();
+      pin(false);
       out.innerHTML = `<table class="${fresh ? 'anim rows-in' : ''}"><tbody>${rows.join('')}</tbody></table>`;
+      // the stage opens on the first line that comes to a whole (4 × கால் = 1), or on line 3
+      cur = m; curN = N;
+      const wl = TA ? TA.wholeLines(m, N) : [];
+      $('#tsWholes').innerHTML = wl.length ? `<span class="muted">முழு எண்ணில் முடியும் வரிகள்:</span>${wl.slice(0, 10).map((i) => `<button class="chip" type="button" data-i="${i}">${i}</button>`).join('')}${wl.length > 10 ? '<span class="muted">…</span>' : ''}` : '';
+      if (fresh) show(wl[0] || Math.min(3, N), 0); else show(Math.min(line, N), N);
       fresh = false;
       clearTimeout(artTimer);
       artTimer = setTimeout(() => { art.innerHTML = picture(m, N); drawn = true; }, drawn ? 200 : 0);
@@ -105,14 +150,30 @@ App.view('tables', {
         if (i > 0) { trs[i - 1].classList.replace('now', 'said'); if (gs[i - 1]) gs[i - 1].classList.replace('now', 'said'); }
         if (i >= trs.length) { clearInterval(sayTimer); sayTimer = 0; $('#say').textContent = '▶ மீண்டும் ஓது'; return; }
         trs[i].classList.add('now'); if (gs[i]) gs[i].classList.add('now');
+        show(i + 1, i);
         trs[i].scrollIntoView({ block: 'nearest', behavior: document.documentElement.classList.contains('no-motion') ? 'auto' : 'smooth' });
         i++;
       };
       $$('.said', main).forEach((x) => x.classList.remove('said'));
+      pin(true);
       step();
       sayTimer = setInterval(step, 900);
     }
     $('#say').addEventListener('click', say);
+    const smooth = () => (document.documentElement.classList.contains('no-motion') ? 'auto' : 'smooth');
+    $('#tsPrev').addEventListener('click', () => { stopSay(); show(line - 1, line - 1); });
+    $('#tsNext').addEventListener('click', () => { stopSay(); show(line + 1, line); });
+    $('#tsWholes').addEventListener('click', (e) => { const c = e.target.closest('.chip'); if (c) { stopSay(); show(Number(c.dataset.i), 0); } });
+    // touching a line of the table puts it on the stage, which then stays in view
+    out.addEventListener('click', (e) => {
+      const tr = e.target.closest('tbody tr');
+      if (!tr || !TA || !cur) return;
+      const i = [...tr.parentNode.children].indexOf(tr) + 1;
+      stopSay(); pin(true);
+      show(i, i === line + 1 ? line : 0);
+      const r = stage.getBoundingClientRect();
+      if (r.top < 0 || r.bottom > innerHeight) stage.scrollIntoView({ block: 'nearest', behavior: smooth() });
+    });
     tv.addEventListener('input', update);
     tn.addEventListener('input', update);
     // a preset chip is a fresh table: animate it again

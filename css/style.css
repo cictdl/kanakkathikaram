@@ -1387,3 +1387,30 @@ html:not(.no-motion) .ab-map.anim:not(.play) :is(.a, .trk i) { opacity: 0; }
 .ab-flow.anim.play .fi .pop { animation: kd-pop .4s var(--ease) calc(var(--d, 0ms) + 450ms + var(--i, 0) * 300ms) both; }
 .ab-flow.anim.play .fi .beam { animation: ab-beam 2.6s ease-in-out calc(var(--d, 0ms) + 450ms) both; }
 @keyframes ab-beam { 0% { transform: translateY(-13px); } 45% { transform: translateY(12px); } 80% { transform: translateY(-13px); } 100% { transform: none; } }
+
+/* ---- tables, second pass (table-art.js): one line of the table on a stage, as pieces filling whole squares ---- */
+.ts { display: grid; grid-template-columns: 38px minmax(0, 1fr) 38px; align-items: center; gap: 8px 6px; margin-top: 14px; padding: 12px; border-radius: var(--radius-m); background: var(--surface-2); }
+.ts[hidden] { display: none; }
+#tsBody, .ts-line { display: contents; }
+.ts-nav { grid-row: 1; width: 38px; height: 38px; border: 0; border-radius: 50%; background: var(--surface); color: var(--accent); font-size: 1.35rem; line-height: 1; cursor: pointer; box-shadow: 0 1px 2px rgba(0, 0, 0, .08); }
+.ts-nav:disabled { opacity: .35; cursor: default; } #tsPrev { grid-column: 1; } #tsNext { grid-column: 3; }
+.ts-eq { display: contents; } .ts-eq .l, .ts-eq .r { text-align: center; line-height: 1.45; font-size: 1.02rem; } .ts-eq .l { grid-area: 1 / 2; } .ts-eq .r { grid-column: 1 / -1; min-height: var(--ts-res, 0px); } .ts-eq .l b { font-size: 1.3rem; font-variant-numeric: tabular-nums; } .ts-eq .r b { font-size: 1.2rem; color: var(--accent); } .ts-eq small { color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; }
+.ts-pic { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: center; align-content: flex-start; gap: clamp(3px, calc(var(--s, 60px) / 9), 6px); max-height: 40vh; overflow-y: auto; padding: 2px 0; }
+.ts-pic .tq { width: var(--s); height: var(--s); display: block; flex: none; }
+.tq .bg { fill: var(--surface); } .tq .a, .tr .a { fill: #007aff; } .tq .b, .tr .b { fill: #5ac8fa; } .tq .gl, .tr .gl { fill: none; stroke: var(--surface-2); } .tq .bd { fill: none; stroke: #aeaeb2; stroke-width: 2.5; }
+.tq.full .a { fill: #248a3d; } .tq.full .b { fill: #34c759; } .tq.full .bd { stroke: #248a3d; stroke-width: 4; }
+.ts-rows { gap: 8px; align-items: flex-start; } .ts-rows .tr { display: block; flex: none; }
+@media (max-width: 349px) { .ts { padding: 10px; } .ts-pic .tq { width: calc(var(--s) * .8); height: calc(var(--s) * .8); } .ts-rows { zoom: .8; } }
+.ts-key { grid-column: 1 / -1; margin: 0; text-align: center; font-size: .8rem; color: var(--muted); } .ts-key b { color: #1a7031; }
+.ts-wholes { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px; font-size: .8rem; } .ts-wholes:empty { display: none; } .ts-wholes .chip { padding: 2px 11px; font-size: .84rem; font-variant-numeric: tabular-nums; }
+.ts-hint { margin: 8px 0 0; font-size: .82rem; }
+#tOut tbody tr { cursor: pointer; } #tOut tr.sel td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.pinned .ts { position: sticky; top: var(--ts-top, 56px); z-index: 3; align-content: start; box-shadow: 0 6px 18px rgba(0, 0, 0, .13); } .pinned .ts-wholes, .pinned .ts-hint { display: none; } .pinned #tOut tr { scroll-margin-top: var(--ts-clear, 0px); }
+html:not(.no-motion) .ts .n { transform-box: fill-box; transform-origin: center; animation: ts-drop .4s var(--ease) var(--d, 0ms) both; }
+html:not(.no-motion) .ts-eq .r.n { animation: kd-in .35s var(--ease) both; }
+html:not(.no-motion) .tq.done .bd { animation: ts-done .7s var(--ease) var(--d, 0ms) both; }
+html:not(.no-motion) .ts-rows .n { transform-origin: left center; animation-name: ts-row; }
+@keyframes ts-drop { from { opacity: 0; fill: #ff9500; transform: translateY(-16%) scale(1.12); } 60% { opacity: 1; fill: #ff9500; } }
+@keyframes ts-row { from { opacity: 0; fill: #ff9500; transform: scaleX(0); } 60% { opacity: 1; fill: #ff9500; } }
+@keyframes ts-done { from { stroke: #aeaeb2; stroke-width: 2.5; } 40% { stroke: #34c759; stroke-width: 11; } }
+@media (prefers-reduced-motion: reduce) { .ts .n, .ts-eq .r.n, .tq.done .bd { animation: none !important; } }
