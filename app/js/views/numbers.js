@@ -156,7 +156,11 @@ App.view('numbers', {
         <div class="table-wrap"><table class="anim rows-in"><tbody>${examples.map((e, i) => `<tr style="--d:${i * 90}ms"><td class="glyph">${esc(e.tamil)}</td><td class="num">${Number(e.value).toLocaleString('en-IN')}</td><td class="muted">${esc(e.page ? 'நூல் ' + e.page.replace('pr', 'பக்.') : '')}</td></tr>`).join('')}</tbody></table></div>
       </div>` : ''}`}
 
-      ${tab !== 'signs' ? '' : `<div class="card">
+      ${tab !== 'signs' ? '' : `${window.SignArt ? `<div class="card"><h2>குறியும் அளவும்</h2>
+        <p>பழைய முறையில் பன்னிரண்டு குறிகள் போதும்: ஒன்று முதல் ஒன்பது வரை ஒன்பது இலக்கங்கள்; பத்து, நூறு, ஆயிரம் ஆகியவற்றுக்குத் தனிக் குறிகள்.</p>
+        ${en('Twelve signs are enough in the old system: nine digits, and one sign each for ten, a hundred and a thousand. Each is drawn here as the quantity it stands for.')}
+        ${SignArt.tiles()}</div>` : ''}
+      <div class="card">
         <h2>எண் குறிகள்</h2>
         <div class="table-wrap"><table class="anim rows-in">
           <thead><tr><th>குறி</th><th class="num">மதிப்பு</th><th>பெயர்</th><th>குறிப்பு</th></tr></thead>

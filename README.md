@@ -167,6 +167,9 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   `#/numbers/signs` (the signs and measure signs) and `#/numbers/big` (the crore, the ladder, the name lists),
   switched by chips under the title. On the ladder the strip and the nine comparison cards show first; the
   thirty rows open with "எல்லா 30 பெயர்களையும் வரிசையாகக் காட்டு".
+- **Signs as quantities** (`app/js/sign-art.js`) — on the குறிகள் step each of the twelve signs is drawn as what it
+  is worth: ௧–௯ as dots in a frame of nine, ௰ a rod of ten cells, ௱ a square of ten rods, ௲ ten squares stacked,
+  with the chain ௰ = 10 × ௧, ௱ = 10 × ௰, ௲ = 10 × ௱. The test counts the cells drawn against each sign's value.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
