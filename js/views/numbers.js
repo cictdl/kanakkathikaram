@@ -30,11 +30,13 @@ App.view('numbers', {
       for (const r of rows) {
         // a comparison goes in above the last name it is bigger than
         while (mi < marks.length && LA.span(marks[mi])[0] < r.n) items.push(LA.mark(marks[mi++], names));
-        const k = r.n / 7;
+        const k = r.n / 7, i = rows.indexOf(r), plain = (x) => String(x.e.nameTa).replace(/\s*[([].*$/, '');
+        // the book prints அற்புதம், மகாஅற்புதம் a second time after உற்பலம் (p. 124); the row keeps the printed name and says so
+        const again = /\[sic\]/.test(r.e.nameTa);
         items.push(`<li class="lad-row" style="--r:${k - 1}">
-          <span class="lad-name">${esc(App.taName(r.e.nameTa))}</span>
-          <span class="lad-bar" role="img" aria-label="${k} கோடி மடங்கு" style="--k:${k};--max:${max}">${Array.from({ length: k }, (_, j) => `<i style="--j:${j}"></i>`).join('')}</span>
-          <span class="lad-val">10<sup>${r.n}</sup><small>1-க்குப் பின் ${r.n} சுழியங்கள்</small></span>
+          <span class="lad-name">${esc(again ? plain(r) : App.taName(r.e.nameTa))}${again ? '<small class="lad-sic">நூலில் உள்ளபடி — இப்பெயர் இரண்டாம் முறை வருகிறது</small>' : ''}</span>
+          <span class="lad-bar" role="img" aria-label="${k} கட்டங்கள்: கோடியை ${k} முறை பெருக்கியது" style="--k:${k};--max:${max}">${Array.from({ length: k }, (_, j) => `<i class="${j && j % 10 === 0 ? 'g10' : j && j % 5 === 0 ? 'g5' : ''}" style="--j:${j}"></i>`).join('')}<b class="lad-n">${k}</b></span>
+          <span class="lad-val">10<sup>${r.n}</sup><small>1-க்குப் பின் ${r.n} சுழியங்கள்</small><small class="lad-eq">${i ? `= ${esc(plain(rows[i - 1]))} × கோடி` : '= நூறு × நூறாயிரம்'}</small></span>
         </li>`);
       }
       return `<div class="card ladder">
@@ -44,9 +46,9 @@ App.view('numbers', {
         நடுவில் விழுகிறது, கீழ்ப் பெயரின் எத்தனை மடங்கு என்பதைக் காட்டுகின்றன.</p>
         ${App.en('Each block is one crore (10⁷): every name is ten million times the one before. The pictures in between are familiar magnitudes: each shows which two names it falls between and how many of the lower name it is.')}
         ${LA ? LA.overview(names) : ''}
-        <div class="lad-legend"><span><i></i> = 1 கோடி = 10<sup>7</sup> = 1,00,00,000</span></div>
+        <div class="lad-legend"><span><i></i> = 1 கோடி = 10<sup>7</sup> = 1,00,00,000 · கட்டங்கள் ஐந்து ஐந்தாகப் பிரிக்கப்பட்டுள்ளன; இறுதியில் உள்ள எண் கட்டங்களின் எண்ணிக்கை</span></div>
         <ol class="lad anim">${items.join('')}</ol>
-        <p class="note">ஒப்பீட்டு அளவுகள் அறிவியலில் பரவலாகச் சொல்லப்படும் தோராய மதிப்பீடுகள். அனந்தம் (10<sup>210</sup>) பேரண்டத்தின் எல்லா அணுக்களையும் விட 10<sup>130</sup> மடங்கு பெரியது.</p>
+        <p class="note">நூலின் உரை (பக். 123–124) ஒவ்வொரு பெயரையும் "நூறு நூறாயிரம் கொண்டது" என்று, முந்தையதன் கோடி மடங்காகச் சொல்கிறது; உற்பலத்துக்குப் பின் அற்புதம், மகாஅற்புதம் என்ற பெயர்கள் மீண்டும் அச்சாகியுள்ளன; "அனந்தத்துக்கு மேல் கணக்கு இல்லை" என்று முடிக்கிறது. ஒப்பீட்டு அளவுகள் அறிவியலில் பரவலாகச் சொல்லப்படும் தோராய மதிப்பீடுகள். அனந்தம் (10<sup>210</sup>) பேரண்டத்தின் எல்லா அணுக்களையும் விட 10<sup>130</sup> மடங்கு பெரியது.</p>
       </div>`;
     }
     /**
