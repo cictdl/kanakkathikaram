@@ -192,6 +192,10 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   red wherever a zero is shown. Materials have their own colours (gold, paddy, rice, land, water, stone,
   length, weight, time), shown as a dot before each rule's section and each unit system; no colour stands
   for two kinds of quantity (`app/tests/palette.test.js`).
+- **Typography** — verses are set like a page of the book: a warm paper tint with a rule down the left edge,
+  larger and slightly heavier type, wider line spacing. The old numeral signs are drawn from the bundled face
+  first (it has all of U+0BE6–0BFA), bolder and larger, so they look the same on every device; the fraction
+  signs of the Tamil Supplement block still fall back to a system face.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's

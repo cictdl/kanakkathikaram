@@ -45,7 +45,7 @@
   --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro", "Anek Tamil", "Segoe UI Variable Display", "Segoe UI",
     "Noto Sans Tamil", "Nirmala UI", system-ui, sans-serif;
   --font-verse: "Anek Tamil", ui-serif, "New York", "Noto Serif Tamil", serif;
-  --font-sym: "Noto Sans Tamil Supplement", "Noto Sans Tamil", "Nirmala UI", "Latha", sans-serif;
+  --font-sym: "Anek Tamil", "Noto Sans Tamil Supplement", "Noto Sans Tamil", "Nirmala UI", "Latha", sans-serif;
   color-scheme: light only;
 }
 /* Light only (user choice, 2026-12-16): no dark palette, even when the phone is set to dark. */
@@ -1567,3 +1567,16 @@ html:not(.no-motion) .hm-signs.anim:not(.play) > span { opacity: 0; } .hm-signs.
 .lad-legend i { background: var(--q-crore); }
 .lad-row:nth-child(n) .lad-bar i { background: color-mix(in srgb, var(--q-crore) calc(55% + 45% * var(--k) / var(--max)), #f2b9a8); }
 .lad-n { color: #96331b; }
+/* ---- typography: verses set like a page of the book, numeral signs in one heavy cut ---- */
+.verse { position: relative; padding: 18px 20px 18px 24px; background: #fbf6ea; box-shadow: inset 3px 0 0 #c9a56a; color: #2b2118; font-size: 1.12rem; font-weight: 500; line-height: 2.05; letter-spacing: .005em; font-feature-settings: "kern", "liga"; }
+.vrs .vl + .vl { margin-top: 1px; }
+.verse-meta { margin-top: -2px; font-size: .8rem; letter-spacing: .01em; }
+.daily .verse { background: #fbf6ea; border-bottom-color: #fbf6ea; font-size: 1.02rem; line-height: 1.9; }
+.ed2 .verse { background: var(--surface); box-shadow: inset 3px 0 0 color-mix(in srgb, var(--accent-2) 55%, transparent); font-size: 1rem; line-height: 1.9; }
+.glyph { font-family: var(--font-sym); font-weight: 700; font-size: 1.75rem; letter-spacing: .03em; font-variant-numeric: normal; }
+td.glyph { font-size: 1.6rem; }
+.pr-chip b.glyph, .nb-col b { font-weight: 700; font-size: 1.5rem; }
+.hm-date .t b { font-weight: 700; }
+.sg-grid li > .glyph { font-size: 2.1rem; } .hm-signs .glyph { font-size: 2rem; }
+.sg-chain .glyph { font-size: 1.35rem; }
+@media (max-width: 349px) { .verse { padding: 14px 14px 14px 18px; font-size: 1.04rem; line-height: 1.95; } }
