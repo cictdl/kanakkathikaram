@@ -329,5 +329,7 @@
     const s = S[id];
     return s ? `<figure class="pa-fig ps anim"><figcaption><span>கணக்கு — படமாக</span><button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button></figcaption>${R[s.type](s)}</figure>` : '';
   }
-  return { render, spec: (id) => S[id], ids: Object.keys(S) };
+  /** the same picture without its heading and replay button, so it can sit inside a link (the home page's puzzle of the day) */
+  const preview = (id) => (S[id] ? `<div class="pa-fig ps anim">${R[S[id].type](S[id])}</div>` : '');
+  return { render, preview, spec: (id) => S[id], ids: Object.keys(S) };
 });
