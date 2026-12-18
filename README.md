@@ -174,6 +174,11 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   or any from 1 to 9,999) is written in the old signs above and in modern digits below, with a line from each
   old group to its place-value column. A column with no line is a zero, drawn in red: 2,005 is ௨௲௫ in three
   signs but needs four digits, two of them zeros. The test checks every number to 9,999 against tamil.js.
+- **Home as a showcase** — a one-line introduction, then the nine sections as a compact 3 × 3 grid of moving icons
+  (on phones too, so every section is on the first screen), then "செயலியிலிருந்து": one large live picture taken
+  from inside the app — this year in old and modern writing, the signs for ten, a hundred and a thousand as
+  quantities, or a ladder comparison. A different one opens on each visit (a visit count kept on the device)
+  and three dots switch between them; today's date and the puzzle of the day follow.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's

@@ -46,17 +46,28 @@ App.view('home', {
       <text class="lf-ln" x="300" y="49" style="--d:0ms">௧ ௨ ௩ ௪ ௫ ௬ ௭ ௮ ௯ ௰ ௱ ௲</text>
       <text class="lf-ln" x="300" y="89" style="--d:900ms">ஒன்று · பத்து · நூறு · ஆயிரம்</text>
     </svg>`;
+    // The showcase: one large live picture from inside the app. A different one opens on each visit; the dots switch.
+    const big = (d.units && d.units.numberNames && d.units.numberNames.largeNumberSystems) || [];
+    const names = ((big[0] || {}).entries || []).map((e) => ({ name: App.taName(e.nameTa), n: +((/^10\^(\d+)$/.exec(String(e.value || '')) || [])[1]) })).filter((r) => r.n);
+    const slides = [
+      window.WriteArt && { t: 'இந்த ஆண்டு, இரண்டு எழுத்துகளில்', to: 'numbers', go: 'எண்கள் எழுதும் முறை', body: WriteArt.render(now.getFullYear()) },
+      window.SignArt && { t: 'குறியும் அளவும்: பத்து, நூறு, ஆயிரம்', to: 'numbers/signs', go: 'பன்னிரண்டு குறிகளும்', body: `<div class="sg anim hm-signs">${[10, 100, 1000].map((n, i) => `<span style="--d:${i * 300}ms"><b class="glyph">${Tamil.toTraditional(n)}</b>${SignArt.picture(n, i * 300 + 200)}<small>${SignArt.NAMES[n]}</small></span>`).join('<i aria-hidden="true">× 10 →</i>')}</div>` },
+      window.LadderArt && names.length > 2 && { t: 'எவ்வளவு பெரியது? ஓர் ஒப்பீடு', to: 'numbers/big', go: 'பேரெண் ஏணி', body: `<ul class="hm-mark">${LadderArt.mark(LadderArt.MARKS[0], names)}</ul>` },
+    ].filter(Boolean);
+    const visit = Number(App.store.get('homeVisits', 0)) || 0;
+    App.store.set('homeVisits', visit + 1);
+    const first = slides.length ? visit % slides.length : 0;
+    const show = slides.length ? `<section class="hm-show" aria-label="செயலியிலிருந்து ஒரு படம்">
+        <div class="hm-show-head"><span class="eyebrow">செயலியிலிருந்து</span><div class="hm-dots" role="tablist">${slides.map((s, i) => `<button type="button" role="tab" aria-selected="${i === first}" aria-label="${App.esc(s.t)}" data-i="${i}"></button>`).join('')}</div></div>
+        ${slides.map((s, i) => `<div class="hm-slide" data-i="${i}"${i === first ? '' : ' hidden'}><h2>${App.esc(s.t)}</h2>${s.body}<a class="hm-go" href="#/${s.to}">${App.esc(s.go)} ›</a></div>`).join('')}
+      </section>` : '';
     main.innerHTML = `
       <section class="hero anim">
         ${leaf}
         <h1>கணக்கதிகாரம்</h1>
-        <p class="lead">சோழ நாட்டுக் கொறுக்கையூர் காரி நாயனார் இயற்றிய கணக்கதிகாரம், எண்கள், பின்னங்கள்,
-        அளவைகள், நிலம்–பொன்–நெல் கணக்குகள், வேடிக்கைப் புதிர்கள் ஆகியவற்றைச் செய்யுள் வடிவில் சொல்லும் நூல்.
-        அந்த நூலின் கணக்குகளை இன்றைய முறையில் செய்து பார்க்க இந்தச் செயலி உதவும்.</p>
+        <p class="lead">காரி நாயனார் செய்யுளில் சொன்ன கணக்குகள் — எண்கள், பின்னங்கள், அளவைகள், நிலம், பொன், நெல், புதிர்கள் — படங்களோடு, செய்து பார்க்க.</p>
         ${App.en('Kanakkathikaram, a 15th-century Tamil verse treatise by Kari Nayanar, covers numerals, fractions, measures, land/gold/grain reckoning and recreational puzzles. This app lets you explore and practise them.')}
       </section>
-      ${window.HomeArt ? HomeArt.today(now) : ''}
-      ${daily}
       <section class="tiles anim">
         ${tiles.map(([r, tint, ico, ta, enName, desc], i) => `
           <a class="tile" style="--d:${i * 80}ms" href="#/${r}">
@@ -65,7 +76,15 @@ App.view('home', {
             <span class="d">${App.esc(desc)}</span>
             <span class="en">${enName}</span></span>
           </a>`).join('')}
-      </section>`;
+      </section>
+      ${show}
+      ${window.HomeArt ? HomeArt.today(now) : ''}
+      ${daily}`;
+    // the showcase dots
+    main.querySelectorAll('.hm-dots button').forEach((b) => b.addEventListener('click', () => {
+      main.querySelectorAll('.hm-slide').forEach((s) => { s.hidden = s.dataset.i !== b.dataset.i; });
+      main.querySelectorAll('.hm-dots button').forEach((x) => x.setAttribute('aria-selected', x === b));
+    }));
     // the day's puzzle picture is only a peek: mark it when it is taller than its window (also after the phone is turned)
     const peek = main.querySelector('.dl-peek');
     if (peek) {
