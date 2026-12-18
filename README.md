@@ -163,6 +163,10 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   source: possible chess games ≈ 10¹²⁰ (Shannon, 1950), 100! ≈ 9.33 × 10¹⁵⁷ (computed exactly in the test),
   legal positions on a Go board ≈ 2.08 × 10¹⁷⁰ (Tromp, 2016) and Planck volumes in the observable universe
   ≈ 10¹⁸⁵ (an order of magnitude from the standard constants). The last four names have no comparison.
+- **Numbers page in three steps** — `#/numbers/write` (the rule, the converter, the book's examples; the default),
+  `#/numbers/signs` (the signs and measure signs) and `#/numbers/big` (the crore, the ladder, the name lists),
+  switched by chips under the title. On the ladder the strip and the nine comparison cards show first; the
+  thirty rows open with "எல்லா 30 பெயர்களையும் வரிசையாகக் காட்டு".
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's

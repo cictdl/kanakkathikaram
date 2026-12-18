@@ -1,7 +1,11 @@
 App.view('numbers', {
   title: 'தமிழ் எண்கள்',
-  render(main) {
+  render(main, params) {
     const T = window.Tamil, { esc, en, $ } = App;
+    // three steps instead of one long page: how a number is written, the signs, the large numbers
+    const TABS = [['write', 'எழுதும் முறை', 'Writing a number'], ['signs', 'குறிகள்', 'The signs'], ['big', 'பேரெண்கள்', 'Large numbers']];
+    const tab = TABS.some((t) => t[0] === (params || [])[0]) ? params[0] : 'write';
+    const tabs = `<div class="chips filter num-tabs">${TABS.map(([k, ta, e]) => `<a class="chip ${k === tab ? 'on' : ''}" href="#/numbers/${k}"${k === tab ? ' aria-current="page"' : ''}>${ta}<span class="en"> · ${e}</span></a>`).join('')}</div>`;
     const u = App.data.units || {};
     const nm = u.numerals || {};
     const digits = nm.digits || T.DIGITS.map((g, i) => ({ glyph: g, value: i }));
@@ -47,6 +51,7 @@ App.view('numbers', {
         ${App.en('Each block is one crore (10⁷): every name is ten million times the one before. The pictures in between are familiar magnitudes: each shows which two names it falls between and how many of the lower name it is.')}
         ${LA ? LA.overview(names) : ''}
         <div class="lad-legend"><span><i></i> = 1 கோடி = 10<sup>7</sup> = 1,00,00,000 · கட்டங்கள் ஐந்து ஐந்தாகப் பிரிக்கப்பட்டுள்ளன; இறுதியில் உள்ள எண் கட்டங்களின் எண்ணிக்கை</span></div>
+        <p><button type="button" class="btn ghost" id="ladAll" aria-expanded="false" data-show="எல்லா ${rows.length} பெயர்களையும் வரிசையாகக் காட்டு">எல்லா ${rows.length} பெயர்களையும் வரிசையாகக் காட்டு</button></p>
         <ol class="lad anim">${items.join('')}</ol>
         <p class="note">நூலின் உரை (பக். 123–124) ஒவ்வொரு பெயரையும் "நூறு நூறாயிரம் கொண்டது" என்று, முந்தையதன் கோடி மடங்காகச் சொல்கிறது; உற்பலத்துக்குப் பின் அற்புதம், மகாஅற்புதம் என்ற பெயர்கள் மீண்டும் அச்சாகியுள்ளன; "அனந்தத்துக்கு மேல் கணக்கு இல்லை" என்று முடிக்கிறது. ஒப்பீட்டு அளவுகள் அறிவியலில் பரவலாகச் சொல்லப்படும் தோராய மதிப்பீடுகள். அனந்தம் (10<sup>210</sup>) பேரண்டத்தின் எல்லா அணுக்களையும் விட 10<sup>130</sup> மடங்கு பெரியது.</p>
       </div>`;
@@ -124,14 +129,15 @@ App.view('numbers', {
     main.innerHTML = `
       <div class="page-head">
         <h1>தமிழ் எண்கள்</h1>
-        <p>பழைய சுவடிகளில் எண்கள் இடமதிப்பு (place value) இல்லாமல், சொல்வது போலவே எழுதப்பட்டன. ௧ முதல் ௯ வரை
+        ${tabs}
+        ${tab !== 'write' ? '' : `<p>பழைய சுவடிகளில் எண்கள் இடமதிப்பு (place value) இல்லாமல், சொல்வது போலவே எழுதப்பட்டன. ௧ முதல் ௯ வரை
         ஒன்பது இலக்கங்களும் ௰ (பத்து), ௱ (நூறு), ௲ (ஆயிரம்) என்ற மூன்று குறிகளும் உண்டு; சுழியம் இல்லை.
         ஒரு குறிக்கு முன் வரும் எண் அதைப் பெருக்கும், பின் வரும் எண் கூட்டப்படும்: ௨௲௨௱௨௰௫ = 2225.</p>
         ${en('Old manuscripts wrote numbers as they are spoken, with no place value and no zero: a digit before ௰ (10), ௱ (100) or ௲ (1000) multiplies it, a digit after it is added.')}
-        ${rule()}
+        ${rule()}`}
       </div>
 
-      <div class="card">
+      ${tab !== 'write' ? '' : `<div class="card">
         <h2>எண் மாற்றி</h2>
         <div class="field">
           <label for="numIn">எண்ணை உள்ளிடுக (1998, ௧௯௯௮ அல்லது ௲௯௱௯௰௮)</label>
@@ -148,9 +154,9 @@ App.view('numbers', {
 
       ${examples.length ? `<div class="card"><h2>நூலில் உள்ள எடுத்துக்காட்டுகள்</h2>
         <div class="table-wrap"><table class="anim rows-in"><tbody>${examples.map((e, i) => `<tr style="--d:${i * 90}ms"><td class="glyph">${esc(e.tamil)}</td><td class="num">${Number(e.value).toLocaleString('en-IN')}</td><td class="muted">${esc(e.page ? 'நூல் ' + e.page.replace('pr', 'பக்.') : '')}</td></tr>`).join('')}</tbody></table></div>
-      </div>` : ''}
+      </div>` : ''}`}
 
-      <div class="card">
+      ${tab !== 'signs' ? '' : `<div class="card">
         <h2>எண் குறிகள்</h2>
         <div class="table-wrap"><table class="anim rows-in">
           <thead><tr><th>குறி</th><th class="num">மதிப்பு</th><th>பெயர்</th><th>குறிப்பு</th></tr></thead>
@@ -159,11 +165,10 @@ App.view('numbers', {
         </table></div>
         ${measureSigns.length ? `<h3 style="margin-top:14px">அளவைக் குறிகள்</h3>${uta.measureSignsTa ? `<p class="muted">${esc(uta.measureSignsTa)}</p>` : ''}
           <div class="chips anim chips-in">${measureSigns.map((m, i) => `<span class="chip" style="--d:${i * 60}ms"><span class="sym">${esc(m.glyph)}</span> ${esc(m.unitTa)}</span>`).join('')}</div>` : ''}
-      </div>
+      </div>`}
 
-      ${koti()}
-      ${ladder(big[0])}
-      ${big.length ? `
+      ${tab !== 'big' ? '' : koti() + ladder(big[0])}
+      ${tab === 'big' && big.length ? `
       <div class="card">
         <h2>பேரெண்கள்</h2>
         <p>நூலின் முறைப்படி கோடிக்கு மேல் ஒவ்வொரு பெயரும் முந்தையதன் கோடி (10<sup>7</sup>) மடங்கு. இவை இன்று பரவலாகச் சொல்லப்படும் பட்டியல்களிலிருந்து வேறுபடுகின்றன.</p>
@@ -179,7 +184,15 @@ App.view('numbers', {
       </div>` : ''}
     `;
 
+    // the ladder shows its strip and comparisons first; the thirty rows open on request
+    const more = $('#ladAll');
+    if (more) more.addEventListener('click', () => {
+      const lad = $('.lad', main), open = lad.classList.toggle('all');
+      more.setAttribute('aria-expanded', open);
+      more.textContent = open ? 'பெயர்களை மறை' : more.dataset.show;
+    });
     const input = $('#numIn'), out = $('#numOut'), oldLakh = $('#oldLakh'), art = $('#numArt');
+    if (!input) return;
     const PLACE_TA = ['ஒன்று', 'பத்து', 'நூறு', 'ஆயிரம்', 'பத்தாயிரம்', 'இலட்சம்', 'பத்து இலட்சம்', 'கோடி', 'பத்துக் கோடி', 'நூறு கோடி', 'ஆயிரம் கோடி', 'பத்தாயிரம் கோடி'];
     let artTimer = 0, counter = 0;
     /**
