@@ -23,7 +23,8 @@ App.view('about', {
     const statRow = `<div class="stat-row anim">${stats.map(([c, l, r], i) => `<a class="stat" style="--d:${i * 120}ms" href="#/${r}"><b data-count="${c}">${c}</b><span>${esc(l)}</span></a>`).join('')}</div>`;
     // how a verse travels from the printed book into the app
     const steps = [['📖', '1998 அச்சுப் பதிப்பு', 'சரசுவதி மகால் நூலகம்'], ['📷', 'வருடிய பக்கங்கள்', '716 பக்கம்'], ['🔤', 'எழுத்துணரி (OCR)', 'உரையாக மாற்றம்'], ['✍', 'சீர்செய்தல், சரிபார்த்தல்', 'பக்கப் படத்துடன் ஒப்பீடு'], ['📱', 'இந்தச் செயலி', 'புதிய விளக்கங்களுடன்']];
-    const flow = `<ol class="ab-flow anim">${steps.map(([ic, t, s], i) => `<li style="--d:${i * 300}ms"><span class="ab-ic" aria-hidden="true">${ic}</span><b>${esc(t)}</b><small>${esc(s)}</small></li>`).join('')}</ol>`;
+    const flow = `<ol class="ab-flow anim">${steps.map(([ic, t, s], i) => `<li style="--d:${i * 300}ms"><span class="ab-ic" aria-hidden="true">${(window.AboutArt && AboutArt.flowIcon(i)) || ic}</span><b>${esc(t)}</b><small>${esc(s)}</small></li>`).join('')}</ol>`;
+    const art = window.AboutArt, who = art ? art.author(h.manuscripts && h.manuscripts.author) : '', map = art ? art.pageMap(d) : '';
     main.innerHTML = `
       <div class="page-head"><h1>நூல் பற்றி</h1></div>
       <div class="card">
@@ -32,11 +33,14 @@ App.view('about', {
         ஆகியவற்றைச் செய்யுள் வடிவில் விளக்கும் நூல். சோழ நாட்டுக் கொறுக்கையூரைச் சேர்ந்த, புத்தன் என்பவரின் புதல்வர்
         <b>காரி நாயனார்</b> இதனை இயற்றினார். பொதுவாகக் கி.பி. 15ஆம் நூற்றாண்டைச் சேர்ந்ததாகக் கருதப்படுகிறது.</p>
         ${en('Kanakkathikaram explains mathematics, measurement, metallurgy and everyday accounting in verse. Its author, Kari Nayanar son of Puthan, was from Korukkaiyur in the Chola country; the work is usually dated to the 15th century CE.')}
+        ${who ? `<h3>ஆசிரியர் தம்மைப் பற்றி</h3>
+        <p class="muted" style="margin-top:0">பாயிரத்தின் அகவலில் ஆசிரியர் தம் நாடு, ஊர், தந்தை, பெயர் ஆகியவற்றைத் தாமே சொல்கிறார்.</p>${who}` : ''}
         <h3>நூலின் அமைப்பு</h3>
         <p class="muted" style="margin-top:0">நான்கு பகுதிகள் — ஒவ்வோர் ஓலையையும் தொட்டால் செயலியில் அதற்குரிய பகுதி திறக்கும்.</p>
         ${leaves}
+        ${art ? `<h3>அறுபது சூத்திரங்கள்</h3>${art.sutras()}` : ''}
       </div>
-      <div class="card"><h2>இந்தச் செயலியில்</h2>${statRow}</div>
+      <div class="card"><h2>இந்தச் செயலியில்</h2>${statRow}${map ? `<h3>நூலின் எந்தப் பக்கங்களிலிருந்து?</h3>${map}` : ''}</div>
       <div class="card">
         <h2>இந்தச் செயலியின் மூலம்</h2>
         <p>செய்யுள்களும் கணக்குகளும் தஞ்சாவூர் சரசுவதி மகால் நூலகம் வெளியிட்ட <cite>கணக்கதிகாரம் (தொகுப்பு நூல்)</cite>

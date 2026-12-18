@@ -1343,3 +1343,47 @@ html:not(.no-motion) .hm-today.anim:not(.play), html:not(.no-motion) .hm-today.a
 .daily .dl-peek.cut::after { content: ""; position: absolute; inset: auto 0 0 0; height: 76px; background: linear-gradient(to bottom, transparent, var(--surface-2) 80%); pointer-events: none; }
 .daily .dl-peek.cut::before { content: "முழுப் படம் ›"; position: absolute; z-index: 1; left: 50%; bottom: 9px; transform: translateX(-50%); padding: 3px 13px; border-radius: 999px; background: var(--surface); color: var(--accent); font-size: .82rem; font-weight: 600; white-space: nowrap; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
 @media (min-width: 760px) { .daily .dl-peek { max-height: 300px; } } @media (max-width: 349px) { .daily .dl-peek .ps { zoom: .88; } }
+
+/* ---- about, second pass (about-art.js): the author's verse, the sixty rules, the page map, moving step pictures ---- */
+.ab-author, .ab-sutra, .ab-map { margin: 12px 0 4px; }
+:is(.ab-author, .ab-sutra, .ab-map) figcaption { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; font-size: .84rem; line-height: 1.45; color: var(--muted); }
+:is(.ab-author, .ab-sutra, .ab-map) .pa-replay { background: var(--surface-2); box-shadow: none; }
+.ab-olai { position: relative; display: grid; gap: 1px; padding: 14px 30px 14px 30px; border-radius: 40px / 26px; background: linear-gradient(#f0dba8, #e3c27f 55%, #cfa65e); box-shadow: inset 0 0 0 1px #b8904a; color: #3f2a0c; font-family: var(--font-verse); font-weight: 500; font-size: 1rem; line-height: 1.75; }
+.ab-olai .hole { position: absolute; left: 13px; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-radius: 50%; background: #8a6a35; } .ab-olai .hole.r { left: auto; right: 13px; }
+.ab-olai .ln { display: block; padding-left: 14px; text-indent: -14px; } @media (max-width: 479px) { .ab-olai { font-size: .93rem; line-height: 1.65; padding: 12px 22px 12px 24px; border-radius: 30px / 24px; } .ab-olai .hole { left: 10px; } .ab-olai .hole.r { right: 9px; } }
+.ab-olai mark { color: inherit; font-weight: 700; padding: 0 1px; background: linear-gradient(transparent 62%, color-mix(in srgb, var(--c) 50%, transparent) 62%) no-repeat left / 100% 100%; }
+.ab-who { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.ab-who li { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 0 7px; padding: 5px 12px 5px 14px; border-radius: 12px; background: color-mix(in srgb, var(--c) 9%, var(--surface)); box-shadow: inset 3px 0 0 var(--c); line-height: 1.3; }
+.ab-who small { font-size: .76rem; color: var(--muted); } .ab-who b { font-size: .98rem; }
+html:not(.no-motion) .ab-author.anim:not(.play) :is(.wr, .p) { opacity: 0; } html:not(.no-motion) .ab-author.anim:not(.play) mark { background-size: 0 100%; }
+.ab-author.anim.play .wr { animation: kd-write-in .5s ease-out var(--d) both; }
+.ab-author.anim.play mark { animation: ab-mark .6s var(--ease) var(--d) both; }
+.ab-author.anim.play .p { animation: kd-pop .45s var(--ease) var(--d) both; }
+@keyframes ab-mark { from { background-size: 0 100%; } to { background-size: 100% 100%; } }
+.ab-sum { margin: 0 0 8px; font-size: .95rem; color: var(--muted); } .ab-sum b { margin-right: 4px; font-size: 1.9rem; font-weight: 700; line-height: 1.2; color: var(--ink); font-variant-numeric: tabular-nums; }
+.ab-cells { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 4px; max-width: 420px; } .ab-cells i { aspect-ratio: 1; border-radius: 22%; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .13); }
+@media (min-width: 640px) { .ab-cells { grid-template-columns: repeat(20, minmax(0, 1fr)); max-width: 640px; } }
+.ab-kinds { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.ab-kinds li { display: inline-flex; align-items: center; gap: 6px; padding: 3px 11px 3px 8px; border-radius: 999px; background: var(--surface-2); font-size: .88rem; } .ab-kinds li i { width: 11px; height: 11px; border-radius: 3px; background: var(--c); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .13); }
+html:not(.no-motion) .ab-sutra.anim:not(.play) :is(.p, .a) { opacity: 0; }
+.ab-sutra.anim.play .p { animation: kd-pop .32s var(--ease) var(--d) both; } .ab-sutra.anim.play .a { animation: kd-in .4s var(--ease) var(--d) both; }
+.ab-lanes { position: relative; display: grid; gap: 9px; }
+.ab-lanes .ln { display: grid; gap: 3px; text-decoration: none; color: inherit; }
+.ab-lanes .lb { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 10px; font-size: .88rem; line-height: 1.35; } .ab-lanes .lb small { font-size: .78rem; color: var(--muted); font-variant-numeric: tabular-nums; } .ab-lanes .lb .n { font-weight: 700; color: var(--ink); }
+.ab-lanes .trk { position: relative; display: block; height: 18px; border-radius: 5px; background: var(--surface-2); overflow: hidden; }
+.ab-lanes .trk i { position: absolute; top: 0; bottom: 0; width: 2.5px; margin-left: -1.25px; border-radius: 1px; background: var(--c); opacity: var(--w); transform-origin: center bottom; }
+.ab-lanes .ln:hover .trk, .ab-lanes .ln:focus-visible .trk { box-shadow: inset 0 0 0 1.5px var(--c); }
+.ab-lanes .head { position: absolute; top: -2px; bottom: -2px; left: 0; width: 2px; border-radius: 1px; background: var(--ink); opacity: 0; pointer-events: none; z-index: 1; }
+.ab-ax { position: relative; height: 18px; margin-top: 4px; } .ab-ax small { position: absolute; transform: translateX(-50%); font-size: .72rem; color: var(--muted); font-variant-numeric: tabular-nums; } .ab-ax small:first-child { transform: none; } .ab-ax small:last-child { transform: translateX(-100%); }
+@media (max-width: 479px) { .ab-ax small:nth-child(odd):not(:first-child):not(:last-child) { display: none; } }
+html:not(.no-motion) .ab-map.anim:not(.play) :is(.a, .trk i) { opacity: 0; }
+.ab-map.anim.play .a { animation: kd-in .4s var(--ease) var(--d) both; }
+.ab-map.anim.play .trk i { animation: ab-tick .35s var(--ease) var(--d) both; }
+.ab-map.anim.play .head { animation: ab-head var(--sweep) linear 300ms both; }
+@keyframes ab-tick { from { opacity: 0; transform: scaleY(0); } to { opacity: var(--w); transform: none; } }
+@keyframes ab-head { 0% { left: 0; opacity: .5; } 96% { left: calc(100% - 2px); opacity: .5; } 100% { left: calc(100% - 2px); opacity: 0; } }
+.ab-ic .fi { display: block; width: 46px; height: 46px; overflow: visible; } .fi * { transform-box: fill-box; transform-origin: center; } .fi text { font-size: 15px; font-weight: 700; fill: #7a4b22; text-anchor: middle; } .fi .draw { stroke-dasharray: 1; }
+.ab-flow.anim.play .fi .draw { animation: kd-draw .5s ease calc(var(--d, 0ms) + 450ms + var(--i, 0) * 260ms) both; }
+.ab-flow.anim.play .fi .pop { animation: kd-pop .4s var(--ease) calc(var(--d, 0ms) + 450ms + var(--i, 0) * 300ms) both; }
+.ab-flow.anim.play .fi .beam { animation: ab-beam 2.6s ease-in-out calc(var(--d, 0ms) + 450ms) both; }
+@keyframes ab-beam { 0% { transform: translateY(-13px); } 45% { transform: translateY(12px); } 80% { transform: translateY(-13px); } 100% { transform: none; } }

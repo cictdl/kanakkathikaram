@@ -128,6 +128,14 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   puzzle's question picture (`PuzzleScene.preview`, the same picture as on the puzzle page, without a button
   so it can sit inside the link). `app/tests/home-art.test.js` checks the signs of every number from 1 to 9999
   against `tamil.js`, every date of nine years, and what each icon draws.
+- **About pictures** (`app/js/about-art.js`) — the author's own verse (preface, verse 25) is written on a
+  palm leaf, and the words that give his country, town, father and name light up one by one, each with its
+  label; the sixty rules the preface counts fill in kind by kind (land 23, gold 20, paddy 6, rice 2, stone 3,
+  kāl 1, general 5); a page map shows which pages of the 1998 edition the app's puzzles, methods, measures,
+  fractions, history items and manuscript list come from, with a reading line sweeping across the book; and
+  the five steps from printed book to app have small moving pictures instead of emoji.
+  `app/tests/about-art.test.js` checks the verse and the lit words against the author record, the sixty
+  against the data, and every mark on the page map against the page its item cites.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
