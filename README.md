@@ -146,6 +146,16 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   the table scrolls; touching any line of the table, the ‹ › buttons, or a "comes to a whole" chip shows that
   line. `app/tests/table-art.test.js` counts the cells, pieces and full squares drawn against the arithmetic
   of the line for every preset table.
+- **Big-number ladder comparisons** (`app/js/ladder-art.js`) — the five familiar magnitudes on the பேரெண் ஏணி are
+  pictures instead of dashed lines. At the top the whole ladder is one strip from 1 to 10²¹⁰ with a line for
+  every name and the comparisons pinned at their powers of ten (pins that would touch step up a level; the
+  stretch up to the atoms in the universe is tinted): all five fall within the first 15 names, and 19 of the
+  30 names are larger than the count of atoms. In the list each comparison sits above the last name it
+  exceeds, with a small moving picture (people on a globe, grains on a dune, twinkling stars, a turning
+  atom, 10¹⁰⁰), a dot sliding to its place on the seven ×10 steps between its two names, and its size counted
+  in dots of the lower name (800 கோடி = 8 squares of a hundred; the stars from 10 to 1,000 சங்கம்); the googol
+  also writes out its hundred zeros. `app/tests/ladder-art.test.js` checks the two names, the multiples,
+  the dots drawn and every position.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's

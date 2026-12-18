@@ -398,11 +398,7 @@ details[open] > summary::after { transform: rotate(45deg); }
 .lad-row:nth-child(n) .lad-bar i { background: color-mix(in srgb, var(--accent-fill) calc(45% + 55% * var(--k) / var(--max)), #5e5ce6); }
 .lad-val { grid-column: 2; font-size: .9rem; font-variant-numeric: tabular-nums; }
 .lad-val small { color: var(--muted); margin-left: 8px; }
-.lad-mark { position: relative; display: grid; grid-template-columns: minmax(7.5em, 9.5em) 1fr; gap: 12px; padding: 4px 0; font-size: .82rem; color: var(--accent-2-ink); }
-.lad-mark > span:last-child { grid-column: 2; }
-.lad-mark-bar { grid-column: 2; grid-row: 1; align-self: center; height: 0; width: var(--w); border-top: 2px dashed currentColor; opacity: .55; }
-.lad-mark > span:last-child { grid-row: 2; }
-@media (max-width: 480px) { .lad-row, .lad-mark { grid-template-columns: 1fr; } .lad-val, .lad-mark > span:last-child, .lad-mark-bar { grid-column: 1; } .lad-bar i { flex-basis: 7px; } }
+@media (max-width: 480px) { .lad-row { grid-template-columns: 1fr; } .lad-val { grid-column: 1; } .lad-bar i { flex-basis: 7px; } }
 
 /* ---------- 320-cell fraction grids ---------- */
 .fgrid { max-width: 100%; height: auto; display: block; }
@@ -523,7 +519,7 @@ details[open] > summary::after { transform: rotate(45deg); }
 @keyframes kd-fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes kd-wipe { from { transform: scaleX(0); opacity: .3; } to { transform: none; opacity: 1; } }
 :root { --ease: cubic-bezier(.2, .8, .2, 1); }
-html:not(.no-motion) .anim:not(.play) :is(.pa-node, .pa-op, .pa-parts li, .pa-bars li, .pa-rem li, .pa-state, .pa-grid span, .pa-series rect, .pa-series .lab, .pa-meet, .mg-node, .mg-arrow, .lad-bar i, .lad-mark-bar, .pa-dots i) { opacity: 0; }
+html:not(.no-motion) .anim:not(.play) :is(.pa-node, .pa-op, .pa-parts li, .pa-bars li, .pa-rem li, .pa-state, .pa-grid span, .pa-series rect, .pa-series .lab, .pa-meet, .mg-node, .mg-arrow, .lad-bar i, .pa-dots i) { opacity: 0; }
 .anim.play :is(.pa-node, .pa-op, .pa-bars li, .pa-rem li, .mg-node, .mg-arrow) { animation: kd-in .45s var(--ease) var(--d, 0ms) both; }
 .anim.play .pa-node.last { animation-name: kd-pop; animation-duration: .55s; }
 .anim.play .pa-parts li { animation: kd-fade .3s ease var(--d, 0ms) both; }
@@ -537,7 +533,6 @@ html:not(.no-motion) .anim:not(.play) :is(.pa-node, .pa-op, .pa-parts li, .pa-ba
 .anim.play .pa-state { animation: kd-in .4s var(--ease) var(--d, 0ms) both; }
 .anim.play .pa-jar i { transform-origin: bottom; animation: kd-grow-y .5s var(--ease) calc(var(--d, 0ms) + 150ms) both; }
 .anim.play .lad-bar i { animation: kd-pop .3s var(--ease) calc(var(--r, 0) * 90ms + var(--j, 0) * 16ms) both; }
-.anim.play .lad-mark-bar { transform-origin: left; animation: kd-grow-x .7s var(--ease) calc(var(--r, 0) * 90ms) both; }
 .fgrid.anim.play > rect[style] { transform-box: fill-box; transform-origin: left; animation: kd-wipe .35s var(--ease) var(--d, 0ms) both; }
 html:not(.no-motion) .fgrid.anim:not(.play) > rect[style] { opacity: 0; }
 @media (prefers-reduced-motion: reduce) { .anim.play *, .anim.play { animation: none !important; } html .anim:not(.play) * { opacity: 1 !important; } }
@@ -1427,3 +1422,64 @@ html:not(.no-motion) .ts-rows .n { transform-origin: left center; animation-name
 .ed2-fold { margin: 0 0 12px; } .ed2-fold > summary { cursor: pointer; font-size: .92rem; color: var(--accent); }
 .ed2-diff { font-family: var(--font-verse); font-size: .95rem; } .ed2-diff th { font-family: var(--font); font-size: .8rem; font-weight: 500; color: var(--muted); text-align: left; }
 .verse { overflow-wrap: anywhere; }
+
+/* ---- பேரெண் ஏணி: the comparisons as pictures (ladder-art.js) ---- */
+/* the whole ladder as one strip, a line for every name, the comparisons pinned at their places */
+.lc-over { position: relative; margin: 14px 0 10px; padding: 14px 14px 12px; border-radius: 16px; background: var(--surface-2); }
+.lc-strip { margin: 0 12px; padding-top: calc((var(--levels, 1) - 1) * 22px + 36px); }
+.lc-rail { position: relative; height: 16px; border-radius: 4px; background: var(--fill); }
+.lc-known { position: absolute; inset: 0 auto 0 0; border-radius: 4px 0 0 4px; background: color-mix(in srgb, var(--accent-fill) 32%, transparent); transform-origin: left center; }
+.lc-rail > i { position: absolute; top: 3px; bottom: 3px; width: 1.5px; margin-left: -.75px; background: var(--muted); opacity: .6; }
+.lc-rail > i.ten { top: 0; bottom: 0; width: 2px; margin-left: -1px; background: var(--ink); opacity: 1; }
+.lc-band { position: absolute; top: 0; bottom: 0; border-radius: 3px; background: color-mix(in srgb, var(--c) 55%, transparent); }
+.lc-pin { position: absolute; bottom: 100%; width: 0; height: calc(var(--l, 0) * 22px + 12px); transform-origin: center bottom; }
+.lc-pin::before { content: ""; position: absolute; left: -1px; bottom: 0; width: 2px; height: 100%; background: var(--c); }
+.lc-pin b, .lc-key li > b { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--c); color: #fff; font-size: .72rem; font-weight: 700; line-height: 1; }
+.lc-pin b { position: absolute; left: -10px; bottom: 100%; }
+.lc-ax { position: relative; height: 34px; margin-top: 5px; }
+.lc-ax small { position: absolute; top: 0; transform: translateX(-50%); text-align: center; font-size: .66rem; line-height: 1.3; color: var(--muted); white-space: nowrap; }
+.lc-ax small b { display: block; color: var(--ink); font-weight: 600; font-size: .72rem; }
+.lc-ax small:first-child { transform: none; } .lc-ax small:last-child { transform: translateX(-100%); text-align: right; }
+.lc-key { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px 14px; }
+.lc-key li { display: grid; grid-template-columns: 20px 1fr; gap: 8px; align-items: start; font-size: .84rem; line-height: 1.4; }
+.lc-key small { color: var(--muted); font-size: .78rem; }
+.lc-over figcaption { margin-top: 10px; font-size: .82rem; line-height: 1.55; color: var(--muted); }
+.lc-over figcaption .pa-replay { position: absolute; top: 10px; right: 10px; }
+@media (max-width: 374px) { .lc-ax { height: 18px; } .lc-ax small { font-size: 0; } .lc-ax small b { font-size: .7rem; } }
+.lc-over figcaption b { color: var(--ink); }
+/* one comparison: picture, its place on the step between two names, and its size counted in dots */
+.lc-mark { margin: 8px 0; padding: 12px 12px 10px; border-radius: 14px; background: color-mix(in srgb, var(--c) 6%, var(--surface-2)); border: 1px solid color-mix(in srgb, var(--c) 24%, transparent); }
+.lc-head { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 10px; align-items: center; }
+.lc-em { width: 44px; height: 44px; display: block; }
+.lc-head p { margin: 0; font-size: .92rem; line-height: 1.4; } .lc-head p b { display: block; }
+.lc-head p span { color: var(--muted); font-size: .84rem; } .lc-head p span.en { font-size: .78rem; }
+.lc-step { margin-top: 12px; }
+.lc-step p { margin: 0; } .lc-step .ends { display: flex; justify-content: space-between; gap: 10px; font-size: .78rem; color: var(--muted); }
+.lc-step .ends b { color: var(--ink); font-size: .84rem; } .lc-step .ends span:last-child { text-align: right; }
+.lc-step .trk { position: relative; display: block; height: 10px; margin: 6px 9px 0; border-radius: 5px; background: var(--fill); }
+.lc-step .trk i { position: absolute; top: -2px; bottom: -2px; width: 1.5px; margin-left: -.75px; background: var(--muted); opacity: .65; }
+.lc-step .pin { position: absolute; top: -4px; height: 18px; width: 18px; margin-left: -9px; border-radius: 9px; background: var(--c); box-shadow: 0 0 0 2.5px var(--surface); box-sizing: content-box; }
+.lc-step .pin.wide { padding: 0 9px; }
+.lc-step .how { margin-top: 8px; font-size: .76rem; color: var(--muted); }
+.lc-count { margin-top: 10px; }
+.lc-count .eq { margin: 0 0 8px; font-size: .92rem; } .lc-count .eq b { color: var(--c); }
+.lc-count .pics { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; } .lc-count .pics small { font-size: .8rem; color: var(--muted); }
+.lc-dots { flex: none; max-width: 100%; height: auto; display: block; }
+.lc-mark .key { margin: 8px 0 0; font-size: .76rem; color: var(--muted); }
+.lc-mark .key i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--c); margin-right: 5px; }
+.lc-zeros { margin: 12px 0 0; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .86rem; line-height: 1.6; letter-spacing: 1.5px; overflow-wrap: anywhere; }
+.lc-zeros b { color: var(--c); font-size: 1.05rem; } .lc-zeros i { font-style: normal; }
+/* motion */
+.lc svg .p, .lc svg .tw, .lc svg .spin { transform-box: fill-box; transform-origin: center; }
+html:not(.no-motion) .lc.anim:not(.play) :is(.p, .a, .fd, .pin) { opacity: 0; }
+html:not(.no-motion) .lc.anim:not(.play) .gx { transform: scaleX(0); }
+.lc.anim.play .p { animation: kd-pop .45s var(--ease) var(--d, 0ms) both; }
+.lc.anim.play :is(.a, .fd) { animation: kd-fade .4s ease var(--d, 0ms) both; }
+.lc.anim.play .gx { animation: kd-grow-x .9s var(--ease) var(--d, 0ms) both; }
+.lc.anim.play .lc-step .pin { animation: lc-slide 1s var(--ease) var(--d, 0ms) both; }
+@keyframes lc-slide { from { left: 0; opacity: 0; } 25% { opacity: 1; } }
+html:not(.no-motion) .lc.anim.play .tw { animation: lc-twinkle 2.2s ease-in-out var(--d, 0ms) infinite; }
+@keyframes lc-twinkle { 50% { opacity: .3; transform: scale(.55); } }
+html:not(.no-motion) .lc.anim.play .spin { animation: lc-spin 10s linear infinite; }
+@keyframes lc-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .lc .tw, .lc .spin { animation: none !important; } }
