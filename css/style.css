@@ -1491,3 +1491,7 @@ html:not(.no-motion) .lc.anim.play .spin { animation: lc-spin 10s linear infinit
 .lc-note { margin: 10px 0 0; font-size: .82rem; line-height: 1.55; color: var(--muted); }
 .lad-row { grid-template-columns: minmax(7.5em, 9.5em) minmax(0, 1fr); } .lad-bar { min-width: 0; } .lad-name, .lad-val { min-width: 0; }
 @media (max-width: 480px) { .lad-row { grid-template-columns: minmax(0, 1fr); } .lad-bar i { flex-basis: 6px; } }
+/* numbers page: three steps, and the ladder rows folded until asked for */
+.num-tabs { margin: 12px 0 14px; }
+.lad:not(.all) .lad-row { display: none; }
+.lad:not(.all) .lc-mark { margin: 10px 0; }
