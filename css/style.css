@@ -1509,3 +1509,15 @@ html:not(.no-motion) .lc.anim.play .spin { animation: lc-spin 10s linear infinit
 html:not(.no-motion) .sg.anim:not(.play) :is(li, .p, .a) { opacity: 0; }
 .sg.anim.play li, .sg.anim.play .a { animation: kd-fade .4s ease var(--d, 0ms) both; }
 .sg.anim.play .p { animation: kd-pop .4s var(--ease) var(--d, 0ms) both; }
+/* ---- old and modern writing side by side (write-art.js) ---- */
+.wa { margin: 12px 0 0; padding: 12px 12px 10px; border-radius: 16px; background: var(--surface-2); }
+.wa svg { display: block; width: 100%; max-width: 440px; margin: 0 auto; height: auto; overflow: visible; }
+.wa figcaption { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-top: 8px; font-size: .86rem; line-height: 1.55; color: var(--muted); }
+.wa figcaption b { color: var(--ink); } .wa figcaption b.z { color: #d70015; }
+#waChips button.chip { border: 0; cursor: pointer; font: inherit; font-size: .9rem; }
+.wa svg .p { transform-box: fill-box; transform-origin: center; }
+html:not(.no-motion) .wa.anim:not(.play) .p { opacity: 0; }
+html:not(.no-motion) .wa.anim:not(.play) .ln { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.wa.anim.play .p { animation: kd-pop .45s var(--ease) var(--d, 0ms) both; }
+.wa.anim.play .ln { stroke-dasharray: 1; animation: wa-draw .5s ease var(--d, 0ms) both; }
+@keyframes wa-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }

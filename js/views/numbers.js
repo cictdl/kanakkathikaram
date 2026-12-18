@@ -152,6 +152,13 @@ App.view('numbers', {
         சுவடிகளில் அவை சொல்லாகவே எழுதப்பட்டன.</p>
       </div>
 
+      ${window.WriteArt ? `<div class="card"><h2>பழைய எழுத்தும் இன்றைய எழுத்தும்</h2>
+        <p>ஒரே எண், இரண்டு முறைகளில். பழைய முறை பயன்படும் இடத்துக்கு மட்டும் குறி எழுதுகிறது; இன்றைய முறையில் ஒவ்வோர் இடமும் நிரப்பப்பட வேண்டும் — காலி இடத்துக்குச் சுழியம்.</p>
+        ${en('One number, written both ways. The old writing puts a sign only for a place that is used; modern writing must fill every place, with a zero for an empty one.')}
+        <div class="chips" id="waChips">${WriteArt.EXAMPLES.map((n, i) => `<button type="button" class="chip${i ? '' : ' on'}" data-n="${n}">${n.toLocaleString('en-IN')}</button>`).join('')}</div>
+        <div class="field" style="margin-top:10px"><label for="waIn">அல்லது 1 முதல் 9,999 வரை ஓர் எண்</label><input id="waIn" inputmode="numeric" autocomplete="off" value="${WriteArt.EXAMPLES[0]}"></div>
+        <div id="waOut">${WriteArt.render(WriteArt.EXAMPLES[0])}</div></div>` : ''}
+
       ${examples.length ? `<div class="card"><h2>நூலில் உள்ள எடுத்துக்காட்டுகள்</h2>
         <div class="table-wrap"><table class="anim rows-in"><tbody>${examples.map((e, i) => `<tr style="--d:${i * 90}ms"><td class="glyph">${esc(e.tamil)}</td><td class="num">${Number(e.value).toLocaleString('en-IN')}</td><td class="muted">${esc(e.page ? 'நூல் ' + e.page.replace('pr', 'பக்.') : '')}</td></tr>`).join('')}</tbody></table></div>
       </div>` : ''}`}
@@ -197,6 +204,13 @@ App.view('numbers', {
     });
     const input = $('#numIn'), out = $('#numOut'), oldLakh = $('#oldLakh'), art = $('#numArt');
     if (!input) return;
+    // old and modern writing side by side: example chips and a small box
+    const waIn = $('#waIn'), waOut = $('#waOut');
+    if (waIn) {
+      const show = (v) => { const h = window.WriteArt.render(String(v).replace(/[,\s]/g, '')); if (h) waOut.innerHTML = h; main.querySelectorAll('#waChips .chip').forEach((c) => c.classList.toggle('on', c.dataset.n === String(v).replace(/[,\s]/g, ''))); };
+      waIn.addEventListener('input', () => show(waIn.value));
+      $('#waChips').addEventListener('click', (e) => { const c = e.target.closest('.chip'); if (c) { waIn.value = c.dataset.n; show(c.dataset.n); } });
+    }
     const PLACE_TA = ['ஒன்று', 'பத்து', 'நூறு', 'ஆயிரம்', 'பத்தாயிரம்', 'இலட்சம்', 'பத்து இலட்சம்', 'கோடி', 'பத்துக் கோடி', 'நூறு கோடி', 'ஆயிரம் கோடி', 'பத்தாயிரம் கோடி'];
     let artTimer = 0, counter = 0;
     /**
