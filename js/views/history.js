@@ -17,7 +17,7 @@
   const INSCRIPTION_KINDS = ['inscription', 'copperplate', 'numeral', 'numeral-form'];
   const PRACTICE_KINDS = ['manuscript', 'practice'];
   /** Which tab an evidence item belongs to. */
-  const tabOf = (it) => (INSCRIPTION_KINDS.includes(it.kind) ? 'inscriptions' : PRACTICE_KINDS.includes(it.kind) ? 'practice' : it.kind === 'text' ? 'editions' : 'literature');
+  const tabOf = (it) => (it.tab ? it.tab : INSCRIPTION_KINDS.includes(it.kind) ? 'inscriptions' : PRACTICE_KINDS.includes(it.kind) ? 'practice' : it.kind === 'text' ? 'editions' : 'literature');
 
   const H = () => App.data.history || {};
   /** Book items and verified outside items in one list; outside items carry external:true. */
@@ -200,6 +200,8 @@
     const m = H().manuscripts || {};
     const pg = (s) => (s && s.printedPage ? `<span class="muted"> · பக். ${esc(s.printedPage)}</span>` : '');
     const list = m.manuscripts || [];
+    // manuscripts known from outside the book's catalogue that can be seen online
+    const online = allEvidence().filter((i) => tabOf(i) === 'manuscripts');
     if (!list.length && !(m.manuscriptTypes || []).length) return '<p class="muted">இப்பகுதிக்கான தரவு இன்னும் சேர்க்கப்படவில்லை.</p>';
     return `
       ${(m.manuscriptTypes || []).length ? `<div class="card"><h2>கணக்குச் சுவடிகளின் வகைகள்</h2>
@@ -220,7 +222,8 @@
         <div class="table-wrap"><table id="msTable" class="anim rows-in"><thead><tr><th>சுவடி</th><th>நூலகம்</th><th>எண்</th></tr></thead>
         <tbody>${list.map((x, i) => `<tr style="--d:${Math.min(i * 40, 1200)}ms"><td>${x.isKanakkathikaram ? '<span class="badge ok">கணக்கதிகாரம்</span> ' : ''}${esc(x.titleTa)}${x.noteTa ? `<br><small class="muted">${esc(x.noteTa)}</small>` : ''}</td>
           <td>${esc(x.libraryTa || '')}</td><td>${esc(x.number || '')}</td></tr>`).join('')}</tbody></table></div>
-        <p class="muted" id="msNone" hidden>பொருந்தும் சுவடி இல்லை.</p></div>` : ''}`;
+        <p class="muted" id="msNone" hidden>பொருந்தும் சுவடி இல்லை.</p></div>` : ''}
+      ${online.length ? `<h2>இணையத்தில் பார்க்கக்கூடிய சுவடிகள்</h2><p class="muted">நூலின் பட்டியலில் இல்லாதவை; படங்கள் அந்தந்தக் காப்பகத்தின் தளத்தில் உள்ளன.</p>${online.map(card).join('')}` : ''}`;
   }
 
   function editionsTab() {
