@@ -16,26 +16,20 @@ App.view('numbers', {
     const toSup = (n) => String(n).replace(/[0-9]/g, (c) => '⁰¹²³⁴⁵⁶⁷⁸⁹'[c]);
     /**
      * "பேரெண் ஏணி": one rung per name; each block is one கோடி (10⁷), so a name with k blocks is 10^(7k).
-     * Well-known magnitudes are slotted between the rungs for scale (rounded, widely quoted estimates).
+     * Well-known magnitudes are slotted between the rungs for scale (rounded, widely quoted estimates);
+     * ladder-art.js draws each one as a picture and the whole ladder as one strip.
      */
     function ladder(sys) {
       const rows = (sys && sys.entries || []).map((e) => ({ e, n: +((/^10\^(\d+)$/.exec(String(e.value || '')) || [])[1]) })).filter((x) => x.n);
       if (rows.length < 2) return '';
-      const marks = [
-        [9.9, 'உலக மக்கள் தொகை ≈ 800 கோடி (8 × 10⁹)', 'world population'],
-        [18, 'உலகின் கடற்கரை மணல் துகள்கள் ≈ 10¹⁸ (தோராய மதிப்பீடு)', 'grains of sand on Earth (rough estimate)'],
-        [22, 'காணக்கூடிய பேரண்டத்தின் விண்மீன்கள் ≈ 10²² – 10²⁴', 'stars in the observable universe'],
-        [80, 'காணக்கூடிய பேரண்டத்தின் அணுக்கள் ≈ 10⁸⁰', 'atoms in the observable universe'],
-        [100, 'கூகோல் (googol) = 10¹⁰⁰', 'googol'],
-      ];
+      const LA = window.LadderArt, marks = LA ? LA.MARKS : [];
+      const names = rows.map((r) => ({ name: App.taName(r.e.nameTa), n: r.n }));
       const max = rows[rows.length - 1].n / 7;
       const items = [];
       let mi = 0;
       for (const r of rows) {
-        while (mi < marks.length && marks[mi][0] < r.n) {
-          const [x, ta, enName] = marks[mi++];
-          items.push(`<li class="lad-mark"><span class="lad-mark-bar" style="--r:${Math.max(0, x / 7 - 1).toFixed(1)};--w:${(x / 7 / max * 100).toFixed(2)}%"></span><span>${esc(ta)}<span class="en"> — ${esc(enName)}</span></span></li>`);
-        }
+        // a comparison goes in above the last name it is bigger than
+        while (mi < marks.length && LA.span(marks[mi])[0] < r.n) items.push(LA.mark(marks[mi++], names));
         const k = r.n / 7;
         items.push(`<li class="lad-row" style="--r:${k - 1}">
           <span class="lad-name">${esc(App.taName(r.e.nameTa))}</span>
@@ -46,8 +40,10 @@ App.view('numbers', {
       return `<div class="card ladder">
         <h2>பேரெண் ஏணி</h2>
         <p>ஒவ்வொரு கட்டமும் ஒரு <b>கோடி</b> (10<sup>7</sup>) மடங்கு. கோடிக்கு ஒரு கட்டம், மகாகோடிக்கு இரண்டு … அனந்தத்துக்கு முப்பது:
-        ஒவ்வொரு பெயரும் முந்தைய பெயரின் கோடி மடங்கு. இடையில் உள்ள கோடுகள் ஒப்பீட்டுக்கான அளவுகள்.</p>
-        ${App.en('Each block is one crore (10⁷): every name is ten million times the one before. Dashed lines show familiar magnitudes for comparison.')}
+        ஒவ்வொரு பெயரும் முந்தைய பெயரின் கோடி மடங்கு. இடையில் உள்ள படங்கள் ஒப்பீட்டுக்கான அளவுகள்: ஒவ்வொன்றும் எந்த இரண்டு பெயர்களுக்கு
+        நடுவில் விழுகிறது, கீழ்ப் பெயரின் எத்தனை மடங்கு என்பதைக் காட்டுகின்றன.</p>
+        ${App.en('Each block is one crore (10⁷): every name is ten million times the one before. The pictures in between are familiar magnitudes: each shows which two names it falls between and how many of the lower name it is.')}
+        ${LA ? LA.overview(names) : ''}
         <div class="lad-legend"><span><i></i> = 1 கோடி = 10<sup>7</sup> = 1,00,00,000</span></div>
         <ol class="lad anim">${items.join('')}</ol>
         <p class="note">ஒப்பீட்டு அளவுகள் அறிவியலில் பரவலாகச் சொல்லப்படும் தோராய மதிப்பீடுகள். அனந்தம் (10<sup>210</sup>) பேரண்டத்தின் எல்லா அணுக்களையும் விட 10<sup>130</sup> மடங்கு பெரியது.</p>

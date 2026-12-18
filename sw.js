@@ -1,8 +1,8 @@
 // Offline support: network-first for everything, falling back to the cache when offline.
 // VERSION and VERSIONED are rewritten by tools/build-data.js (a hash of the app's css/js) — do not edit by hand.
 // Every css/js URL carries ?v=VERSION, so an update can never mix old and new files.
-const VERSION = 'dcb9b84aef';
-const VERSIONED = ['css/style.css', 'js/tamil.js', 'js/data.js', 'js/app.js', 'js/home-art.js', 'js/views/home.js', 'js/views/numbers.js', 'js/views/fractions.js', 'js/table-art.js', 'js/views/tables.js', 'js/views/measures.js', 'js/views/methods.js', 'js/puzzle-art.js', 'js/puzzle-scene.js', 'js/practice-art.js', 'js/method-art.js', 'js/views/puzzles.js', 'js/views/practice.js', 'js/history-art.js', 'js/views/history.js', 'js/about-art.js', 'js/views/about.js'];
+const VERSION = 'd2d8fb2a0b';
+const VERSIONED = ['css/style.css', 'js/tamil.js', 'js/data.js', 'js/app.js', 'js/home-art.js', 'js/views/home.js', 'js/ladder-art.js', 'js/views/numbers.js', 'js/views/fractions.js', 'js/table-art.js', 'js/views/tables.js', 'js/views/measures.js', 'js/views/methods.js', 'js/puzzle-art.js', 'js/puzzle-scene.js', 'js/practice-art.js', 'js/method-art.js', 'js/views/puzzles.js', 'js/views/practice.js', 'js/history-art.js', 'js/views/history.js', 'js/about-art.js', 'js/views/about.js'];
 
 const CACHE = 'kanakkathikaram-' + VERSION;
 const ASSETS = [
