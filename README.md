@@ -185,6 +185,13 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   match in size and weight. Puzzle scenes, puzzle pictures and history pictures swap the emoji for the
   drawing as they render (`Icons.swap`), so the picture specs still name things by emoji.
   `app/tests/icons.test.js` checks that every emoji named has a drawing and that none is left in any output.
+- **Quantity colours** (`app/js/palette.js`) — one colour for each place value, the same on every page: ones blue,
+  tens orange, hundreds green, thousands purple, then ten-thousand, lakh, ten-lakh and crore. It is used by
+  the sign tiles, the old-and-modern writing picture, the numeral builder and its columns, the eight cubes up
+  to a crore, the ladder blocks (crore), the practice blocks and the signs of today's date. An empty place is
+  red wherever a zero is shown. Materials have their own colours (gold, paddy, rice, land, water, stone,
+  length, weight, time), shown as a dot before each rule's section and each unit system; no colour stands
+  for two kinds of quantity (`app/tests/palette.test.js`).
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's

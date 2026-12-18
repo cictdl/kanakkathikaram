@@ -18,7 +18,7 @@ App.view('measures', {
         <p>கணக்கதிகாரம் கூறும் பழைய அளவை முறைகள். ஒவ்வோர் அளவும் அதற்கு முந்தைய சிறிய அளவின் இத்தனை மடங்கு என்ற சங்கிலியாக அமைந்துள்ளது.</p>
         ${en('Traditional unit systems from the text: each unit is a fixed multiple of the smaller one before it.')}
       </div>
-      <div class="chips filter">${all.map((s) => `<a class="chip ${s === sel ? 'on' : ''}" href="#/measures/${encodeURIComponent(s.systemId)}">${esc(taName(s.nameTa))}</a>`).join('')}</div>
+      <div class="chips filter">${all.map((s) => `<a class="chip ${s === sel ? 'on' : ''}" href="#/measures/${encodeURIComponent(s.systemId)}">${window.Palette ? Palette.dot(Palette.system(s.systemId)) : ''}${esc(taName(s.nameTa))}</a>`).join('')}</div>
       <div id="sys"></div>`;
 
     const box = $('#sys');

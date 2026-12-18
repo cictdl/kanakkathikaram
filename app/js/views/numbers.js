@@ -74,6 +74,8 @@ App.view('numbers', {
         <div class="nr-row">${body}<span class="nr-plus" style="--d:${G + groups.length * S - 150}ms">=</span><span class="nr-total" style="--d:${G + groups.length * S}ms">2,225</span></div>
         <figcaption><button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button> குறிக்கு முன் வரும் இலக்கம் பெருக்குகிறது; குழுக்கள் கூட்டப்படுகின்றன.</figcaption></figure>`;
     }
+    // every place value has its colour (palette.js); the cubes, the builder and the columns all use it
+    const PL = (window.Palette && Palette.PLACE) || {};
     function koti() {
       // isometric box W×H×D (x, y up, z) with grid lines every g units on the three visible faces
       const box = (W, H, D, g, tint) => {
@@ -90,19 +92,19 @@ App.view('numbers', {
         for (let x = g; x < W - 1e-9; x += g) { L([x, H, 0], [x, H, D]); L([x, 0, D], [x, H, D]); }
         for (let z = g; z < D - 1e-9; z += g) { L([0, H, z], [W, H, z]); L([W, 0, z], [W, H, z]); }
         for (let y = g; y < H - 1e-9; y += g) { L([W, y, 0], [W, y, D]); L([0, y, D], [W, y, D]); }
-        return `<svg viewBox="0 0 128 104" class="kb-box kb-${tint}" aria-hidden="true">
+        return `<svg viewBox="0 0 128 104" class="kb-box" style="--f:${tint}" aria-hidden="true">
           ${poly('top', [[0, H, 0], [W, H, 0], [W, H, D], [0, H, D]])}${poly('right', [[W, 0, 0], [W, H, 0], [W, H, D], [W, 0, D]])}${poly('front', [[0, 0, D], [W, 0, D], [W, H, D], [0, H, D]])}
           <path class="grid" d="${lines}"/></svg>`;
       };
       const stages = [
-        ['ஒன்று', '1', [1, 1, 1, 1], 'a'],
-        ['பத்து', '10', [10, 1, 1, 1], 'a'],
-        ['நூறு', '100', [10, 1, 10, 1], 'a'],
-        ['ஆயிரம்', '1,000', [10, 10, 10, 1], 'a'],
-        ['பத்தாயிரம்', '10,000', [100, 10, 10, 10], 'b'],
-        ['இலட்சம்', '1,00,000', [100, 10, 100, 10], 'b'],
-        ['பத்து இலட்சம்', '10,00,000', [100, 100, 100, 10], 'b'],
-        ['கோடி', '1,00,00,000', [1000, 100, 100, 100], 'c'],
+        ['ஒன்று', '1', [1, 1, 1, 1], PL[1]],
+        ['பத்து', '10', [10, 1, 1, 1], PL[10]],
+        ['நூறு', '100', [10, 1, 10, 1], PL[100]],
+        ['ஆயிரம்', '1,000', [10, 10, 10, 1], PL[1000]],
+        ['பத்தாயிரம்', '10,000', [100, 10, 10, 10], PL[10000]],
+        ['இலட்சம்', '1,00,000', [100, 10, 100, 10], PL[100000]],
+        ['பத்து இலட்சம்', '10,00,000', [100, 100, 100, 10], PL[1000000]],
+        ['கோடி', '1,00,00,000', [1000, 100, 100, 100], PL[10000000]],
       ];
       const step = 420;
       const tiles = stages.map(([ta, n, [W, H, D, g], tint], i) => `
@@ -228,9 +230,9 @@ App.view('numbers', {
         r -= v;
       }
       const step = 260;
-      const chips = parts.map((v, i) => `${i ? `<span class="pr-plus" style="--d:${i * step - 130}ms">+</span>` : ''}<span class="pr-chip" style="--d:${i * step}ms"><b class="glyph">${esc(T.toTraditional(v))}</b><small>${Number(v).toLocaleString('en-IN')}</small></span>`).join('');
+      const chips = parts.map((v, i) => `${i ? `<span class="pr-plus" style="--d:${i * step - 130}ms">+</span>` : ''}<span class="pr-chip" style="--d:${i * step}ms${window.Palette ? `;--pc:${PL[Palette.placeOf(v)]}` : ''}"><b class="glyph">${esc(T.toTraditional(v))}</b><small>${Number(v).toLocaleString('en-IN')}</small></span>`).join('');
       const tdig = T.toTamilDigits(n.toString()), L = tdig.length;
-      const cols = L <= 12 ? `<div class="nb-cols" style="--n:${L}">${[...tdig].map((g, i) => { const place = L - 1 - i, zero = g === '௦'; return `<span class="nb-col${zero ? ' zero' : ''}" style="--d:${(parts.length + 1) * step + i * 110}ms"><small>${PLACE_TA[place]}</small><b class="glyph">${g}</b></span>`; }).join('')}</div>
+      const cols = L <= 12 ? `<div class="nb-cols" style="--n:${L}">${[...tdig].map((g, i) => { const place = L - 1 - i, zero = g === '௦'; return `<span class="nb-col${zero ? ' zero' : ''}" style="--d:${(parts.length + 1) * step + i * 110}ms${!zero && PL[10 ** place] ? `;--pc:${PL[10 ** place]}` : ''}"><small>${PLACE_TA[place]}</small><b class="glyph">${g}</b></span>`; }).join('')}</div>
         ${tdig.includes('௦') ? '<p class="pr-cap"><span class="nb-zkey"></span> சுழியம் (௦) — இன்றைய முறையில் காலியிடத்தைக் காக்கிறது; பழைய முறைக்கு அது தேவையில்லை, ஏனெனில் குறியே இடத்தைச் சொல்லும்.</p>' : ''}` : '';
       return `<figure class="pa-fig anim nb-fig"><figcaption><span>பழைய எண் எப்படி உருவாகிறது</span><button type="button" class="pa-replay" data-replay aria-label="மீண்டும் இயக்கு" title="மீண்டும் இயக்கு">↻</button></figcaption>
         <div class="pr-chips">${chips}<span class="pr-plus" style="--d:${parts.length * step - 130}ms">=</span><span class="pr-chip total" style="--d:${parts.length * step}ms"><b class="glyph">${esc(T.toTraditional(n))}</b><small class="nb-count" data-to="${n}" data-delay="${parts.length * step}">${Number(n).toLocaleString('en-IN')}</small></span></div>

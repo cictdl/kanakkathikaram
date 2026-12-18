@@ -15,8 +15,9 @@
   'use strict';
   const d = (ms) => `--d:${Math.round(ms)}ms`;
   const PLACES = [[1000, 'ஆயிரம்', '௲'], [100, 'நூறு', '௱'], [10, 'பத்து', '௰'], [1, 'ஒன்று', '']];
-  const COL = { 1000: '#af52de', 100: '#34c759', 10: '#ff9500', 1: '#007aff' };
-  const INK = { 1000: '#8a35b5', 100: '#1d7a36', 10: '#9a5200', 1: '#0066cc' };
+  // the colour of each place comes from the shared palette
+  const PAL = typeof module !== 'undefined' && module.exports ? require('./palette.js') : (typeof self !== 'undefined' ? self : this).Palette;
+  const COL = PAL.PLACE, INK = PAL.INK;
   const EXAMPLES = [2005, 1998, 3040, 7000, 110, 9999];
   const MAX = 9999;
 
@@ -36,7 +37,7 @@
     const cw = Math.min(64, W / m.cols.length - 10);
     const lines = m.groups.map((g, i) => { const j = m.cols.findIndex((c) => c.place === g.place); return `<path class="ln" data-place="${g.place}" pathLength="1" d="M${gx(i).toFixed(1)} 58C${gx(i).toFixed(1)} 84 ${cx(j).toFixed(1)} 74 ${cx(j).toFixed(1)} 100" fill="none" stroke="${COL[g.place]}" stroke-width="2.4" stroke-linecap="round" style="${d(700 + i * 350)}"/>`; }).join('');
     const top = m.groups.map((g, i) => `<g class="p" data-group="${g.place}" style="${d(i * 220)}"><rect x="${(gx(i) - 30).toFixed(1)}" y="14" width="60" height="44" rx="12" fill="${COL[g.place]}" opacity=".16"/><text x="${gx(i).toFixed(1)}" y="46" text-anchor="middle" font-size="26" font-weight="600" fill="${INK[g.place]}">${g.text}</text></g>`).join('');
-    const bottom = m.cols.map((c, j) => `<g class="${c.digit ? 'p' : 'p zero'}" data-col="${c.place}" data-digit="${c.digit}" style="${d(c.digit ? 900 + m.groups.findIndex((g) => g.place === c.place) * 350 : 900 + m.groups.length * 350 + 200)}"><rect x="${(cx(j) - cw / 2).toFixed(1)}" y="100" width="${cw}" height="46" rx="10" fill="${c.digit ? '#fff' : '#fff5f5'}" stroke="${c.digit ? COL[c.place] : '#ff3b30'}" stroke-width="${c.digit ? 1.6 : 2}" ${c.digit ? '' : 'stroke-dasharray="4 3"'}/><text x="${cx(j).toFixed(1)}" y="133" text-anchor="middle" font-size="27" font-weight="700" fill="${c.digit ? '#1d1d1f' : '#d70015'}">${c.digit}</text><text x="${cx(j).toFixed(1)}" y="162" text-anchor="middle" font-size="10.500" fill="#515154">${c.name}</text></g>`).join('');
+    const bottom = m.cols.map((c, j) => `<g class="${c.digit ? 'p' : 'p zero'}" data-col="${c.place}" data-digit="${c.digit}" style="${d(c.digit ? 900 + m.groups.findIndex((g) => g.place === c.place) * 350 : 900 + m.groups.length * 350 + 200)}"><rect x="${(cx(j) - cw / 2).toFixed(1)}" y="100" width="${cw}" height="46" rx="10" fill="${c.digit ? '#fff' : '#fff5f5'}" stroke="${c.digit ? COL[c.place] : PAL.ZERO}" stroke-width="${c.digit ? 1.6 : 2}" ${c.digit ? '' : 'stroke-dasharray="4 3"'}/><text x="${cx(j).toFixed(1)}" y="133" text-anchor="middle" font-size="27" font-weight="700" fill="${c.digit ? '#1d1d1f' : PAL.ZERO}">${c.digit}</text><text x="${cx(j).toFixed(1)}" y="162" text-anchor="middle" font-size="10.500" fill="#515154">${c.name}</text></g>`).join('');
     const count = [...m.old].length;
     return `<figure class="wa anim" data-n="${m.n}" data-zeros="${m.zeros}">
       <svg viewBox="0 0 ${W} 184" role="img" aria-label="${m.old} = ${m.n}"><text x="4" y="10" font-size="10.500" fill="#515154">பழைய எழுத்து: சொல்வது போலவே</text>${lines}${top}${bottom}<text x="4" y="180" font-size="10.500" fill="#515154">இன்றைய எழுத்து: இடமதிப்பு</text></svg>

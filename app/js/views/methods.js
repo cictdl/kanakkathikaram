@@ -166,12 +166,12 @@
         ${list.length ? `
         <div class="chips filter">
           <a class="chip ${active ? '' : 'on'}" href="#/methods">எல்லாம் (${list.length})</a>
-          ${sections.map((s) => `<a class="chip ${s === active ? 'on' : ''}" href="#/methods/${encodeURIComponent(s)}">${esc(sectionNames[s] || s)} (${list.filter((m) => (m.section || 'பொது') === s).length})</a>`).join('')}
+          ${sections.map((s) => `<a class="chip ${s === active ? 'on' : ''}" href="#/methods/${encodeURIComponent(s)}">${window.Palette ? Palette.dot(Palette.section(s)) : ''}${esc(sectionNames[s] || s)} (${list.filter((m) => (m.section || 'பொது') === s).length})</a>`).join('')}
         </div>
         <div class="field"><input type="search" id="listSearch" placeholder="தேடுக … (எ.கா. பொன், வட்டம், நெல்)" aria-label="கணக்கு முறைகளில் தேடுக" autocomplete="off"></div>
         <div class="list anim list-in">${shown.map((m, i) => `
           <a class="list-item" style="--d:${Math.min(i * 35, 900)}ms" href="#/method/${encodeURIComponent(m.id)}">
-            <span><span class="t">${esc(m.titleTa)}</span><br><span class="s">${esc(m.section || '')}${App.srcLabel(m.source, true) ? ' · ' + esc(App.srcLabel(m.source, true)) : ''}</span><span class="en">${esc(m.titleEn || '')}</span></span>
+            <span><span class="t">${esc(m.titleTa)}</span><br><span class="s">${window.Palette ? Palette.dot(Palette.section(m.section || 'நிலம்')) : ''}${esc(m.section || 'நிலம்')}${App.srcLabel(m.source, true) ? ' · ' + esc(App.srcLabel(m.source, true)) : ''}</span><span class="en">${esc(m.titleEn || '')}</span></span>
             <span aria-hidden="true">›</span>
           </a>`).join('')}</div><p class="muted" id="noMatch" hidden>பொருந்தும் கணக்கு முறை இல்லை.</p>` : '<p class="muted">கணக்கு முறைகள் இன்னும் சேர்க்கப்படவில்லை.</p>'}`;
       App.listSearch(main, shown.map((m) => [m.titleTa, m.titleEn, m.section, m.meaningTa].join(' ')));
