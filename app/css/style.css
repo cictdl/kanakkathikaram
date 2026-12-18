@@ -1299,3 +1299,47 @@ html:not(.no-motion) .ha.anim:not(.play) .ha-lost li { background: #e9cf95; }
 .hs-story .slab { display: grid; place-content: center; gap: 6px; min-height: 74px; padding: 6px; margin: 3px 0; border-radius: 12px; font-family: var(--font-sym); } .hs-story .slab b { font-size: 1.3rem; font-weight: 700; line-height: 1.4; } .hs-story .slab b span { display: inline-block; white-space: pre; } .hs-story .slab i { width: 46px; height: 5px; border-radius: 3px; background: #fff; }
 @media (max-width: 479px) { .hs-story ol { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 10px; } .hs-story .slab { min-height: 60px; padding: 6px 2px; } .hs-story .slab b { font-size: .95rem; letter-spacing: -.03em; white-space: nowrap; } .hs-story a > b { font-size: .84rem; } }
 .hs-story .stone { background: #8c8579; color: #fff; } .hs-story .palm { background: #e9cf95; color: #4a2f10; border-radius: 37px; } .hs-story .paper { background: #fff; color: #1d1d1f; box-shadow: inset 0 0 0 1px var(--line); border-radius: 3px; } .hs-story .screen { background: #1d1d1f; color: #7ee0ff; } .hs-story a:hover .slab { filter: brightness(1.04); }
+
+/* ---- home, second pass (home-art.js): section icons that move, today's date in the old signs, a peek at the day's puzzle ---- */
+.hi { display: block; width: 74%; height: 74%; overflow: visible; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; --t: calc(var(--d, 0ms) + 380ms); }
+.hi * { transform-box: fill-box; transform-origin: center; }
+.hi text { fill: #fff; stroke: none; font: 700 15px/1 var(--font-sym); text-anchor: middle; }
+.hi .f { fill: #fff; stroke: none; } .hi .o { opacity: .75; stroke-width: 1.4; } .hi .hole { fill: var(--tint); stroke: none; }
+.hi .draw { stroke-dasharray: 1; } .hi .sq { opacity: 0; } .hi .sq:last-child { opacity: 1; }
+.hi .lf, .hi .bm { transform-box: view-box; } .hi .lf { transform-origin: 6.3px 12px; transform: rotate(var(--r)); stroke: var(--tint); stroke-width: .9; } .hi .bm { transform-origin: 12px 6.5px; } .hi .sweep { transform-origin: left center; }
+.tiles.anim.play .hi .sq { animation: hi-blink .46s ease calc(var(--t) + var(--i) * .46s) both; }
+.tiles.anim.play .hi .sq:last-child { animation: kd-pop .45s var(--ease) calc(var(--t) + 1.38s) both; }
+.tiles.anim.play .hi .pop { animation: kd-pop .4s var(--ease) calc(var(--t) + var(--i) * .26s) both; }
+.tiles.anim.play .hi .row { animation: hi-row .36s var(--ease) calc(var(--t) + var(--i) * .3s) both; }
+.tiles.anim.play .hi .bm { animation: hi-swing 1.7s ease-in-out var(--t) both; }
+.tiles.anim.play .hi .draw { animation: kd-draw .8s ease var(--t) both; }
+.tiles.anim.play .hi .draw.late { animation-duration: .4s; animation-delay: calc(var(--t) + .75s); }
+.tiles.anim.play .hi .draw.cut { animation-duration: .3s; animation-delay: calc(var(--t) + .8s + var(--i) * .28s); }
+.tiles.anim.play .hi .grid { animation: kd-fade .4s ease calc(var(--t) + .8s) both; }
+.tiles.anim.play .hi .sweep { animation: kd-grow-x .6s var(--ease) calc(var(--t) + .9s) both; }
+.tiles.anim.play .hi .wob { animation: hi-wob 1.3s var(--ease) var(--t) both; }
+.tiles.anim.play .hi .lf { animation: hi-fan .7s var(--ease) var(--t) both; }
+.tiles .hi.hold * { animation: none !important; }
+@keyframes hi-blink { 0% { opacity: 0; transform: translateY(4px); } 25%, 70% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-4px); } }
+@keyframes hi-row { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+@keyframes hi-swing { 0% { transform: rotate(-13deg); } 30% { transform: rotate(9deg); } 55% { transform: rotate(-5deg); } 78% { transform: rotate(2deg); } 100% { transform: none; } }
+@keyframes hi-wob { 0% { opacity: 0; transform: scale(.3) rotate(-30deg); } 35% { opacity: 1; transform: scale(1.15) rotate(14deg); } 60% { transform: rotate(-9deg); } 80% { transform: rotate(5deg); } 100% { transform: none; } }
+@keyframes hi-fan { from { transform: rotate(0deg); } to { transform: rotate(var(--r)); } }
+.hm-today { margin: 0 0 16px; padding: 18px 20px; background: var(--surface); border-radius: var(--radius); }
+.hm-today figcaption { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: .9rem; color: var(--muted); } .hm-today figcaption b { font-weight: 600; color: var(--accent-2-ink); } .hm-today .pa-replay { background: var(--surface-2); box-shadow: none; }
+.hm-date { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .hm-date li:last-child { grid-column: 1 / -1; }
+.hm-date li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 0 8px; padding: 8px 12px; border-radius: var(--radius-m); background: var(--surface-2); }
+.hm-date .lb { grid-area: 1 / 1; font-size: .82rem; color: var(--muted); } .hm-date .eq { grid-area: 1 / 2; } .hm-date .sg { grid-area: 2 / 1 / 3 / 3; } .hm-date .sg { display: flex; flex-wrap: wrap; gap: 4px 2px; }
+.hm-date .t { display: grid; justify-items: center; min-width: 1.8em; line-height: 1.2; } .hm-date .t b { font-family: var(--font-sym); font-size: 1.7rem; font-weight: 600; line-height: 1.3; } .hm-date .t.s b { color: var(--accent); } .hm-date .t small { font-size: .74rem; color: var(--muted); }
+.hm-date .eq { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hm-day { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 18px; margin: 12px 0 0; font-weight: 600; } .hm-day small { font-weight: 400; font-size: .84rem; color: var(--muted); } .hm-day small b { color: var(--ink); white-space: nowrap; }
+@media (min-width: 640px) { .hm-today { padding: 22px 28px; } .hm-date { grid-template-columns: 1fr 1fr 1.6fr; gap: 12px; } .hm-date li:last-child { grid-column: auto; } .hm-date li { grid-template-columns: 1fr; justify-items: center; gap: 4px; padding: 12px; } .hm-date :is(.lb, .sg, .eq) { grid-area: auto; } .hm-date .sg { justify-content: center; } .hm-date .t b { font-size: 2rem; } }
+@media (max-width: 349px) { .hero h1 { font-size: 2rem; } .hm-today { padding: 16px 14px; } .hm-date li { padding: 8px 9px; } .hm-date .t { min-width: 1.5em; } .hm-date .t b { font-size: 1.45rem; } .hm-date .t small { font-size: .7rem; } }
+html:not(.no-motion) .hm-today.anim:not(.play), html:not(.no-motion) .hm-today.anim:not(.play) :is(.a, .wr, .p, .fd) { opacity: 0; }
+.hm-today.anim.play { animation: kd-in .5s var(--ease) both; }
+.hm-today.anim.play .a { animation: kd-in .4s var(--ease) var(--d) both; } .hm-today.anim.play .wr { animation: kd-write-in .45s ease-out var(--d) both; }
+.hm-today.anim.play .p { animation: kd-pop .4s var(--ease) var(--d) both; } .hm-today.anim.play .fd { animation: kd-fade .6s ease var(--d) both; }
+.daily .dl-peek { position: relative; max-height: 232px; overflow: hidden; margin-top: 14px; border-radius: var(--radius-m); background: var(--surface-2); } .daily .dl-peek .ps { margin: 0; }
+.daily .dl-peek.cut::after { content: ""; position: absolute; inset: auto 0 0 0; height: 76px; background: linear-gradient(to bottom, transparent, var(--surface-2) 80%); pointer-events: none; }
+.daily .dl-peek.cut::before { content: "முழுப் படம் ›"; position: absolute; z-index: 1; left: 50%; bottom: 9px; transform: translateX(-50%); padding: 3px 13px; border-radius: 999px; background: var(--surface); color: var(--accent); font-size: .82rem; font-weight: 600; white-space: nowrap; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+@media (min-width: 760px) { .daily .dl-peek { max-height: 300px; } } @media (max-width: 349px) { .daily .dl-peek .ps { zoom: .88; } }

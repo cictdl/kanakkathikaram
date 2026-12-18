@@ -31,6 +31,7 @@ App.view('home', {
         <strong>${App.esc(today.titleTa)}</strong>
         ${today.verse && !today.verseHasAnswer ? `<span class="verse">${App.esc(firstLines(today.verse))} …</span>`
           : `<span class="d">${App.esc(String(today.problemTa).slice(0, 140))} …</span>`}
+        ${window.PuzzleScene && PuzzleScene.preview ? `<div class="dl-peek" aria-hidden="true">${PuzzleScene.preview(today.id)}</div>` : ''}
         <span class="dl-prog" aria-hidden="true"><i style="--w:${pct.toFixed(1)}%"></i></span>
         <span class="daily-foot"><span>${nSolved} / ${puzzles.length} புதிர்கள் தீர்த்துள்ளீர்கள்</span><span class="go">தீர்க்க ›</span></span>
       </a>` : '';
@@ -54,15 +55,31 @@ App.view('home', {
         அந்த நூலின் கணக்குகளை இன்றைய முறையில் செய்து பார்க்க இந்தச் செயலி உதவும்.</p>
         ${App.en('Kanakkathikaram, a 15th-century Tamil verse treatise by Kari Nayanar, covers numerals, fractions, measures, land/gold/grain reckoning and recreational puzzles. This app lets you explore and practise them.')}
       </section>
+      ${window.HomeArt ? HomeArt.today(now) : ''}
       ${daily}
       <section class="tiles anim">
         ${tiles.map(([r, tint, ico, ta, enName, desc], i) => `
           <a class="tile" style="--d:${i * 80}ms" href="#/${r}">
-            <span class="ico" data-tint="${tint}" aria-hidden="true">${ico}</span>
+            <span class="ico" data-tint="${tint}" aria-hidden="true">${(window.HomeArt && HomeArt.icon(r)) || ico}</span>
             <span class="tx"><strong>${ta}</strong>
             <span class="d">${App.esc(desc)}</span>
             <span class="en">${enName}</span></span>
           </a>`).join('')}
       </section>`;
+    // the day's puzzle picture is only a peek: mark it when it is taller than its window (also after the phone is turned)
+    const peek = main.querySelector('.dl-peek');
+    if (peek) {
+      const mark = () => peek.classList.toggle('cut', peek.scrollHeight > peek.clientHeight + 8);
+      mark();
+      if (window.ResizeObserver && peek.firstElementChild) new ResizeObserver(mark).observe(peek.firstElementChild);
+    }
+    // a tile's picture plays again when the pointer or the keyboard comes to it
+    if (!document.documentElement.classList.contains('no-motion')) {
+      main.querySelectorAll('.tiles .tile').forEach((t) => {
+        const again = () => { const s = t.querySelector('.hi'); if (!s) return; s.style.setProperty('--t', '0ms'); s.classList.add('hold'); void s.getBoundingClientRect(); s.classList.remove('hold'); };
+        t.addEventListener('pointerenter', again);
+        t.addEventListener('focus', again);
+      });
+    }
   },
 });

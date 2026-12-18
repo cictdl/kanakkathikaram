@@ -120,6 +120,14 @@ Saraswathi Mahal Library, Thanjavur, publication 388 (1998), `கணக்கத
   numbers were written, each linking to its evidence; letter shapes are in today's type and the caption says so.
   `app/tests/history-art.test.js` checks that every number shown is in that item's own text (or is declared as
   following from it), that parts add up and bars are to scale, and that scale labels never collide.
+- **Home pictures** (`app/js/home-art.js`) — the nine section icons are small moving pictures of what is
+  inside (௧ → ௰ → ௱ → ௲, three quarters of a square, a 3 × 3 table, a balance that settles, a field ruled
+  4 × 2, a stone with three strokes, fanned palm leaves …); they play again when the pointer or keyboard comes
+  to a tile. A card writes today's date in the old number signs, sign by sign, with how each sign is read and
+  one worked example of the rule from the year itself. The puzzle-of-the-day card shows a peek of that
+  puzzle's question picture (`PuzzleScene.preview`, the same picture as on the puzzle page, without a button
+  so it can sit inside the link). `app/tests/home-art.test.js` checks the signs of every number from 1 to 9999
+  against `tamil.js`, every date of nine years, and what each icon draws.
 - **Motion** — any element with class `anim` animates the first time it scrolls into view (app.js adds
   `play`; the CSS staggers each piece by its `--d` delay). This covers the puzzle pictures (↻ replays one),
   the large-number ladder, the 320-cell fraction grids and the measure chains/bars. With the system's
