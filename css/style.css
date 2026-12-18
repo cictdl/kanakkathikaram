@@ -1521,3 +1521,29 @@ html:not(.no-motion) .wa.anim:not(.play) .ln { stroke-dasharray: 1; stroke-dasho
 .wa.anim.play .p { animation: kd-pop .45s var(--ease) var(--d, 0ms) both; }
 .wa.anim.play .ln { stroke-dasharray: 1; animation: wa-draw .5s ease var(--d, 0ms) both; }
 @keyframes wa-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+/* ---- home as a showcase: sections first as a compact grid, then one large live picture ---- */
+.hero { padding-bottom: 16px; }
+@media (max-width: 639px) {
+  .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; background: none; border-radius: 0; overflow: visible; }
+  .tiles .tile { flex-direction: column; justify-content: flex-start; gap: 8px; padding: 14px 4px 12px; background: var(--surface); border-radius: 18px; text-align: center; }
+  .tiles .tile + .tile::before, .tiles .tile::after { content: none; }
+  .tiles .tile .d, .tiles .tile .en { display: none !important; }
+  .tiles .tile strong { font-size: .84rem; line-height: 1.35; overflow-wrap: anywhere; }
+  .tiles .ico { width: 46px; height: 46px; border-radius: 12px; font-size: 1.5rem; }
+}
+.hm-show { margin: 16px 0; padding: 16px 16px 14px; border-radius: var(--radius); background: var(--surface); }
+.hm-show-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.hm-dots { display: flex; gap: 4px; }
+.hm-dots button { width: 30px; height: 30px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+.hm-dots button::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--line); transition: transform .2s var(--ease), background .2s; }
+.hm-dots button[aria-selected="true"]::before { background: var(--accent-fill); transform: scale(1.35); }
+.hm-slide h2 { margin: 6px 0 4px; font-size: 1.15rem; line-height: 1.4; }
+.hm-slide .wa, .hm-slide .lc-mark { margin-top: 8px; }
+.hm-mark { list-style: none; margin: 0; padding: 0; }
+.hm-go { display: inline-block; margin-top: 12px; font-size: .95rem; font-weight: 600; text-decoration: none; color: var(--accent); }
+.hm-signs { display: flex; align-items: center; justify-content: space-around; gap: 4px; margin-top: 10px; padding: 12px 6px; border-radius: 16px; background: var(--surface-2); }
+.hm-signs > span { display: grid; justify-items: center; gap: 2px; } .hm-signs .glyph { font-size: 1.8rem; line-height: 1.2; color: var(--accent); }
+.hm-signs small { font-size: .82rem; font-weight: 600; } .hm-signs > i { font-style: normal; font-size: .74rem; color: var(--muted); white-space: nowrap; }
+html:not(.no-motion) .hm-signs.anim:not(.play) > span { opacity: 0; } .hm-signs.anim.play > span { animation: kd-fade .4s ease var(--d, 0ms) both; }
+.hm-signs .sg-pic { width: 62px; height: 62px; } @media (max-width: 349px) { .hm-signs .sg-pic { width: 50px; height: 50px; } .hm-signs > i { font-size: .66rem; } }
+@media (max-width: 349px) { .tiles .tile { padding: 12px 2px 10px; } .tiles .tile strong { font-size: .74rem; overflow-wrap: normal; } }
